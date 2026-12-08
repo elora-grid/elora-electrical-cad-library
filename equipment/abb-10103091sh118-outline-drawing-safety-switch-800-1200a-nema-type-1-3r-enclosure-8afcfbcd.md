@@ -29,40 +29,39 @@ Original PDF drawing for 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A
 - Available previews: 1 drawing previews
 - Recorded revisions: K
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-When coordinating 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SQC920017D0201.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC920017D0201.pdf for 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SQC920017D0201 revision K when checking a replacement.
+Use 1SQC920017D0201.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SQC920017D0201, revision K, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1SQC920017D0201.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SQC920017D0201.pdf — K. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE?
+### Which original files are supplied for 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE?
 
-The acquired file is 1SQC920017D0201.pdf, document 1SQC920017D0201, revision K. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE: 1SQC920017D0201.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC920017D0201&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920017D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K)
 
 ## Choosing a file
 
-Use 1SQC920017D0201.pdf for 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SQC920017D0201 revision K when checking a replacement.
+Use 1SQC920017D0201.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-10103091sh118-outline-drawing-safety-switch-800-1200a-nema-type-1-3r-enclosure-8afcfbcd/original?asset=338239de845071f42052be3a888082a1396dc532d807a8e5dcb303376ccf43c5)
+![ABB 10103091SH118 - OUTLINE DRAWING-SAFETY SWITCH 800&1200A, NEMA-TYPE 1/3R ENCLOSURE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4a/4a1f0e2278d53e358eafae3f43c085e4793828bbbf0c6df54b0cfc9f10b49cd7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-10103091sh118-outline-drawing-safety-switch-800-1200a-nema-type-1-3r-enclosure-8afcfbcd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-10103091sh118-outline-drawing-safety-switch-800-1200a-nema-type-1-3r-enclosure-8afcfbcd)
 
 - 1SQC920017D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

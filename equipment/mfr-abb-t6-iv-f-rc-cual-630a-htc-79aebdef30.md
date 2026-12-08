@@ -32,7 +32,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB T6 IV F RC CuAl 630A HTC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-t6-iv-f-rc-cual-630a-htc-79aebdef30/abb-4ba6d0c5305db7f66697?asset=436609bfa02d2d244a22e2f12204e048847ffaf37048472278eab1ea54455741&view=thumb&v=5a794907c614ae40)
+![ABB T6 IV F RC CuAl 630A HTC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2a/2abbec5b4b4699e7ccf4901897bb06642f327e4dc40ddc77cdb27f4e87ac60b8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-t6-iv-f-rc-cual-630a-htc-79aebdef30). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-t6-iv-f-rc-cual-630a-htc-79aebdef30)
 
 - 1SDH001291R0106.zip: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named WIRING NEMA SIZE 3,4 W/D.C. COIL (55-19
 - Available previews: 1 drawing previews
 - Recorded revisions: H
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1SQC913558D0201.pdf (revision H) to read the original sheet, including its a
 
 ## Preview
 
-![ABB WIRING NEMA SIZE 3,4 W/D.C. COIL (55-190144S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-190144s1-dfcf6c0814/abb-2de8c6424dfb15cc7bd7?asset=767fd28702be05703d341c7ffd845172a4279dcf6e4a833ec931d2e809cd2f31)
+![ABB WIRING NEMA SIZE 3,4 W/D.C. COIL (55-190144S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cb/cb9d027b06752c68a08c2a29d388502e617959fc155cac491a0e6615087c8ba8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-190144s1-dfcf6c0814). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-wiring-nema-size-3-4-w-d-c-coil-55-190144s1-dfcf6c0814)
 
 - 1SQC913558D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

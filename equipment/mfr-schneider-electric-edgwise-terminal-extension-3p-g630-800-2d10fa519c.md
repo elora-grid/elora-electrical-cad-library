@@ -32,7 +32,7 @@ Use the manufacturer configuration named Edgwise Terminal Extension 3P G630-800.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use LA9G3633\_2D-front.dxf (revision 01) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric Edgwise Terminal Extension 3P G630-800: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c/se-d75d12c17830e6ea6642?asset=270a92442296cffc470e6c3ccea1baedadc20098d9bb3333491634fe28cd499c&view=thumb&v=aa680115c835ddaf)
+![Schneider Electric Edgwise Terminal Extension 3P G630-800: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/49e824f02341e6f8c0c7defa6dde6393e8db6e6e6bb7d702701d1728189937d4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-edgwise-terminal-extension-3p-g630-800-2d10fa519c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LA9G3633\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - FR7\_3P\_EGB\_simplified\_00.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

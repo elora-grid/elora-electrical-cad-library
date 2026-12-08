@@ -30,7 +30,7 @@ Use the manufacturer configuration named REG615 ANSI 5.1 configuration D.
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,17 +44,17 @@ A measuring instrument turns a quantity such as current, voltage or power into a
 
 Use 2RCA036568\_REG615\_D.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 2RCA036568\_REG615\_D.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108469A3643.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 2RCA036568\_REG615\_D.dwg (revision A) to insert the supplied editable drawing into your layout. Use 2RCA036568\_REG615\_D.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108469A3643.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB REG615 ANSI 5.1 configuration D and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 2RCA036568\_REG615\_D.dwg — A; 9AKK108469A3643.pdf — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 2RCA036568\_REG615\_D.dwg — A; 2RCA036568\_REG615\_D.dxf — A; 9AKK108469A3643.pdf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for REG615 ANSI 5.1 configuration D?
 
-2 inspected originals for ABB REG615 ANSI 5.1 configuration D: 2RCA036568\_REG615\_D.dwg (DWG); 9AKK108469A3643.pdf (PDF).
+3 inspected originals for ABB REG615 ANSI 5.1 configuration D: 2RCA036568\_REG615\_D.dwg (DWG); 2RCA036568\_REG615\_D.dxf (DXF); 9AKK108469A3643.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -64,11 +64,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 2RCA036568\_REG615\_D.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108469A3643.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 2RCA036568\_REG615\_D.dwg (revision A) to insert the supplied editable drawing into your layout. Use 2RCA036568\_REG615\_D.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108469A3643.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB REG615 ANSI 5.1 configuration D: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-reg615-ansi-5-1-configuration-d-6e067166a3/abb-3420bfe2fc1a3673e107?asset=ac6350ce9afa1651d3de3a1370fbd471e0e59b777619067652f4799447a2421c)
+![ABB REG615 ANSI 5.1 configuration D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e3/e3569e5679544b8fe03d2938a49be5611511804cb153299fdaae643c165e6b38.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reg615-ansi-5-1-configuration-d-6e067166a3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2RCA036568\_REG615\_D.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 2RCA036568\_REG615\_D.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 9AKK108469A3643.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

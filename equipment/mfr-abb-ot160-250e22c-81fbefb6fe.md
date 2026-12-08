@@ -33,7 +33,7 @@ OT160E22C, OT200E22C, OT250E22C, OT160E22CP, OT200E22CP, OT250E22CP, transfer sw
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OT160-250E22C.IGS.igs (revision A) to place the original solid geometry in y
 
 ## Preview
 
-![ABB OT160-250E22C: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot160-250e22c-81fbefb6fe/abb-52504b828869afcdd020?asset=ccffb91beccee3987576648f7ee453a2632f5c466223098f57cc387654fddd09&view=thumb&v=552a537779b122a9)
+![ABB OT160-250E22C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ce/ce8f54b1379155a752f956b1fc45eaa11188a6f4bd94e718eca5f9b63379dc3c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160-250e22c-81fbefb6fe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ot160-250e22c-81fbefb6fe)
 
 - OT160-250E22C.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

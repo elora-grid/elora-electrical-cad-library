@@ -30,37 +30,40 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC915052D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC915052D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC915052D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A))
 
-## Using the ELECTRICAL WIRING DWG , PSTX30-840 XD FD 600V AC-3 (55-540149S1) reference
+## What the equipment does
 
-ABB ELECTRICAL WIRING DWG , PSTX30-840 XD FD 600V AC-3 (55-540149S1): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use 1SQC915052D0201.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SQC915052D0201.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC915052D0201.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SQC915052D0201.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ELECTRICAL WIRING DWG , PSTX30-840 XD FD 600V AC-3 (55-540149S1) reference for?
+- Match ABB ELECTRICAL WIRING DWG , PSTX30-840 XD FD 600V AC-3 (55-540149S1) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC915052D0201.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for ELECTRICAL WIRING DWG , PSTX30-840 XD FD 600V AC-3 (55-540149S1)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ELECTRICAL WIRING DWG , PSTX30-840 XD FD 600V AC-3 (55-540149S1): 1SQC915052D0201.pdf (PDF).
 
-ABB reference 1SQC915052D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC915052D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC915052D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC915052D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SQC915052D0201.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SQC915052D0201.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-electrical-wiring-dwg-pstx30-840-xd-fd-600v-ac-3-55-540149s1-pdf-b55f086bb2)
 
 - 1SQC915052D0201.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

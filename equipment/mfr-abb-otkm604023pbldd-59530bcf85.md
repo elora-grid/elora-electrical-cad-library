@@ -31,7 +31,7 @@ Use the manufacturer configuration named OTKM604023PBLDD.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use OTKM604023PBLDD.STP.stp (revision A) to place the original solid geometry in
 
 ## Preview
 
-![ABB OTKM604023PBLDD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otkm604023pbldd-59530bcf85/abb-a0068c4593f253d2ff9a?asset=d302b4fcc4e67b05a7cadf3398983f6169831b3f0d6c0f05c722cceca7379ea5&view=thumb&v=e91b5f67b68fc738)
+![ABB OTKM604023PBLDD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ab/ab283a370f6fd097381aac957d2ed2345653089880c7cf7be8da4fafdcf4b61c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otkm604023pbldd-59530bcf85). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otkm604023pbldd-59530bcf85)
 
 - OTKM604023PBLDD.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_11B1600424110.dwg to insert the supplied editable drawing into your layo
 
 ## Preview
 
-![LOVATO Electric 11B1250424220 — Four-pole contactor, 11B1250 4 24 220, 1250A AC1, coil AC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-40ec65515b2cd3a1f98f08d3/native-21a088ab1c1d2fb0a02c400e-dxf?asset=21a088ab1c1d2fb0a02c400e7f6ba096c1b7d5b59ed657d7cab1cbd8572cb99f)
+![LOVATO Electric 11B1250424220 — Four-pole contactor, 11B1250 4 24 220, 1250A AC1, coil AC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/443ede9fe2229254a141ef65a41b2860d02d6da4d20ec240119b5931f0197c88.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-40ec65515b2cd3a1f98f08d3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_11B1600424110.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_11B1600424110.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_STY\_065.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,23 +46,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An interlock prevents a specified action unless the required conditions are satisfied. Its mechanical or electrical arrangement determines what it supervises.
 
-In switchgear, an interlock can prevent a particular switching operation while the associated equipment is in an incompatible position.
+Use MCADPP0002854 simplified 3D model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use MCADPP0002854 simplified 3D model to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric LV847926SP and the exact source filename shown above.
+- Mounting: Fixed or drawout
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LV847926SP — Mechanical interlocking, MasterPact MTZ2/MTZ3 fixed/drawout, cable interlocking, 1 adaptation fixture kit, spare part?
+
+1 inspected original for Schneider Electric LV847926SP — Mechanical interlocking, MasterPact MTZ2/MTZ3 fixed/drawout, cable interlocking, 1 adaptation fixture kit, spare part: MCADPP0002854 simplified 3D model (STEP).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/us/en/product/LV847926SP/mechanical-interlocking-masterpact-mtz2-mtz3-fixed-drawout-cable-interlocking-1-adaptation-fixture-kit-spare-part/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/us/en/product/LV847926SP/mechanical-interlocking-masterpact-mtz2-mtz3-fixed-drawout-cable-interlocking-1-adaptation-fixture-kit-spare-part/)
 
 ## Choosing a file
 
-Start with LV847926SP. The files above belong to Schneider Electric's LV847926SP — Mechanical interlocking, MasterPact MTZ2/MTZ3 fixed/drawout, cable interlocking, 1 adaptation fixture kit, spare part resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is MCADPP0002854 simplified 3D model.
+Use MCADPP0002854 simplified 3D model to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Schneider Electric LV847926SP — Mechanical interlocking, MasterPact MTZ2/MTZ3 fixed/drawout, cable interlocking, 1 adaptation fixture kit, spare part: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-lv847926sp/native-7377f9090134c88cb03089af-step?asset=7377f9090134c88cb03089afe7818f91561912daef388663a7cb301d3bf02551&view=thumb&v=9ff5a51b72fff19f)
+![Schneider Electric LV847926SP — Mechanical interlocking, MasterPact MTZ2/MTZ3 fixed/drawout, cable interlocking, 1 adaptation fixture kit, spare part: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f6/f6b37749fc3484fa636f70364da6fd1c172203bbadb096a332d39b4de211a057.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847926sp). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-lv847926sp)
 
 - MCADPP0002854 simplified 3D model: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

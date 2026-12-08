@@ -31,7 +31,7 @@ Manufacturer reference 9AKK107992A7044 identifies this connection-hardware refer
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 9AKK107992A7044 identifies this connection-hardware refer
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK107992A7044.stp: 16.2 × 36.2 × 30 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the AST 35/15-2 CB reference
+## What the equipment does
 
-ABB AST 35/15-2 CB: connection-hardware reference for terminal and conductor routing. Manufacturer reference 9AKK107992A7044.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 9AKK107992A7044.stp revision A for the supplied solid assembly in your 3D layout. Match the 3D\_file AST 35/15-2 CB configuration named by ABB.
+Use 9AKK107992A7044.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK107992A7044.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7044.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
-- 9AKK107992A7044.stp has approximate model bounds of 16.2 × 36.2 × 30 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the AST 35/15-2 CB reference for?
+- Match ABB AST 35/15-2 CB and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107992A7044.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for AST 35/15-2 CB?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB AST 35/15-2 CB: 9AKK107992A7044.stp (STEP).
 
-ABB reference 9AKK107992A7044. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7044&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK107992A7044.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7044.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB AST 35/15-2 CB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-file-ast-35-15-2-cb-f286a11c6e/bf8692c4183f3754986e?asset=bf8692c4183f3754986efd7d772320df7e5d1d0ab389ac9515e6e5cdf4bd6817&view=thumb&v=22183ec8589c6c23)
+![ABB AST 35/15-2 CB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8d1a19bd5e7535ee14e08edd950d7ac1ee9763603ad914f9069e9a643d35a593.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-file-ast-35-15-2-cb-f286a11c6e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-file-ast-35-15-2-cb-f286a11c6e)
 
 - 9AKK107992A7044.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

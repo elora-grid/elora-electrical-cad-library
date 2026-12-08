@@ -31,7 +31,7 @@ Use the manufacturer configuration named Selector switch, metal, black, Ø22, 2 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use xb4bd25ex-3d.stp (revision 1.0) to place the original solid geometry in your
 
 ## Preview
 
-![Schneider Electric Selector switch, metal, black, Ø22, 2 positions, stay put, 1 NO+1 NC, ATEX: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-selector-switch-metal-black-22-2-positions-stay-put-1-no-1-nc-atex-c0abc45192/se-8bbf31f98e2ea001fb06?asset=96350863c70a5f2faa8a5fcdb4f07bdd8dfedfd96e90b8b3652583487b413b73&view=thumb&v=884587e9616dbddc)
+![Schneider Electric Selector switch, metal, black, Ø22, 2 positions, stay put, 1 NO+1 NC, ATEX: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/30/30b5f504b8c7a60ed4dadb915be405768d2e62a8c4e98bfa303ac2779df489a1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-selector-switch-metal-black-22-2-positions-stay-put-1-no-1-nc-atex-c0abc45192). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-selector-switch-metal-black-22-2-positions-stay-put-1-no-1-nc-atex-c0abc45192)
 
 - xb4bd25ex-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

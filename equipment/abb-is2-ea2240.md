@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ EA2240.zip is the original ABB archive. Open EA2240.stp inside it to place the o
 
 ## Preview
 
-![ABB IS2 component EA2240: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-is2-ea2240/native-9413c3e45ed7ca8daabe71e4-dwg?asset=9413c3e45ed7ca8daabe71e4b48cf935e77472ffcc5f960095d285fce20e1c1a)
+![ABB IS2 component EA2240: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0ea1396f8209a787adacb4ce33d43a1a62c14101f94c3286550d1d565b99acf8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-is2-ea2240). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - EA2240.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - EA2240.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

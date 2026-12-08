@@ -31,7 +31,7 @@ Use the manufacturer configuration named Electro relay sensor CT 10-100A.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use LTMTCT100L\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Electro relay sensor CT 10-100A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d/se-ff6600f8a8d08ef8cb73?asset=83f495f65e9b090e673208f7d8ee62bfd7eb2447978b8433cb5a73fa5ebf4380&view=thumb&v=d17c9cb22eb1726a)
+![Schneider Electric Electro relay sensor CT 10-100A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/00/00416fd99bf7f76f9b52e468b688aaa45bc49f07add9f88192fd13afdd2563ec.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-electro-relay-sensor-ct-10-100a-cb9fe8c53d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LTMTCT100L\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LTMTCT100L\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

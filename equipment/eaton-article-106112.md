@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use dil\_m32\_xhi\_4.stp to place the original solid geometry in your 3D assembl
 
 ## Preview
 
-![Eaton DILM32-XHI31 — Auxiliary contact module, 4 pole, Ith= 16 A, 3 N/O, 1 NC, Front fixing, Screw terminals, DILM7-10 - DILM38-10: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-106112/native-54868552939bd00b57858018-dwg?asset=54868552939bd00b57858018d5a440c04e438f3a160ef5b2c6ad29ebfb71e90a)
+![Eaton DILM32-XHI31 — Auxiliary contact module, 4 pole, Ith= 16 A, 3 N/O, 1 NC, Front fixing, Screw terminals, DILM7-10 - DILM38-10: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c4/c444698e9f3da5b9dc46151efdc927c73235bc4929cb53b7d19a487e9b4babc7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-106112). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - dil\_m32\_xhi\_4.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-contact-blocks-mcad-drawings-dil-m32-xhi-4.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

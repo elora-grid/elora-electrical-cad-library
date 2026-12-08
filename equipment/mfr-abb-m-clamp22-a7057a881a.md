@@ -29,7 +29,7 @@ Use the manufacturer configuration named M-clamp22.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 9AKK108470A8380.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB M-clamp22: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-m-clamp22-a7057a881a/abb-c896db67fbb62f93155c?asset=916f14b911b04b1530540c8fdc97b3116e4ed9c24034e02a8b78b4383106e1b6)
+![ABB M-clamp22: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/62412da0eb4706ed9cd55bbe13503cd28b4f2bc10716c2a78f4721eecb129128.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m-clamp22-a7057a881a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-m-clamp22-a7057a881a)
 
 - 9AKK108470A8380.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

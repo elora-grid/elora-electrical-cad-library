@@ -31,7 +31,7 @@ The supplied configuration is “XT7-XT7M 4p Fixed VR bottom”. Keep those fram
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT7-XT7M 4p Fixed VR bottom”. Keep those fram
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp: 268.5 × 93.8 × 57.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT7-XT7M 4p Fixed VR bottom reference
+## What the equipment does
 
-ABB XT7-XT7M 4p Fixed VR bottom: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1511.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp revision A for the supplied solid assembly in your 3D layout. Match the XT7-XT7M 4p Fixed VR bottom configuration named by ABB.
+Use 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT7-XT7M 4p Fixed VR bottom”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp has approximate model bounds of 268.5 × 93.8 × 57.8 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT7-XT7M 4p Fixed VR bottom reference for?
+- Match ABB XT7-XT7M 4p Fixed VR bottom and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp — A; 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT7-XT7M 4p Fixed VR bottom”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT7-XT7M 4p Fixed VR bottom?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT7-XT7M 4p Fixed VR bottom: 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp (STEP); 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.dxf (DXF).
 
-ABB reference 1SDH002065A1511. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT7-XT7M 4p Fixed VR bottom: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt7-xt7m-4p-fixed-vr-bottom-a85581165f/7a24e80237b9ad8bd236?asset=7a24e80237b9ad8bd236153401cf975f76ea9eeb28da783c7d8afe3ab3aa39f2&view=thumb&v=111dc0a1cce73539)
+![ABB XT7-XT7M 4p Fixed VR bottom: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/05/0523a9aba2b0eac864d795ad63f42cfd51645549b8577a7dde3f3fd62faae0ca.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-xt7m-4p-fixed-vr-bottom-a85581165f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1511\_XT7\_XT7M\_4P\_Fixed\_VR\_bottom.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

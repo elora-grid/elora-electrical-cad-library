@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ ES1864VK.zip is the original ABB archive. Open ES1864VK.stp inside it to place t
 
 ## Preview
 
-![ABB IS2 component ES1864VK: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-is2-es1864vk/native-4588543493e30cb26b8ecce0-dwg?asset=4588543493e30cb26b8ecce05dcf565b9e533108bbe73ea4057a01afc6ebec22)
+![ABB IS2 component ES1864VK: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dd/ddedcc23cad7b1f6c838a1ef4a0344a2eebcbf02bc3daa53c7692889d647da3e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-is2-es1864vk). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ES1864VK.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - ES1864VK.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

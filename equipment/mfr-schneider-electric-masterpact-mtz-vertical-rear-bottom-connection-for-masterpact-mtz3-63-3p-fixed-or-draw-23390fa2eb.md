@@ -32,7 +32,7 @@ Use the manufacturer configuration named Masterpact MTZ - Vertical rear bottom c
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPD0005106\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Masterpact MTZ - Vertical rear bottom connection - for Masterpact MTZ3 63 - 3P fixed or drawout: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-masterpact-mtz-vertical-rear-bottom-connection-for-masterpact-mtz3-63-3p-fixed-or-draw-23390fa2eb/se-1e50b046cb504ae2c8b9?asset=fd39b98b3ef5b5cba749d136b5664661324d4228bc51ee59ab91301ad73610cd&view=thumb&v=547492a6c0c83fa8)
+![Schneider Electric Masterpact MTZ - Vertical rear bottom connection - for Masterpact MTZ3 63 - 3P fixed or drawout: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a6/a661778243340408209e7ae8f00033f0716beec49823b5fdccb5c084f47d15f6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-masterpact-mtz-vertical-rear-bottom-connection-for-masterpact-mtz3-63-3p-fixed-or-draw-23390fa2eb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0005106\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0005106\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

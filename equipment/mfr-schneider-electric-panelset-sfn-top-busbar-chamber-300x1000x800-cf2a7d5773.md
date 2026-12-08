@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SFN Top busbar chamber 300x100
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYTBCN3108\_2D-front.dxf (revision V0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric PanelSeT SFN Top busbar chamber 300x1000x800: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x1000x800-cf2a7d5773/se-408c2118a83a5b204d35?asset=61cd5367b5d968703de50d3378b1fab06b7164ec1544e09ed1563e281e7a9683&view=thumb&v=04ddc827df782321)
+![Schneider Electric PanelSeT SFN Top busbar chamber 300x1000x800: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/57/57638dd0e125303c8b07fdfe789da2a72a72334832e22ffbc4e4bb5580f036b3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-top-busbar-chamber-300x1000x800-cf2a7d5773). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYTBCN3108\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYTBCN3108\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

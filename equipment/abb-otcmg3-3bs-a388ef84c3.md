@@ -30,41 +30,44 @@ The supplied configuration is “OTCMG3-3BS”. Keep those frame, mounting and a
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OTCM\_G3-3BS\_SR.STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTCM_G3-3BS_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTCM_G3-3BS_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTCMG3-3BS reference
+## What the equipment does
 
-ABB OTCMG3-3BS: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTCM\_G3-3BS\_SR.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp revision A for the supplied solid assembly in your 3D layout. Match the OTCMG3-3BS configuration named by ABB.
+Use OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTCMG3-3BS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTCMG3-3BS reference for?
+- Match ABB OTCMG3-3BS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTCMG3-3BS”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTCMG3-3BS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTCMG3-3BS: OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp (STEP).
 
-ABB reference OTCM\_G3-3BS\_SR.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTCM_G3-3BS_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTCM\_G3-3BS\_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTCM_G3-3BS_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTCMG3-3BS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otcmg3-3bs-a388ef84c3/e2d147b3d0433de0c96a?asset=e2d147b3d0433de0c96afc12561d8768dba466b8ddc23256c3b8435e0de31467&view=thumb&v=85ec3f5ed7463220)
+![ABB OTCMG3-3BS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2f/2f1721696926cf73f1a5b82c9a606f1e1be3a1d8e95edcdb77f43a7984c960db.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otcmg3-3bs-a388ef84c3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otcmg3-3bs-a388ef84c3)
 
 - OTCM\_G3\_3BS\_SR.STP\_en\_A\_OTCMG3\_3BS\_\_stp\_file.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

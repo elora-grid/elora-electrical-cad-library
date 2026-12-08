@@ -31,7 +31,7 @@ Original PDF drawing for VD4/R - Overall dimensions, VD4/Uniair-2R; ABB document
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,30 +41,29 @@ Original PDF drawing for VD4/R - Overall dimensions, VD4/Uniair-2R; ABB document
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating VD4/R - Overall dimensions, VD4/Uniair-2R in substations, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1VCD000103.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-This source-only entry identifies VD4/R - Overall dimensions, VD4/Uniair-2R, manufacturer document 1VCD000103. Open the manufacturer link to inspect the drawing, or use Request CAD for the exact configuration and preferred file format.
+Use 1VCD000103.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “VD4/R - Overall dimensions, VD4/Uniair-2R”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1VCD000103, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1VCD000103.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB VD4/R - Overall dimensions, VD4/Uniair-2R and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1VCD000103.pdf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies VD4/R - Overall dimensions, VD4/Uniair-2R?
+### Which original files are supplied for VD4/R - Overall dimensions, VD4/Uniair-2R?
 
-The acquired file is 1VCD000103.pdf, document 1VCD000103, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB VD4/R - Overall dimensions, VD4/Uniair-2R: 1VCD000103.pdf (PDF).
 
-### How do I request the matching drawing?
+### Where did these ABB files come from?
 
-Request CAD keeps the selected VD4/R - Overall dimensions, VD4/Uniair-2R and manufacturer document 1VCD000103. Enter your email and specify the format and configuration you need; our team can follow up with the manufacturer.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1VCD000103&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1VCD000103&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-This source-only entry identifies VD4/R - Overall dimensions, VD4/Uniair-2R, manufacturer document 1VCD000103. Open the manufacturer link to inspect the drawing, or use Request CAD for the exact configuration and preferred file format.
+Use 1VCD000103.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-vd4-r-overall-dimensions-vd4-uniair-2r-b3c2bfa3)
 
 - 1VCD000103.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

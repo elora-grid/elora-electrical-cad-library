@@ -30,7 +30,7 @@ Original STEP 3D geometry for SMISSLINE N terminal 100A ZLS9X; ABB document SMIS
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for SMISSLINE N terminal 100A ZLS9X; ABB document SMIS
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating SMISSLINE N terminal 100A ZLS9X in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 55.8 × 46.2 × 17.6 mm along its own X, Y and Z axes.
+Use SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step (revision -) to place the original solid geometry in your 3D assembly.
 
-Use SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step for SMISSLINE N terminal 100A ZLS9X. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document SMISSLINE N TERMINAL 100A revision - when checking a replacement.
+Use SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step (revision -) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “SMISSLINE N terminal 100A ZLS9X”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document SMISSLINE N TERMINAL 100A, revision -, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 55.8 × 46.2 × 17.6 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB SMISSLINE N terminal 100A ZLS9X and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies SMISSLINE N terminal 100A ZLS9X?
+### Which original files are supplied for SMISSLINE N terminal 100A ZLS9X?
 
-The acquired file is SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step, document SMISSLINE N TERMINAL 100A, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB SMISSLINE N terminal 100A ZLS9X: SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 55.8 × 46.2 × 17.6 mm along its own X, Y and Z axes. Use the installation requirements for SMISSLINE N terminal 100A ZLS9X and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20N%20TERMINAL%20100A&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20N%20TERMINAL%20100A&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step for SMISSLINE N terminal 100A ZLS9X. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document SMISSLINE N TERMINAL 100A revision - when checking a replacement.
+Use SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB SMISSLINE N terminal 100A ZLS9X: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-smissline-n-terminal-100a-zls9x-6e302902/original?asset=4f7c35ae0ef23f390456c2caa2f81fba858d96e09c3330bff3c4ad70c35ab563&view=thumb&v=5c84cd07d7d4d413)
+![ABB SMISSLINE N terminal 100A ZLS9X: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ad/ad7b41d6479ea8f039d7aa06b7e72d520c5cb0e05e2f3d6e5b55bc41d0777777.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-smissline-n-terminal-100a-zls9x-6e302902). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-smissline-n-terminal-100a-zls9x-6e302902)
 
 - SMISSLINE\_TP\_Terminal\_100A\_ZLS91X\_3D.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

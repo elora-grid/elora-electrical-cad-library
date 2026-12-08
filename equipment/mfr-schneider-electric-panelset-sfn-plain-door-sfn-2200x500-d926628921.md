@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SFN Plain door SFN 2200x500.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSFND225\_2D-front.dxf (revision V0) to insert the supplied editable drawi
 
 ## Preview
 
-![Schneider Electric PanelSeT SFN Plain door SFN 2200x500: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x500-d926628921/se-c8f6cc69ddfd010e696f?asset=3f107e45bb995a779be159143678caae205d7693b17292f160400c5a8f5e4bc8&view=thumb&v=ef9c70db1f047c8e)
+![Schneider Electric PanelSeT SFN Plain door SFN 2200x500: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/94/94e0866e4ed55e82d888b8b61ccc0a50846257ba8a0ab6c2ecf6316b71058c55.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-plain-door-sfn-2200x500-d926628921). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSFND225\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSFND225\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

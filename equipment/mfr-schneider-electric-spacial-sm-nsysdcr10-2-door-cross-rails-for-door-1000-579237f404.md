@@ -31,7 +31,7 @@ Use the manufacturer configuration named Spacial SM - NSYSDCR10 - 2 door cross r
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSDCR10\_2D-front.dxf (revision V1) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Spacial SM - NSYSDCR10 - 2 door cross rails for door 1000: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404/se-bc59cb22c9daa63afd76?asset=7a7af2f927b1146cc040e5b14ec179ce75dd2f562b68b6d46a08d51802f6c871&view=thumb&v=5f41626e58d96d74)
+![Schneider Electric Spacial SM - NSYSDCR10 - 2 door cross rails for door 1000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9f/9f1b6be129e0b056d98863e8027a794da45f85477310957639f040fa8395d9e4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-spacial-sm-nsysdcr10-2-door-cross-rails-for-door-1000-579237f404). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSDCR10\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSDCR10\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

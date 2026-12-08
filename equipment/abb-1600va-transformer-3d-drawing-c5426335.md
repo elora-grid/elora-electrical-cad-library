@@ -30,7 +30,7 @@ Original STEP 3D geometry for 1600VA transformer 3D drawing; ABB document 9AKK10
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for 1600VA transformer 3D drawing; ABB document 9AKK10
 
 A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-When coordinating 1600VA transformer 3D drawing in substations, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 200.6 × 171.8 × 233.3 mm along its own X, Y and Z axes.
+Use 9AKK108468A4550.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108468A4550.stp for 1600VA transformer 3D drawing. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 9AKK108468A4550 revision A when checking a replacement.
+Use 9AKK108468A4550.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “1600VA transformer 3D drawing”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108468A4550, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 200.6 × 171.8 × 233.3 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB 1600VA transformer 3D drawing and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 9AKK108468A4550.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies 1600VA transformer 3D drawing?
+### Which original files are supplied for 1600VA transformer 3D drawing?
 
-The acquired file is 9AKK108468A4550.stp, document 9AKK108468A4550, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB 1600VA transformer 3D drawing: 9AKK108468A4550.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 200.6 × 171.8 × 233.3 mm along its own X, Y and Z axes. Use the installation requirements for 1600VA transformer 3D drawing and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4550&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A4550&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108468A4550.stp for 1600VA transformer 3D drawing. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 9AKK108468A4550 revision A when checking a replacement.
+Use 9AKK108468A4550.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1600VA transformer 3D drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1600va-transformer-3d-drawing-c5426335/original?asset=acb7d228ba6fb65e9cace8fcef453735f365c31bdc665a53a62701c84a1dc515&view=thumb&v=210ba428cb456df8)
+![ABB 1600VA transformer 3D drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4b/4ba642105fc48e667ccab5374177f9499e42ce7068c9fd6fc4f2ea9e87e1083e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1600va-transformer-3d-drawing-c5426335). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1600va-transformer-3d-drawing-c5426335)
 
 - 9AKK108468A4550.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

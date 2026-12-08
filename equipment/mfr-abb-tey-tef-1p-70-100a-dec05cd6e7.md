@@ -33,7 +33,7 @@ TEY/TEYF 1-Pole 70A-100A breaker CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB TEY-TEF 1P 70-100A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-tey-tef-1p-70-100a-dec05cd6e7/abb-3242a190f41c4c100d85?asset=ee8c55ce846b55cd90292c383fd19ebefc18963eb5513409753a5574f4962f55&view=thumb&v=70c2cc4a4e8a187a)
+![ABB TEY-TEF 1P 70-100A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/61/61c512a66ea365f44f384d93483e5d2795c43ebbbd8c083cc072e662ae078046.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-tey-tef-1p-70-100a-dec05cd6e7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-tey-tef-1p-70-100a-dec05cd6e7)
 
 - 1SQC173156D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Dimension Drawing
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use 1SBB505010D3501.DXF.dxf to insert the supplied editable drawing into your la
 
 ## Preview
 
-![ABB AF26, AF30, AF38..-30-00 Contactors: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-af26-af30-af38-30-00-contactors-28f169a039/abb-0dec4f84ec18f03b66df?asset=6b541791f01bdceabd4479401d43d2511cf9e639ccbef926a68e44a59cafa7a5)
+![ABB AF26, AF30, AF38..-30-00 Contactors: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/93/9334a463fe02513b278abcae587ea430a9825853cdd6d2c8b08429f980cf4200.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-af26-af30-af38-30-00-contactors-28f169a039). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SBB505010D3501.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SBB505010D3501.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

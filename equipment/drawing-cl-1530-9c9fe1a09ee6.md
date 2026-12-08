@@ -26,42 +26,35 @@ The acquired source archive contains Enclosures and Wiring/Wire Duct/Accessories
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-For example, in a control-panel duct route that needs conductors retained during servicing, use the CL-1530 reference to coordinate duct interface, conductor space and cover access. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+wireduct.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Wire Duct/Accessories/CL-1530.DWG inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Enclosures and Wiring/Wire Duct/Accessories/CL-1530.DWG, a 5,471,250-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A routing outline does not determine conductor fill, segregation or operating temperature. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+wireduct.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Wire Duct/Accessories/CL-1530.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that CL-1530 is the intended drawing identity for the selected wire retainer.
-- Check native drawing units and import scale before taking any dimensions.
-- Reserve room to fit and remove the duct cover while keeping wire transitions clear of nearby terminals.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect CL-1530 wire-retaining accessory and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the CL-1530 file identify?
+### Which original files are supplied for CL-1530 wire-retaining accessory?
 
-It identifies the named wire retainer drawing in the official Wire Duct archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+1 inspected original for AutomationDirect CL-1530 wire-retaining accessory: wireduct.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-A routing outline does not determine conductor fill, segregation or operating temperature. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains Enclosures and Wiring/Wire Duct/Accessories/CL-1530.DWG, a 5,471,250-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A routing outline does not determine conductor fill, segregation or operating temperature. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+wireduct.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Wire Duct/Accessories/CL-1530.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -79,22 +72,12 @@ The acquired source archive contains Enclosures and Wiring/Wire Duct/Accessories
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Enclosures and Wiring/Wire Duct/Accessories/CL-1530.DWG
-
-- Format: DWG
-- Original bytes: 5471250
-- Original SHA-256: f483a367047e45a43a165568d52e2887c673a52531099641ff5fa31ff1f3658f
-- Containing archive SHA-256: b8c7cf9f74ad957337812fc4939962a8e2a3b5cba7eddce13ea1c0b6c9c9eab3
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-cl-1530-9c9fe1a09ee6)
 
 - wireduct.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

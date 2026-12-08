@@ -29,7 +29,7 @@ Use the manufacturer configuration named CP635.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,7 +42,7 @@ An enclosure houses equipment and its connections. Its construction provides the
 
 Use CP635-20120214DWG.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP635-20120214DWG.dwg.
 
-Use CP635-20120214DWG.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP635-20120214DWG.dwg.
+Use CP635-20120214DWG.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP635-20120214DWG.dwg. Use CP635-20120214DWG.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -52,7 +52,7 @@ Use CP635-20120214DWG.dwg to insert the supplied editable drawing into your layo
 
 ### Which original files are supplied for CP635?
 
-1 inspected original for ABB CP635: CP635-20120214DWG.dwg (DWG).
+2 inspected originals for ABB CP635: CP635-20120214DWG.dwg (DWG); CP635-20120214DWG.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -62,11 +62,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use CP635-20120214DWG.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP635-20120214DWG.dwg.
+Use CP635-20120214DWG.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP635-20120214DWG.dwg. Use CP635-20120214DWG.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB CP635: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-cp635-250e18ee91/abb-6bed6e8df7308c15db36?asset=20c7f14097d7995a169f98814443068bc3f2662896fbf44b41fdbd99f3da9f59)
+![ABB CP635: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/20af9fa9ea352d08788debf5e6cf547e58262de03c39d691b2b30f5f53e7a2d6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp635-250e18ee91). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - CP635-20120214DWG.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - CP635-20120214DWG.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

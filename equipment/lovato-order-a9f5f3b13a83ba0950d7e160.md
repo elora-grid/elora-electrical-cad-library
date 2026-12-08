@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_WYKR\_047.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric KPB6S11 — Prewired metal limit switch, M12 head, top roller push plunger, metal roller, 1NO+1NC, snap action, cable 2m: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-a9f5f3b13a83ba0950d7e160/native-a01f820e6d20261bfae8e417-dxf?asset=a01f820e6d20261bfae8e417c8c39bc1c4957e56aa82ef3949c80d076356c4d6)
+![LOVATO Electric KPB6S11 — Prewired metal limit switch, M12 head, top roller push plunger, metal roller, 1NO+1NC, snap action, cable 2m: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/50/50c1ee94ca7dc6417e66a928ad5f170dd23fd2690475bd673f022632c0f509e5.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a9f5f3b13a83ba0950d7e160). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-a9f5f3b13a83ba0950d7e160)
 
 - 2D\_WYKR\_047.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

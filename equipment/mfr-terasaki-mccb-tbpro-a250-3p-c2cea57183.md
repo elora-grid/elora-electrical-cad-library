@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use Terasaki-MCCB-TBPRO-A250-3P-2D-CAD-Block.dwg to insert the supplied editable
 
 ## Preview
 
-![Terasaki MCCB TBPRO A250 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-terasaki-mccb-tbpro-a250-3p-c2cea57183/native-70a43b516b37c8212a6cfd60-dwg?asset=70a43b516b37c8212a6cfd605d5b67a6d3a21defb9b6b7a04f5e3186392c220e)
+![Terasaki MCCB TBPRO A250 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6c/6c8aa01a98d50d36fcb4a8f37ad1c9a556ad1d8d4d8eca3718f7307ae3649abe.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-mccb-tbpro-a250-3p-c2cea57183). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Terasaki-MCCB-TBPRO-A250-3P-2D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Concept-Isolator-CEL3xxxM-3P-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

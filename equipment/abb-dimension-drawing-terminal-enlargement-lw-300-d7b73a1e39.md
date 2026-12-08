@@ -30,40 +30,44 @@ Manufacturer reference 53540930-6.PDF identifies this connection-hardware refere
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 53540930-6.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-6.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-6.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Dimension Drawing, Terminal Enlargement, LW 300 reference
+## What the equipment does
 
-ABB Dimension Drawing, Terminal Enlargement, LW 300: connection-hardware reference for terminal and conductor routing. Manufacturer reference 53540930-6.PDF.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 53540930-6.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 53540930-6.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 53540930-6.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 53540930-6.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension Drawing, Terminal Enlargement, LW 300 reference for?
+- Match ABB Dimension Drawing, Terminal Enlargement, LW 300 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 53540930-6.PDF — -. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Dimension Drawing, Terminal Enlargement, LW 300?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimension Drawing, Terminal Enlargement, LW 300: 53540930-6.PDF (PDF).
 
-ABB reference 53540930-6.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-6.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=53540930-6.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-6.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 53540930-6.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 53540930-6.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension Drawing, Terminal Enlargement, LW 300: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-terminal-enlargement-lw-300-d7b73a1e39/ac6e0718fa6b0928f819?asset=77848fc7791692bac14b0244a890e57d450112c9ddc926dfcc98a3a209371e39)
+![ABB Dimension Drawing, Terminal Enlargement, LW 300: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3e/3ef58edda00c9890eeeb6b9e07620d37ac0095cd3d551b212ea559e84d3a5c35.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-terminal-enlargement-lw-300-d7b73a1e39). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimension-drawing-terminal-enlargement-lw-300-d7b73a1e39)
 
 - 53540930-6.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

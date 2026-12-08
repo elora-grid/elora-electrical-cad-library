@@ -33,7 +33,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -49,7 +49,7 @@ Switchgear groups the devices that connect, disconnect and protect power circuit
 
 Use 1STD002306.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1STD002306.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1STD002306.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1STD002306.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1STD002306.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1STD002306.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,11 +57,11 @@ Use 1STD002306.stp (revision A) to place the original solid geometry in your 3D 
 - Match the recorded manufacturer configuration: 10 STAINLESS STEEL TIE RODS L=200MM - 3D DRAWING
 - The supplied model has approximate X × Y × Z bounds of 910 × 9.8 × 290 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1STD002306.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1STD002306.stp — A; 1STD002306.3mf — A; 1STD002306.igs — A; 1STD002306.stl — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for System pro E power - 1STQ007436A0000?
 
-1 inspected original for ABB System pro E power - 1STQ007436A0000: 1STD002306.stp (STEP). The manufacturer describes this configuration as 10 STAINLESS STEEL TIE RODS L=200MM - 3D DRAWING.
+4 inspected originals for ABB System pro E power - 1STQ007436A0000: 1STD002306.stp (STEP); 1STD002306.3mf (3MF); 1STD002306.igs (IGES); 1STD002306.stl (STL). The manufacturer describes this configuration as 10 STAINLESS STEEL TIE RODS L=200MM - 3D DRAWING.
 
 ### Where did these ABB files come from?
 
@@ -71,11 +71,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1STD002306.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1STD002306.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1STD002306.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1STD002306.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1STD002306.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB System pro E power - 1STQ007436A0000: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-system-pro-e-power-1stq007436a0000-105d001e72/abb-3b1aec8780c9ec13c29f?asset=a6f1cebc3bd185b5b027104c608a97e797b74042e9c31ba57cce3845d90d9ecd&view=thumb&v=65244e2d700ce59b)
+![ABB System pro E power - 1STQ007436A0000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/446ac0a6b0e14938c34740a9d3aafde7b7b76118bbf58412f065482d11932237.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-system-pro-e-power-1stq007436a0000-105d001e72). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 - 1STD002306.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1STD002306.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1STD002306.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

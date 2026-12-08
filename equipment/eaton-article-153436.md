@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,19 +42,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A residual-current device compares the current leaving a circuit with the current returning. A difference can indicate current flowing along an unintended path, causing the device to trip. An RCBO also provides overcurrent protection.
 
-In a substation services board, it can protect a suitable maintenance-outlet circuit by detecting a current imbalance.
+Use eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 153436 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PKN6-16/1N/B/003-A-BL — RCD/MCB, 16A, 30mA, miniature circuit-breaker trip curve B, 1pole+N, residual current circuit-breaker trip characteristic: A?
+
+1 inspected original for Eaton PKN6-16/1N/B/003-A-BL — RCD/MCB, 16A, 30mA, miniature circuit-breaker trip curve B, 1pole+N, residual current circuit-breaker trip characteristic: A: eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp (STEP).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/66773991-247b-4add-95e8-de138074e938/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/66773991-247b-4add-95e8-de138074e938/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 153436. The files above belong to Eaton's PKN6-16/1N/B/003-A-BL — RCD/MCB, 16A, 30mA, miniature circuit-breaker trip curve B, 1pole+N, residual current circuit-breaker trip characteristic: A resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp.
+Use eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp.
 
 ## Equipment references and drawing guides
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/eaton-article-153436)
 
 - eaton-rcd-with-overcurrent-protection-3d-models-fk9051.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

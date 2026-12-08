@@ -31,7 +31,7 @@ The supplied configuration is “XT7 Flange Handle - Handle 10 IN”. Keep those
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT7 Flange Handle - Handle 10 IN”. Keep those
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A2094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH002065A2094.stp: 256.5 × 410.5 × 95.2 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A2094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT7 Flange Handle - Handle 10 IN reference
+## What the equipment does
 
-ABB XT7 Flange Handle - Handle 10 IN: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A2094.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A2094.stp revision A for the supplied solid assembly in your 3D layout. Match the XT7 Flange Handle - Handle 10 IN configuration named by ABB.
+Use 1SDH002065A2094.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A2094.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A2094.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A2094.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT7 Flange Handle - Handle 10 IN”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A2094.stp has approximate model bounds of 256.5 × 410.5 × 95.2 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT7 Flange Handle - Handle 10 IN reference for?
+- Match ABB XT7 Flange Handle - Handle 10 IN and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A2094.stp — A; 1SDH002065A2094.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT7 Flange Handle - Handle 10 IN”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT7 Flange Handle - Handle 10 IN?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT7 Flange Handle - Handle 10 IN: 1SDH002065A2094.stp (STEP); 1SDH002065A2094.dxf (DXF).
 
-ABB reference 1SDH002065A2094. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A2094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A2094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A2094&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A2094.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A2094.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A2094.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT7 Flange Handle - Handle 10 IN: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt7-flange-handle-handle-10-in-87a29da5c5/3fae62d9761bd5d1ff56?asset=3fae62d9761bd5d1ff56df3c9e812d4f6f674770ee9cacef9a4e6603f0866cd9&view=thumb&v=3a7a41de98791711)
+![ABB XT7 Flange Handle - Handle 10 IN: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/11/119d19dc044ace692e99efac0c11909db9168cd4b040d7e506feb18f8733301a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-flange-handle-handle-10-in-87a29da5c5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A2094.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A2094.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

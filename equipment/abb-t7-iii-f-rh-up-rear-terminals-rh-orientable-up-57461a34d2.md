@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “T7 III F RH Up - R
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH001291R0140 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0140&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0140&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the T7 III F RH Up - Rear terminals RH orientable up reference
+## What the equipment does
 
-ABB T7 III F RH Up - Rear terminals RH orientable up: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001291R0140.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-1SDH001291R0140.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0140.zip (revision -) is the original ABB archive. Open T7 III F RH Up - Rear terminals RH orientable up.igs inside it to place the original solid geometry in your 3D assembly.
 
-1SDH001291R0140.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0140.zip (revision -) is the original ABB archive. Open T7 III F RH Up - Rear terminals RH orientable up.igs inside it to place the original solid geometry in your 3D assembly.
 
-- This reference covers the connection or accessory named in “T7 III F RH Up - Rear terminals RH orientable up”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “T7 III F RH Up - Rear terminals RH orientable up”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the T7 III F RH Up - Rear terminals RH orientable up reference for?
+- Match ABB T7 III F RH Up - Rear terminals RH orientable up and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH001291R0140.zip — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “T7 III F RH Up - Rear terminals RH orientable up”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for T7 III F RH Up - Rear terminals RH orientable up?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB T7 III F RH Up - Rear terminals RH orientable up: 1SDH001291R0140.zip (ZIP).
 
-ABB reference 1SDH001291R0140. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0140&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0140&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0140&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-1SDH001291R0140.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0140.zip (revision -) is the original ABB archive. Open T7 III F RH Up - Rear terminals RH orientable up.igs inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB T7 III F RH Up - Rear terminals RH orientable up: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-t7-iii-f-rh-up-rear-terminals-rh-orientable-up-57461a34d2/bf761686d926595c5819?asset=f57e75d5559904a102fd08c8a809613ea2697e911d85d5387c591517aade94e6&view=thumb&v=914115160ebbdb65)
+![ABB T7 III F RH Up - Rear terminals RH orientable up: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f73111ac5f4603dce73ae3db99db6490ea9867649313181cdfda7a879688ee71.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t7-iii-f-rh-up-rear-terminals-rh-orientable-up-57461a34d2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t7-iii-f-rh-up-rear-terminals-rh-orientable-up-57461a34d2)
 
 - 1SDH001291R0140.zip: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

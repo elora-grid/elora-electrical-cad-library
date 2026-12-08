@@ -32,7 +32,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,19 +46,26 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Schneider Electric C25W4TM160 — Circuit breaker, ComPacT NSX250HB2, 100kA/690VAC, 4 poles 4D (neutral fully protected), TMD trip unit 160A. ComPacT NSX250HB2 circuit breaker with a fully protected neutral and a TM-D trip unit. Manufacturer datasheet and equipment manual for moulded case circuit breaker selection and layout, identified by part number C25W4TM160.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match Schneider Electric C25W4TM160 and the exact source filename shown above.
+- Poles: 4P 4D
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for C25W4TM160 — Circuit breaker, ComPacT NSX250HB2, 100kA/690VAC, 4 poles 4D (neutral fully protected), TMD trip unit 160A?
+
+0 inspected originals for Schneider Electric C25W4TM160 — Circuit breaker, ComPacT NSX250HB2, 100kA/690VAC, 4 poles 4D (neutral fully protected), TMD trip unit 160A: .
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/ie/en/product/C25W4TM160/circuit-breaker-compact-nsx250hb2-100ka-690vac-4-poles-4d-neutral-fully-protected-tmd-trip-unit-160a/. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [Schneider Electric official source](https://www.se.com/ie/en/product/C25W4TM160/circuit-breaker-compact-nsx250hb2-100ka-690vac-4-poles-4d-neutral-fully-protected-tmd-trip-unit-160a/)
 
 ## Choosing a file
-
-Start with C25W4TM160. The files above belong to Schneider Electric's C25W4TM160 — Circuit breaker, ComPacT NSX250HB2, 100kA/690VAC, 4 poles 4D (neutral fully protected), TMD trip unit 160A resource; match any model or option suffix in the filename to your selected unit.
-No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
 
 ## Equipment references and drawing guides
 
@@ -72,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-c25w4tm160)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -34,7 +34,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: 3 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,35 +45,37 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Drawing units (303B111CAUXP74A.pdf, page 2): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B111CAUXP74A&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Drawing views (303B111CAUXP74A.pdf, page 2): bottom view, front view, isometric view, side view ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B111CAUXP74A&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the LVDTT Outline Dwg. TYPE QL, 3-PHASE, CSA C802.2 reference
+## What the equipment does
 
-ABB LVDTT Outline Dwg. TYPE QL, 3-PHASE, CSA C802.2: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference 303B111CAUXP74A.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use 303B111CAUXP74A.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1, 2, 3 for the dimension or mounting references identified in the document.
+Use 303B111CAUXP74A.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 303B111CAUXP74A.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1, 2, 3 for the dimension or mounting references identified in the document.
+Use 303B111CAUXP74A.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- 303B111CAUXP74A.pdf, page 1, includes bottom view, front view, isometric view, side view. Select the view matching your GA orientation.
-- The unit note on 303B111CAUXP74A.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the LVDTT Outline Dwg. TYPE QL, 3-PHASE, CSA C802.2 reference for?
+- Match ABB LVDTT Outline Dwg. TYPE QL, 3-PHASE, CSA C802.2 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 303B111CAUXP74A.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. 303B111CAUXP74A.pdf, page 1, includes bottom view, front view, isometric view, side view. Select the view matching your GA orientation.
+### Which original files are supplied for LVDTT Outline Dwg. TYPE QL, 3-PHASE, CSA C802.2?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB LVDTT Outline Dwg. TYPE QL, 3-PHASE, CSA C802.2: 303B111CAUXP74A.pdf (PDF).
 
-ABB reference 303B111CAUXP74A. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=303B111CAUXP74A&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=303B111CAUXP74A&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=303B111CAUXP74A&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 303B111CAUXP74A.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1, 2, 3 for the dimension or mounting references identified in the document.
+Use 303B111CAUXP74A.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB LVDTT Outline Dwg. TYPE QL, 3-PHASE, CSA C802.2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-lvdtt-outline-dwg-type-ql-3-phase-csa-c802-2-b7f55103ff/7c1161ab92d917b1d33f?asset=ddb42365f39b1bea98fcff51d8b48bc175566041476163208a3902c5da98acf6)
+![ABB LVDTT Outline Dwg. TYPE QL, 3-PHASE, CSA C802.2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6e/6ec328a2047604a0b84bccf7116729b36ce042414eb2b6744dab43072a7a076a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-lvdtt-outline-dwg-type-ql-3-phase-csa-c802-2-b7f55103ff). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-lvdtt-outline-dwg-type-ql-3-phase-csa-c802-2-b7f55103ff)
 
 - 303B111CAUXP74A.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

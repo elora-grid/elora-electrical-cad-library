@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_ROZI\_A63.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric GE1600ET4 — Four pole changeover disconnector, to complete with extension shaft and handle, 1600A (Ith/AC21A): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-bed668313165e3ff102dbb55/native-415d23ab9570c1a84e75c83c-dxf?asset=415d23ab9570c1a84e75c83c5de04017a7db3f809a9bc4c7568e8134cdfcadd4)
+![LOVATO Electric GE1600ET4 — Four pole changeover disconnector, to complete with extension shaft and handle, 1600A (Ith/AC21A): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2e/2e55db9a1598bdfe6177b63f25e098487ccf4d0cd9e194427cae127e2a504741.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bed668313165e3ff102dbb55). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-bed668313165e3ff102dbb55)
 
 - 2D\_ROZI\_A63.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

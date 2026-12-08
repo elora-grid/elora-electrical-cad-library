@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use pxs24s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified pxs24s.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use pxs24s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified pxs24s.stp. Use eaton-motor-starter-mcad-drawings-pxs24s.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-motor-starter-mcad-drawings-pxs24s.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton PXS24S13A002 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PXS24S-e13/F/ORT — Electronic overcurrent protection for 24V DC, fix 13A with tripped signal out-, control in-put, w/o supply terminals?
+
+2 inspected originals for Eaton PXS24S-e13/F/ORT — Electronic overcurrent protection for 24V DC, fix 13A with tripped signal out-, control in-put, w/o supply terminals: pxs24s.stp (STEP); eaton-motor-starter-mcad-drawings-pxs24s.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/2fe8902c-a4a5-4172-9f02-0e03dc9ade19/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/2fe8902c-a4a5-4172-9f02-0e03dc9ade19/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with PXS24S13A002. The files above belong to Eaton's PXS24S-e13/F/ORT — Electronic overcurrent protection for 24V DC, fix 13A with tripped signal out-, control in-put, w/o supply terminals resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use pxs24s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified pxs24s.stp. Use eaton-motor-starter-mcad-drawings-pxs24s.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-motor-starter-mcad-drawings-pxs24s.dwg.
 
 ## Preview
 
-![Eaton PXS24S-e13/F/ORT — Electronic overcurrent protection for 24V DC, fix 13A with tripped signal out-, control in-put, w/o supply terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-365ac6792d252dbc5ad32062/native-9985ed26acfb23b0e640ca85-dwg?asset=9985ed26acfb23b0e640ca8525e7e1d486476d11d577e00316c8d897b71efcf1)
+![Eaton PXS24S-e13/F/ORT — Electronic overcurrent protection for 24V DC, fix 13A with tripped signal out-, control in-put, w/o supply terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b7/b701484e3e53ed409e80c2a2718652a1ee467531dc911b3142f8718a573f7d88.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-365ac6792d252dbc5ad32062). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - pxs24s.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-motor-starter-mcad-drawings-pxs24s.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

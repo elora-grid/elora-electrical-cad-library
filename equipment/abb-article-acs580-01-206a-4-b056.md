@@ -33,7 +33,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,23 +48,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A variable-speed drive changes the electrical supply to a motor so its speed can be controlled.
 
-In a switchroom, a ventilation fan drive can increase airflow as the room's cooling demand rises.
+R7 IP55 3D STEP model is the original ABB archive. Open ACS-ACH-ACQ580\_01\_R7\_B056\_shrinkwrap.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+R7 IP55 3D STEP model is the original ABB archive. Open ACS-ACH-ACQ580\_01\_R7\_B056\_shrinkwrap.stp inside it to place the original solid geometry in your 3D assembly. R7 IP55 dimension drawing archive is the original ABB archive. Its 2 indexed drawing/model members include 3axd50000016852.dxf, 3AXD50000016852.pdf. Open the unmodified archive for its complete contents. Match the member to ACS580-01-206A-4+B056 — ABB variable frequency drive before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match ABB ACS580-01-206A-4+B056 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ACS580-01-206A-4+B056 — ABB variable frequency drive?
+
+2 inspected originals for ABB ACS580-01-206A-4+B056 — ABB variable frequency drive: R7 IP55 3D STEP model (ZIP); R7 IP55 dimension drawing archive (ZIP).
+
+### Where did these ABB files come from?
+
+ABB supplied the original files through https://www.abb.com/global/en/products/3aua0000083581. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://www.abb.com/global/en/products/3aua0000083581)
 
 ## Choosing a file
 
-Start with ACS580-01-206A-4+B056. The files above belong to ABB's ACS580-01-206A-4+B056 — ABB variable frequency drive resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+R7 IP55 3D STEP model is the original ABB archive. Open ACS-ACH-ACQ580\_01\_R7\_B056\_shrinkwrap.stp inside it to place the original solid geometry in your 3D assembly. R7 IP55 dimension drawing archive is the original ABB archive. Its 2 indexed drawing/model members include 3axd50000016852.dxf, 3AXD50000016852.pdf. Open the unmodified archive for its complete contents. Match the member to ACS580-01-206A-4+B056 — ABB variable frequency drive before placing it.
 
 ## Preview
 
-![ABB ACS580-01-206A-4+B056 — ABB variable frequency drive: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-article-acs580-01-206a-4-b056/native-bd4c7fe6641d521ceca243f4-zip?asset=489f7ce5d93a8f1ceea17d93ea26fa8bb1ad59c0ae882a77b79657fc87e702f1&view=thumb&v=7b6d7c3ea7abfd2c)
+![ABB ACS580-01-206A-4+B056 — ABB variable frequency drive: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a16be44b3e4d635bc52f1d52eca3ac1c1cb48d15c9d373f87b496b6011cf2d0b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-206a-4-b056). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - R7 IP55 3D STEP model: public (public\_original); delivered format ZIP, contained formats STEP.
 - R7 IP55 dimension drawing archive: public (public\_original); delivered format ZIP, contained formats DXF, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

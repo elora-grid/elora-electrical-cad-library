@@ -31,7 +31,7 @@ Use the manufacturer configuration named RFBF742 Wireless Pushbutton Enclosure.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-RFBF742-Wireless-Pushbutton-Enclosure-STEP-3D-CAD-Block.zip is the origin
 
 ## Preview
 
-![Steute RFBF742 Wireless Pushbutton Enclosure: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-rfbf742-wireless-pushbutton-enclosure-69f184b062/nhp-186065?asset=59e4ba0fe8d6e8f790b8e7fe9d19eb5848b7f7f8103a717af0c035d7206002a0&view=thumb&v=82a3d9a52100d785)
+![Steute RFBF742 Wireless Pushbutton Enclosure: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/49ee762de07fb48bcad94645bde2cf92cbc9db5f1aeb25b7011272a2827d63d7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-rfbf742-wireless-pushbutton-enclosure-69f184b062). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-rfbf742-wireless-pushbutton-enclosure-69f184b062)
 
 - Steute-RFBF742-Wireless-Pushbutton-Enclosure-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

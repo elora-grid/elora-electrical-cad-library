@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “Fixed version P2 I
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002120A1101 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002120A1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002120A1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Fixed version P2 III-IV extended spread front terminals reference
+## What the equipment does
 
-ABB Fixed version P2 III-IV extended spread front terminals: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002120A1101.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002120A1101.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002120A1101.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SDH002120A1101.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002120A1101.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- This reference covers the connection or accessory named in “Fixed version P2 III-IV extended spread front terminals”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “Fixed version P2 III-IV extended spread front terminals”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Fixed version P2 III-IV extended spread front terminals reference for?
+- Match ABB Fixed version P2 III-IV extended spread front terminals and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH002120A1101.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “Fixed version P2 III-IV extended spread front terminals”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for Fixed version P2 III-IV extended spread front terminals?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Fixed version P2 III-IV extended spread front terminals: 1SDH002120A1101.pdf (PDF).
 
-ABB reference 1SDH002120A1101. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002120A1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002120A1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002120A1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002120A1101.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002120A1101.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Fixed version P2 III-IV extended spread front terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-fixed-version-p2-iii-iv-extended-spread-front-terminals-157a0de099/3cc2c3748c47305b0533?asset=3893dbd8e134d141feb006ea87d032db084e6d39a5b7a8d74a4dc0614ee52617)
+![ABB Fixed version P2 III-IV extended spread front terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4b/4be60f0573a2b2019815f6fdd744f44408f9cb302bf75e788a548e2c4aba2010.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-fixed-version-p2-iii-iv-extended-spread-front-terminals-157a0de099). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-fixed-version-p2-iii-iv-extended-spread-front-terminals-157a0de099)
 
 - 1SDH002120A1101.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

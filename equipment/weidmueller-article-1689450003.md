@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
+Use 1689450003.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1689450003.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1689450003.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1689450003.stp. 1689450003\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1689450003\_back.DWG, 1689450003\_bottom.DWG, 1689450003\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red before placing it. 1689450003\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1689450003\_back.DXF, 1689450003\_bottom.DXF, 1689450003\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1689450003 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red?
+
+3 inspected originals for Weidmüller VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red: 1689450003.stp (STEP); 1689450003\_DWG.zip (ZIP); 1689450003\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vt-sf-421-mc-ne-rt-v0/p/1689450003/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vt-sf-421-mc-ne-rt-v0/p/1689450003/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1689450003. The files above belong to Weidmüller's VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1689450003.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1689450003.stp. 1689450003\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1689450003\_back.DWG, 1689450003\_bottom.DWG, 1689450003\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red before placing it. 1689450003\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1689450003\_back.DXF, 1689450003\_bottom.DXF, 1689450003\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red before placing it.
 
 ## Preview
 
-![Weidmüller VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1689450003/native-44e086c93e77156a81b59bef-zip?asset=358c2b2b1383ea23f1b9e43d7e07b8f12997492144fc3121868d36b96da5e757)
+![Weidmüller VT SF 4/21 MC NE RT V0 — Conductor/Cable marker / Cable coding system, 3.6 - 6 mm, 5.7 mm, Polyamide 66, red: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b7/b70273466e1d884819f27994438f034c919555bb71cda75ef6bb51447ba8680b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1689450003). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1689450003.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1689450003\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1689450003\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

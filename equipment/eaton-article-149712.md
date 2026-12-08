@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp. Use eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 149712 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for IZMX40N3-U16F — Circuit-breaker, 3p, 1600A, fixed?
+
+2 inspected originals for Eaton IZMX40N3-U16F — Circuit-breaker, 3p, 1600A, fixed: eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp (STEP); eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/c22640e9-74fb-4930-800b-0d582eaa104c/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/c22640e9-74fb-4930-800b-0d582eaa104c/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 149712. The files above belong to Eaton's IZMX40N3-U16F — Circuit-breaker, 3p, 1600A, fixed resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp. Use eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg.
 
 ## Preview
 
-![Eaton IZMX40N3-U16F — Circuit-breaker, 3p, 1600A, fixed: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-149712/native-d41e8008b00da4d5e6b13165-dwg?asset=d41e8008b00da4d5e6b1316532c7d419326720c63dc9ad89986a7231dd8a8206)
+![Eaton IZMX40N3-U16F — Circuit-breaker, 3p, 1600A, fixed: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/14/1422e1803e9a42c4dd024b78cdb7aa2f603736e597e14d2fe02d2d028320f15c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-149712). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-acb-mcad-3d-models-izmx40-3p-fixed.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-acb-mcad-drawings-izmx40-3p-fixed.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

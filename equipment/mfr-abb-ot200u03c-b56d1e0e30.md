@@ -33,7 +33,7 @@ Manual transfer switch OT200U03C, transfer switch, transfer switches
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC301355F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OT200U03C: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot200u03c-b56d1e0e30/abb-b7b00273c7365c5bbf65?asset=a89a98f3f7cb5b4d7034f0198f727d2fc1915719cee0515c30d5594800e6692c&view=thumb&v=0e679d825fc3dd02)
+![ABB OT200U03C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a27f87013100cd2dfc242fe9ce8e47e977bf2bf13b6f709fb477e56b4659f7e9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot200u03c-b56d1e0e30). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC301355F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OT200U03C.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

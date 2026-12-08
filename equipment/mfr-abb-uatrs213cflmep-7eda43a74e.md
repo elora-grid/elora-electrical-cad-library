@@ -30,7 +30,7 @@ UATRS213CFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use UATRS213CFLMEP.pdf (revision A) to read the original sheet, including its an
 
 ## Preview
 
-![ABB UATRS213CFLMEP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-uatrs213cflmep-7eda43a74e/abb-4a8d56a05a82a6ae48e0?asset=3357a1d45e4aa2c701325c8e2ac50554bc1ad6187ebc59c4c8d0b6613cbf1659)
+![ABB UATRS213CFLMEP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5f/5f084359b195462fb92b510f5221e206e9fd8c1b20e90a2e57281dee346c5d1d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-uatrs213cflmep-7eda43a74e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-uatrs213cflmep-7eda43a74e)
 
 - UATRS213CFLMEP.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

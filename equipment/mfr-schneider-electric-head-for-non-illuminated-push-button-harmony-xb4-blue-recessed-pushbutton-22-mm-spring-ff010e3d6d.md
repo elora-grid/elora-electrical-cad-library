@@ -32,7 +32,7 @@ Use the manufacturer configuration named Head for non illuminated push button, H
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use mcadid0005919\_3d-simplified\_2D-front.dxf (revision 1.0) to insert the supp
 
 ## Preview
 
-![Schneider Electric Head for non illuminated push button, Harmony XB4, blue recessed pushbutton Ø22 mm spring return unmarked: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-blue-recessed-pushbutton-22-mm-spring-ff010e3d6d/se-230998b7983fad7b3ecd?asset=47a05e11f939aac10569b0cd676cdd36dc5c41efa3ec63d5fdb1700fa06fe890&view=thumb&v=ccc40218895839df)
+![Schneider Electric Head for non illuminated push button, Harmony XB4, blue recessed pushbutton Ø22 mm spring return unmarked: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e1/e1e5e112ba8e6dedf9da7d50f12cf597ed2a6ce6f119987030e4b022cfade361.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-head-for-non-illuminated-push-button-harmony-xb4-blue-recessed-pushbutton-22-mm-spring-ff010e3d6d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - mcadid0005919\_3d-simplified\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005919\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

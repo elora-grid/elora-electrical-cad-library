@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use SB115130\_2D-front.dxf to insert the supplied editable drawing into your lay
 
 ## Preview
 
-![Schneider Electric Easergy P3F30 110-230V 16DI 9DO 4Arc 3CT 4VT 2Io 2RJ45 DI24V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83/native-2cbc114864fccf8ef5c35f99-dxf?asset=2cbc114864fccf8ef5c35f9960963a58e6e0c51d01d3b427195bae4a4b0ec858)
+![Schneider Electric Easergy P3F30 110-230V 16DI 9DO 4Arc 3CT 4VT 2Io 2RJ45 DI24V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/76/7609186433134530043cdcd2c072e162788ddb76e265d8aa993138ef964ba269.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-easergy-p3f30-110-230v-16di-9do-4arc-3ct-4vt-2io-2rj45-di24v-be41c24e83). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115130\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - SB115130\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

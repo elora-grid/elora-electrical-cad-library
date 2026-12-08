@@ -32,7 +32,7 @@ OEZXC0.stp 1SCA022277R6420
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OEZXC0.STP.stp (revision B) to place the original solid geometry in your 3D 
 
 ## Preview
 
-![ABB OEZXC0: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oezxc0-6299fa8bfe/abb-e2a0e89e5975759634ae?asset=266501c989a1a8297dd1b152c124cbf43b7b81bdd20187228e6f41d08d5fe61b&view=thumb&v=da5d5349af0652ad)
+![ABB OEZXC0: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4c/4cdadcbe959cc9e91d15f4067074aa788b37653970fbaed24768b7abe94cd30a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oezxc0-6299fa8bfe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oezxc0-6299fa8bfe)
 
 - OEZXC0.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ NT64A1NM CAD Model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB OEM Lighting Panelboard 42 CKT AL Neutral Assembly: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oem-lighting-panelboard-42-ckt-al-neutral-assembly-2b6977c146/abb-69227e68babb5d999bf0?asset=1b9253ba132f40fe9d9f055a9744760dd750f9dfb9d614587dfdbe0e495fe575&view=thumb&v=00c56f8f4d2c8c29)
+![ABB OEM Lighting Panelboard 42 CKT AL Neutral Assembly: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5d/5da5802109c95d623a29fe0dc63ecfa60fecaf5e48ae9758a2f2d245d262921f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oem-lighting-panelboard-42-ckt-al-neutral-assembly-2b6977c146). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oem-lighting-panelboard-42-ckt-al-neutral-assembly-2b6977c146)
 
 - 1SQC173169D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

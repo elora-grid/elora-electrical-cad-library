@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 00
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An inverter-charger can turn battery electricity into AC power for loads and use an AC supply to recharge the battery.
 
-In a microgrid, it can supply AC loads from stored energy, then recharge the battery when the generator is running.
+Use MultiPlus-II 24 V / 48 V 3 kVA 230 V enclosure to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use MultiPlus-II 24 V / 48 V 3 kVA 230 V enclosure to place the original solid geometry in your 3D assembly. Use MultiPlus-II 24 V / 48 V 3 kVA 230 V dimension drawing, Rev00 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy PMP242305010 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PMP242305010 — MultiPlus-II 24/3000/70-32 230V?
+
+2 inspected originals for Victron Energy PMP242305010 — MultiPlus-II 24/3000/70-32 230V: MultiPlus-II 24 V / 48 V 3 kVA 230 V enclosure (STEP); MultiPlus-II 24 V / 48 V 3 kVA 230 V dimension drawing, Rev00 (PDF).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/inverters-chargers/multiplus-ii. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 
 ## Choosing a file
 
-Start with PMP242305010. The files above belong to Victron Energy's PMP242305010 — MultiPlus-II 24/3000/70-32 230V resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, PDF. The individual filenames above distinguish the supplied variants.
+Use MultiPlus-II 24 V / 48 V 3 kVA 230 V enclosure to place the original solid geometry in your 3D assembly. Use MultiPlus-II 24 V / 48 V 3 kVA 230 V dimension drawing, Rev00 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Victron Energy PMP242305010 — MultiPlus-II 24/3000/70-32 230V: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-article-pmp242305010/native-cb4d5235f3d713f2e031aa03-step?asset=cb4d5235f3d713f2e031aa03d3e6d538451adf7d4595cbaaa47b3a30b565d801&view=thumb&v=e1e4671736ffb97d)
+![Victron Energy PMP242305010 — MultiPlus-II 24/3000/70-32 230V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/37ef79a337d820f3603e5605c31c23e60ceb7f458c0f6a6076e7bfa79738ed16.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/victron-energy-article-pmp242305010). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MultiPlus-II 24 V / 48 V 3 kVA 230 V enclosure: public (public\_original); delivered format STEP, contained formats STEP.
 - MultiPlus-II 24 V / 48 V 3 kVA 230 V dimension drawing, Rev00: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NSYCRN108250P\_2D-front.dxf to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric PanelSeT CRN - NSYCRN108250P - CRN 1000x800x250 one pl door w ch: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-panelset-crn-nsycrn108250p-crn-1000x800x250-one-pl-door-w-ch-0721cd66e7/native-2032b0202e94952c94713e7a-dxf?asset=2032b0202e94952c94713e7ade89979e3a4774a2a435ea5c1ee2d1725ee02df5)
+![Schneider Electric PanelSeT CRN - NSYCRN108250P - CRN 1000x800x250 one pl door w ch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c74e128db1b2d829c3e7c5634708e886007eae74ce837c8c13518b070ef6860.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-crn-nsycrn108250p-crn-1000x800x250-one-pl-door-w-ch-0721cd66e7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYCRN108250P\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYCRN108250P\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

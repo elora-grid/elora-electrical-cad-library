@@ -31,7 +31,7 @@ The supplied configuration is “39LYE119: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: L
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “39LYE119: Dimension Sheet”. Keep those frame,
 - Document revision: L ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE119&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L))
 - Motor drawing designation: HORZ TEFC 254-6TC WD4 ALL STAINLESS MOTOR, METRIC DIM ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE119&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L))
 
-## Using the 39LYE119 motor dimension drawing reference
+## What the equipment does
 
-ABB 39LYE119 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 39LYE119.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 39LYE119.pdf revision L to read the original manufacturer sheet and its annotations.
+Use 39LYE119.pdf (revision L) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 39LYE119.pdf revision L to read the original manufacturer sheet and its annotations.
+Use 39LYE119.pdf (revision L) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “39LYE119: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 254-6TC WD4 ALL STAINLESS MOTOR, METRIC DIM.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 39LYE119 motor dimension drawing reference for?
+- Match ABB 39LYE119 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 39LYE119.pdf — L. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “39LYE119: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 39LYE119 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 39LYE119 motor dimension drawing: 39LYE119.pdf (PDF).
 
-ABB reference 39LYE119. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE119&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=39LYE119&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE119&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L)
 
 ## Choosing a file
 
-Use 39LYE119.pdf revision L to read the original manufacturer sheet and its annotations.
+Use 39LYE119.pdf (revision L) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 39LYE119 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-39lye119-dimension-sheet-55a5513df6/f7a98477fd010ade7934?asset=59f4ddb8f2f8f8cdeec96bfc66cad48fdd0f9ac6f5f5f0ec4fc70926807ca467)
+![ABB 39LYE119 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a2afabdafe0deec7d806f19628d3ecd583f5534a1dddbc74a51a3cc3069b5925.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-39lye119-dimension-sheet-55a5513df6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-39lye119-dimension-sheet-55a5513df6)
 
 - 39LYE119.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

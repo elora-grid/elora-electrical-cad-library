@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A selector lets a person choose an operating mode or control position. Its contact arrangement determines which circuits are connected in each position.
 
-In a switchroom ventilation panel, a selector can offer manual, off and automatic modes.
+Use wahl\_18.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified wahl\_18.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use wahl\_18.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified wahl\_18.stp. Use wahl\_18.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified wahl\_18.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 072309 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Q18WK3R — Selector switch, 3 positions, white, maintained?
+
+2 inspected originals for Eaton Q18WK3R — Selector switch, 3 positions, white, maintained: wahl\_18.stp (STEP); wahl\_18.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/35ba1ad2-41b8-4d12-99a4-c34a07e8462a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/35ba1ad2-41b8-4d12-99a4-c34a07e8462a/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 072309. The files above belong to Eaton's Q18WK3R — Selector switch, 3 positions, white, maintained resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use wahl\_18.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified wahl\_18.stp. Use wahl\_18.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified wahl\_18.dwg.
 
 ## Preview
 
-![Eaton Q18WK3R — Selector switch, 3 positions, white, maintained: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-072309/native-c1660aa4db922ebbcf054281-dwg?asset=c1660aa4db922ebbcf054281184f3383720705f63684607cc3f2d65309141121)
+![Eaton Q18WK3R — Selector switch, 3 positions, white, maintained: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/12/12669527a5f12b215e35ebe0d190d3c796b8f7558130cb84c369ecdbd4b65d50.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072309). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - wahl\_18.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - wahl\_18.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

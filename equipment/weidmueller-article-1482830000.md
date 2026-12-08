@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+1482830000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1482830000\_back.DWG, 1482830000\_bottom.DWG, 1482830000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1482830000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1482830000\_back.DWG, 1482830000\_bottom.DWG, 1482830000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow before placing it. Use 1482830000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1482830000.stp. 1482830000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1482830000\_back.DXF, 1482830000\_bottom.DXF, 1482830000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1482830000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow?
+
+3 inspected originals for Weidmüller CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow: 1482830000\_DWG.zip (ZIP); 1482830000.stp (STEP); 1482830000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ch20m45-s-3p3p-tyl-2083/p/1482830000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ch20m45-s-3p3p-tyl-2083/p/1482830000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1482830000. The files above belong to Weidmüller's CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1482830000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1482830000\_back.DWG, 1482830000\_bottom.DWG, 1482830000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow before placing it. Use 1482830000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1482830000.stp. 1482830000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1482830000\_back.DXF, 1482830000\_bottom.DXF, 1482830000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow before placing it.
 
 ## Preview
 
-![Weidmüller CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1482830000/native-5a89a22572a89ce71054c04d-zip?asset=c83821a0739586b02773e9ec6da738f9ad3cd4f1ee815f9929caa9234b986af5)
+![Weidmüller CH20M45 S 3P/3P TYL 2083 — Enclosure side part / Side element (Modular housing) Width: 45 , IP20 in installed state, Plastic, Traffic yellow: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/625005170d7d1a95c82ac8932c345409fb378f8f76a95e41f3acc298da33607c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1482830000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 1482830000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1482830000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1482830000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

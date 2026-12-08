@@ -35,7 +35,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,23 +52,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use 028892.dwg to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 028892.dwg to insert the supplied editable drawing into your layout. Use DMX³ size 2 dimension sheet, including references 0 288 92 and 0 288 93 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Legrand 0 288 92 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 0 288 92 — Kit de raccordement pour DMX³ taille 2 et 3 version fixe 3P avec prises arrière pour raccordement à plat?
+
+2 inspected originals for Legrand 0 288 92 — Kit de raccordement pour DMX³ taille 2 et 3 version fixe 3P avec prises arrière pour raccordement à plat: 028892.dwg (DWG); DMX³ size 2 dimension sheet, including references 0 288 92 and 0 288 93 (PDF).
+
+### Where did these Legrand files come from?
+
+Legrand supplied the original files through https://www.legrand.fr/pro/catalogue/kit-de-raccordement-pour-dmx3-taille-2-et-3-version-fixe-3p-avec-prises-arriere-pour-raccordement-a-plat. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Legrand official source](https://www.legrand.fr/pro/catalogue/kit-de-raccordement-pour-dmx3-taille-2-et-3-version-fixe-3p-avec-prises-arriere-pour-raccordement-a-plat)
 
 ## Choosing a file
 
-Start with 0 288 92. The files above belong to Legrand's 0 288 92 — Kit de raccordement pour DMX³ taille 2 et 3 version fixe 3P avec prises arrière pour raccordement à plat resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, PDF. The individual filenames above distinguish the supplied variants.
+Use 028892.dwg to insert the supplied editable drawing into your layout. Use DMX³ size 2 dimension sheet, including references 0 288 92 and 0 288 93 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Legrand 0 288 92 — Kit de raccordement pour DMX³ taille 2 et 3 version fixe 3P avec prises arrière pour raccordement à plat: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/legrand-article-0-288-92/native-e2d523f78ab3bc67946f1cab-pdf?asset=e2d523f78ab3bc67946f1cab02787a6bdbcd503d31a819de4c6e54a370b8e4d6-0eb236e50de35c59)
+![Legrand 0 288 92 — Kit de raccordement pour DMX³ taille 2 et 3 version fixe 3P avec prises arrière pour raccordement à plat: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/22/2220092d11ffc1d60842a564a02c42827a035ed5adf9f04e1c4148df17afa172.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/legrand-article-0-288-92). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 028892.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - DMX³ size 2 dimension sheet, including references 0 288 92 and 0 288 93: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

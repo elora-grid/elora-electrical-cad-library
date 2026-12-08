@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_PRZZ\_015.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric 31RTA60 — Toroidal current transformer for earth leakage relays, O 60mm openable: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-5bd57c8063f5de14f2009d50/native-e09641050a3f76f42c4c7b8a-dxf?asset=e09641050a3f76f42c4c7b8ad70edf973bac8039d8ec5c8f24efca7bcdf84db1)
+![LOVATO Electric 31RTA60 — Toroidal current transformer for earth leakage relays, O 60mm openable: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/52/529f11e5f6e6a25d2d73e2555b65e6d184705130631ba54e35483bd22fc2b88f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5bd57c8063f5de14f2009d50). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-5bd57c8063f5de14f2009d50)
 
 - 2D\_PRZZ\_015.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named TeSys DF fuse-disconnector photovoltaic
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPP0003411\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys DF fuse-disconnector photovoltaic 1P 32A fuse size 10 x 38 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-df-fuse-disconnector-photovoltaic-1p-32a-fuse-size-10-x-38-mm-bf30ed61c9/se-169d7413f4da0887b865?asset=e36d3fddfaa08d2069f3ba37e4a6343b3ea53ec424a6baf1ed378cbe94b6ee11&view=thumb&v=bead5a6196215bc6)
+![Schneider Electric TeSys DF fuse-disconnector photovoltaic 1P 32A fuse size 10 x 38 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8d1c6a996b82c5bda991347d8c60f58e042cc29a45231e71822a1184a363196e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-df-fuse-disconnector-photovoltaic-1p-32a-fuse-size-10-x-38-mm-bf30ed61c9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0003411\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPP0003411\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use t0\_4\_e.stp to place the original solid geometry in your 3D assembly. The Z
 
 ## Preview
 
-![Eaton T0-4-8171/E — Changeover switch, 20 A, Flush mounting, 4 contact unit(s), Contacts: 8, Maintained, HAND-0-AUTO, Design: 8171: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-013941/native-7d3e978b92087a5a63a566ec-dwg?asset=7d3e978b92087a5a63a566ec552f47cb3f9453f8d6a595724881ca2bf01c9c2e)
+![Eaton T0-4-8171/E — Changeover switch, 20 A, Flush mounting, 4 contact unit(s), Contacts: 8, Maintained, HAND-0-AUTO, Design: 8171: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8b/8bdd8afd7a366fd77785740f9017e4ffd11d1160c1f1f4ed45090f18a88020dd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-013941). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - t0\_4\_e.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-molded-case-switches-mcad-drawings-t0-4-e.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

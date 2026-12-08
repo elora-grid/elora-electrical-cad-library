@@ -29,7 +29,7 @@ Use the manufacturer configuration named BACnet MSTP Controller CBV-2U4-3T.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,17 +42,17 @@ An enclosure houses equipment and its connections. Its construction provides the
 
 Use 9AKK108471A3763.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 9AKK108471A3763.dwg (revision A) to insert the supplied editable drawing into your layout.
+Use 9AKK108471A3763.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108471A3763.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB BACnet MSTP Controller CBV-2U4-3T and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 9AKK108471A3763.dwg — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 9AKK108471A3763.dwg — A; 9AKK108471A3763.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for BACnet MSTP Controller CBV-2U4-3T?
 
-1 inspected original for ABB BACnet MSTP Controller CBV-2U4-3T: 9AKK108471A3763.dwg (DWG).
+2 inspected originals for ABB BACnet MSTP Controller CBV-2U4-3T: 9AKK108471A3763.dwg (DWG); 9AKK108471A3763.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -62,11 +62,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 9AKK108471A3763.dwg (revision A) to insert the supplied editable drawing into your layout.
+Use 9AKK108471A3763.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108471A3763.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB BACnet MSTP Controller CBV-2U4-3T: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-bacnet-mstp-controller-cbv-2u4-3t-05372d5b0b/abb-166c6716e18b61ef3337?asset=2e8203c85e79bf1544179bb78f37316126a4e08a6321c013ecaf6bd0ff3f933b)
+![ABB BACnet MSTP Controller CBV-2U4-3T: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c8/c87a7faf5ca55fdc92b1027adb1eb30933d4b8ad2869d58a3bca90b95ce077e2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-bacnet-mstp-controller-cbv-2u4-3t-05372d5b0b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK108471A3763.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 9AKK108471A3763.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -34,7 +34,7 @@ This reference covers the connection or accessory named in “E2.2/E2.3 III W TE
 - Available previews: 2 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,40 +46,39 @@ This reference covers the connection or accessory named in “E2.2/E2.3 III W TE
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0122&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp: 240 × 56.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0122&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E2.2/E2.3 III W TERMINALS VR LOWER 2500A reference
+## What the equipment does
 
-ABB E2.2/E2.3 III W TERMINALS VR LOWER 2500A: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0120.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp revision A for the supplied solid assembly in your 3D layout. Match the E2.2/E2.3 III W TERMINALS VR LOWER 2500A configuration named by ABB.
+Use 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp revision A for the supplied solid assembly in your 3D layout. Match the E2.2/E2.3 III W TERMINALS VR UPPER 2500A configuration named by ABB.
+Use 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E2.2/E2.3 III W TERMINALS VR LOWER 2500A”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E2.2/E2.3 III W TERMINALS VR LOWER 2500A”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp has approximate model bounds of 240 × 56.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This reference covers the connection or accessory named in “E2.2/E2.3 III W TERMINALS VR UPPER 2500A”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E2.2/E2.3 III W TERMINALS VR UPPER 2500A”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp has approximate model bounds of 240 × 56.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E2.2/E2.3 III W TERMINALS VR LOWER 2500A reference for?
+- Match ABB E2.2/E2.3 III W TERMINALS VR LOWER 2500A and the exact source filename shown above.
+- Model envelope: 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp: 240 × 56.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model)
+- Model envelope: 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp: 240 × 56.4 × 60 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp — A; 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.dxf — A; 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp — A; 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E2.2/E2.3 III W TERMINALS VR LOWER 2500A”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E2.2/E2.3 III W TERMINALS VR LOWER 2500A?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB E2.2/E2.3 III W TERMINALS VR LOWER 2500A: 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp (STEP); 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.dxf (DXF); 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp (STEP); 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.dxf (DXF).
 
-ABB reference 1SDH001252R0120. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0120&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0120&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0120&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp revision A for the supplied solid assembly in your 3D layout. Match the E2.2/E2.3 III W TERMINALS VR UPPER 2500A configuration named by ABB.
+Use 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E2.2/E2.3 III W TERMINALS VR LOWER 2500A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e2-2-e2-3-iii-w-terminals-vr-lower-2500a-845b31c63e/7611461e9969927c8cf7?asset=7611461e9969927c8cf7a8fb2c25fc1c4e7e7e915f883976a375065b89390ad9&view=thumb&v=ac55b5c95e8d61f3)
+![ABB E2.2/E2.3 III W TERMINALS VR LOWER 2500A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/13/131d944111982be89aa26fa3e01f4f811008100a56919f824267494a3414b394.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e2-2-e2-3-iii-w-terminals-vr-lower-2500a-845b31c63e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -99,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0120\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_LOWER\_2500A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0122\_1PA\_001\_00\_E2.2\_III\_W\_TERMINALS\_VR\_UPPER\_2500A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

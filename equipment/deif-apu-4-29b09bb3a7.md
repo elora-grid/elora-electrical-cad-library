@@ -32,7 +32,7 @@ Manufacturer reference ml-2-2d-cad-drawings.zip; ml-2-3d-step-files.zip; ml-2-co
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,30 +41,33 @@ Manufacturer reference ml-2-2d-cad-drawings.zip; ml-2-3d-step-files.zip; ml-2-co
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 - Manufacturer reference: ml-2-2d-cad-drawings.zip; ml-2-3d-step-files.zip; ml-2-controller-2d-pdf.pdf; ml-2-controller-3d-pdf.pdf ([source](https://www.deif.com/documentation/mdr-2/))
 
-## Using the APU-4 reference
+## What the equipment does
 
-DEIF APU-4: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference ml-2-2d-cad-drawings.zip; ml-2-3d-step-files.zip; ml-2-controller-2d-pdf.pdf.
+A measuring instrument turns a quantity such as current, voltage or power into a reading or signal that people and control systems can use.
 
-ml-2-2d-cad-drawings.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+ml-2-2d-cad-drawings.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to APU-4 before placing it.
 
-ml-2-2d-cad-drawings.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. ml-2-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use ml-2-controller-2d-pdf.pdf to read the original manufacturer sheet and its annotations. ml-2-controller-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+ml-2-2d-cad-drawings.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to APU-4 before placing it. ml-2-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to APU-4 before placing it. Use ml-2-controller-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use ml-2-controller-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the APU-4 reference for?
+- Match DEIF APU-4 and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for APU-4?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF APU-4: ml-2-2d-cad-drawings.zip (ZIP); ml-2-3d-step-files.zip (ZIP); ml-2-controller-2d-pdf.pdf (PDF); ml-2-controller-3d-pdf.pdf (PDF).
 
-DEIF reference ml-2-2d-cad-drawings.zip; ml-2-3d-step-files.zip; ml-2-controller-2d-pdf.pdf. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/apu-4/)
+DEIF supplied the original files through https://www.deif.com/documentation/apu-4/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/apu-4/)
 
 ## Choosing a file
 
-ml-2-2d-cad-drawings.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. ml-2-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use ml-2-controller-2d-pdf.pdf to read the original manufacturer sheet and its annotations. ml-2-controller-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+ml-2-2d-cad-drawings.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to APU-4 before placing it. ml-2-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to APU-4 before placing it. Use ml-2-controller-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use ml-2-controller-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - ml-2-3d-step-files.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - ml-2-controller-2d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - ml-2-controller-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

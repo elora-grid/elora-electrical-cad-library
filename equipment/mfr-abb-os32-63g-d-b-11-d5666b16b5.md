@@ -33,7 +33,7 @@ SWITCH FUSE, OS32GB11, 1SCA116718R1001, OS32GD11, 1SCA116771R1001, OS63GB11, 1SC
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OS32-63G\_D\_B\_11.STP.stp (revision A) to place the original solid geometry
 
 ## Preview
 
-![ABB OS32-63G D B 11: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os32-63g-d-b-11-d5666b16b5/abb-e15f706adebb35ac5450?asset=88caf88e9c5b13e0795c901365cebb0df297c2c17d7ed303a965bba4615010f6&view=thumb&v=976d4aca210673ca)
+![ABB OS32-63G D B 11: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e8f95236077ffd0ac0f1eb2379c91e8a38baf9e39531b2247d5537ed1f2f90c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os32-63g-d-b-11-d5666b16b5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os32-63g-d-b-11-d5666b16b5)
 
 - OS32-63G\_D\_B\_11.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

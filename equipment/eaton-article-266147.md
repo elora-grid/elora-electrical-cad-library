@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A limit switch changes its contacts when a moving part presses its operating mechanism. It reports that the part has reached a particular position.
 
-In switchgear, a limit switch can indicate the position of a withdrawable breaker mechanism.
+Use lsm\_p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified lsm\_p.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use lsm\_p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified lsm\_p.stp. Use eaton-mechanical-limit-switches-mcad-drawings-lsm-p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-mechanical-limit-switches-mcad-drawings-lsm-p.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 266147 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LSM-11/P — Safety position switch, LS(M)-…, Roller plunger, Complete unit, 1 N/O, 1 NC, EN 50047 Form C, Yellow, Metal, Cage Clamp, -25 - +70 °C?
+
+2 inspected originals for Eaton LSM-11/P — Safety position switch, LS(M)-…, Roller plunger, Complete unit, 1 N/O, 1 NC, EN 50047 Form C, Yellow, Metal, Cage Clamp, -25 - +70 °C: lsm\_p.stp (STEP); eaton-mechanical-limit-switches-mcad-drawings-lsm-p.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/f72abf65-c2b4-44b3-b2d1-785b1b16f80a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/f72abf65-c2b4-44b3-b2d1-785b1b16f80a/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 266147. The files above belong to Eaton's LSM-11/P — Safety position switch, LS(M)-…, Roller plunger, Complete unit, 1 N/O, 1 NC, EN 50047 Form C, Yellow, Metal, Cage Clamp, -25 - +70 °C resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use lsm\_p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified lsm\_p.stp. Use eaton-mechanical-limit-switches-mcad-drawings-lsm-p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-mechanical-limit-switches-mcad-drawings-lsm-p.dwg.
 
 ## Preview
 
-![Eaton LSM-11/P — Safety position switch, LS(M)-…, Roller plunger, Complete unit, 1 N/O, 1 NC, EN 50047 Form C, Yellow, Metal, Cage Clamp, -25 - +70 °C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-266147/native-59db8dce5aa0ce7691016aeb-dwg?asset=59db8dce5aa0ce7691016aeb2feb5dc8048cea8251adfd6544af6b1240b50f56)
+![Eaton LSM-11/P — Safety position switch, LS(M)-…, Roller plunger, Complete unit, 1 N/O, 1 NC, EN 50047 Form C, Yellow, Metal, Cage Clamp, -25 - +70 °C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f1/f1629ac30b7f7dfb9faa84b306313ddd437a397c5ad9ecb5874bebe8ee4c303f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266147). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - lsm\_p.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-mechanical-limit-switches-mcad-drawings-lsm-p.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

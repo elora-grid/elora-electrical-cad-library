@@ -1,0 +1,1319 @@
+{
+  "schemaVersion": 1,
+  "category": "automation",
+  "page": 43,
+  "entries": [
+    {
+      "id": "schneider-electric-article-zb5rta6",
+      "name": "ZB5RTA6 — Wireless and batteryless transmitter, Harmony XB5R, push button, plastic, blue, 22mm, spring return",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-zb5rta6",
+      "recordPath": "equipment/schneider-electric-article-zb5rta6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-zb5rta6.json"
+    },
+    {
+      "id": "schneider-electric-article-zb5rta2",
+      "name": "ZB5RTA2 — Wireless and batteryless transmitter, Harmony XB5R, push button, plastic, black, 22mm, spring return",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-zb5rta2",
+      "recordPath": "equipment/schneider-electric-article-zb5rta2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-zb5rta2.json"
+    },
+    {
+      "id": "schneider-electric-article-zb5rta1",
+      "name": "ZB5RTA1 — Wireless and batteryless transmitter, Harmony XB5R, push button, plastic, white, 22mm, spring return",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-zb5rta1",
+      "recordPath": "equipment/schneider-electric-article-zb5rta1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-zb5rta1.json"
+    },
+    {
+      "id": "schneider-electric-article-zb4bs944",
+      "name": "ZB4BS944 — Emergency stop head, Harmony XB4, switching off, metal, red mushroom 40mm, 22mm, trigger latching key release",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-zb4bs944",
+      "recordPath": "equipment/schneider-electric-article-zb4bs944.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-zb4bs944.json"
+    },
+    {
+      "id": "schneider-electric-article-zb4bv013",
+      "name": "ZB4BV013 — Head for pilot light, Harmony XB4, metal, white, 22mm, universal LED, plain lens",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-zb4bv013",
+      "recordPath": "equipment/schneider-electric-article-zb4bv013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-zb4bv013.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5ad215",
+      "name": "XB5AD215 — Selector switch, Harmony XB5, grey plastic, black, 22mm, 2 positions, stay put, 1 NO, compact push in terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5ad215",
+      "recordPath": "equipment/schneider-electric-article-xb5ad215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5ad215.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5aw34b1",
+      "name": "XB5AW34B1 — Harmony XB5 illuminated push button, red flush, 1 NO",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5aw34b1",
+      "recordPath": "equipment/schneider-electric-article-xb5aw34b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5aw34b1.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5aw34b5",
+      "name": "XB5AW34B5 — Harmony XB5 illuminated push button, red flush, 1 NO + 1 NC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5aw34b5",
+      "recordPath": "equipment/schneider-electric-article-xb5aw34b5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5aw34b5.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5s1b2l2",
+      "name": "XB5S1B2L2 — Harmony XB5S bistable biometric switch, 2 m cable",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5s1b2l2",
+      "recordPath": "equipment/schneider-electric-article-xb5s1b2l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5s1b2l2.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5aw35b5",
+      "name": "XB5AW35B5 — Harmony XB5 illuminated push button, orange flush",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5aw35b5",
+      "recordPath": "equipment/schneider-electric-article-xb5aw35b5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5aw35b5.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5aw36b5",
+      "name": "XB5AW36B5 — Harmony XB5 illuminated push button, blue flush",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5aw36b5",
+      "recordPath": "equipment/schneider-electric-article-xb5aw36b5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5aw36b5.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5s2b2l2",
+      "name": "XB5S2B2L2 — Harmony XB5S monostable biometric switch, 2 m cable",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5s2b2l2",
+      "recordPath": "equipment/schneider-electric-article-xb5s2b2l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5s2b2l2.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5aw34m5",
+      "name": "XB5AW34M5 — Illuminated push button, Harmony XB5, plastic, red flush, 22mm, universal LED, plain lens, 1NO + 1NC, 230...240V AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5aw34m5",
+      "recordPath": "equipment/schneider-electric-article-xb5aw34m5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5aw34m5.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5aw35m5",
+      "name": "XB5AW35M5 — Illuminated push button, Harmony XB5, plastic, orange flush, 22mm, universal LED, plain lens, 1NO + 1NC, 230...240V AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5aw35m5",
+      "recordPath": "equipment/schneider-electric-article-xb5aw35m5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5aw35m5.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5al42",
+      "name": "XB5AL42 — Push button, Harmony XB5, plastic, projecting, red, 22mm, spring return, unmarked, 1NC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5al42",
+      "recordPath": "equipment/schneider-electric-article-xb5al42.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5al42.json"
+    },
+    {
+      "id": "schneider-electric-article-xb4bc42",
+      "name": "XB4BC42 — Push button, Harmony XB4, red, metal, 22mm, spring return, 1NC, unmarked",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb4bc42",
+      "recordPath": "equipment/schneider-electric-article-xb4bc42.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb4bc42.json"
+    },
+    {
+      "id": "schneider-electric-article-ladn01",
+      "name": "LADN01 — Auxiliary contact block, TeSys Deca, 1NC, front mounting, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ladn01",
+      "recordPath": "equipment/schneider-electric-article-ladn01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ladn01.json"
+    },
+    {
+      "id": "deep-sea-electronics-article-dse8003-mkii",
+      "name": "DSE8003 MKII — DSE 8003 MKII — 7\" Graphical Colour Multi-Set Remote Overview Display",
+      "manufacturer": "Deep Sea Electronics",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/deep-sea-electronics-article-dse8003-mkii",
+      "recordPath": "equipment/deep-sea-electronics-article-dse8003-mkii.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/deep-sea-electronics-article-dse8003-mkii.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1bm33m22",
+      "name": "LC1BM33M22 — TeSys LC1-BM bar-mounted contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1bm33m22",
+      "recordPath": "equipment/schneider-electric-article-lc1bm33m22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1bm33m22.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1e95m7",
+      "name": "LC1E95M7 — Easy TeSys contactor 3P(3 NO) - AC-3 - <= 440 V 95A - 220 V AC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1e95m7",
+      "recordPath": "equipment/schneider-electric-article-lc1e95m7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1e95m7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1e95f5",
+      "name": "LC1E95F5 — EasyPact TVS contactor 3P(3 NO) - AC-3 - <= 440 V 95A - 110 V AC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1e95f5",
+      "recordPath": "equipment/schneider-electric-article-lc1e95f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1e95f5.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1e95p7",
+      "name": "LC1E95P7 — Contactor,Easy TeSys Control,LC1E,3P(3NO),AC-3,<=440V,95A,230V AC coil,50/60Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1e95p7",
+      "recordPath": "equipment/schneider-electric-article-lc1e95p7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1e95p7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1e95q5",
+      "name": "LC1E95Q5 — Contactor,Easy TeSys Control,LC1E,3P(3NO),AC-3/AC-3e,<=440V,95A,380V AC coil,50Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1e95q5",
+      "recordPath": "equipment/schneider-electric-article-lc1e95q5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1e95q5.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-g",
+      "name": "M22S-DL-G — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-g",
+      "recordPath": "equipment/eaton-article-m22s-dl-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-g.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-r",
+      "name": "M22S-DL-R — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-r",
+      "recordPath": "equipment/eaton-article-m22s-dl-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-r.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-g-x1",
+      "name": "M22S-DL-G-X1 — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-g-x1",
+      "recordPath": "equipment/eaton-article-m22s-dl-g-x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-g-x1.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-b",
+      "name": "M22S-DL-B — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-b",
+      "recordPath": "equipment/eaton-article-m22s-dl-b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-b.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-w",
+      "name": "M22S-DL-W — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-w",
+      "recordPath": "equipment/eaton-article-m22s-dl-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-w.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-r-x0",
+      "name": "M22S-DL-R-X0 — Eaton Moeller® series M22 Leuchtdrucktaste",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-r-x0",
+      "recordPath": "equipment/eaton-article-m22s-dl-r-x0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-r-x0.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-w-x0",
+      "name": "M22S-DL-W-X0 — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-w-x0",
+      "recordPath": "equipment/eaton-article-m22s-dl-w-x0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-w-x0.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-w-x1",
+      "name": "M22S-DL-W-X1 — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-w-x1",
+      "recordPath": "equipment/eaton-article-m22s-dl-w-x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-w-x1.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-y",
+      "name": "M22S-DL-Y — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-y",
+      "recordPath": "equipment/eaton-article-m22s-dl-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-y.json"
+    },
+    {
+      "id": "eaton-article-m22s-drl-g-x1",
+      "name": "M22S-DRL-G-X1 — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-drl-g-x1",
+      "recordPath": "equipment/eaton-article-m22s-drl-g-x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-drl-g-x1.json"
+    },
+    {
+      "id": "eaton-article-m22s-dl-x",
+      "name": "M22S-DL-X — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-dl-x",
+      "recordPath": "equipment/eaton-article-m22s-dl-x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-dl-x.json"
+    },
+    {
+      "id": "eaton-article-m22s-drl-w",
+      "name": "M22S-DRL-W — Eaton Moeller® series M22 Leuchtdrucktaste",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-drl-w",
+      "recordPath": "equipment/eaton-article-m22s-drl-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-drl-w.json"
+    },
+    {
+      "id": "eaton-article-m22s-drl-w-x1",
+      "name": "M22S-DRL-W-X1 — Eaton Moeller® series M22 illuminated pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-drl-w-x1",
+      "recordPath": "equipment/eaton-article-m22s-drl-w-x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-drl-w-x1.json"
+    },
+    {
+      "id": "eaton-article-m22s-drl-y",
+      "name": "M22S-DRL-Y — Eaton Moeller® series M22 Leuchtdrucktaste",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-drl-y",
+      "recordPath": "equipment/eaton-article-m22s-drl-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-drl-y.json"
+    },
+    {
+      "id": "eaton-article-m22s-drl-x",
+      "name": "M22S-DRL-X — M22 Modular Pushbutton Operator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22s-drl-x",
+      "recordPath": "equipment/eaton-article-m22s-drl-x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22s-drl-x.json"
+    },
+    {
+      "id": "eaton-article-m22-wrlk-w",
+      "name": "M22-WRLK-W — Eaton Moeller® series M22 illuminated selector switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-wrlk-w",
+      "recordPath": "equipment/eaton-article-m22-wrlk-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-wrlk-w.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1f225bd",
+      "name": "LC1F225BD — TeSys F contactor - 3P (3 NO) - AC-3 - <= 440 V 225 A - coil 24 V DC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1f225bd",
+      "recordPath": "equipment/schneider-electric-article-lc1f225bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1f225bd.json"
+    },
+    {
+      "id": "eaton-article-m22-a",
+      "name": "M22-A — Eaton Moeller® series M22 mounting adapter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-a",
+      "recordPath": "equipment/eaton-article-m22-a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-a.json"
+    },
+    {
+      "id": "eaton-article-m22-ck01",
+      "name": "M22-CK01 — Eaton Moeller® series M22 contact element",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-ck01",
+      "recordPath": "equipment/eaton-article-m22-ck01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-ck01.json"
+    },
+    {
+      "id": "eaton-article-m22-cled-w",
+      "name": "M22-CLED-W — Eaton Moeller® series M22 LED element",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-cled-w",
+      "recordPath": "equipment/eaton-article-m22-cled-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-cled-w.json"
+    },
+    {
+      "id": "eaton-article-m22-ck10",
+      "name": "M22-CK10 — Eaton Moeller® series M22 Kontaktelement",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-ck10",
+      "recordPath": "equipment/eaton-article-m22-ck10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-ck10.json"
+    },
+    {
+      "id": "eaton-article-m22-d-b",
+      "name": "M22-D-B — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-b",
+      "recordPath": "equipment/eaton-article-m22-d-b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-b.json"
+    },
+    {
+      "id": "eaton-article-m22-k10",
+      "name": "M22-K10 — Eaton M22 pushbutton contact block",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-k10",
+      "recordPath": "equipment/eaton-article-m22-k10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-k10.json"
+    },
+    {
+      "id": "eaton-article-m22-d-gr",
+      "name": "M22-D-GR — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-gr",
+      "recordPath": "equipment/eaton-article-m22-d-gr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-gr.json"
+    },
+    {
+      "id": "eaton-article-m22-led-w",
+      "name": "M22-LED-W — Eaton M22 modular pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-led-w",
+      "recordPath": "equipment/eaton-article-m22-led-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-led-w.json"
+    },
+    {
+      "id": "eaton-article-m22-d-g",
+      "name": "M22-D-G — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-g",
+      "recordPath": "equipment/eaton-article-m22-d-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-g.json"
+    },
+    {
+      "id": "eaton-article-m22-d-g-x1",
+      "name": "M22-D-G-X1 — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-g-x1",
+      "recordPath": "equipment/eaton-article-m22-d-g-x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-g-x1.json"
+    },
+    {
+      "id": "eaton-article-m22-d-r",
+      "name": "M22-D-R — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-r",
+      "recordPath": "equipment/eaton-article-m22-d-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-r.json"
+    },
+    {
+      "id": "eaton-article-m22-d-s",
+      "name": "M22-D-S — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-s",
+      "recordPath": "equipment/eaton-article-m22-d-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-s.json"
+    },
+    {
+      "id": "eaton-article-m22-d-w",
+      "name": "M22-D-W — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-w",
+      "recordPath": "equipment/eaton-article-m22-d-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-w.json"
+    },
+    {
+      "id": "eaton-article-m22-d-r-xo",
+      "name": "M22-D-R-XO — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-r-xo",
+      "recordPath": "equipment/eaton-article-m22-d-r-xo.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-r-xo.json"
+    },
+    {
+      "id": "eaton-article-m22-d-x",
+      "name": "M22-D-X — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-x",
+      "recordPath": "equipment/eaton-article-m22-d-x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-x.json"
+    },
+    {
+      "id": "eaton-article-m22-d-y",
+      "name": "M22-D-Y — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-y",
+      "recordPath": "equipment/eaton-article-m22-d-y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-y.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-g",
+      "name": "M22-DR-G — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-g",
+      "recordPath": "equipment/eaton-article-m22-dr-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-g.json"
+    },
+    {
+      "id": "eaton-article-m22-d-s-x0",
+      "name": "M22-D-S-X0 — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-s-x0",
+      "recordPath": "equipment/eaton-article-m22-d-s-x0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-s-x0.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-g-x1",
+      "name": "M22-DR-G-X1 — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-g-x1",
+      "recordPath": "equipment/eaton-article-m22-dr-g-x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-g-x1.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-r",
+      "name": "M22-DR-R — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-r",
+      "recordPath": "equipment/eaton-article-m22-dr-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-r.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-r-xo",
+      "name": "M22-DR-R-XO — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-r-xo",
+      "recordPath": "equipment/eaton-article-m22-dr-r-xo.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-r-xo.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-b",
+      "name": "M22-DR-B — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-b",
+      "recordPath": "equipment/eaton-article-m22-dr-b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-b.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-s",
+      "name": "M22-DR-S — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-s",
+      "recordPath": "equipment/eaton-article-m22-dr-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-s.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-s-x0",
+      "name": "M22-DR-S-X0 — Pulsador M22",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-s-x0",
+      "recordPath": "equipment/eaton-article-m22-dr-s-x0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-s-x0.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-x",
+      "name": "M22-DR-X — Eaton Moeller® series M22 pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-x",
+      "recordPath": "equipment/eaton-article-m22-dr-x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-x.json"
+    },
+    {
+      "id": "eaton-article-m22-dr-w",
+      "name": "M22-DR-W — Eaton M22 modular pushbutton",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "EDZ",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-dr-w",
+      "recordPath": "equipment/eaton-article-m22-dr-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-dr-w.json"
+    },
+    {
+      "id": "schneider-electric-article-xckp2102p16",
+      "name": "XCKP2102P16 — Schneider Electric limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xckp2102p16",
+      "recordPath": "equipment/schneider-electric-article-xckp2102p16.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xckp2102p16.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsd3918g13",
+      "name": "XCSD3918G13 — Schneider Electric safety limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3918g13",
+      "recordPath": "equipment/schneider-electric-article-xcsd3918g13.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3918g13.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsd3718p20",
+      "name": "XCSD3718P20 — Schneider Electric safety limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3718p20",
+      "recordPath": "equipment/schneider-electric-article-xcsd3718p20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3718p20.json"
+    },
+    {
+      "id": "schneider-electric-article-xub0aksnm12t",
+      "name": "XUB0AKSNM12T — Schneider Electric through-beam photoelectric transmitter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub0aksnm12t",
+      "recordPath": "equipment/schneider-electric-article-xub0aksnm12t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub0aksnm12t.json"
+    },
+    {
+      "id": "schneider-electric-article-xub0apsnm12",
+      "name": "XUB0APSNM12 — Schneider Electric multimode photoelectric sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub0apsnm12",
+      "recordPath": "equipment/schneider-electric-article-xub0apsnm12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub0apsnm12.json"
+    },
+    {
+      "id": "schneider-electric-article-xub0bnsnl2",
+      "name": "XUB0BNSNL2 — Schneider Electric multimode photoelectric sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub0bnsnl2",
+      "recordPath": "equipment/schneider-electric-article-xub0bnsnl2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub0bnsnl2.json"
+    },
+    {
+      "id": "schneider-electric-article-xub1bpanm12",
+      "name": "XUB1BPANM12 — Schneider Electric retroreflective photoelectric sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub1bpanm12",
+      "recordPath": "equipment/schneider-electric-article-xub1bpanm12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub1bpanm12.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz13",
+      "name": "XCSZ13 — Schneider Electric pivoting safety interlock actuating key",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz13",
+      "recordPath": "equipment/schneider-electric-article-xcsz13.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz13.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz11",
+      "name": "XCSZ11 — Schneider Electric straight safety interlock actuating key",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz11",
+      "recordPath": "equipment/schneider-electric-article-xcsz11.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz11.json"
+    },
+    {
+      "id": "schneider-electric-article-xckp2110p16",
+      "name": "XCKP2110P16 — Schneider Electric plunger limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xckp2110p16",
+      "recordPath": "equipment/schneider-electric-article-xckp2110p16.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xckp2110p16.json"
+    },
+    {
+      "id": "schneider-electric-article-xckp2102g11",
+      "name": "XCKP2102G11 — Schneider Electric roller-plunger limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xckp2102g11",
+      "recordPath": "equipment/schneider-electric-article-xckp2102g11.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xckp2102g11.json"
+    },
+    {
+      "id": "schneider-electric-article-xckp2102n12",
+      "name": "XCKP2102N12 — Schneider Electric roller-plunger limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xckp2102n12",
+      "recordPath": "equipment/schneider-electric-article-xckp2102n12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xckp2102n12.json"
+    },
+    {
+      "id": "schneider-electric-article-xckp2110n12",
+      "name": "XCKP2110N12 — Schneider Electric limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xckp2110n12",
+      "recordPath": "equipment/schneider-electric-article-xckp2110n12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xckp2110n12.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz02",
+      "name": "XCSZ02 — Schneider Electric wide-fixing safety interlock actuator",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz02",
+      "recordPath": "equipment/schneider-electric-article-xcsz02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz02.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz03",
+      "name": "XCSZ03 — Schneider Electric pivoting safety interlock actuator",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz03",
+      "recordPath": "equipment/schneider-electric-article-xcsz03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz03.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz01",
+      "name": "XCSZ01 — Schneider Electric straight safety interlock actuator",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz01",
+      "recordPath": "equipment/schneider-electric-article-xcsz01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz01.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz05",
+      "name": "XCSZ05 — Schneider Electric sliding-door safety interlock latch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz05",
+      "recordPath": "equipment/schneider-electric-article-xcsz05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz05.json"
+    },
+    {
+      "id": "schneider-electric-article-xub0aksnl2t",
+      "name": "XUB0AKSNL2T — Schneider Electric through-beam photoelectric transmitter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub0aksnl2t",
+      "recordPath": "equipment/schneider-electric-article-xub0aksnl2t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub0aksnl2t.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsc502",
+      "name": "XCSC502 — Schneider Electric key-operated safety interlock switch with guard locking",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsc502",
+      "recordPath": "equipment/schneider-electric-article-xcsc502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsc502.json"
+    },
+    {
+      "id": "schneider-electric-article-xub0bksnm12t",
+      "name": "XUB0BKSNM12T — Schneider Electric through-beam photoelectric transmitter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub0bksnm12t",
+      "recordPath": "equipment/schneider-electric-article-xub0bksnm12t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub0bksnm12t.json"
+    },
+    {
+      "id": "schneider-electric-article-xub0ansnl2",
+      "name": "XUB0ANSNL2 — Schneider Electric multimode photoelectric sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub0ansnl2",
+      "recordPath": "equipment/schneider-electric-article-xub0ansnl2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub0ansnl2.json"
+    },
+    {
+      "id": "schneider-electric-article-xub0bpsnl2",
+      "name": "XUB0BPSNL2 — Schneider Electric multimode photoelectric sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub0bpsnl2",
+      "recordPath": "equipment/schneider-electric-article-xub0bpsnl2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub0bpsnl2.json"
+    },
+    {
+      "id": "schneider-electric-article-xub0bpsnm12",
+      "name": "XUB0BPSNM12 — Schneider Electric multimode photoelectric sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub0bpsnm12",
+      "recordPath": "equipment/schneider-electric-article-xub0bpsnm12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub0bpsnm12.json"
+    },
+    {
+      "id": "schneider-electric-article-xub4bpanm12",
+      "name": "XUB4BPANM12 — Schneider Electric diffuse photoelectric sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub4bpanm12",
+      "recordPath": "equipment/schneider-electric-article-xub4bpanm12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub4bpanm12.json"
+    },
+    {
+      "id": "schneider-electric-article-xub2aksnm12t",
+      "name": "XUB2AKSNM12T — Schneider Electric through-beam photoelectric emitter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub2aksnm12t",
+      "recordPath": "equipment/schneider-electric-article-xub2aksnm12t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub2aksnm12t.json"
+    },
+    {
+      "id": "schneider-electric-article-xckp2118m12",
+      "name": "XCKP2118M12 — Schneider Electric roller lever limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xckp2118m12",
+      "recordPath": "equipment/schneider-electric-article-xckp2118m12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xckp2118m12.json"
+    },
+    {
+      "id": "schneider-electric-article-xckp2118n12",
+      "name": "XCKP2118N12 — Schneider Electric roller lever limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xckp2118n12",
+      "recordPath": "equipment/schneider-electric-article-xckp2118n12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xckp2118n12.json"
+    },
+    {
+      "id": "schneider-electric-article-xckp2145n12",
+      "name": "XCKP2145N12 — Schneider Electric roller-lever limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xckp2145n12",
+      "recordPath": "equipment/schneider-electric-article-xckp2145n12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xckp2145n12.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz81",
+      "name": "XCSZ81 — Schneider Electric straight safety switch actuator key",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz81",
+      "recordPath": "equipment/schneider-electric-article-xcsz81.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz81.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz200",
+      "name": "XCSZ200 — Schneider Electric safety switch actuator centering device",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz200",
+      "recordPath": "equipment/schneider-electric-article-xcsz200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz200.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsz84",
+      "name": "XCSZ84 — Schneider Electric right-angled safety switch actuator key",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsz84",
+      "recordPath": "equipment/schneider-electric-article-xcsz84.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsz84.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsm3910l2",
+      "name": "XCSM3910L2 — Schneider Electric safety limit switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsm3910l2",
+      "recordPath": "equipment/schneider-electric-article-xcsm3910l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsm3910l2.json"
+    },
+    {
+      "id": "schneider-electric-article-xcse5313",
+      "name": "XCSE5313 — Schneider Electric solenoid-locking safety interlock switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse5313",
+      "recordPath": "equipment/schneider-electric-article-xcse5313.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse5313.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsmp59l2",
+      "name": "XCSMP59L2 — Schneider Electric key-operated safety interlock switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsmp59l2",
+      "recordPath": "equipment/schneider-electric-article-xcsmp59l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsmp59l2.json"
+    }
+  ]
+}

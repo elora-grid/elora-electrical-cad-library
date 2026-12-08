@@ -26,42 +26,35 @@ The acquired source archive contains ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp, a 1
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For example, in a junction-box installation where technicians need access to internal terminals, use the Deckel-DK-01xx reference to coordinate lid fixings, opening or removal space and attached equipment. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip is the original Hensel archive. Open ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp inside it to place the original solid geometry in your 3D assembly.
 
-The acquired source archive contains ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp, a 1,442,728-byte STP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip is the original Hensel archive. Open ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that Deckel-DK-01xx is the intended drawing identity for the selected enclosure lid.
-- Check native drawing units and import scale before taking any dimensions.
-- Check attachment, opening and service access against surrounding panels and the intended mounting surface.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match Hensel Deckel-DK-01xx enclosure lid and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### What does the Deckel-DK-01xx file identify?
+### Which original files are supplied for Deckel-DK-01xx enclosure lid?
 
-It identifies the named enclosure lid drawing in the official ENYCASE enclosure and distribution-system STEP archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+1 inspected original for Hensel Deckel-DK-01xx enclosure lid: HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these Hensel files come from?
 
-An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+Hensel supplied the original files through https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hensel official source](https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php)
 
 ## Choosing a file
 
-The acquired source archive contains ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp, a 1,442,728-byte STP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip is the original Hensel archive. Open ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -80,22 +73,12 @@ The acquired source archive contains ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp, a 1
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp
-
-- Format: STP
-- Original bytes: 1442728
-- Original SHA-256: 3578fafdf63abec6a25c132a4dd155bc241abc636a5da1f28e1e4e550df9f63b
-- Containing archive SHA-256: 6d65262749ee3e17eb5901470d5070cba84eeddfd2a93c63d9797acabe1b4b16
-- [Original publisher source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/HENSEL_ENYCASE_DK_KF_Deckel.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-deckel-dk-01xx-5211dd34f673)
 
 - HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

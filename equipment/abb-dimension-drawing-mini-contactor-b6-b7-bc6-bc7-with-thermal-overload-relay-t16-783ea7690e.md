@@ -30,40 +30,44 @@ Manufacturer reference 1SAZ700412F0001 identifies this motor-control reference.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SAZ700412F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAZ700412F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAZ700412F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Dimension Drawing - Mini Contactor B6 / B7 / BC6 / BC7 with Thermal Overload Relay T16 reference
+## What the equipment does
 
-ABB Dimension Drawing - Mini Contactor B6 / B7 / BC6 / BC7 with Thermal Overload Relay T16: motor-control reference for control-panel wiring and component arrangement. Manufacturer reference 1SAZ700412F0001.
+A contactor is an electrically operated switch. A small control signal operates its mechanism to switch a separate power circuit.
 
-Use 1SAZ700412F0001.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SAZ700412F0001.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SAZ700412F0001.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SAZ700412F0001.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension Drawing - Mini Contactor B6 / B7 / BC6 / BC7 with Thermal Overload Relay T16 reference for?
+- Match ABB Dimension Drawing - Mini Contactor B6 / B7 / BC6 / BC7 with Thermal Overload Relay T16 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SAZ700412F0001.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor-control reference for control-panel wiring and component arrangement. Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+### Which original files are supplied for Dimension Drawing - Mini Contactor B6 / B7 / BC6 / BC7 with Thermal Overload Relay T16?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimension Drawing - Mini Contactor B6 / B7 / BC6 / BC7 with Thermal Overload Relay T16: 1SAZ700412F0001.pdf (PDF).
 
-ABB reference 1SAZ700412F0001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SAZ700412F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SAZ700412F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAZ700412F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SAZ700412F0001.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SAZ700412F0001.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension Drawing - Mini Contactor B6 / B7 / BC6 / BC7 with Thermal Overload Relay T16: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-mini-contactor-b6-b7-bc6-bc7-with-thermal-overload-relay-t16-783ea7690e/58f10eb598b6fd6d6968?asset=150aca63fafd0824062fc9c317c0eb2b49a4764b2ca8e7fbc861adf2a24df3b2)
+![ABB Dimension Drawing - Mini Contactor B6 / B7 / BC6 / BC7 with Thermal Overload Relay T16: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ba/ba7012341ce50650cd10d37c43fee8f6a3b15929bbeb6f5b193d75b4a3f417a2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-mini-contactor-b6-b7-bc6-bc7-with-thermal-overload-relay-t16-783ea7690e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimension-drawing-mini-contactor-b6-b7-bc6-bc7-with-thermal-overload-relay-t16-783ea7690e)
 
 - 1SAZ700412F0001.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

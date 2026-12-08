@@ -30,7 +30,7 @@ UFTH4336TMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use UFTH4336TMEP.pdf (revision B) to read the original sheet, including its anno
 
 ## Preview
 
-![ABB UFTH4336TMEP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-ufth4336tmep-c50a2bf8c7/abb-f2fd267aa59dae77d991?asset=e8609c585ce7a4d6b4f6af536c828c2c9a290eaabc1d8439e788d02090a51a6c)
+![ABB UFTH4336TMEP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/48/487b88e25283c68bbe5d0223a16655374c280d1835e369798a78815e4541faa3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ufth4336tmep-c50a2bf8c7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ufth4336tmep-c50a2bf8c7)
 
 - UFTH4336TMEP.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

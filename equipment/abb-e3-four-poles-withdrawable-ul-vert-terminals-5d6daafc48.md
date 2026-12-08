@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E3 four poles with
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH001292R0098 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0098&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0098&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the E3 four poles withdrawable UL vert terminals reference
+## What the equipment does
 
-ABB E3 four poles withdrawable UL vert terminals: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001292R0098.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-1SDH001292R0098.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0098.zip (revision -) is the original ABB archive. Open E3 four poles withdrawable UL vert terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
-1SDH001292R0098.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0098.zip (revision -) is the original ABB archive. Open E3 four poles withdrawable UL vert terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
-- This reference covers the connection or accessory named in “E3 four poles withdrawable UL vert terminals”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E3 four poles withdrawable UL vert terminals”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E3 four poles withdrawable UL vert terminals reference for?
+- Match ABB E3 four poles withdrawable UL vert terminals and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH001292R0098.zip — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E3 four poles withdrawable UL vert terminals”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E3 four poles withdrawable UL vert terminals?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB E3 four poles withdrawable UL vert terminals: 1SDH001292R0098.zip (ZIP).
 
-ABB reference 1SDH001292R0098. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0098&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0098&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0098&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-1SDH001292R0098.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0098.zip (revision -) is the original ABB archive. Open E3 four poles withdrawable UL vert terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB E3 four poles withdrawable UL vert terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e3-four-poles-withdrawable-ul-vert-terminals-5d6daafc48/898c2ffeb89fc58dd015?asset=ab4e66e840e92147dc635d440de843289a70c78483c55fdf56647cf705e6d3a7&view=thumb&v=24589021afa32eb3)
+![ABB E3 four poles withdrawable UL vert terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7d/7d93357227ad451a15616e760b7f4f7a5fdbfaa3eb324945df223b71ea72f902.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e3-four-poles-withdrawable-ul-vert-terminals-5d6daafc48). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e3-four-poles-withdrawable-ul-vert-terminals-5d6daafc48)
 
 - 1SDH001292R0098.zip: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

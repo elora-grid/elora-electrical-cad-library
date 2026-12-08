@@ -30,7 +30,7 @@ Use the manufacturer configuration named Mechanical Interlocked Contactors, AF58
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 53540923-13.DXF.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB Mechanical Interlocked Contactors, AF580/AF750 - AF580/AF750: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-mechanical-interlocked-contactors-af580-af750-af580-af750-aa391039cb/abb-91b4eb6f337b4aa51892?asset=9d578a727ed8e1ffdfcc0f8e2ab41d6321864abb109e452a637db3540dc840d8)
+![ABB Mechanical Interlocked Contactors, AF580/AF750 - AF580/AF750: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c9/c93040fb7745693d6a8e2bbfb8856f410921c3cb761aad6aef380c31e4fe997e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mechanical-interlocked-contactors-af580-af750-af580-af750-aa391039cb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 53540923-13.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 53540923-13.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

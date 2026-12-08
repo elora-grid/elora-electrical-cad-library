@@ -31,7 +31,7 @@ Use the manufacturer configuration named Plug-in Bridge, for 6mm² terminals, bl
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010412\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Plug-in Bridge, for 6mm² terminals, blue, 10pts: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-plug-in-bridge-for-6mm-terminals-blue-10pts-4ea642f088/se-b0a7bcb7db20f48b051d?asset=b97133bdcf07790518dcbbaf2543dcdbb727ceba0e6568750221b23482e6096e&view=thumb&v=c472ac1baa402f8c)
+![Schneider Electric Plug-in Bridge, for 6mm² terminals, blue, 10pts: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/00/006bc0a63fe518ddb07d797bc85f61ec8e073bbbd26aa902c293230a6e102f15.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-plug-in-bridge-for-6mm-terminals-blue-10pts-4ea642f088). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010412\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010412\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

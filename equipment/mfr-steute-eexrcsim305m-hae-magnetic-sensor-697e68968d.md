@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Steute-EEXRCSIM30101S2-HAE-Magnetic-Sensor-STEP-3D-CAD-Block.zip is the original
 
 ## Preview
 
-![Steute EEXRCSIM305M HAE Magnetic Sensor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-eexrcsim305m-hae-magnetic-sensor-697e68968d/native-ea34337aa31be506d5520ded-zip?asset=5e0d0c22341035953055d5b0c6fe21331fc4d36d767d9fba9406d2fe66fea16b&view=thumb&v=7e4b8dde56fe694c)
+![Steute EEXRCSIM305M HAE Magnetic Sensor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e614df40f9fd97cdbe69638d760fb59c545da6a848e58aa16ae68bda3cbfee69.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-eexrcsim305m-hae-magnetic-sensor-697e68968d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-eexrcsim305m-hae-magnetic-sensor-697e68968d)
 
 - Steute-EEXRCSIM30101S2-HAE-Magnetic-Sensor-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

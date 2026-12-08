@@ -30,7 +30,7 @@ Use the manufacturer configuration named Conto D1.
 - Available previews: 12 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ IME-Conto-D1-DXF-2D-CAD-Block.zip is the original NHP Electrical Engineering Pro
 
 ## Preview
 
-![IME Conto D1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-ime-conto-d1-2fa019fae0/nhp-190638?asset=913688cfc9ade94940711ba2e4e87e0789a610ca62d18575cae3fae98acd1a32&view=thumb&v=5ffa2c48e32c2c14)
+![IME Conto D1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/33/3320aad3d0a787dab6360216a3af43cd79f68d6bc53572d730355103b95998bd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-ime-conto-d1-2fa019fae0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - IME-Conto-D1-DXF-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - IME-Conto-D1-STEP-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ The supplied configuration is “1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM1
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK107991A5736 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5736&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5736&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185 reference
+## What the equipment does
 
-ABB 1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK107991A5736.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 9AKK107991A5736.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use 9AKK107991A5736.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK107991A5736.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use 9AKK107991A5736.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185 reference for?
+- Match ABB 1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107991A5736.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185: 9AKK107991A5736.pdf (PDF).
 
-ABB reference 9AKK107991A5736. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5736&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5736&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A5736&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK107991A5736.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use 9AKK107991A5736.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-1sep622563p0001-insta-instru-for-ad-zlbm-zhbm123-210-185-c156c6b2cf/fd85398b4d18f511222e?asset=8a06257b0f2b279085060efa02427b59294b628bb5a4e61e285bbe67d707461b)
+![ABB 1SEP622563P0001\_Insta.instru for AD-ZLBM/ZHBM123-210-185: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/59/599a1e3bee70984b476cf1be98794d77802b065ebd8fbf7c3c0a65f85f3f5256.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep622563p0001-insta-instru-for-ad-zlbm-zhbm123-210-185-c156c6b2cf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep622563p0001-insta-instru-for-ad-zlbm-zhbm123-210-185-c156c6b2cf)
 
 - 9AKK107991A5736.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

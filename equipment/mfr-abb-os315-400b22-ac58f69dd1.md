@@ -33,7 +33,7 @@ stp-file, OS315B22F, OS400B22F, OS315B22N1, 1SCA162241R1001, OS315B22N2, 1SCA022
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use 9AKK108470A1178.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB OS315-400B22: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os315-400b22-ac58f69dd1/abb-f140a1e1827572fd8583?asset=0a8fcce4935b1e46a05cd1817d76d1cf272da229102b2e30a7a644064ff3fa2a&view=thumb&v=6beb10b2c7cc19e9)
+![ABB OS315-400B22: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/ccf2b7da923488be547daf112a23bd872f4aeb50a11e2c894649b6d150b4f273.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os315-400b22-ac58f69dd1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os315-400b22-ac58f69dd1)
 
 - 9AKK108470A1178.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -4,6 +4,882 @@
   "page": 38,
   "entries": [
     {
+      "id": "eaton-article-199071",
+      "name": "RAMO5-D202A31-412RS1 — DOL starter, 6.6 A, Sensor input 2, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199071",
+      "recordPath": "equipment/eaton-article-199071.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199071.json"
+    },
+    {
+      "id": "eaton-article-199087",
+      "name": "RAMO5-W214A31-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199087",
+      "recordPath": "equipment/eaton-article-199087.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199087.json"
+    },
+    {
+      "id": "eaton-article-198538",
+      "name": "RAMO5-W204A32-512RS1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q5, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198538",
+      "recordPath": "equipment/eaton-article-198538.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198538.json"
+    },
+    {
+      "id": "eaton-article-198539",
+      "name": "RAMO5-W212A31-5120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198539",
+      "recordPath": "equipment/eaton-article-198539.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198539.json"
+    },
+    {
+      "id": "eaton-article-198545",
+      "name": "RASP5-2400A31-5120100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198545",
+      "recordPath": "equipment/eaton-article-198545.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198545.json"
+    },
+    {
+      "id": "eaton-article-199115",
+      "name": "RAMO5-W212A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199115",
+      "recordPath": "equipment/eaton-article-199115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199115.json"
+    },
+    {
+      "id": "eaton-article-199096",
+      "name": "RAMO5-W212A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199096",
+      "recordPath": "equipment/eaton-article-199096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199096.json"
+    },
+    {
+      "id": "eaton-article-199112",
+      "name": "RAMO5-W204A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199112",
+      "recordPath": "equipment/eaton-article-199112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199112.json"
+    },
+    {
+      "id": "eaton-article-199085",
+      "name": "RAMO5-W211A31-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199085",
+      "recordPath": "equipment/eaton-article-199085.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199085.json"
+    },
+    {
+      "id": "eaton-article-199097",
+      "name": "RAMO5-W214A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199097",
+      "recordPath": "equipment/eaton-article-199097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199097.json"
+    },
+    {
+      "id": "eaton-article-198542",
+      "name": "RASP5-2400A31-5120000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198542",
+      "recordPath": "equipment/eaton-article-198542.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198542.json"
+    },
+    {
+      "id": "eaton-article-199086",
+      "name": "RAMO5-W212A31-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199086",
+      "recordPath": "equipment/eaton-article-199086.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199086.json"
+    },
+    {
+      "id": "eaton-article-199140",
+      "name": "RAMO5-W424PNT-412RS1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199140",
+      "recordPath": "equipment/eaton-article-199140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199140.json"
+    },
+    {
+      "id": "eaton-article-198544",
+      "name": "RASP5-2404A31-5120000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198544",
+      "recordPath": "equipment/eaton-article-198544.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198544.json"
+    },
+    {
+      "id": "eaton-article-199114",
+      "name": "RAMO5-W211A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 180/207 V DC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199114",
+      "recordPath": "equipment/eaton-article-199114.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199114.json"
+    },
+    {
+      "id": "eaton-article-199136",
+      "name": "RAMO5-W424PNT-4120S1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199136",
+      "recordPath": "equipment/eaton-article-199136.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199136.json"
+    },
+    {
+      "id": "eaton-article-199116",
+      "name": "RAMO5-W214A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199116",
+      "recordPath": "equipment/eaton-article-199116.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199116.json"
+    },
+    {
+      "id": "eaton-article-199133",
+      "name": "RAMO5-W420PNT-4120S1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199133",
+      "recordPath": "equipment/eaton-article-199133.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199133.json"
+    },
+    {
+      "id": "eaton-article-198742",
+      "name": "RASP5-2402A31-4120110S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with braking resistance, STO",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198742",
+      "recordPath": "equipment/eaton-article-198742.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198742.json"
+    },
+    {
+      "id": "eaton-article-198738",
+      "name": "RASP5-2402A31-4120010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198738",
+      "recordPath": "equipment/eaton-article-198738.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198738.json"
+    },
+    {
+      "id": "eaton-article-198752",
+      "name": "RASP5-2400A31-412R010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, STO (Safe Torque Off)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198752",
+      "recordPath": "equipment/eaton-article-198752.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198752.json"
+    },
+    {
+      "id": "eaton-article-198759",
+      "name": "RASP5-2404A31-412R110S1 — Speed controller, 2.4 A, 0.75 kW, 4 inputs, 400/480 V AC, AS-Interface, HAN Q4/2, manual override switch, braking resistance, STO",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198759",
+      "recordPath": "equipment/eaton-article-198759.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198759.json"
+    },
+    {
+      "id": "eaton-article-198753",
+      "name": "RASP5-2401A31-412R010S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, STO",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198753",
+      "recordPath": "equipment/eaton-article-198753.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198753.json"
+    },
+    {
+      "id": "eaton-article-198757",
+      "name": "RASP5-2401A31-412R110S1 — Speed controller, 2.4 A, 0.75 kW, 4 inputs, 180/207 V DC, AS-Interface, HAN Q4/2, manual override switch, braking resistance, STO",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198757",
+      "recordPath": "equipment/eaton-article-198757.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198757.json"
+    },
+    {
+      "id": "eaton-article-198739",
+      "name": "RASP5-2404A31-4120010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198739",
+      "recordPath": "equipment/eaton-article-198739.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198739.json"
+    },
+    {
+      "id": "eaton-article-198736",
+      "name": "RASP5-2400A31-4120010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198736",
+      "recordPath": "equipment/eaton-article-198736.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198736.json"
+    },
+    {
+      "id": "eaton-article-198743",
+      "name": "RASP5-2404A31-4120110S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with braking resistance, STO",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198743",
+      "recordPath": "equipment/eaton-article-198743.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198743.json"
+    },
+    {
+      "id": "eaton-article-198730",
+      "name": "RASP5-2402A31-4120000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198730",
+      "recordPath": "equipment/eaton-article-198730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198730.json"
+    },
+    {
+      "id": "eaton-article-198737",
+      "name": "RASP5-2401A31-4120010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198737",
+      "recordPath": "equipment/eaton-article-198737.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198737.json"
+    },
+    {
+      "id": "eaton-article-198735",
+      "name": "RASP5-2404A31-4120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198735",
+      "recordPath": "equipment/eaton-article-198735.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198735.json"
+    },
+    {
+      "id": "eaton-article-198726",
+      "name": "RASP5-2401A31-512R000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198726",
+      "recordPath": "equipment/eaton-article-198726.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198726.json"
+    },
+    {
+      "id": "eaton-article-198724",
+      "name": "RASP5-2401A31-5120000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198724",
+      "recordPath": "equipment/eaton-article-198724.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198724.json"
+    },
+    {
+      "id": "eaton-article-198751",
+      "name": "RASP5-2404A31-412R100S1 — Speed controller, 2.4 A, 0.75 kW, 4 inputs, 400/480 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, manual override switch, braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198751",
+      "recordPath": "equipment/eaton-article-198751.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198751.json"
+    },
+    {
+      "id": "eaton-article-198756",
+      "name": "RASP5-2400A31-412R110S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, manual override switch, braking resistance, STO",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198756",
+      "recordPath": "equipment/eaton-article-198756.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198756.json"
+    },
+    {
+      "id": "eaton-article-198734",
+      "name": "RASP5-2402A31-4120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198734",
+      "recordPath": "equipment/eaton-article-198734.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198734.json"
+    },
+    {
+      "id": "eaton-article-198537",
+      "name": "RAMO5-W204A32-5120S1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198537",
+      "recordPath": "equipment/eaton-article-198537.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198537.json"
+    },
+    {
+      "id": "eaton-article-198540",
+      "name": "RAMO5-W212A32-5120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198540",
+      "recordPath": "equipment/eaton-article-198540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198540.json"
+    },
+    {
+      "id": "eaton-article-199095",
+      "name": "RAMO5-W211A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 180/207 V DC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199095",
+      "recordPath": "equipment/eaton-article-199095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199095.json"
+    },
+    {
+      "id": "eaton-article-199105",
+      "name": "RAMO5-W212A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199105",
+      "recordPath": "equipment/eaton-article-199105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199105.json"
+    },
+    {
+      "id": "eaton-article-198552",
+      "name": "RASP5-2402A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198552",
+      "recordPath": "equipment/eaton-article-198552.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198552.json"
+    },
+    {
+      "id": "eaton-article-198546",
+      "name": "RASP5-2402A31-5120100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198546",
+      "recordPath": "equipment/eaton-article-198546.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198546.json"
+    },
+    {
+      "id": "eaton-article-199104",
+      "name": "RAMO5-W211A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199104",
+      "recordPath": "equipment/eaton-article-199104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199104.json"
+    },
+    {
+      "id": "eaton-article-199138",
+      "name": "RAMO5-W421PNT-412RS1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199138",
+      "recordPath": "equipment/eaton-article-199138.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199138.json"
+    },
+    {
+      "id": "eaton-article-199137",
+      "name": "RAMO5-W420PNT-412RS1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199137",
+      "recordPath": "equipment/eaton-article-199137.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199137.json"
+    },
+    {
+      "id": "eaton-article-198746",
+      "name": "RASP5-2402A31-412R000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198746",
+      "recordPath": "equipment/eaton-article-198746.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198746.json"
+    },
+    {
+      "id": "eaton-article-198727",
+      "name": "RASP5-2401A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198727",
+      "recordPath": "equipment/eaton-article-198727.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198727.json"
+    },
+    {
+      "id": "eaton-article-198541",
+      "name": "RAMO5-W214A31-5120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198541",
+      "recordPath": "equipment/eaton-article-198541.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198541.json"
+    },
+    {
+      "id": "eaton-article-199102",
+      "name": "RAMO5-W204A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199102",
+      "recordPath": "equipment/eaton-article-199102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199102.json"
+    },
+    {
+      "id": "eaton-article-198549",
+      "name": "RASP5-2402A31-512R000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198549",
+      "recordPath": "equipment/eaton-article-198549.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198549.json"
+    },
+    {
+      "id": "eaton-article-198754",
+      "name": "RASP5-2402A31-412R010S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, STO",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198754",
+      "recordPath": "equipment/eaton-article-198754.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198754.json"
+    },
+    {
+      "id": "eaton-article-198748",
+      "name": "RASP5-2400A31-412R100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198748",
+      "recordPath": "equipment/eaton-article-198748.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198748.json"
+    },
+    {
+      "id": "eaton-article-198741",
+      "name": "RASP5-2401A31-4120110S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with braking resistance, STO",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198741",
+      "recordPath": "equipment/eaton-article-198741.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198741.json"
+    },
+    {
+      "id": "eaton-article-198732",
+      "name": "RASP5-2400A31-4120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198732",
+      "recordPath": "equipment/eaton-article-198732.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198732.json"
+    },
+    {
+      "id": "eaton-article-198725",
+      "name": "RASP5-2401A31-5120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198725",
+      "recordPath": "equipment/eaton-article-198725.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198725.json"
+    },
+    {
+      "id": "eaton-article-198731",
+      "name": "RASP5-2404A31-4120000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198731",
+      "recordPath": "equipment/eaton-article-198731.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198731.json"
+    },
+    {
+      "id": "eaton-article-198536",
+      "name": "RAMO5-W204A31-512RS1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198536",
+      "recordPath": "equipment/eaton-article-198536.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198536.json"
+    },
+    {
+      "id": "eaton-article-198535",
+      "name": "RAMO5-W204A31-5120S1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198535",
+      "recordPath": "equipment/eaton-article-198535.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198535.json"
+    },
+    {
+      "id": "eaton-article-198547",
+      "name": "RASP5-2404A31-5120100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198547",
+      "recordPath": "equipment/eaton-article-198547.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198547.json"
+    },
+    {
+      "id": "eaton-article-198551",
+      "name": "RASP5-2400A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch, with braking resistance",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198551",
+      "recordPath": "equipment/eaton-article-198551.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198551.json"
+    },
+    {
+      "id": "eaton-article-199094",
+      "name": "RAMO5-W210A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199094",
+      "recordPath": "equipment/eaton-article-199094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199094.json"
+    },
+    {
+      "id": "eaton-article-199134",
+      "name": "RAMO5-W421PNT-4120S1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199134",
+      "recordPath": "equipment/eaton-article-199134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199134.json"
+    },
+    {
+      "id": "eaton-article-199093",
+      "name": "RAMO5-W204A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199093",
+      "recordPath": "equipment/eaton-article-199093.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199093.json"
+    },
+    {
+      "id": "eaton-article-199106",
+      "name": "RAMO5-W214A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199106",
+      "recordPath": "equipment/eaton-article-199106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199106.json"
+    },
+    {
+      "id": "abb-article-acs580-01-169a-4",
+      "name": "ACS580-01-169A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-169a-4",
+      "recordPath": "equipment/abb-article-acs580-01-169a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-169a-4.json"
+    },
+    {
+      "id": "eaton-article-199113",
+      "name": "RAMO5-W210A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199113",
+      "recordPath": "equipment/eaton-article-199113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199113.json"
+    },
+    {
+      "id": "abb-article-acs580-01-169a-4-b056",
+      "name": "ACS580-01-169A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-169a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-169a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-169a-4-b056.json"
+    },
+    {
+      "id": "eaton-article-198543",
+      "name": "RASP5-2402A31-5120000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198543",
+      "recordPath": "equipment/eaton-article-198543.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198543.json"
+    },
+    {
+      "id": "abb-article-acs580-01-430a-4",
+      "name": "ACS580-01-430A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-430a-4",
+      "recordPath": "equipment/abb-article-acs580-01-430a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-430a-4.json"
+    },
+    {
+      "id": "eaton-article-199103",
+      "name": "RAMO5-W210A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199103",
+      "recordPath": "equipment/eaton-article-199103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199103.json"
+    },
+    {
+      "id": "abb-article-acs580-01-206a-4-b056",
+      "name": "ACS580-01-206A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-206a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-206a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-206a-4-b056.json"
+    },
+    {
+      "id": "eaton-article-199139",
+      "name": "RAMO5-W422PNT-412RS1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with manual override switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199139",
+      "recordPath": "equipment/eaton-article-199139.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199139.json"
+    },
+    {
+      "id": "abb-article-acs580-01-246a-4-b056",
+      "name": "ACS580-01-246A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-246a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-246a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-246a-4-b056.json"
+    },
+    {
+      "id": "eaton-article-199135",
+      "name": "RAMO5-W422PNT-4120S1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199135",
+      "recordPath": "equipment/eaton-article-199135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199135.json"
+    },
+    {
       "id": "eaton-article-198548",
       "name": "RASP5-2400A31-512R000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch",
       "manufacturer": "Eaton",
@@ -340,6 +1216,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198767.json"
     },
     {
+      "id": "abb-article-acs580-01-145a-4",
+      "name": "ACS580-01-145A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-145a-4",
+      "recordPath": "equipment/abb-article-acs580-01-145a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-145a-4.json"
+    },
+    {
       "id": "eaton-article-198933",
       "name": "RASP5-2421PNT-4120000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2",
       "manufacturer": "Eaton",
@@ -350,6 +1238,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198933",
       "recordPath": "equipment/eaton-article-198933.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198933.json"
+    },
+    {
+      "id": "abb-article-acs580-01-026a-4",
+      "name": "ACS580-01-026A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-026a-4",
+      "recordPath": "equipment/abb-article-acs580-01-026a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-026a-4.json"
     },
     {
       "id": "eaton-article-198948",
@@ -364,6 +1264,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198948.json"
     },
     {
+      "id": "abb-article-acs580-01-033a-4",
+      "name": "ACS580-01-033A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-033a-4",
+      "recordPath": "equipment/abb-article-acs580-01-033a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-033a-4.json"
+    },
+    {
       "id": "eaton-article-198939",
       "name": "RASP5-2424PNT-4120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with braking resistance",
       "manufacturer": "Eaton",
@@ -374,6 +1286,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198939",
       "recordPath": "equipment/eaton-article-198939.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198939.json"
+    },
+    {
+      "id": "abb-article-acs580-01-039a-4",
+      "name": "ACS580-01-039A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-039a-4",
+      "recordPath": "equipment/abb-article-acs580-01-039a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-039a-4.json"
     },
     {
       "id": "eaton-article-198776",
@@ -388,6 +1312,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198776.json"
     },
     {
+      "id": "abb-article-acs580-01-033a-4-b056",
+      "name": "ACS580-01-033A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-033a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-033a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-033a-4-b056.json"
+    },
+    {
       "id": "eaton-article-198769",
       "name": "RASP5-4401A31-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
       "manufacturer": "Eaton",
@@ -398,6 +1334,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198769",
       "recordPath": "equipment/eaton-article-198769.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198769.json"
+    },
+    {
+      "id": "abb-article-acs580-01-026a-4-b056",
+      "name": "ACS580-01-026A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-026a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-026a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-026a-4-b056.json"
     },
     {
       "id": "eaton-article-198942",
@@ -422,6 +1370,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198782",
       "recordPath": "equipment/eaton-article-198782.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198782.json"
+    },
+    {
+      "id": "abb-article-acs580-01-039a-4-b056",
+      "name": "ACS580-01-039A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-039a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-039a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-039a-4-b056.json"
     },
     {
       "id": "eaton-article-198781",
@@ -1240,6 +2200,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198802.json"
     },
     {
+      "id": "abb-article-acs880-01-414a-5",
+      "name": "ACS880-01-414A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-414a-5",
+      "recordPath": "equipment/abb-article-acs880-01-414a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-414a-5.json"
+    },
+    {
       "id": "eaton-article-198973",
       "name": "RASP5-4421PNT-4120010S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, STO (Safe Torque Off)",
       "manufacturer": "Eaton",
@@ -1250,6 +2221,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198973",
       "recordPath": "equipment/eaton-article-198973.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198973.json"
+    },
+    {
+      "id": "abb-article-acs880-01-430a-3",
+      "name": "ACS880-01-430A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-430a-3",
+      "recordPath": "equipment/abb-article-acs880-01-430a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-430a-3.json"
     },
     {
       "id": "eaton-article-198576",
@@ -1264,6 +2246,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198576.json"
     },
     {
+      "id": "abb-article-acs580-01-046a-4",
+      "name": "ACS580-01-046A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-046a-4",
+      "recordPath": "equipment/abb-article-acs580-01-046a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-046a-4.json"
+    },
+    {
       "id": "eaton-article-198571",
       "name": "RASP5-5404A31-5120100S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
       "manufacturer": "Eaton",
@@ -1274,6 +2267,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198571",
       "recordPath": "equipment/eaton-article-198571.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198571.json"
+    },
+    {
+      "id": "abb-article-acs580-01-088a-4",
+      "name": "ACS580-01-088A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-088a-4",
+      "recordPath": "equipment/abb-article-acs580-01-088a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-088a-4.json"
     },
     {
       "id": "eaton-article-198811",
@@ -1288,6 +2292,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198811.json"
     },
     {
+      "id": "abb-article-acs580-01-106a-4",
+      "name": "ACS580-01-106A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-106a-4",
+      "recordPath": "equipment/abb-article-acs580-01-106a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-106a-4.json"
+    },
+    {
       "id": "eaton-article-198570",
       "name": "RASP5-5402A31-5120100S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
       "manufacturer": "Eaton",
@@ -1298,6 +2313,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198570",
       "recordPath": "equipment/eaton-article-198570.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198570.json"
+    },
+    {
+      "id": "abb-article-acs580-01-106a-4-b056",
+      "name": "ACS580-01-106A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-106a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-106a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-106a-4-b056.json"
     },
     {
       "id": "eaton-article-198577",
@@ -1432,6 +2458,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198823.json"
     },
     {
+      "id": "abb-article-acs580-07-0640a-4",
+      "name": "ACS580-07-0640A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0640a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0640a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0640a-4.json"
+    },
+    {
       "id": "eaton-article-198828",
       "name": "RASP5-5400A31-412R110S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, manual override switch, braking resistance, STO",
       "manufacturer": "Eaton",
@@ -1442,6 +2479,28 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198828",
       "recordPath": "equipment/eaton-article-198828.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198828.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0715a-4",
+      "name": "ACS580-07-0715A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0715a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0715a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0715a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0870a-4",
+      "name": "ACS580-07-0870A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0870a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0870a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0870a-4.json"
     },
     {
       "id": "eaton-article-198966",
@@ -1468,6 +2527,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198993.json"
     },
     {
+      "id": "abb-article-acs580-01-045a-4-b056-v992",
+      "name": "ACS580-01-045A-4+B056+V992 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-045a-4-b056-v992",
+      "recordPath": "equipment/abb-article-acs580-01-045a-4-b056-v992.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-045a-4-b056-v992.json"
+    },
+    {
       "id": "eaton-article-198991",
       "name": "RASP5-4424PNT-412R010S1 — Speed controller, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with manual override switch, STO",
       "manufacturer": "Eaton",
@@ -1478,6 +2548,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198991",
       "recordPath": "equipment/eaton-article-198991.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198991.json"
+    },
+    {
+      "id": "abb-article-acs580-01-046a-4-b056",
+      "name": "ACS580-01-046A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-046a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-046a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-046a-4-b056.json"
     },
     {
       "id": "eaton-article-198798",
@@ -1910,1095 +2992,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198799",
       "recordPath": "equipment/eaton-article-198799.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198799.json"
-    },
-    {
-      "id": "eaton-article-198977",
-      "name": "RASP5-4421PNT-4120110S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with braking resistance, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198977",
-      "recordPath": "equipment/eaton-article-198977.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198977.json"
-    },
-    {
-      "id": "eaton-article-198968",
-      "name": "RASP5-4420PNT-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198968",
-      "recordPath": "equipment/eaton-article-198968.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198968.json"
-    },
-    {
-      "id": "eaton-article-198983",
-      "name": "RASP5-4424PNT-412R000S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198983",
-      "recordPath": "equipment/eaton-article-198983.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198983.json"
-    },
-    {
-      "id": "eaton-article-198805",
-      "name": "RASP5-5401A31-4120100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198805",
-      "recordPath": "equipment/eaton-article-198805.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198805.json"
-    },
-    {
-      "id": "eaton-article-198807",
-      "name": "RASP5-5404A31-4120100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198807",
-      "recordPath": "equipment/eaton-article-198807.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198807.json"
-    },
-    {
-      "id": "eaton-article-198978",
-      "name": "RASP5-4422PNT-4120110S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with braking resistance, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198978",
-      "recordPath": "equipment/eaton-article-198978.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198978.json"
-    },
-    {
-      "id": "eaton-article-198797",
-      "name": "RASP5-5401A31-5120100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198797",
-      "recordPath": "equipment/eaton-article-198797.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198797.json"
-    },
-    {
-      "id": "eaton-article-198572",
-      "name": "RASP5-5400A31-512R000S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198572",
-      "recordPath": "equipment/eaton-article-198572.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198572.json"
-    },
-    {
-      "id": "eaton-article-198824",
-      "name": "RASP5-5400A31-412R010S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198824",
-      "recordPath": "equipment/eaton-article-198824.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198824.json"
-    },
-    {
-      "id": "eaton-article-198964",
-      "name": "RASP5-4420PNT-4120000S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198964",
-      "recordPath": "equipment/eaton-article-198964.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198964.json"
-    },
-    {
-      "id": "eaton-article-198810",
-      "name": "RASP5-5402A31-4120010S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198810",
-      "recordPath": "equipment/eaton-article-198810.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198810.json"
-    },
-    {
-      "id": "eaton-article-198990",
-      "name": "RASP5-4422PNT-412R010S1 — Speed controller, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with manual override switch, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198990",
-      "recordPath": "equipment/eaton-article-198990.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198990.json"
-    },
-    {
-      "id": "eaton-article-198981",
-      "name": "RASP5-4421PNT-412R000S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198981",
-      "recordPath": "equipment/eaton-article-198981.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198981.json"
-    },
-    {
-      "id": "eaton-article-198967",
-      "name": "RASP5-4424PNT-4120000S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198967",
-      "recordPath": "equipment/eaton-article-198967.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198967.json"
-    },
-    {
-      "id": "eaton-article-198825",
-      "name": "RASP5-5401A31-412R010S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, 180/207 V DC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198825",
-      "recordPath": "equipment/eaton-article-198825.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198825.json"
-    },
-    {
-      "id": "eaton-article-198996",
-      "name": "RASP5-5420PNT-4120000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198996",
-      "recordPath": "equipment/eaton-article-198996.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198996.json"
-    },
-    {
-      "id": "eaton-article-198969",
-      "name": "RASP5-4421PNT-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198969",
-      "recordPath": "equipment/eaton-article-198969.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198969.json"
-    },
-    {
-      "id": "eaton-article-198971",
-      "name": "RASP5-4424PNT-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198971",
-      "recordPath": "equipment/eaton-article-198971.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198971.json"
-    },
-    {
-      "id": "eaton-article-199007",
-      "name": "RASP5-5424PNT-4120010S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199007",
-      "recordPath": "equipment/eaton-article-199007.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199007.json"
-    },
-    {
-      "id": "eaton-article-199005",
-      "name": "RASP5-5421PNT-4120010S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199005",
-      "recordPath": "equipment/eaton-article-199005.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199005.json"
-    },
-    {
-      "id": "eaton-article-199024",
-      "name": "RASP5-5420PNT-412R110S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, manual override switch, braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199024",
-      "recordPath": "equipment/eaton-article-199024.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199024.json"
-    },
-    {
-      "id": "eaton-article-199027",
-      "name": "RASP5-5424PNT-412R110S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, manual override switch, braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199027",
-      "recordPath": "equipment/eaton-article-199027.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199027.json"
-    },
-    {
-      "id": "eaton-article-199017",
-      "name": "RASP5-5421PNT-412R100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, manual override switch, braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199017",
-      "recordPath": "equipment/eaton-article-199017.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199017.json"
-    },
-    {
-      "id": "eaton-article-199010",
-      "name": "RASP5-5422PNT-4120110S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with braking resistance, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199010",
-      "recordPath": "equipment/eaton-article-199010.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199010.json"
-    },
-    {
-      "id": "eaton-article-199022",
-      "name": "RASP5-5422PNT-412R010S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with manual override switch, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199022",
-      "recordPath": "equipment/eaton-article-199022.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199022.json"
-    },
-    {
-      "id": "eaton-article-198997",
-      "name": "RASP5-5421PNT-4120000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198997",
-      "recordPath": "equipment/eaton-article-198997.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198997.json"
-    },
-    {
-      "id": "eaton-article-199021",
-      "name": "RASP5-5421PNT-412R010S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199021",
-      "recordPath": "equipment/eaton-article-199021.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199021.json"
-    },
-    {
-      "id": "eaton-article-199003",
-      "name": "RASP5-5424PNT-4120100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199003",
-      "recordPath": "equipment/eaton-article-199003.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199003.json"
-    },
-    {
-      "id": "eaton-article-199009",
-      "name": "RASP5-5421PNT-4120110S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with braking resistance, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199009",
-      "recordPath": "equipment/eaton-article-199009.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199009.json"
-    },
-    {
-      "id": "eaton-article-199002",
-      "name": "RASP5-5422PNT-4120100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199002",
-      "recordPath": "equipment/eaton-article-199002.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199002.json"
-    },
-    {
-      "id": "eaton-article-199013",
-      "name": "RASP5-5421PNT-412R000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199013",
-      "recordPath": "equipment/eaton-article-199013.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199013.json"
-    },
-    {
-      "id": "eaton-article-199025",
-      "name": "RASP5-5421PNT-412R110S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, manual override switch, braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199025",
-      "recordPath": "equipment/eaton-article-199025.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199025.json"
-    },
-    {
-      "id": "eaton-article-199026",
-      "name": "RASP5-5422PNT-412R110S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, manual override switch, braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199026",
-      "recordPath": "equipment/eaton-article-199026.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199026.json"
-    },
-    {
-      "id": "eaton-article-199008",
-      "name": "RASP5-5420PNT-4120110S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, with braking resistance, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199008",
-      "recordPath": "equipment/eaton-article-199008.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199008.json"
-    },
-    {
-      "id": "eaton-article-199011",
-      "name": "RASP5-5424PNT-4120110S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with braking resistance, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199011",
-      "recordPath": "equipment/eaton-article-199011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199011.json"
-    },
-    {
-      "id": "eaton-article-198998",
-      "name": "RASP5-5422PNT-4120000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198998",
-      "recordPath": "equipment/eaton-article-198998.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198998.json"
-    },
-    {
-      "id": "eaton-article-199014",
-      "name": "RASP5-5422PNT-412R000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199014",
-      "recordPath": "equipment/eaton-article-199014.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199014.json"
-    },
-    {
-      "id": "eaton-article-199019",
-      "name": "RASP5-5424PNT-412R100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, manual override switch, braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199019",
-      "recordPath": "equipment/eaton-article-199019.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199019.json"
-    },
-    {
-      "id": "eaton-article-199012",
-      "name": "RASP5-5420PNT-412R000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199012",
-      "recordPath": "equipment/eaton-article-199012.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199012.json"
-    },
-    {
-      "id": "eaton-article-199016",
-      "name": "RASP5-5420PNT-412R100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, with manual override switch, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199016",
-      "recordPath": "equipment/eaton-article-199016.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199016.json"
-    },
-    {
-      "id": "eaton-article-199006",
-      "name": "RASP5-5422PNT-4120010S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199006",
-      "recordPath": "equipment/eaton-article-199006.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199006.json"
-    },
-    {
-      "id": "eaton-article-199015",
-      "name": "RASP5-5424PNT-412R000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199015",
-      "recordPath": "equipment/eaton-article-199015.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199015.json"
-    },
-    {
-      "id": "eaton-article-199023",
-      "name": "RASP5-5424PNT-412R010S1 — Speed controller, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with manual override switch, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199023",
-      "recordPath": "equipment/eaton-article-199023.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199023.json"
-    },
-    {
-      "id": "eaton-article-199020",
-      "name": "RASP5-5420PNT-412R010S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, with manual override switch, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199020",
-      "recordPath": "equipment/eaton-article-199020.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199020.json"
-    },
-    {
-      "id": "eaton-article-199001",
-      "name": "RASP5-5421PNT-4120100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199001",
-      "recordPath": "equipment/eaton-article-199001.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199001.json"
-    },
-    {
-      "id": "eaton-article-198999",
-      "name": "RASP5-5424PNT-4120000S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198999",
-      "recordPath": "equipment/eaton-article-198999.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198999.json"
-    },
-    {
-      "id": "eaton-article-199018",
-      "name": "RASP5-5422PNT-412R100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, manual override switch, braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199018",
-      "recordPath": "equipment/eaton-article-199018.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199018.json"
-    },
-    {
-      "id": "eaton-article-199000",
-      "name": "RASP5-5420PNT-4120100S1 — Speed controllers, 5.6 A, 2.2 kW, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199000",
-      "recordPath": "equipment/eaton-article-199000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199000.json"
-    },
-    {
-      "id": "eaton-article-040379",
-      "name": "Q25LWK1-WS/WB — Illuminated selector switch actuator, momentary, 45°, 25 × 25 mm, 2 positions, With thumb-grip, White, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040379",
-      "recordPath": "equipment/eaton-article-040379.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040379.json"
-    },
-    {
-      "id": "eaton-article-036599",
-      "name": "Q25WK1 — Selector switch, 2 positions, white, momentary",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036599",
-      "recordPath": "equipment/eaton-article-036599.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-036599.json"
-    },
-    {
-      "id": "eaton-article-036600",
-      "name": "Q25WK1R — Selector switch, 2 positions, white, maintained",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036600",
-      "recordPath": "equipment/eaton-article-036600.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-036600.json"
-    },
-    {
-      "id": "eaton-article-040381",
-      "name": "Q25LWK1R-RT/WB — Illuminated selector switch actuator, maintained, 45°, 25 × 25 mm, 2 positions, With thumb-grip, red, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040381",
-      "recordPath": "equipment/eaton-article-040381.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040381.json"
-    },
-    {
-      "id": "eaton-article-040376",
-      "name": "Q18LWK1R-WS — Illuminated selector switch actuator, maintained, 45°, 18 × 18 mm, 2 positions, With thumb-grip, White, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040376",
-      "recordPath": "equipment/eaton-article-040376.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040376.json"
-    },
-    {
-      "id": "eaton-article-040350",
-      "name": "Q18LWK1R-GN — Illuminated selector switch actuator, maintained, 45°, 18 × 18 mm, 2 positions, With thumb-grip, green, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040350",
-      "recordPath": "equipment/eaton-article-040350.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040350.json"
-    },
-    {
-      "id": "eaton-article-036515",
-      "name": "Q18WK1 — Selector switch, 2 positions, white, momentary",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036515",
-      "recordPath": "equipment/eaton-article-036515.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-036515.json"
-    },
-    {
-      "id": "eaton-article-040380",
-      "name": "Q25LWK1R-GN/WB — Illuminated selector switch actuator, maintained, 45°, 25 × 25 mm, 2 positions, With thumb-grip, green, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040380",
-      "recordPath": "equipment/eaton-article-040380.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040380.json"
-    },
-    {
-      "id": "eaton-article-039248",
-      "name": "Q18LWK1R-RT/WB — Illuminated selector switch actuator, maintained, 45°, 18 × 18 mm, 2 positions, With thumb-grip, red, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-039248",
-      "recordPath": "equipment/eaton-article-039248.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-039248.json"
-    },
-    {
-      "id": "eaton-article-040661",
-      "name": "Q25LWK1R-WS — Illuminated selector switch actuator, maintained, 45°, 25 × 25 mm, 2 positions, With thumb-grip, White, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040661",
-      "recordPath": "equipment/eaton-article-040661.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040661.json"
-    },
-    {
-      "id": "eaton-article-040658",
-      "name": "Q25LWK1-WS — Illuminated selector switch actuator, momentary, 45°, 25 × 25 mm, 2 positions, With thumb-grip, White, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040658",
-      "recordPath": "equipment/eaton-article-040658.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040658.json"
-    },
-    {
-      "id": "eaton-article-040351",
-      "name": "Q18LWK1R-RT — Illuminated selector switch actuator, maintained, 45°, 18 × 18 mm, 2 positions, With thumb-grip, red, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040351",
-      "recordPath": "equipment/eaton-article-040351.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040351.json"
-    },
-    {
-      "id": "eaton-article-040378",
-      "name": "Q25LWK1-RT/WB — Illuminated selector switch actuator, momentary, 45°, 25 × 25 mm, 2 positions, With thumb-grip, red, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040378",
-      "recordPath": "equipment/eaton-article-040378.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040378.json"
-    },
-    {
-      "id": "eaton-article-040656",
-      "name": "Q25LWK1-GN — Illuminated selector switch actuator, momentary, 45°, 25 × 25 mm, 2 positions, With thumb-grip, green, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040656",
-      "recordPath": "equipment/eaton-article-040656.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040656.json"
-    },
-    {
-      "id": "eaton-article-038978",
-      "name": "Q18LWK1-WS/WB — Illuminated selector switch actuator, momentary, 45°, 18 × 18 mm, 2 positions, With thumb-grip, White, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038978",
-      "recordPath": "equipment/eaton-article-038978.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-038978.json"
-    },
-    {
-      "id": "eaton-article-039247",
-      "name": "Q18LWK1R-GN/WB — Illuminated selector switch actuator, maintained, 45°, 18 × 18 mm, 2 positions, With thumb-grip, green, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-039247",
-      "recordPath": "equipment/eaton-article-039247.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-039247.json"
-    },
-    {
-      "id": "eaton-article-038930",
-      "name": "Q18LWK1-RT/WB — Illuminated selector switch actuator, momentary, 45°, 18 × 18 mm, 2 positions, With thumb-grip, red, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038930",
-      "recordPath": "equipment/eaton-article-038930.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-038930.json"
-    },
-    {
-      "id": "eaton-article-040476",
-      "name": "Q25LWK1R-WS/WB — Illuminated selector switch actuator, maintained, 45°, 25 × 25 mm, 2 positions, With thumb-grip, White, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040476",
-      "recordPath": "equipment/eaton-article-040476.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040476.json"
-    },
-    {
-      "id": "eaton-article-040349",
-      "name": "Q18LWK1-WS — Illuminated selector switch actuator, momentary, 45°, 18 × 18 mm, 2 positions, With thumb-grip, White, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040349",
-      "recordPath": "equipment/eaton-article-040349.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040349.json"
-    },
-    {
-      "id": "eaton-article-038883",
-      "name": "Q18LWK1-GN/WB — Illuminated selector switch actuator, momentary, 45°, 18 × 18 mm, 2 positions, With thumb-grip, green, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-038883",
-      "recordPath": "equipment/eaton-article-038883.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-038883.json"
-    },
-    {
-      "id": "eaton-article-040377",
-      "name": "Q25LWK1-GN/WB — Illuminated selector switch actuator, momentary, 45°, 25 × 25 mm, 2 positions, With thumb-grip, green, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040377",
-      "recordPath": "equipment/eaton-article-040377.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040377.json"
-    },
-    {
-      "id": "eaton-article-039335",
-      "name": "Q18LWK1R-WS/WB — Illuminated selector switch actuator, maintained, 45°, 18 × 18 mm, 2 positions, With thumb-grip, White, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-039335",
-      "recordPath": "equipment/eaton-article-039335.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-039335.json"
-    },
-    {
-      "id": "eaton-article-039336",
-      "name": "Q18LWK1-GN — Illuminated selector switch actuator, momentary, 45°, 18 × 18 mm, 2 positions, With thumb-grip, green, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-039336",
-      "recordPath": "equipment/eaton-article-039336.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-039336.json"
-    },
-    {
-      "id": "eaton-article-036598",
-      "name": "Q18WK1R — Selector switch, 2 positions, white, maintained",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036598",
-      "recordPath": "equipment/eaton-article-036598.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-036598.json"
-    },
-    {
-      "id": "eaton-article-040660",
-      "name": "Q25LWK1R-RT — Illuminated selector switch actuator, maintained, 45°, 25 × 25 mm, 2 positions, With thumb-grip, red, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040660",
-      "recordPath": "equipment/eaton-article-040660.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040660.json"
-    },
-    {
-      "id": "eaton-article-040657",
-      "name": "Q25LWK1-RT — Illuminated selector switch actuator, momentary, 45°, 25 × 25 mm, 2 positions, With thumb-grip, red, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040657",
-      "recordPath": "equipment/eaton-article-040657.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040657.json"
-    },
-    {
-      "id": "eaton-article-040659",
-      "name": "Q25LWK1R-GN — Illuminated selector switch actuator, maintained, 45°, 25 × 25 mm, 2 positions, With thumb-grip, green, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040659",
-      "recordPath": "equipment/eaton-article-040659.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040659.json"
-    },
-    {
-      "id": "eaton-article-039337",
-      "name": "Q18LWK1-RT — Illuminated selector switch actuator, momentary, 45°, 18 × 18 mm, 2 positions, With thumb-grip, red, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-039337",
-      "recordPath": "equipment/eaton-article-039337.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-039337.json"
-    },
-    {
-      "id": "eaton-article-051746",
-      "name": "Q25LT-X — Illuminated pushbutton actuator, without button plate, momentary",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-051746",
-      "recordPath": "equipment/eaton-article-051746.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-051746.json"
-    },
-    {
-      "id": "eaton-article-051745",
-      "name": "Q18LT-X — Illuminated pushbutton actuator, without button plate, momentary",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-051745",
-      "recordPath": "equipment/eaton-article-051745.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-051745.json"
-    },
-    {
-      "id": "eaton-article-051736",
-      "name": "Q25LTR-X — Illuminated pushbutton actuator, without button plate, maintained",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-051736",
-      "recordPath": "equipment/eaton-article-051736.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-051736.json"
-    },
-    {
-      "id": "eaton-article-051735",
-      "name": "Q18LTR-X — Illuminated pushbutton actuator, without button plate, maintained",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-051735",
-      "recordPath": "equipment/eaton-article-051735.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-051735.json"
-    },
-    {
-      "id": "eaton-article-072363",
-      "name": "Q25LWK3R-GN — Illuminated selector switch actuator, maintained, 45° 45°, 25 × 25 mm, 3 positions, With thumb-grip, green, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072363",
-      "recordPath": "equipment/eaton-article-072363.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-072363.json"
-    },
-    {
-      "id": "eaton-article-086173",
-      "name": "Q25LT-GE — Illuminated pushbutton actuator, yellow, momentary",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-086173",
-      "recordPath": "equipment/eaton-article-086173.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-086173.json"
-    },
-    {
-      "id": "eaton-article-054041",
-      "name": "Q18D-20 — Pushbutton, white I, momentary",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-054041",
-      "recordPath": "equipment/eaton-article-054041.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-054041.json"
-    },
-    {
-      "id": "eaton-article-054040",
-      "name": "Q18D-19 — Pushbutton, black 0, momentary",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-054040",
-      "recordPath": "equipment/eaton-article-054040.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-054040.json"
-    },
-    {
-      "id": "eaton-article-072330",
-      "name": "Q18LWK3R1-GN — Illuminated selector switch actuator, maintained/momentary, 45° 45°, 18 × 18 mm, 3 positions, With thumb-grip, green, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072330",
-      "recordPath": "equipment/eaton-article-072330.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-072330.json"
-    },
-    {
-      "id": "eaton-article-072360",
-      "name": "Q25LWK3-GN — Illuminated selector switch actuator, momentary, 45° 45°, 25 × 25 mm, 3 positions, With thumb-grip, green, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072360",
-      "recordPath": "equipment/eaton-article-072360.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-072360.json"
-    },
-    {
-      "id": "eaton-article-072309",
-      "name": "Q18WK3R — Selector switch, 3 positions, white, maintained",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072309",
-      "recordPath": "equipment/eaton-article-072309.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-072309.json"
-    },
-    {
-      "id": "eaton-article-072342",
-      "name": "Q18LWK3R1-GN/WB — Illuminated selector switch actuator, maintained/momentary, 45° 45°, 18 × 18 mm, 3 positions, With thumb-grip, green, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072342",
-      "recordPath": "equipment/eaton-article-072342.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-072342.json"
-    },
-    {
-      "id": "eaton-article-072362",
-      "name": "Q25LWK3R-RT — Illuminated selector switch actuator, maintained, 45° 45°, 25 × 25 mm, 3 positions, With thumb-grip, red, with VS anti-rotation tab, without light elements, With base, W2x4,6d; max. 30 V, 1 W",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072362",
-      "recordPath": "equipment/eaton-article-072362.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-072362.json"
-    },
-    {
-      "id": "eaton-article-072371",
-      "name": "Q25LPV — Emergency-stop pushbutton, illuminated",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072371",
-      "recordPath": "equipment/eaton-article-072371.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-072371.json"
-    },
-    {
-      "id": "eaton-article-072347",
-      "name": "Q25LWK3-RT/WB — Illuminated selector switch actuator, momentary, 45° 45°, 25 × 25 mm, 3 positions, With thumb-grip, red, with VS anti-rotation tab, with filament bulb, 24 V",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-072347",
-      "recordPath": "equipment/eaton-article-072347.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-072347.json"
     }
   ]
 }

@@ -30,41 +30,44 @@ The supplied configuration is “T5 3p/4p fixed version front panel for locking 
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH000437R0164 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0164&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0164&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the T5 3p/4p fixed version front panel for locking devices reference
+## What the equipment does
 
-ABB T5 3p/4p fixed version front panel for locking devices: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH000437R0164.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH000437R0164.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000437R0164.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000437R0164.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000437R0164.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “T5 3p/4p fixed version front panel for locking devices”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the T5 3p/4p fixed version front panel for locking devices reference for?
+- Match ABB T5 3p/4p fixed version front panel for locking devices and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH000437R0164.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “T5 3p/4p fixed version front panel for locking devices”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for T5 3p/4p fixed version front panel for locking devices?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB T5 3p/4p fixed version front panel for locking devices: 1SDH000437R0164.dxf (DXF).
 
-ABB reference 1SDH000437R0164. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0164&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0164&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0164&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SDH000437R0164.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000437R0164.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB T5 3p/4p fixed version front panel for locking devices: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t5-3p-4p-fixed-version-front-panel-for-locking-devices-5fd08d2cd3/ebceafbff5fba806dd1f?asset=ebceafbff5fba806dd1febca22149f4f121484b7935659da10e6c7a00fb0cd54)
+![ABB T5 3p/4p fixed version front panel for locking devices: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f1/f17b1b6bbe3661ea1762eef3c758e807c5684bfecb4e0a38a9941354681eddd3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t5-3p-4p-fixed-version-front-panel-for-locking-devices-5fd08d2cd3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t5-3p-4p-fixed-version-front-panel-for-locking-devices-5fd08d2cd3)
 
 - 1SDH000437R0164.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

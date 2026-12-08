@@ -31,7 +31,7 @@ Use the manufacturer configuration named Illuminated push button, plastic, flush
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use xb5aw33b3-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric Illuminated push button, plastic, flush, green, Ø22, spring return, 24 V AC/DC, 2 NO: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-illuminated-push-button-plastic-flush-green-22-spring-return-24-v-ac-dc-2-no-6d60dddf30/se-c9ed098bb71879a27aa3?asset=84dc0c6d3dedd4e1736f3e2cfcae19ea9ba35dd2a355ca4e5cb162d8d3fd4984&view=thumb&v=3e56b56e10f26e97)
+![Schneider Electric Illuminated push button, plastic, flush, green, Ø22, spring return, 24 V AC/DC, 2 NO: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b6/b6fc9d9b29ae42e865f32c343dd56a4efad517e04545691ec59a6f5af852b002.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-illuminated-push-button-plastic-flush-green-22-spring-return-24-v-ac-dc-2-no-6d60dddf30). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - xb5aw33b3-3d\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - xb5aw33b3-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named Spring terminal, Basic Disconnect, grey
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010511\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Spring terminal, Basic Disconnect, grey, 2pts, 4mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e/se-daf6487ba40e658543ea?asset=241d304ef652e352df60713bc2d3966cedd81946c2623856e42b420d6e1403a9&view=thumb&v=8891ad620a297fc3)
+![Schneider Electric Spring terminal, Basic Disconnect, grey, 2pts, 4mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8dd1f65623b2c45d06c85fd4185dddc43b45243ae0e9c3bf2706ad1dc31d668f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-spring-terminal-basic-disconnect-grey-2pts-4mm-aec7a0388e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010511\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010511\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

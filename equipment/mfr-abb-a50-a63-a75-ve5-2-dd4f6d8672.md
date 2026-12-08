@@ -30,7 +30,7 @@ Dimensions - Drilling plan
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use FPTE307796.PDF.pdf (revision A) to read the original sheet, including its an
 
 ## Preview
 
-![ABB A50, A63, A75 + VE5-2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-a50-a63-a75-ve5-2-dd4f6d8672/abb-9b01117eede95454a1b8?asset=40d7292c8d0209f320f919cae76f875b412f78c7ec0b7e6afa798b9d8b9208b1)
+![ABB A50, A63, A75 + VE5-2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6c/6cb60a19ce6d32baade6b7ca1d44bc19c4e8a6a2e72a70049b555960a2ed0393.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a50-a63-a75-ve5-2-dd4f6d8672). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-a50-a63-a75-ve5-2-dd4f6d8672)
 
 - FPTE307796.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

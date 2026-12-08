@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_ROZI\_076.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric GEX8900 — DIN rail mounting kit for GE0160P, GE0160 T4P and GE0160 DT4P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-85ee0440b35e1650dc5fa530/native-5869863fac6440759be257e1-dxf?asset=5869863fac6440759be257e1d2e1583237769489b99b4a179bcd4d9493a0196f)
+![LOVATO Electric GEX8900 — DIN rail mounting kit for GE0160P, GE0160 T4P and GE0160 DT4P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/17/173f3e8db9424717879a528ef8899c35f145f1634703092d9d3b0030371f396a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-85ee0440b35e1650dc5fa530). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-85ee0440b35e1650dc5fa530)
 
 - 2D\_ROZI\_076.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

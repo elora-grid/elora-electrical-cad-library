@@ -27,32 +27,35 @@ Open C0-00AC.dwg from the CLICK archive. Use its physical views to coordinate th
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-A panel designer places this supply beside the selected CLICK controller and checks mounting space and wiring access.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-00AC.dwg inside it to insert the supplied editable drawing into your layout.
 
-Open C0-00AC.dwg from the CLICK archive. Use its physical views to coordinate the supply’s position and fixing arrangement, then consult the selected supply documentation for input/output connections. The archive’s PLC-family name does not change the equipment’s actual role.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-00AC.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Open the exact C0-00AC archive member.
-- Check drawing units, mounting and terminal access.
-- Confirm the supply and controller combination in manufacturer documentation.
+- Match AutomationDirect C0-00AC and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Is C0-00AC a programmable controller?
+### Which original files are supplied for CLICK C0-00AC power-supply DWG drawing?
 
-No. It is a supply used with the control system. The PLC and its I/O are separate equipment items with their own drawings.
+1 inspected original for AutomationDirect CLICK C0-00AC power-supply DWG drawing: click.zip (ZIP).
+
+### Where did these AutomationDirect files come from?
+
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-Open C0-00AC.dwg from the CLICK archive. Use its physical views to coordinate the supply’s position and fixing arrangement, then consult the selected supply documentation for input/output connections. The archive’s PLC-family name does not change the equipment’s actual role.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-00AC.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -74,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-c0-00ac-c3479ebd9bf7)
 
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Dimensions - Drilling plan
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use FPTE307670.DXF.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB A26, AE26, TAE26: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-a26-ae26-tae26-5ab69d0f0d/abb-9e9074c69e04668c2c7f?asset=87c2baaadc67e282b75c4fa1d244e0c96e3cbb1e07a98aebaff4c7371218e600)
+![ABB A26, AE26, TAE26: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/07/07031b41d38672c3c0c1d1256cfd577a325e1638d8b85727aa223abc1faf818b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a26-ae26-tae26-5ab69d0f0d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - FPTE307670.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - FPTE307670.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

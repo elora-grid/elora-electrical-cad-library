@@ -31,7 +31,7 @@ The supplied configuration is “XT2 4p Plug-in Side connector for Ekip Touch/Hi
 - Available previews: 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT2 4p Plug-in Side connector for Ekip Touch/Hi
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0911&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Model envelope: 1SDH001295R0911.stp: 10 × 37.5 × 14.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0911&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch reference
+## What the equipment does
 
-ABB XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001295R0911.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001295R0911.stp revision C for the supplied solid assembly in your 3D layout. Match the XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch configuration named by ABB.
+Use 1SDH001295R0911.stp (revision C) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0911.stp revision C for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0911.stp (revision C) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0911.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001295R0911.stp has approximate model bounds of 10 × 37.5 × 14.9 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch reference for?
+- Match ABB XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0911.stp — C; 1SDH001295R0911.dxf — C. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch: 1SDH001295R0911.stp (STEP); 1SDH001295R0911.dxf (DXF).
 
-ABB reference 1SDH001295R0911. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0911&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0911&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0911&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SDH001295R0911.stp revision C for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0911.stp (revision C) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0911.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt2-4p-plug-in-side-connector-for-ekip-touch-hi-touch-be466c08ca/af43d4d85f82bdb085d4?asset=af43d4d85f82bdb085d4a5a9d6c33653f09fe6c1c0c4c2e054bd628aab06343e&view=thumb&v=342259c50a4f1803)
+![ABB XT2 4p Plug-in Side connector for Ekip Touch/Hi-Touch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c266e4dcd7cf9d1bd47c874efb9d1a4bda0d80156798b0e4c5b29387061aa4ff.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt2-4p-plug-in-side-connector-for-ekip-touch-hi-touch-be466c08ca). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0911.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0911.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

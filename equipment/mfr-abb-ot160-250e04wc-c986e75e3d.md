@@ -31,7 +31,7 @@ Change-over switches OT160E04WC, OT200E04WC, OT250E04WC, transfer switch, transf
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use 1SCC301353F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OT160 250E04WC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-ot160-250e04wc-c986e75e3d/abb-45badd28958643aa6276?asset=3885e3a1df2ac183d75d7986da6545a1f23fae3031b845fb92c521f39cfa2445)
+![ABB OT160 250E04WC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a8a92bff9d13ef6dfaee6903e503db42b9d68d8ded1fbbf877afcad9af3df998.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160-250e04wc-c986e75e3d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ot160-250e04wc-c986e75e3d)
 
 - 1SCC301353F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

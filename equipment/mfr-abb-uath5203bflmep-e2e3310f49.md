@@ -30,7 +30,7 @@ UATH5203BFLMEP Outline Drawing - For Midwest SE- Single Meter Sockets Product
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use UATH5203BFLMEP.pdf (revision A) to read the original sheet, including its an
 
 ## Preview
 
-![ABB UATH5203BFLMEP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-uath5203bflmep-e2e3310f49/abb-8ad16ed068409e19779f?asset=699506ba0436246a8ab2b224766a35ed5407df5276d92886f0a442ac972d7eb1)
+![ABB UATH5203BFLMEP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c4/c4c8e1bbe2807a3b791acce0353d08fd6f052ba112bfc336b338440dd2a4a43a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-uath5203bflmep-e2e3310f49). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-uath5203bflmep-e2e3310f49)
 
 - UATH5203BFLMEP.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

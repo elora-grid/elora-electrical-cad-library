@@ -32,7 +32,7 @@ Manufacturer reference epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip identifies 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,30 +42,33 @@ Manufacturer reference epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip identifies 
 - Manufacturer reference: epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip ([source](https://www.deif.com/documentation/rmp-121d/))
 - Manufacturer reference: epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip ([source](https://www.deif.com/documentation/rmq-111d-rmq-121d/))
 
-## Using the RMP-111D reference
+## What the equipment does
 
-DEIF RMP-111D: control-equipment reference for control-panel arrangement. Manufacturer reference epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to RMP-111D before placing it.
 
-epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to RMP-111D before placing it.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the RMP-111D reference for?
+- Match DEIF RMP-111D and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for RMP-111D?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for DEIF RMP-111D: epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip (ZIP).
 
-DEIF reference epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/rmp-111d/)
+DEIF supplied the original files through https://www.deif.com/documentation/rmp-111d/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/rmp-111d/)
 
 ## Choosing a file
 
-epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to RMP-111D before placing it.
 
 ## Equipment references and drawing guides
 
@@ -80,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/deif-rmp-111d-13966f1bd6)
 
 - epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

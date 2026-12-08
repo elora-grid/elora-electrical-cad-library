@@ -29,7 +29,7 @@ Use the manufacturer configuration named MPG08R5.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-MPG08R5-2D-CAD-Block.dxf to insert the supplied editable drawing into 
 
 ## Preview
 
-![nVent HOFFMAN MPG08R5: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-mpg08r5-31e9ebf264/nhp-179069?asset=70d24ba001fb9774c5ee72ecf921d11a669b5dd1f3ead0f484e7a8965112d9ce&view=thumb&v=cf45c40c96e7ddbe)
+![nVent HOFFMAN MPG08R5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0b/0b7ba99f4e3bd61307b6301c77902417e8a7c4ba4361d201a1b2d49df2a24381.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mpg08r5-31e9ebf264). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-mpg08r5-31e9ebf264)
 
 - NVENT-MPG08R5-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named Flush mounted yellow pushbutton head re
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002779\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Flush mounted yellow pushbutton head recessed: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca/se-3cdc3093d31476e76196?asset=8d8e93ac3c55ef023ab979d17df07cacf2f180098f0e6eeaf2a3c16440e1fba0&view=thumb&v=ec3f04334ccf0eb1)
+![Schneider Electric Flush mounted yellow pushbutton head recessed: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/23/2388a0d379eadcabae5afe2401002e5cdcbb02f19f48113c72c5c1e285c50481.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-flush-mounted-yellow-pushbutton-head-recessed-7e220e3eca). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002779\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002779\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

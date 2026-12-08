@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT PLM Glazed door for PLM86T w/ 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYDPLM86TG\_2D-front.dxf (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric PanelSeT PLM Glazed door for PLM86T w/ locking: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-plm-glazed-door-for-plm86t-w-locking-73e6e0abcb/se-500cdca29d78bc9fc7c5?asset=38821097cd35eda25fb3d7a3d769c3c1ba67927e7eb251126c60fc905f981fc3&view=thumb&v=ef21332ae7d95c9d)
+![Schneider Electric PanelSeT PLM Glazed door for PLM86T w/ locking: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/22/2227022c8d4c4e248190a6a3df2b6b46534ad95131c27a64298ca7441d3f06e9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-plm-glazed-door-for-plm86t-w-locking-73e6e0abcb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYDPLM86TG\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYDPLM86TG\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

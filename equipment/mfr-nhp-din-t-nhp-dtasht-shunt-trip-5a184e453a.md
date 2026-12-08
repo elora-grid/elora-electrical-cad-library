@@ -30,7 +30,7 @@ Use the manufacturer configuration named NHP DTASHT Shunt Trip.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ A trip coil turns an electrical command into the mechanical action that opens a 
 
 Use NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-DTASHT-Shunt-Trip-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
+Use NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use NHP-DTASHT-Shunt-Trip-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -56,7 +56,7 @@ Use NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg to insert the supplied editable drawi
 
 ### Which original files are supplied for DIN-T DTASHT Shunt Trip?
 
-2 inspected originals for NHP DIN-T DTASHT Shunt Trip: NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg (DWG); NHP-DTASHT-Shunt-Trip-3D-CAD-Block.stp (STEP).
+3 inspected originals for NHP DIN-T DTASHT Shunt Trip: NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg (DWG); NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dxf (DXF); NHP-DTASHT-Shunt-Trip-3D-CAD-Block.stp (STEP).
 
 ### Where did these NHP files come from?
 
@@ -66,11 +66,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-DTASHT-Shunt-Trip-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
+Use NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use NHP-DTASHT-Shunt-Trip-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![NHP DIN-T DTASHT Shunt Trip: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nhp-din-t-nhp-dtasht-shunt-trip-5a184e453a/nhp-169220?asset=adf05c06c6d262560afbc2ebaa7b3e2f0e0c326acc670221a60d25ed050686de&view=thumb&v=a099d45b28fde7c0)
+![NHP DIN-T DTASHT Shunt Trip: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fc/fc0a69dfe1a4961d353bc1c56d55f75d73e74a31ee341f153e7eee995dea5c3d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-din-t-nhp-dtasht-shunt-trip-5a184e453a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - NHP-DTASHT-Shunt-Trip-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - NHP-DTASHT-Shunt-Trip-3D-CAD-Block.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

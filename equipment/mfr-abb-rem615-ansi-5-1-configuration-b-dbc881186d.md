@@ -30,7 +30,7 @@ Use the manufacturer configuration named REM615 ANSI 5.1 configuration B.
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,17 +44,17 @@ A measuring instrument turns a quantity such as current, voltage or power into a
 
 Use 2RCA025331\_REM615\_CONF\_B.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 2RCA025331\_REM615\_CONF\_B.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108469A3647.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 2RCA025331\_REM615\_CONF\_B.dwg (revision A) to insert the supplied editable drawing into your layout. Use 2RCA025331\_REM615\_CONF\_B.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108469A3647.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB REM615 ANSI 5.1 configuration B and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 2RCA025331\_REM615\_CONF\_B.dwg — A; 9AKK108469A3647.pdf — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 2RCA025331\_REM615\_CONF\_B.dwg — A; 2RCA025331\_REM615\_CONF\_B.dxf — A; 9AKK108469A3647.pdf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for REM615 ANSI 5.1 configuration B?
 
-2 inspected originals for ABB REM615 ANSI 5.1 configuration B: 2RCA025331\_REM615\_CONF\_B.dwg (DWG); 9AKK108469A3647.pdf (PDF).
+3 inspected originals for ABB REM615 ANSI 5.1 configuration B: 2RCA025331\_REM615\_CONF\_B.dwg (DWG); 2RCA025331\_REM615\_CONF\_B.dxf (DXF); 9AKK108469A3647.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -64,11 +64,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 2RCA025331\_REM615\_CONF\_B.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108469A3647.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 2RCA025331\_REM615\_CONF\_B.dwg (revision A) to insert the supplied editable drawing into your layout. Use 2RCA025331\_REM615\_CONF\_B.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108469A3647.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB REM615 ANSI 5.1 configuration B: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d/abb-92c5699ed1340ecb5f17?asset=a1dabfcd303cda1bbafa2f4a15171eaf01528bfda4ec904e4293dd21cc6ec54d)
+![ABB REM615 ANSI 5.1 configuration B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/42/427a3c95e3824101d08203b436523271a45633516837b01521fa9c5dceb66d1a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-rem615-ansi-5-1-configuration-b-dbc881186d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2RCA025331\_REM615\_CONF\_B.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 2RCA025331\_REM615\_CONF\_B.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 9AKK108469A3647.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

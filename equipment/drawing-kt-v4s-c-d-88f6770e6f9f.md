@@ -26,42 +26,35 @@ The verified native member is Relays and Timers/Timers and Sockets/KT-V4S-C-D.dw
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-For timed-control hardware coordination, place the KT-V4S-C-D outline alongside the actual enclosure and adjacent hardware. Place the timer or socket outline so wiring, adjustment and removal access can be checked in the panel layout. Review that physical arrangement against the project connection drawing before construction issue.
+timers.zip is the original AutomationDirect archive. Open Relays and Timers/Timers and Sockets/KT-V4S-C-D.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Relays and Timers/Timers and Sockets/KT-V4S-C-D.dwg. Its identity was checked against the acquired manufacturer archive. Place the timer or socket outline so wiring, adjustment and removal access can be checked in the panel layout. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+timers.zip is the original AutomationDirect archive. Open Relays and Timers/Timers and Sockets/KT-V4S-C-D.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for KT-V4S-C-D or an explicitly documented associated drawing identity.
-- Place the timer or socket outline so wiring, adjustment and removal access can be checked in the panel layout.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Coordinate the mounting and connection faces with adjacent equipment, enclosure access and the cable route.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect KT-V4S-C-D timer and socket hardware CAD drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the KT-V4S-C-D reference verify?
+### Which original files are supplied for KT-V4S-C-D timer and socket hardware CAD drawing?
 
-It verifies the acquired native drawing identity and its place in the official timer and socket hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect KT-V4S-C-D timer and socket hardware CAD drawing: timers.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Relays and Timers/Timers and Sockets/KT-V4S-C-D.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Relays and Timers/Timers and Sockets/KT-V4S-C-D.dwg. Its identity was checked against the acquired manufacturer archive. Place the timer or socket outline so wiring, adjustment and removal access can be checked in the panel layout. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+timers.zip is the original AutomationDirect archive. Open Relays and Timers/Timers and Sockets/KT-V4S-C-D.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -77,22 +70,12 @@ The verified native member is Relays and Timers/Timers and Sockets/KT-V4S-C-D.dw
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Relays and Timers/Timers and Sockets/KT-V4S-C-D.dwg
-
-- Format: DWG
-- Original bytes: 118803
-- Original SHA-256: e5e10f94cc45a0de52716999caad0643eef657ea5dc4726b1cbd45c1c92b46d2
-- Containing archive SHA-256: 8e44c52bd533016492fcd2190bce85f6e8a26cb7c416add96f8c9b84927966df
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/timers.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-kt-v4s-c-d-88f6770e6f9f)
 
 - timers.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -35,7 +35,7 @@ The supplied configuration is “E2.2 IV F”. Keep those frame, mounting and ac
 - Available previews: 2 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -47,38 +47,37 @@ The supplied configuration is “E2.2 IV F”. Keep those frame, mounting and ac
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0123&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp: 422 × 270 × 371 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0123&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E2.2 IV F reference
+## What the equipment does
 
-ABB E2.2 IV F: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0123.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp revision A for the supplied solid assembly in your 3D layout. Match the E2.2 IV F configuration named by ABB.
+Use 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp revision A for the supplied solid assembly in your 3D layout. Match the E2.2 IV F - UL configuration named by ABB.
+Use 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “E2.2 IV F”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp has approximate model bounds of 422 × 270 × 371 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “E2.2 IV F - UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp has approximate model bounds of 422 × 270 × 371 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E2.2 IV F reference for?
+- Match ABB E2.2 IV F and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp — A; 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.dxf — A; 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp — A; 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “E2.2 IV F”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for E2.2 IV F?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB E2.2 IV F: 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp (STEP); 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.dxf (DXF); 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp (STEP); 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.dxf (DXF).
 
-ABB reference 1SDH001252R0123. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0123&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0123&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0123&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp revision A for the supplied solid assembly in your 3D layout. Match the E2.2 IV F - UL configuration named by ABB.
+Use 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E2.2 IV F: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e2-2-iv-f-b36861f2d6/2d5c58c235fe74647056?asset=2d5c58c235fe746470564271e0c786b8bcc0f5153b13bf7ff4a48800dddc2aef&view=thumb&v=2932e3a0f9c999d3)
+![ABB E2.2 IV F: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f7da710bb1ef7b9e3939f6b84a471832f13809ffdc37a8aae5c18bdaffcca751.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e2-2-iv-f-b36861f2d6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +97,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0123\_1PA\_001\_01\_E2.2\_IV\_F.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001336R0123\_1PA\_001\_00\_E2.2\_IV\_F\_UL.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

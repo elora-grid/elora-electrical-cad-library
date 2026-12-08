@@ -30,40 +30,44 @@ Manufacturer reference 9AKK106354A1256 identifies this solar-equipment reference
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106354A1256 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106354A1256&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106354A1256&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Transporting Solar Impulse 2 from Switzerland to Abu Dhabi reference
+## What the equipment does
 
-ABB Transporting Solar Impulse 2 from Switzerland to Abu Dhabi: solar-equipment reference for inverter or solar-equipment arrangement. Manufacturer reference 9AKK106354A1256.
+Solar photovoltaic equipment turns light into DC electricity. Other equipment controls or converts that electricity for the connected system.
 
-Use 9AKK106354A1256.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 9AKK106354A1256.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK106354A1256.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 9AKK106354A1256.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named inverter configuration, mounting position and connection side. Do not treat the unit outline as the complete PV installation or its cable-routing requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Transporting Solar Impulse 2 from Switzerland to Abu Dhabi reference for?
+- Match ABB Transporting Solar Impulse 2 from Switzerland to Abu Dhabi and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK106354A1256.pdf — -. Use Documentation & sources to check for a newer issue.
 
-Use this solar-equipment reference for inverter or solar-equipment arrangement. Check the named inverter configuration, mounting position and connection side. Do not treat the unit outline as the complete PV installation or its cable-routing requirements.
+### Which original files are supplied for Transporting Solar Impulse 2 from Switzerland to Abu Dhabi?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Transporting Solar Impulse 2 from Switzerland to Abu Dhabi: 9AKK106354A1256.pdf (PDF).
 
-ABB reference 9AKK106354A1256. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106354A1256&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106354A1256&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106354A1256&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 9AKK106354A1256.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 9AKK106354A1256.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Transporting Solar Impulse 2 from Switzerland to Abu Dhabi: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-transporting-solar-impulse-2-from-switzerland-to-abu-dhabi-4ab4e4cf77/1f6406ad3e666a137271?asset=32d7ac096426f61e915dca4432c880ce1c9acafdf61bc3a5e1ab54ce81ea4b30)
+![ABB Transporting Solar Impulse 2 from Switzerland to Abu Dhabi: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f971e12c64b13937efd091d9cf93da831088e5384be16ea442dd9ee4c3c84570.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-transporting-solar-impulse-2-from-switzerland-to-abu-dhabi-4ab4e4cf77). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-transporting-solar-impulse-2-from-switzerland-to-abu-dhabi-4ab4e4cf77)
 
 - 9AKK106354A1256.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

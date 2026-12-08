@@ -31,7 +31,7 @@ Use the manufacturer configuration named PSS1060316.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use NVENT-PSS1060316-2D-CAD-Block.dxf to insert the supplied editable drawing in
 
 ## Preview
 
-![nVent HOFFMAN PSS1060316: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-pss1060316-4d3e7a59bd/nhp-204906?asset=814ec08fa8368e8847c1acf8dd792c19c8eefb05fc035cbd35fe9ec19e286710&view=thumb&v=ade449601da82b49)
+![nVent HOFFMAN PSS1060316: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6f/6f20856bfaf22ace7c765a475b086d86c582d0a9bf8942da911c62063adeb6eb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pss1060316-4d3e7a59bd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NVENT-PSS1060316-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - nVent-HOFFMAN-PSS1060316-3D-CAD-Block.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

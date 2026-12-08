@@ -30,40 +30,44 @@ Manufacturer reference WI/2101649 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: WI/2101649 ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101649&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101649&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the Drawing - WI - 2101649 - CB195 UPGRADE KIT FOR 6600 FCU reference
+## What the equipment does
 
-ABB Drawing - WI - 2101649 - CB195 UPGRADE KIT FOR 6600 FCU: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference WI/2101649.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use WI/2101649.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2101649.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use WI/2101649.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2101649.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - WI - 2101649 - CB195 UPGRADE KIT FOR 6600 FCU reference for?
+- Match ABB Drawing - WI - 2101649 - CB195 UPGRADE KIT FOR 6600 FCU and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: WI/2101649.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - WI - 2101649 - CB195 UPGRADE KIT FOR 6600 FCU?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - WI - 2101649 - CB195 UPGRADE KIT FOR 6600 FCU: WI/2101649.pdf (PDF).
 
-ABB reference WI/2101649. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101649&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101649&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101649&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use WI/2101649.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2101649.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - WI - 2101649 - CB195 UPGRADE KIT FOR 6600 FCU: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-wi-2101649-cb195-upgrade-kit-for-6600-fcu-a9a7965aa7/480726fd19138129e645?asset=d5e255e22938c6a0d5f0bd8c55514ee10963d29a0fae31de6f1dd87ece4c042e)
+![ABB Drawing - WI - 2101649 - CB195 UPGRADE KIT FOR 6600 FCU: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b36acab1ec9fe026140fbb157214b940dc8fa0f936e341a559df0d21a9b78ee0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-wi-2101649-cb195-upgrade-kit-for-6600-fcu-a9a7965aa7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-wi-2101649-cb195-upgrade-kit-for-6600-fcu-a9a7965aa7)
 
 - WI/2101649.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

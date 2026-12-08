@@ -4,2187 +4,2440 @@
   "page": 68,
   "entries": [
     {
-      "id": "mennekes-article-1667",
-      "name": "Panel mounted socket with TwinCONTACT 1667",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277827",
+      "name": "DILM50(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 110 V 50 Hz, 120 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1667",
-      "recordPath": "equipment/mennekes-article-1667.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1667.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277827",
+      "recordPath": "equipment/eaton-article-277827.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277827.json"
     },
     {
-      "id": "mennekes-article-1669",
-      "name": "Panel mounted receptacle with TwinCONTACT 1669",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277829",
+      "name": "DILM50(220V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 220 V 50 Hz, 240 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1669",
-      "recordPath": "equipment/mennekes-article-1669.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1669.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277829",
+      "recordPath": "equipment/eaton-article-277829.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277829.json"
     },
     {
-      "id": "mennekes-article-1671",
-      "name": "Panel mounted receptacle with TwinCONTACT 1671",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277893",
+      "name": "DILM65(220V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 220 V 50 Hz, 240 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1671",
-      "recordPath": "equipment/mennekes-article-1671.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1671.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277893",
+      "recordPath": "equipment/eaton-article-277893.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277893.json"
     },
     {
-      "id": "mennekes-article-1672",
-      "name": "Panel mounted receptacle with TwinCONTACT 1672",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277891",
+      "name": "DILM65(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 110 V 50 Hz, 120 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1672",
-      "recordPath": "equipment/mennekes-article-1672.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1672.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277891",
+      "recordPath": "equipment/eaton-article-277891.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277891.json"
     },
     {
-      "id": "mennekes-article-1673",
-      "name": "Panel mounted receptacle with TwinCONTACT 1673",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277907",
+      "name": "DILM65(*V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, *V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1673",
-      "recordPath": "equipment/mennekes-article-1673.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1673.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277907",
+      "recordPath": "equipment/eaton-article-277907.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277907.json"
     },
     {
-      "id": "mennekes-article-1675",
-      "name": "Panel mounted receptacle with TwinCONTACT 1675",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277819",
+      "name": "DILM50(240V50HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 240 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1675",
-      "recordPath": "equipment/mennekes-article-1675.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1675.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277819",
+      "recordPath": "equipment/eaton-article-277819.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277819.json"
     },
     {
-      "id": "mennekes-article-1677",
-      "name": "Anbausteckdose mit TwinCONTACT 1677",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277823",
+      "name": "DILM50(115V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 115 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1677",
-      "recordPath": "equipment/mennekes-article-1677.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1677.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277823",
+      "recordPath": "equipment/eaton-article-277823.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277823.json"
     },
     {
-      "id": "mennekes-article-1678",
-      "name": "Panel mounted receptacle with TwinCONTACT 1678",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277885",
+      "name": "DILM65(24V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 24 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1678",
-      "recordPath": "equipment/mennekes-article-1678.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1678.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277885",
+      "recordPath": "equipment/eaton-article-277885.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277885.json"
     },
     {
-      "id": "mennekes-article-1679",
-      "name": "Panel mounted receptacle with TwinCONTACT 1679",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277870",
+      "name": "DILM50-22(230V50/60HZ) — Contactor, 380 V 400 V 22 kW, 2 N/O, 2 NC, 230 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1679",
-      "recordPath": "equipment/mennekes-article-1679.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1679.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277870",
+      "recordPath": "equipment/eaton-article-277870.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277870.json"
     },
     {
-      "id": "mennekes-article-1680",
-      "name": "Anbausteckdose mit TwinCONTACT 1680",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277806",
+      "name": "DILM40-22(230V50/60HZ) — Contactor, 380 V 400 V 18.5 kW, 2 N/O, 2 NC, 230 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1680",
-      "recordPath": "equipment/mennekes-article-1680.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1680.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277806",
+      "recordPath": "equipment/eaton-article-277806.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277806.json"
     },
     {
-      "id": "mennekes-article-1682",
-      "name": "Anbausteckdose mit TwinCONTACT 1682",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277783",
+      "name": "DILM40(RDC240) — Contactor, 3 pole, 380 V 400 V 18.5 kW, RDC 240: 200 - 240 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1682",
-      "recordPath": "equipment/mennekes-article-1682.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1682.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277783",
+      "recordPath": "equipment/eaton-article-277783.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277783.json"
     },
     {
-      "id": "mennekes-article-1700",
-      "name": "Anbausteckdose mit TwinCONTACT 1700",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277908",
+      "name": "DILM65(RDC24) — Contactor, 3 pole, 380 V 400 V 30 kW, RDC 24: 24 - 27 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1700",
-      "recordPath": "equipment/mennekes-article-1700.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1700.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277908",
+      "recordPath": "equipment/eaton-article-277908.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277908.json"
     },
     {
-      "id": "mennekes-article-1702",
-      "name": "Anbausteckdose mit TwinCONTACT 1702",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277775",
+      "name": "DILM40(380V50/60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 380 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1702",
-      "recordPath": "equipment/mennekes-article-1702.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1702.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277775",
+      "recordPath": "equipment/eaton-article-277775.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277775.json"
     },
     {
-      "id": "mennekes-article-1703",
-      "name": "Anbausteckdose mit TwinCONTACT 1703",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277864",
+      "name": "DILM50-22(400V50HZ,440V60HZ) — Contactor, 380 V 400 V 22 kW, 2 N/O, 2 NC, 400 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1703",
-      "recordPath": "equipment/mennekes-article-1703.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1703.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277864",
+      "recordPath": "equipment/eaton-article-277864.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277864.json"
     },
     {
-      "id": "mennekes-article-17014",
-      "name": "Anbausteckdose SCHUKO® 17014",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277898",
+      "name": "DILM65(24V50/60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 24 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-17014",
-      "recordPath": "equipment/mennekes-article-17014.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-17014.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277898",
+      "recordPath": "equipment/eaton-article-277898.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277898.json"
     },
     {
-      "id": "mennekes-article-1707",
-      "name": "Anbausteckdose mit TwinCONTACT 1707",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277772",
+      "name": "DILM40(110V50/60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 110 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1707",
-      "recordPath": "equipment/mennekes-article-1707.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1707.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277772",
+      "recordPath": "equipment/eaton-article-277772.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277772.json"
     },
     {
-      "id": "mennekes-article-17006",
-      "name": "Panel mounted receptacle SCHUKO® 17006",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277768",
+      "name": "DILM40(400V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 400 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-17006",
-      "recordPath": "equipment/mennekes-article-17006.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-17006.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277768",
+      "recordPath": "equipment/eaton-article-277768.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277768.json"
     },
     {
-      "id": "mennekes-article-1709",
-      "name": "Anbausteckdose mit TwinCONTACT 1709",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277910",
+      "name": "DILM65(RDC130) — Contactor, 3 pole, 380 V 400 V 30 kW, RDC 130: 110 - 130 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1709",
-      "recordPath": "equipment/mennekes-article-1709.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1709.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277910",
+      "recordPath": "equipment/eaton-article-277910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277910.json"
     },
     {
-      "id": "mennekes-article-1710",
-      "name": "Panel mounted receptacle with TwinCONTACT 1710",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277774",
+      "name": "DILM40(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 230 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1710",
-      "recordPath": "equipment/mennekes-article-1710.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1710.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277774",
+      "recordPath": "equipment/eaton-article-277774.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277774.json"
     },
     {
-      "id": "mennekes-article-1711",
-      "name": "Panel mounted receptacle with TwinCONTACT 1711",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277773",
+      "name": "DILM40(220V50/60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 220 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1711",
-      "recordPath": "equipment/mennekes-article-1711.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1711.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277773",
+      "recordPath": "equipment/eaton-article-277773.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277773.json"
     },
     {
-      "id": "mennekes-article-1713",
-      "name": "Panel mounted receptacle with TwinCONTACT 1713",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277770",
+      "name": "DILM40(24V50/60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 24 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1713",
-      "recordPath": "equipment/mennekes-article-1713.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1713.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277770",
+      "recordPath": "equipment/eaton-article-277770.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277770.json"
     },
     {
-      "id": "mennekes-article-1714",
-      "name": "Anbausteckdose mit TwinCONTACT 1714",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277779",
+      "name": "DILM40(*V60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, *V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1714",
-      "recordPath": "equipment/mennekes-article-1714.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1714.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277779",
+      "recordPath": "equipment/eaton-article-277779.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277779.json"
     },
     {
-      "id": "mennekes-article-1716",
-      "name": "Anbausteckdose mit TwinCONTACT 1716",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277836",
+      "name": "DILM50(110V50/60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 110 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1716",
-      "recordPath": "equipment/mennekes-article-1716.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1716.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277836",
+      "recordPath": "equipment/eaton-article-277836.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277836.json"
     },
     {
-      "id": "mennekes-article-1717",
-      "name": "Anbausteckdose mit TwinCONTACT 1717",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277831",
+      "name": "DILM50(380V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 380 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1717",
-      "recordPath": "equipment/mennekes-article-1717.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1717.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277831",
+      "recordPath": "equipment/eaton-article-277831.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277831.json"
     },
     {
-      "id": "mennekes-article-1733",
-      "name": "Panel mounted receptacle with TwinCONTACT 1733",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277876",
+      "name": "DILM50-22(RDC24) — Contactor, 380 V 400 V 22 kW, 2 N/O, 2 NC, RDC 24: 24 - 27 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1733",
-      "recordPath": "equipment/mennekes-article-1733.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1733.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277876",
+      "recordPath": "equipment/eaton-article-277876.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277876.json"
     },
     {
-      "id": "mennekes-article-1735",
-      "name": "Panel mounted socket with TwinCONTACT 1735",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277900",
+      "name": "DILM65(110V50/60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 110 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1735",
-      "recordPath": "equipment/mennekes-article-1735.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1735.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277900",
+      "recordPath": "equipment/eaton-article-277900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277900.json"
     },
     {
-      "id": "mennekes-article-1739",
-      "name": "Panel mounted socket with TwinCONTACT 1739",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277845",
+      "name": "DILM50(RDC60) — Contactor, 3 pole, 380 V 400 V 22 kW, RDC 60: 48 - 60 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1739",
-      "recordPath": "equipment/mennekes-article-1739.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1739.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277845",
+      "recordPath": "equipment/eaton-article-277845.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277845.json"
     },
     {
-      "id": "mennekes-article-1745",
-      "name": "Base semiempotrable con TwinCONTACT 1745",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277835",
+      "name": "DILM50(42V50/60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 42 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1745",
-      "recordPath": "equipment/mennekes-article-1745.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1745.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277835",
+      "recordPath": "equipment/eaton-article-277835.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277835.json"
     },
     {
-      "id": "mennekes-article-1747",
-      "name": "Panel mounted socket with TwinCONTACT 1747",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277821",
+      "name": "DILM50(24V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 24 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1747",
-      "recordPath": "equipment/mennekes-article-1747.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1747.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277821",
+      "recordPath": "equipment/eaton-article-277821.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277821.json"
     },
     {
-      "id": "mennekes-article-1786",
-      "name": "Panel mounted receptacle with TwinCONTACT 1786",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277800",
+      "name": "DILM40-22(400V50HZ,440V60HZ) — Contactor, 380 V 400 V 18.5 kW, 2 N/O, 2 NC, 400 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1786",
-      "recordPath": "equipment/mennekes-article-1786.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1786.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277800",
+      "recordPath": "equipment/eaton-article-277800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277800.json"
     },
     {
-      "id": "mennekes-article-1790",
-      "name": "Inbouwcontactdoos met TwinCONTACT 1790",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277844",
+      "name": "DILM50(RDC24) — Contactor, 3 pole, 380 V 400 V 22 kW, RDC 24: 24 - 27 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1790",
-      "recordPath": "equipment/mennekes-article-1790.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1790.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277844",
+      "recordPath": "equipment/eaton-article-277844.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277844.json"
     },
     {
-      "id": "mennekes-article-1792",
-      "name": "Panel mounted socket with TwinCONTACT 1792",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277781",
+      "name": "DILM40(RDC60) — Contactor, 3 pole, 380 V 400 V 18.5 kW, RDC 60: 48 - 60 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1792",
-      "recordPath": "equipment/mennekes-article-1792.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1792.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277781",
+      "recordPath": "equipment/eaton-article-277781.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277781.json"
     },
     {
-      "id": "mennekes-article-1793",
-      "name": "Inbouwcontactdoos TwinCONTACT 1793",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277824",
+      "name": "DILM50(208V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 208 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1793",
-      "recordPath": "equipment/mennekes-article-1793.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1793.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277824",
+      "recordPath": "equipment/eaton-article-277824.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277824.json"
     },
     {
-      "id": "mennekes-article-1798",
-      "name": "Panel mounted receptacle with TwinCONTACT 1798",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277909",
+      "name": "DILM65(RDC60) — Contactor, 3 pole, 380 V 400 V 30 kW, RDC 60: 48 - 60 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1798",
-      "recordPath": "equipment/mennekes-article-1798.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1798.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277909",
+      "recordPath": "equipment/eaton-article-277909.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277909.json"
     },
     {
-      "id": "mennekes-article-1800",
-      "name": "Anbausteckdose mit TwinCONTACT 1800",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277895",
+      "name": "DILM65(380V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 380 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1800",
-      "recordPath": "equipment/mennekes-article-1800.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1800.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277895",
+      "recordPath": "equipment/eaton-article-277895.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277895.json"
     },
     {
-      "id": "mennekes-article-1803",
-      "name": "Panel mounted receptacle with TwinCONTACT 1803",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277817",
+      "name": "DILM50(24V50HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 24 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1803",
-      "recordPath": "equipment/mennekes-article-1803.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1803.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277817",
+      "recordPath": "equipment/eaton-article-277817.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277817.json"
     },
     {
-      "id": "mennekes-article-1804",
-      "name": "Panel mounted receptacle with TwinCONTACT 1804",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277839",
+      "name": "DILM50(380V50/60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 380 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1804",
-      "recordPath": "equipment/mennekes-article-1804.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1804.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277839",
+      "recordPath": "equipment/eaton-article-277839.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277839.json"
     },
     {
-      "id": "mennekes-article-1806",
-      "name": "Panel mounted receptacle with TwinCONTACT 1806",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277901",
+      "name": "DILM65(220V50/60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 220 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1806",
-      "recordPath": "equipment/mennekes-article-1806.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1806.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277901",
+      "recordPath": "equipment/eaton-article-277901.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277901.json"
     },
     {
-      "id": "mennekes-article-1809",
-      "name": "Panel mounted receptacle with TwinCONTACT 1809",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277812",
+      "name": "DILM40-22(RDC24) — Contactor, 380 V 400 V 18.5 kW, 2 N/O, 2 NC, RDC 24: 24 - 27 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1809",
-      "recordPath": "equipment/mennekes-article-1809.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1809.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277812",
+      "recordPath": "equipment/eaton-article-277812.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277812.json"
     },
     {
-      "id": "mennekes-article-1813",
-      "name": "Panel mounted receptacle with TwinCONTACT 1813",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277767",
+      "name": "DILM40(380V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 380 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1813",
-      "recordPath": "equipment/mennekes-article-1813.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1813.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277767",
+      "recordPath": "equipment/eaton-article-277767.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277767.json"
     },
     {
-      "id": "mennekes-article-1815",
-      "name": "Panel mounted receptacle with TwinCONTACT 1815",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277825",
+      "name": "DILM50(600V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 600 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1815",
-      "recordPath": "equipment/mennekes-article-1815.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1815.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277825",
+      "recordPath": "equipment/eaton-article-277825.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277825.json"
     },
     {
-      "id": "mennekes-article-1816",
-      "name": "Anbausteckdose mit TwinCONTACT 1816",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277834",
+      "name": "DILM50(24V50/60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 24 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1816",
-      "recordPath": "equipment/mennekes-article-1816.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1816.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277834",
+      "recordPath": "equipment/eaton-article-277834.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277834.json"
     },
     {
-      "id": "mennekes-article-20148a",
-      "name": "Panel mounted receptacle 20148A",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277902",
+      "name": "DILM65(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 230 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-20148a",
-      "recordPath": "equipment/mennekes-article-20148a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-20148a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277902",
+      "recordPath": "equipment/eaton-article-277902.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277902.json"
     },
     {
-      "id": "mennekes-article-205a",
-      "name": "Panel mounted receptacle 205A",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277832",
+      "name": "DILM50(400V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 400 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-205a",
-      "recordPath": "equipment/mennekes-article-205a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-205a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277832",
+      "recordPath": "equipment/eaton-article-277832.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277832.json"
     },
     {
-      "id": "mennekes-article-21160a",
-      "name": "Panel mounted socket 21160A",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277782",
+      "name": "DILM40(RDC130) — Contactor, 3 pole, 380 V 400 V 18.5 kW, RDC 130: 110 - 130 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21160a",
-      "recordPath": "equipment/mennekes-article-21160a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21160a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277782",
+      "recordPath": "equipment/eaton-article-277782.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277782.json"
     },
     {
-      "id": "mennekes-article-212a",
-      "name": "Panel mounted receptacle 212A",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277780",
+      "name": "DILM40(RDC24) — Contactor, 3 pole, 380 V 400 V 18.5 kW, RDC 24: 24 - 27 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-212a",
-      "recordPath": "equipment/mennekes-article-212a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-212a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277780",
+      "recordPath": "equipment/eaton-article-277780.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277780.json"
     },
     {
-      "id": "mennekes-article-209a",
-      "name": "Panel mounted receptacle 209A",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277818",
+      "name": "DILM50(48V50HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 48 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-209a",
-      "recordPath": "equipment/mennekes-article-209a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-209a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277818",
+      "recordPath": "equipment/eaton-article-277818.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277818.json"
     },
     {
-      "id": "mennekes-article-3031",
-      "name": "Panel mounted receptacle 3031",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277837",
+      "name": "DILM50(220V50/60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 220 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3031",
-      "recordPath": "equipment/mennekes-article-3031.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3031.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277837",
+      "recordPath": "equipment/eaton-article-277837.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277837.json"
     },
     {
-      "id": "mennekes-article-216a",
-      "name": "Panel mounted socket 216A",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277838",
+      "name": "DILM50(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 230 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-216a",
-      "recordPath": "equipment/mennekes-article-216a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-216a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277838",
+      "recordPath": "equipment/eaton-article-277838.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277838.json"
     },
     {
-      "id": "mennekes-article-3049",
-      "name": "Panel mounted receptacles with TwinCONTACT 3049",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277798",
+      "name": "DILM40-22(230V50HZ,240V60HZ) — Contactor, 380 V 400 V 18.5 kW, 2 N/O, 2 NC, 230 V 50 Hz, 240 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3049",
-      "recordPath": "equipment/mennekes-article-3049.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3049.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277798",
+      "recordPath": "equipment/eaton-article-277798.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277798.json"
     },
     {
-      "id": "mennekes-article-2180a",
-      "name": "Panel mounted receptacle 2180A",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277846",
+      "name": "DILM50(RDC130) — Contactor, 3 pole, 380 V 400 V 22 kW, RDC 130: 110 - 130 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-2180a",
-      "recordPath": "equipment/mennekes-article-2180a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-2180a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277846",
+      "recordPath": "equipment/eaton-article-277846.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277846.json"
     },
     {
-      "id": "mennekes-article-3157",
-      "name": "Anbausteckdose mit TwinCONTACT 3157",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277926",
+      "name": "DILM65-22(230V50HZ,240V60HZ) — Contactor, 380 V 400 V 30 kW, 2 N/O, 2 NC, 230 V 50 Hz, 240 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3157",
-      "recordPath": "equipment/mennekes-article-3157.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3157.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277926",
+      "recordPath": "equipment/eaton-article-277926.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277926.json"
     },
     {
-      "id": "mennekes-article-3197",
-      "name": "Anbausteckdose 3197",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277771",
+      "name": "DILM40(42V50/60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 42 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3197",
-      "recordPath": "equipment/mennekes-article-3197.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3197.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277771",
+      "recordPath": "equipment/eaton-article-277771.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277771.json"
     },
     {
-      "id": "mennekes-article-3566",
-      "name": "Panel mounted receptacle with TwinCONTACT 3566",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277847",
+      "name": "DILM50(RDC240) — Contactor, 3 pole, 380 V 400 V 22 kW, RDC 240: 200 - 240 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3566",
-      "recordPath": "equipment/mennekes-article-3566.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3566.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277847",
+      "recordPath": "equipment/eaton-article-277847.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277847.json"
     },
     {
-      "id": "mennekes-article-3380",
-      "name": "Panel mounted receptacle 3380",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277776",
+      "name": "DILM40(TVC100) — Contactor, 3 pole, 380 V 400 V 18.5 kW, TVC100: 100 V 50 Hz/100-110 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3380",
-      "recordPath": "equipment/mennekes-article-3380.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3380.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277776",
+      "recordPath": "equipment/eaton-article-277776.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277776.json"
     },
     {
-      "id": "mennekes-article-3575",
-      "name": "Panel mounted socket 3575",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277884",
+      "name": "DILM65(500V50HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 500 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3575",
-      "recordPath": "equipment/mennekes-article-3575.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3575.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277884",
+      "recordPath": "equipment/eaton-article-277884.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277884.json"
     },
     {
-      "id": "mennekes-article-7504",
-      "name": "Panel mounted receptacle 7504",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277965",
+      "name": "DILMC40(230V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 230 V 50 Hz, 240 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7504",
-      "recordPath": "equipment/mennekes-article-7504.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7504.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277965",
+      "recordPath": "equipment/eaton-article-277965.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277965.json"
     },
     {
-      "id": "mennekes-article-7520",
-      "name": "Panel mounted receptacle 7520",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277889",
+      "name": "DILM65(600V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 600 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7520",
-      "recordPath": "equipment/mennekes-article-7520.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7520.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277889",
+      "recordPath": "equipment/eaton-article-277889.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277889.json"
     },
     {
-      "id": "mennekes-article-7512",
-      "name": "Anbausteckdose 7512",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277842",
+      "name": "DILM50(*V50HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, *V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7512",
-      "recordPath": "equipment/mennekes-article-7512.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7512.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277842",
+      "recordPath": "equipment/eaton-article-277842.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277842.json"
     },
     {
-      "id": "mennekes-article-7521",
-      "name": "Panel mounted receptacle 7521",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277840",
+      "name": "DILM50(TVC100) — Contactor, 3 pole, 380 V 400 V 22 kW, TVC100: 100 V 50 Hz/100-110 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7521",
-      "recordPath": "equipment/mennekes-article-7521.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7521.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277840",
+      "recordPath": "equipment/eaton-article-277840.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277840.json"
     },
     {
-      "id": "mennekes-article-851",
-      "name": "Anbausteckdose 851",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277883",
+      "name": "DILM65(240V50HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 240 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-851",
-      "recordPath": "equipment/mennekes-article-851.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-851.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277883",
+      "recordPath": "equipment/eaton-article-277883.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277883.json"
     },
     {
-      "id": "mennekes-article-7524",
-      "name": "Panel mounted receptacle 7524",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277841",
+      "name": "DILM50(TVC200) — Contactor, 3 pole, 380 V 400 V 22 kW, TVC200: 200 V 50 Hz/200-220 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7524",
-      "recordPath": "equipment/mennekes-article-7524.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7524.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277841",
+      "recordPath": "equipment/eaton-article-277841.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277841.json"
     },
     {
-      "id": "mennekes-article-858",
-      "name": "Panel mounted socket 858",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277906",
+      "name": "DILM65(*V50HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, *V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-858",
-      "recordPath": "equipment/mennekes-article-858.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-858.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277906",
+      "recordPath": "equipment/eaton-article-277906.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277906.json"
     },
     {
-      "id": "mennekes-article-903",
-      "name": "Panel mounted receptacle 903",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277992",
+      "name": "DILMC50(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 110 V 50 Hz, 120 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-903",
-      "recordPath": "equipment/mennekes-article-903.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-903.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277992",
+      "recordPath": "equipment/eaton-article-277992.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277992.json"
     },
     {
-      "id": "mennekes-article-7531",
-      "name": "Panel mounted socket 7531",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277934",
+      "name": "DILM65-22(230V50/60HZ) — Contactor, 380 V 400 V 30 kW, 2 N/O, 2 NC, 230 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7531",
-      "recordPath": "equipment/mennekes-article-7531.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7531.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277934",
+      "recordPath": "equipment/eaton-article-277934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277934.json"
     },
     {
-      "id": "mennekes-article-70276",
-      "name": "EverGUM combination unit 70276",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277940",
+      "name": "DILM65-22(RDC24) — Contactor, 380 V 400 V 30 kW, 2 N/O, 2 NC, RDC 24: 24 - 27 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70276",
-      "recordPath": "equipment/mennekes-article-70276.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70276.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277940",
+      "recordPath": "equipment/eaton-article-277940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277940.json"
     },
     {
-      "id": "mennekes-article-70349",
-      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70349",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277903",
+      "name": "DILM65(380V50/60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 380 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70349",
-      "recordPath": "equipment/mennekes-article-70349.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70349.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277903",
+      "recordPath": "equipment/eaton-article-277903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277903.json"
     },
     {
-      "id": "mennekes-article-70350",
-      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70350",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277955",
+      "name": "DILMC40(48V50HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 48 V 50 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70350",
-      "recordPath": "equipment/mennekes-article-70350.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70350.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277955",
+      "recordPath": "equipment/eaton-article-277955.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277955.json"
     },
     {
-      "id": "mennekes-article-70351",
-      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70351",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277960",
+      "name": "DILMC40(115V60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 115 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70351",
-      "recordPath": "equipment/mennekes-article-70351.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70351.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277960",
+      "recordPath": "equipment/eaton-article-277960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277960.json"
     },
     {
-      "id": "mennekes-article-70352",
-      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70352",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277962",
+      "name": "DILMC40(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 110 V 50 Hz, 120 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70352",
-      "recordPath": "equipment/mennekes-article-70352.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70352.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277962",
+      "recordPath": "equipment/eaton-article-277962.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277962.json"
     },
     {
-      "id": "mennekes-article-70410",
-      "name": "EverGUM receptacle combination with RCD type A 70410",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277904",
+      "name": "DILM65(TVC100) — Contactor, 3 pole, 380 V 400 V 30 kW, TVC100: 100 V 50 Hz/100-110 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70410",
-      "recordPath": "equipment/mennekes-article-70410.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70410.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277904",
+      "recordPath": "equipment/eaton-article-277904.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277904.json"
     },
     {
-      "id": "mennekes-article-70412",
-      "name": "EverGUM receptacle combination with RCD type A 70412",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277911",
+      "name": "DILM65(RDC240) — Contactor, 3 pole, 380 V 400 V 30 kW, RDC 240: 200 - 240 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70412",
-      "recordPath": "equipment/mennekes-article-70412.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70412.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277911",
+      "recordPath": "equipment/eaton-article-277911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277911.json"
     },
     {
-      "id": "mennekes-article-70416",
-      "name": "EverGUM receptacle combination with RCD type A 70416",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277928",
+      "name": "DILM65-22(400V50HZ,440V60HZ) — Contactor, 380 V 400 V 30 kW, 2 N/O, 2 NC, 400 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70416",
-      "recordPath": "equipment/mennekes-article-70416.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70416.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277928",
+      "recordPath": "equipment/eaton-article-277928.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277928.json"
     },
     {
-      "id": "mennekes-article-70433",
-      "name": "EverGUM combination unit 70433",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277995",
+      "name": "DILMC50(230V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 230 V 50 Hz, 240 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70433",
-      "recordPath": "equipment/mennekes-article-70433.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70433.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277995",
+      "recordPath": "equipment/eaton-article-277995.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277995.json"
     },
     {
-      "id": "mennekes-article-70434",
-      "name": "EverGUM combination unit 70434",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277777",
+      "name": "DILM40(TVC200) — Contactor, 3 pole, 380 V 400 V 18.5 kW, TVC200: 200 V 50 Hz/200-220 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70434",
-      "recordPath": "equipment/mennekes-article-70434.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70434.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277777",
+      "recordPath": "equipment/eaton-article-277777.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277777.json"
     },
     {
-      "id": "mennekes-article-70435",
-      "name": "EverGUM combination unit 70435",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277899",
+      "name": "DILM65(42V50/60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 42 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70435",
-      "recordPath": "equipment/mennekes-article-70435.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70435.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277899",
+      "recordPath": "equipment/eaton-article-277899.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277899.json"
     },
     {
-      "id": "mennekes-article-70436",
-      "name": "EverGUM combination unit with RCD type A 70436",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277969",
+      "name": "DILMC40(24V50/60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 24 V 50/60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70436",
-      "recordPath": "equipment/mennekes-article-70436.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70436.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277969",
+      "recordPath": "equipment/eaton-article-277969.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277969.json"
     },
     {
-      "id": "mennekes-article-70437",
-      "name": "EverGUM receptacle combination with RCD type A 70437",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277882",
+      "name": "DILM65(48V50HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 48 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70437",
-      "recordPath": "equipment/mennekes-article-70437.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70437.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277882",
+      "recordPath": "equipment/eaton-article-277882.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277882.json"
     },
     {
-      "id": "mennekes-article-70438",
-      "name": "EverGUM receptacle combination with RCD type A 70438",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277881",
+      "name": "DILM65(24V50HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 24 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70438",
-      "recordPath": "equipment/mennekes-article-70438.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70438.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277881",
+      "recordPath": "equipment/eaton-article-277881.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277881.json"
     },
     {
-      "id": "mennekes-article-70439",
-      "name": "EverGUM combination unit with RCD type A 70439",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277973",
+      "name": "DILMC40(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, 230 V 50/60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70439",
-      "recordPath": "equipment/mennekes-article-70439.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70439.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277973",
+      "recordPath": "equipment/eaton-article-277973.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277973.json"
     },
     {
-      "id": "mennekes-article-70442",
-      "name": "Caja combinada EverGUM con interruptor diferencial tipo A 70442",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277778",
+      "name": "DILM40(*V50HZ) — Contactor, 3 pole, 380 V 400 V 18.5 kW, *V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70442",
-      "recordPath": "equipment/mennekes-article-70442.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70442.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277778",
+      "recordPath": "equipment/eaton-article-277778.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277778.json"
     },
     {
-      "id": "mennekes-article-70443",
-      "name": "EverGUM combination unit with RCD type A 70443",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277888",
+      "name": "DILM65(208V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 208 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70443",
-      "recordPath": "equipment/mennekes-article-70443.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70443.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277888",
+      "recordPath": "equipment/eaton-article-277888.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277888.json"
     },
     {
-      "id": "mennekes-article-70444",
-      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70444",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277905",
+      "name": "DILM65(TVC200) — Contactor, 3 pole, 380 V 400 V 30 kW, TVC200: 200 V 50 Hz/200-220 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70444",
-      "recordPath": "equipment/mennekes-article-70444.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70444.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277905",
+      "recordPath": "equipment/eaton-article-277905.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277905.json"
     },
     {
-      "id": "mennekes-article-70446",
-      "name": "EverGUM receptacle combination 70446",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277979",
+      "name": "DILMC40(RDC24) — Contactor, 3 pole, 380 V 400 V 18.5 kW, RDC 24: 24 - 27 V DC, DC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70446",
-      "recordPath": "equipment/mennekes-article-70446.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70446.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277979",
+      "recordPath": "equipment/eaton-article-277979.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277979.json"
     },
     {
-      "id": "mennekes-article-70447",
-      "name": "EverGUM® Steckdosenkombination 70447",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277887",
+      "name": "DILM65(115V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 115 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70447",
-      "recordPath": "equipment/mennekes-article-70447.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70447.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277887",
+      "recordPath": "equipment/eaton-article-277887.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277887.json"
     },
     {
-      "id": "mennekes-article-70448",
-      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70448",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-277896",
+      "name": "DILM65(400V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 400 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70448",
-      "recordPath": "equipment/mennekes-article-70448.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70448.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-277896",
+      "recordPath": "equipment/eaton-article-277896.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-277896.json"
     },
     {
-      "id": "mennekes-article-70449",
-      "name": "Portable combination unit with RCD type A 70449",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290058",
+      "name": "DILM15-10(230V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 230 V 50 Hz, 240 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70449",
-      "recordPath": "equipment/mennekes-article-70449.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70449.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290058",
+      "recordPath": "equipment/eaton-article-290058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290058.json"
     },
     {
-      "id": "mennekes-article-70531",
-      "name": "EverGUM receptacle combination with RCD type A 70531",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290055",
+      "name": "DILM15-10(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 110 V 50 Hz, 120 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70531",
-      "recordPath": "equipment/mennekes-article-70531.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70531.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290055",
+      "recordPath": "equipment/eaton-article-290055.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290055.json"
     },
     {
-      "id": "mennekes-article-70702",
-      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70702",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290090",
+      "name": "DILM15-01(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 110 V 50 Hz, 120 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70702",
-      "recordPath": "equipment/mennekes-article-70702.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70702.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290090",
+      "recordPath": "equipment/eaton-article-290090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290090.json"
     },
     {
-      "id": "mennekes-article-70724",
-      "name": "EverGUM combination unit with RCD type A 70724",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290062",
+      "name": "DILM15-10(24V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 24 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70724",
-      "recordPath": "equipment/mennekes-article-70724.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70724.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290062",
+      "recordPath": "equipment/eaton-article-290062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290062.json"
     },
     {
-      "id": "mennekes-article-910020",
-      "name": "AMAXX® Steckdosenkombination 910020",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290061",
+      "name": "DILM15-10(415V50HZ,480V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 415 V 50 Hz, 480 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910020",
-      "recordPath": "equipment/mennekes-article-910020.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910020.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290061",
+      "recordPath": "equipment/eaton-article-290061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290061.json"
     },
     {
-      "id": "mennekes-article-910030",
-      "name": "AMAXX receptacle combination with RCD type A 910030",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290047",
+      "name": "DILM15-10(240V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 240 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910030",
-      "recordPath": "equipment/mennekes-article-910030.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910030.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290047",
+      "recordPath": "equipment/eaton-article-290047.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290047.json"
     },
     {
-      "id": "mennekes-article-910031",
-      "name": "AMAXX receptacle combination 910031",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290066",
+      "name": "DILM15-10(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 230 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910031",
-      "recordPath": "equipment/mennekes-article-910031.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910031.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290066",
+      "recordPath": "equipment/eaton-article-290066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290066.json"
     },
     {
-      "id": "mennekes-article-910032",
-      "name": "AMAXX receptacle combination 910032",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290053",
+      "name": "DILM15-10(600V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 600 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910032",
-      "recordPath": "equipment/mennekes-article-910032.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910032.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290053",
+      "recordPath": "equipment/eaton-article-290053.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290053.json"
     },
     {
-      "id": "mennekes-article-920005",
-      "name": "AMAXX receptacle combination 920005",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290067",
+      "name": "DILM15-10(380V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 380 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920005",
-      "recordPath": "equipment/mennekes-article-920005.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920005.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290067",
+      "recordPath": "equipment/eaton-article-290067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290067.json"
     },
     {
-      "id": "mennekes-article-920011",
-      "name": "AMAXX® Steckdosenkombination 920011",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290080",
+      "name": "DILM15-01(24V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 24 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920011",
-      "recordPath": "equipment/mennekes-article-920011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920011.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290080",
+      "recordPath": "equipment/eaton-article-290080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290080.json"
     },
     {
-      "id": "mennekes-article-920017",
-      "name": "AMAXX receptacle combination 920017",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-278039",
+      "name": "DILMC65(RDC24) — Contactor, 3 pole, 380 V 400 V 30 kW, RDC 24: 24 - 27 V DC, DC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920017",
-      "recordPath": "equipment/mennekes-article-920017.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920017.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278039",
+      "recordPath": "equipment/eaton-article-278039.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278039.json"
     },
     {
-      "id": "mennekes-article-920027",
-      "name": "AMAXX receptacle combination 920027",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290081",
+      "name": "DILM15-01(48V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 48 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920027",
-      "recordPath": "equipment/mennekes-article-920027.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920027.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290081",
+      "recordPath": "equipment/eaton-article-290081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290081.json"
     },
     {
-      "id": "mennekes-article-920032",
-      "name": "AMAXX® Steckdosenkombination 920032",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290045",
+      "name": "DILM15-10(24V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 24 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920032",
-      "recordPath": "equipment/mennekes-article-920032.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920032.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290045",
+      "recordPath": "equipment/eaton-article-290045.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290045.json"
     },
     {
-      "id": "mennekes-article-920033",
-      "name": "AMAXX® Steckdosenkombination mit FI Typ A 920033",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290060",
+      "name": "DILM15-10(400V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 400 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920033",
-      "recordPath": "equipment/mennekes-article-920033.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920033.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290060",
+      "recordPath": "equipment/eaton-article-290060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290060.json"
     },
     {
-      "id": "mennekes-article-920034",
-      "name": "AMAXX® Steckdosenkombination 920034",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290052",
+      "name": "DILM15-10(208V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 208 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920034",
-      "recordPath": "equipment/mennekes-article-920034.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920034.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290052",
+      "recordPath": "equipment/eaton-article-290052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290052.json"
     },
     {
-      "id": "mennekes-article-920035",
-      "name": "AMAXX® Steckdosenkombination mit FI Typ A 920035",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290089",
+      "name": "DILM15-01(42V50HZ,48V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 42 V 50 Hz, 48 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920035",
-      "recordPath": "equipment/mennekes-article-920035.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920035.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290089",
+      "recordPath": "equipment/eaton-article-290089.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290089.json"
     },
     {
-      "id": "mennekes-article-920036",
-      "name": "AMAXX® Steckdosenkombination mit FI Typ A 920036",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290082",
+      "name": "DILM15-01(240V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 240 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920036",
-      "recordPath": "equipment/mennekes-article-920036.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920036.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290082",
+      "recordPath": "equipment/eaton-article-290082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290082.json"
     },
     {
-      "id": "mennekes-article-920037",
-      "name": "AMAXX® combination unit with RCD type A 920037",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290057",
+      "name": "DILM15-10(220V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 220 V 50 Hz, 240 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920037",
-      "recordPath": "equipment/mennekes-article-920037.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920037.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290057",
+      "recordPath": "equipment/eaton-article-290057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290057.json"
     },
     {
-      "id": "mennekes-article-920038",
-      "name": "AMAXX receptacle combination with RCD type A 920038",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290046",
+      "name": "DILM15-10(48V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 48 V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920038",
-      "recordPath": "equipment/mennekes-article-920038.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920038.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290046",
+      "recordPath": "equipment/eaton-article-290046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290046.json"
     },
     {
-      "id": "mennekes-article-920080",
-      "name": "AMAXX receptacle combination with RCD type B 920080",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290064",
+      "name": "DILM15-10(110V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 110 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920080",
-      "recordPath": "equipment/mennekes-article-920080.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920080.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290064",
+      "recordPath": "equipment/eaton-article-290064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290064.json"
     },
     {
-      "id": "mennekes-article-920081",
-      "name": "AMAXX® Steckdosenkombination mit FI Typ B 920081",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290054",
+      "name": "DILM15-10(42V50HZ,48V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 42 V 50 Hz, 48 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920081",
-      "recordPath": "equipment/mennekes-article-920081.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920081.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290054",
+      "recordPath": "equipment/eaton-article-290054.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290054.json"
     },
     {
-      "id": "mennekes-article-92386",
-      "name": "DELTA-BOX 92386",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290073",
+      "name": "DILM15-10(24VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 24 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92386",
-      "recordPath": "equipment/mennekes-article-92386.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92386.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290073",
+      "recordPath": "equipment/eaton-article-290073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290073.json"
     },
     {
-      "id": "mennekes-article-92908",
-      "name": "DELTA-BOX receptacle combination 92908",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290065",
+      "name": "DILM15-10(220V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 220 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92908",
-      "recordPath": "equipment/mennekes-article-92908.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92908.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290065",
+      "recordPath": "equipment/eaton-article-290065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290065.json"
     },
     {
-      "id": "mennekes-article-92909",
-      "name": "DELTA-BOX combination unit 92909",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290049",
+      "name": "DILM15-10(24V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 24 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92909",
-      "recordPath": "equipment/mennekes-article-92909.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92909.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290049",
+      "recordPath": "equipment/eaton-article-290049.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290049.json"
     },
     {
-      "id": "mennekes-article-92913",
-      "name": "DELTA-BOX receptacle combination 92913",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290087",
+      "name": "DILM15-01(208V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 208 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92913",
-      "recordPath": "equipment/mennekes-article-92913.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92913.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290087",
+      "recordPath": "equipment/eaton-article-290087.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290087.json"
     },
     {
-      "id": "mennekes-article-92914",
-      "name": "DELTA-BOX combination unit 92914",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290056",
+      "name": "DILM15-10(190V50HZ,220V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 190 V 50 Hz, 220 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92914",
-      "recordPath": "equipment/mennekes-article-92914.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92914.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290056",
+      "recordPath": "equipment/eaton-article-290056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290056.json"
     },
     {
-      "id": "mennekes-article-930003",
-      "name": "AMAXX® combination unit 930003",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-278003",
+      "name": "DILMC50(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 22 kW, 230 V 50/60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-930003",
-      "recordPath": "equipment/mennekes-article-930003.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-930003.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278003",
+      "recordPath": "equipment/eaton-article-278003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278003.json"
     },
     {
-      "id": "mennekes-article-930011",
-      "name": "AMAXX® Steckdosenkombination 930011",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290091",
+      "name": "DILM15-01(190V50HZ,220V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 190 V 50 Hz, 220 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-930011",
-      "recordPath": "equipment/mennekes-article-930011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-930011.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290091",
+      "recordPath": "equipment/eaton-article-290091.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290091.json"
     },
     {
-      "id": "mennekes-article-930024",
-      "name": "AMAXX receptacle combination with RCD type A 930024",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290077",
+      "name": "DILM15-10(220VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 220 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-930024",
-      "recordPath": "equipment/mennekes-article-930024.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-930024.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290077",
+      "recordPath": "equipment/eaton-article-290077.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290077.json"
     },
     {
-      "id": "mennekes-article-930025",
-      "name": "AMAXX® Steckdosenkombination mit FI Typ A 930025",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290070",
+      "name": "DILM15-10(*V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, *V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-930025",
-      "recordPath": "equipment/mennekes-article-930025.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-930025.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290070",
+      "recordPath": "equipment/eaton-article-290070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290070.json"
     },
     {
-      "id": "mennekes-article-940005",
-      "name": "AMAXX® combination unit with RCD type A 940005",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290078",
+      "name": "DILM15-10(*VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, *V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-940005",
-      "recordPath": "equipment/mennekes-article-940005.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-940005.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290078",
+      "recordPath": "equipment/eaton-article-290078.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290078.json"
     },
     {
-      "id": "mennekes-article-940010",
-      "name": "AMAXX receptacle combination with RCD type A 940010",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-278022",
+      "name": "DILMC65(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 110 V 50 Hz, 120 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF",
-        "ZIP"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-940010",
-      "recordPath": "equipment/mennekes-article-940010.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-940010.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278022",
+      "recordPath": "equipment/eaton-article-278022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278022.json"
     },
     {
-      "id": "mennekes-article-940016",
-      "name": "AMAXX® Steckdosenkombination mit FI Typ A 940016",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290072",
+      "name": "DILM15-10(12VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 12 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-940016",
-      "recordPath": "equipment/mennekes-article-940016.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-940016.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290072",
+      "recordPath": "equipment/eaton-article-290072.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290072.json"
     },
     {
-      "id": "mennekes-article-940080",
-      "name": "AMAXX® Steckdosenkombination mit FI Typ B 940080",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290059",
+      "name": "DILM15-10(380V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 380 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-940080",
-      "recordPath": "equipment/mennekes-article-940080.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-940080.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290059",
+      "recordPath": "equipment/eaton-article-290059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290059.json"
     },
     {
-      "id": "mennekes-article-94356ge",
-      "name": "3KRAFT® 94356GE",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290069",
+      "name": "DILM15-10(TVC200) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, TVC200: 200 V 50 Hz/200-220 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94356ge",
-      "recordPath": "equipment/mennekes-article-94356ge.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94356ge.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290069",
+      "recordPath": "equipment/eaton-article-290069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290069.json"
     },
     {
-      "id": "mennekes-article-94357ro",
-      "name": "3KRAFT® 94357RO",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290074",
+      "name": "DILM15-10(48VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 48 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94357ro",
-      "recordPath": "equipment/mennekes-article-94357ro.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94357ro.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290074",
+      "recordPath": "equipment/eaton-article-290074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290074.json"
     },
     {
-      "id": "mennekes-article-94556ge",
-      "name": "AirKRAFT® 94556GE",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-278033",
+      "name": "DILMC65(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 230 V 50/60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94556ge",
-      "recordPath": "equipment/mennekes-article-94556ge.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94556ge.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278033",
+      "recordPath": "equipment/eaton-article-278033.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278033.json"
     },
     {
-      "id": "mennekes-article-94557ro",
-      "name": "AirKRAFT® 94557RO",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-278009",
+      "name": "DILMC50(RDC24) — Contactor, 3 pole, 380 V 400 V 22 kW, RDC 24: 24 - 27 V DC, DC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94557ro",
-      "recordPath": "equipment/mennekes-article-94557ro.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94557ro.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278009",
+      "recordPath": "equipment/eaton-article-278009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278009.json"
     },
     {
-      "id": "mennekes-article-94559ge",
-      "name": "AirKRAFT® 94559GE",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-278015",
+      "name": "DILMC65(48V50HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 48 V 50 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94559ge",
-      "recordPath": "equipment/mennekes-article-94559ge.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94559ge.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278015",
+      "recordPath": "equipment/eaton-article-278015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278015.json"
     },
     {
-      "id": "mennekes-article-948070",
-      "name": "AMAXX® Steckdosenkombination mit eichrechtskonformem Energiezähler und mit FI Typ A 948070",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-278025",
+      "name": "DILMC65(230V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 30 kW, 230 V 50 Hz, 240 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-948070",
-      "recordPath": "equipment/mennekes-article-948070.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-948070.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278025",
+      "recordPath": "equipment/eaton-article-278025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278025.json"
     },
     {
-      "id": "mennekes-article-9500118rt",
-      "name": "EverBOX® Grip PRCD-S mit FI Typ B 9500118RT",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-290093",
+      "name": "DILM15-01(230V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 230 V 50 Hz, 240 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9500118rt",
-      "recordPath": "equipment/mennekes-article-9500118rt.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9500118rt.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290093",
+      "recordPath": "equipment/eaton-article-290093.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290093.json"
     },
     {
-      "id": "mennekes-article-960060",
-      "name": "AMAXX s receptacle combination with RCD type A 960060",
-      "manufacturer": "MENNEKES",
+      "id": "eaton-article-292892",
+      "name": "DILEEM-10-G(125VDC) — Contactor, 125 V DC, 3 pole, 380 V 400 V, 3 kW, Contacts N/O = Normally open= 1 N/O, Screw terminals, DC operation",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-960060",
-      "recordPath": "equipment/mennekes-article-960060.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-960060.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292892",
+      "recordPath": "equipment/eaton-article-292892.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292892.json"
     },
     {
-      "id": "schneider-electric-article-lv432476",
-      "name": "LV432476 — Long rear connections, ComPacT NSX, EasyPact CVS, 630A, set of 2 parts",
+      "id": "eaton-article-290101",
+      "name": "DILM15-01(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 230 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290101",
+      "recordPath": "equipment/eaton-article-290101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290101.json"
+    },
+    {
+      "id": "eaton-article-290099",
+      "name": "DILM15-01(110V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 110 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290099",
+      "recordPath": "equipment/eaton-article-290099.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290099.json"
+    },
+    {
+      "id": "eaton-article-290096",
+      "name": "DILM15-01(415V50HZ,480V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 415 V 50 Hz, 480 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290096",
+      "recordPath": "equipment/eaton-article-290096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290096.json"
+    },
+    {
+      "id": "eaton-article-290175",
+      "name": "LS-11/LB — Position switch, Roller lever, Complete unit, 1 N/O, 1 NC, Cage Clamp, Yellow, Insulated material, -25 - +70 °C, Large",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290175",
+      "recordPath": "equipment/eaton-article-290175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290175.json"
+    },
+    {
+      "id": "eaton-article-292375",
+      "name": "LSM-20/F — Safety position switch, LS(M)-…, Rounded plunger, Basic device, not expandable, 2 N/O, Yellow, Metal, Cage Clamp, -25 - +70 °C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292375",
+      "recordPath": "equipment/eaton-article-292375.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292375.json"
+    },
+    {
+      "id": "eaton-article-292361",
+      "name": "LS-11DA — Position switch, Rounded plunger, Basic device, expandable, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C, version A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292361",
+      "recordPath": "equipment/eaton-article-292361.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292361.json"
+    },
+    {
+      "id": "eaton-article-290095",
+      "name": "DILM15-01(400V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 400 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290095",
+      "recordPath": "equipment/eaton-article-290095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290095.json"
+    },
+    {
+      "id": "eaton-article-290097",
+      "name": "DILM15-01(24V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 24 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290097",
+      "recordPath": "equipment/eaton-article-290097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290097.json"
+    },
+    {
+      "id": "eaton-article-290102",
+      "name": "DILM15-01(380V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 380 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290102",
+      "recordPath": "equipment/eaton-article-290102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290102.json"
+    },
+    {
+      "id": "eaton-article-290108",
+      "name": "DILM15-01(24VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 24 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290108",
+      "recordPath": "equipment/eaton-article-290108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290108.json"
+    },
+    {
+      "id": "eaton-article-292362",
+      "name": "LS-20A — Position switch, Rounded plunger, Basic device, expandable, 2 N/O, Cage Clamp, Yellow, Insulated material, -25 - +70 °C, version A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292362",
+      "recordPath": "equipment/eaton-article-292362.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292362.json"
+    },
+    {
+      "id": "eaton-article-290173",
+      "name": "LS-11/LS — Position switch, Roller lever, Complete unit, 1 N/O, 1 NC, Cage Clamp, Yellow, Insulated material, -25 - +70 °C, Short",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290173",
+      "recordPath": "equipment/eaton-article-290173.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290173.json"
+    },
+    {
+      "id": "eaton-article-290109",
+      "name": "DILM15-01(48VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 48 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290109",
+      "recordPath": "equipment/eaton-article-290109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290109.json"
+    },
+    {
+      "id": "eaton-article-293919",
+      "name": "DILMC15-10(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 230 V 50/60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293919",
+      "recordPath": "equipment/eaton-article-293919.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293919.json"
+    },
+    {
+      "id": "eaton-article-290113",
+      "name": "DILM15-01(*VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, *V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290113",
+      "recordPath": "equipment/eaton-article-290113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290113.json"
+    },
+    {
+      "id": "eaton-article-293908",
+      "name": "DILMC15-10(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 110 V 50 Hz, 120 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293908",
+      "recordPath": "equipment/eaton-article-293908.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293908.json"
+    },
+    {
+      "id": "eaton-article-290107",
+      "name": "DILM15-01(12VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 12 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290107",
+      "recordPath": "equipment/eaton-article-290107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290107.json"
+    },
+    {
+      "id": "eaton-article-293961",
+      "name": "DILMC15-01(24VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 24 V DC, DC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293961",
+      "recordPath": "equipment/eaton-article-293961.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293961.json"
+    },
+    {
+      "id": "eaton-article-290112",
+      "name": "DILM15-01(220VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 220 V DC, DC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290112",
+      "recordPath": "equipment/eaton-article-290112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290112.json"
+    },
+    {
+      "id": "eaton-article-293965",
+      "name": "DILMC15-01(220VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 220 V DC, DC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293965",
+      "recordPath": "equipment/eaton-article-293965.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293965.json"
+    },
+    {
+      "id": "eaton-article-293926",
+      "name": "DILMC15-10(24VDC) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 24 V DC, DC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293926",
+      "recordPath": "equipment/eaton-article-293926.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293926.json"
+    },
+    {
+      "id": "eaton-article-290105",
+      "name": "DILM15-01(*V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, *V 50 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290105",
+      "recordPath": "equipment/eaton-article-290105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290105.json"
+    },
+    {
+      "id": "eaton-article-293943",
+      "name": "DILMC15-01(110V50HZ,120V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 110 V 50 Hz, 120 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293943",
+      "recordPath": "equipment/eaton-article-293943.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293943.json"
+    },
+    {
+      "id": "eaton-article-290100",
+      "name": "DILM15-01(220V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 220 V 50/60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290100",
+      "recordPath": "equipment/eaton-article-290100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290100.json"
+    },
+    {
+      "id": "eaton-article-292365",
+      "name": "LS-02/F — Position switch, Rounded plunger, Basic device, not expandable, 2 NC, Cage Clamp, Yellow, Insulated material, -25 - +70 °C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292365",
+      "recordPath": "equipment/eaton-article-292365.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292365.json"
+    },
+    {
+      "id": "eaton-article-292377",
+      "name": "LSM-20A/F — Position switch, Rounded plunger, Basic device, not expandable, 2 N/O, Cage Clamp, Yellow, Metal, -25 - +70 °C, version A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292377",
+      "recordPath": "equipment/eaton-article-292377.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292377.json"
+    },
+    {
+      "id": "eaton-article-292370",
+      "name": "LS-20A/F — Position switch, Rounded plunger, Basic device, not expandable, 2 N/O, Cage Clamp, Yellow, Insulated material, -25 - +70 °C, version A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292370",
+      "recordPath": "equipment/eaton-article-292370.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292370.json"
+    },
+    {
+      "id": "eaton-article-292369",
+      "name": "LS-11DA/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C, version A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292369",
+      "recordPath": "equipment/eaton-article-292369.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292369.json"
+    },
+    {
+      "id": "eaton-article-293915",
+      "name": "DILMC15-10(24V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 24 V 50/60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293915",
+      "recordPath": "equipment/eaton-article-293915.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293915.json"
+    },
+    {
+      "id": "eaton-article-292368",
+      "name": "LS-20/F — Position switch, Rounded plunger, Basic device, not expandable, 2 N/O, Cage Clamp, Yellow, Insulated material, -25 - +70 °C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292368",
+      "recordPath": "equipment/eaton-article-292368.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292368.json"
+    },
+    {
+      "id": "eaton-article-292363",
+      "name": "LSM-11DA — Safety position switch, LS(M)-…, Rounded plunger, Basic device, expandable, 1 N/O, 1 NC, Yellow, Metal, Cage Clamp, -25 - +70 °C, version A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292363",
+      "recordPath": "equipment/eaton-article-292363.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292363.json"
+    },
+    {
+      "id": "eaton-article-293954",
+      "name": "DILMC15-01(230V50/60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 230 V 50/60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293954",
+      "recordPath": "equipment/eaton-article-293954.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293954.json"
+    },
+    {
+      "id": "eaton-article-290092",
+      "name": "DILM15-01(220V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 220 V 50 Hz, 240 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290092",
+      "recordPath": "equipment/eaton-article-290092.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290092.json"
+    },
+    {
+      "id": "eaton-article-293911",
+      "name": "DILMC15-10(230V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 N/O, 230 V 50 Hz, 240 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293911",
+      "recordPath": "equipment/eaton-article-293911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293911.json"
+    },
+    {
+      "id": "eaton-article-292895",
+      "name": "DILER-31-G(125VDC) — Contactor relay, 125 V DC, N/O = Normally open: 3 N/O, N/C = Normally closed: 1 NC, Screw terminals, DC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292895",
+      "recordPath": "equipment/eaton-article-292895.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292895.json"
+    },
+    {
+      "id": "eaton-article-290174",
+      "name": "LS-11D/LS — Position switch, Roller lever, Complete unit, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C, Short",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290174",
+      "recordPath": "equipment/eaton-article-290174.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290174.json"
+    },
+    {
+      "id": "eaton-article-293946",
+      "name": "DILMC15-01(230V50HZ,240V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 230 V 50 Hz, 240 V 60 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293946",
+      "recordPath": "equipment/eaton-article-293946.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293946.json"
+    },
+    {
+      "id": "eaton-article-293933",
+      "name": "DILMC15-01(24V50HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 24 V 50 Hz, AC operation, Spring-loaded terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-293933",
+      "recordPath": "equipment/eaton-article-293933.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-293933.json"
+    },
+    {
+      "id": "eaton-article-290094",
+      "name": "DILM15-01(380V50HZ,440V60HZ) — Contactor, 3 pole, 380 V 400 V 7.5 kW, 1 NC, 380 V 50 Hz, 440 V 60 Hz, AC operation, Screw terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290094",
+      "recordPath": "equipment/eaton-article-290094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290094.json"
+    },
+    {
+      "id": "eaton-article-292367",
+      "name": "LS-11S/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC, Cage Clamp, Yellow, Insulated material, -25 - +70 °C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292367",
+      "recordPath": "equipment/eaton-article-292367.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292367.json"
+    },
+    {
+      "id": "eaton-article-292366",
+      "name": "LS-11D/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292366",
+      "recordPath": "equipment/eaton-article-292366.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292366.json"
+    },
+    {
+      "id": "eaton-article-292371",
+      "name": "LSM-02/F — Safety position switch, LS(M)-…, Rounded plunger, Basic device, not expandable, 2 NC, Yellow, Metal, Cage Clamp, -25 - +70 °C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292371",
+      "recordPath": "equipment/eaton-article-292371.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-292371.json"
+    },
+    {
+      "id": "eaton-article-290176",
+      "name": "LS-11/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC, Cage Clamp, Yellow, Insulated material, -25 - +70 °C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290176",
+      "recordPath": "equipment/eaton-article-290176.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290176.json"
+    },
+    {
+      "id": "eaton-article-174716",
+      "name": "EU1M-SWD-NOP — SWD T-Connector Universal module IP69K",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174716",
+      "recordPath": "equipment/eaton-article-174716.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174716.json"
+    },
+    {
+      "id": "eaton-article-174726",
+      "name": "EU2E-SWD-4DX — SmartWire-DT T-Connector for IP69K I/O modules, 24 V DC, four inputs, two M12 I/O sockets",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174726",
+      "recordPath": "equipment/eaton-article-174726.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174726.json"
+    },
+    {
+      "id": "eaton-article-174733",
+      "name": "EU2E-SWD-2PT — SmartWire-DT IP67 T-Connector analog module, two configurable Pt100/Pt1000/Ni1000 temperature inputs, two M12 I/O sockets",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174733",
+      "recordPath": "equipment/eaton-article-174733.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174733.json"
+    },
+    {
+      "id": "eaton-article-8d41704cd68d2da7f72ca381",
+      "name": "PXS24E-e2/F — Electronic overcurrent protection for 24V DC, fix 2A w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8d41704cd68d2da7f72ca381",
+      "recordPath": "equipment/eaton-article-8d41704cd68d2da7f72ca381.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8d41704cd68d2da7f72ca381.json"
+    },
+    {
+      "id": "eaton-article-e669189786cbcab86a5a0426",
+      "name": "PXS24E-e4/F — Electronic overcurrent protection for 24V DC, fix 4A w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e669189786cbcab86a5a0426",
+      "recordPath": "equipment/eaton-article-e669189786cbcab86a5a0426.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e669189786cbcab86a5a0426.json"
+    },
+    {
+      "id": "eaton-article-f1f4f74ada1dfc244f58db12",
+      "name": "PXS24E-e6/F — Electronic overcurrent protection for 24V DC, fix 6A w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f1f4f74ada1dfc244f58db12",
+      "recordPath": "equipment/eaton-article-f1f4f74ada1dfc244f58db12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f1f4f74ada1dfc244f58db12.json"
+    },
+    {
+      "id": "eaton-article-0242290da007a6ca922a67df",
+      "name": "PXS24E-e8/F — Electronic overcurrent protection for 24V DC, fix 8A w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0242290da007a6ca922a67df",
+      "recordPath": "equipment/eaton-article-0242290da007a6ca922a67df.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0242290da007a6ca922a67df.json"
+    },
+    {
+      "id": "eaton-article-095a77f1c136ddb0fa76c957",
+      "name": "PXS24E-e10/F — Electronic overcurrent protection for 24V DC, fix 10A w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-095a77f1c136ddb0fa76c957",
+      "recordPath": "equipment/eaton-article-095a77f1c136ddb0fa76c957.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-095a77f1c136ddb0fa76c957.json"
+    },
+    {
+      "id": "eaton-article-ee07cdebc0e7b435a4b2183b",
+      "name": "PXS24E-e2/F-IT — Electronic overcurrent protection for 24V DC, fix 2A with supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ee07cdebc0e7b435a4b2183b",
+      "recordPath": "equipment/eaton-article-ee07cdebc0e7b435a4b2183b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ee07cdebc0e7b435a4b2183b.json"
+    },
+    {
+      "id": "eaton-article-154be8b20cc6ac14d753e3c4",
+      "name": "PXS24E-e4/F-IT — Electronic overcurrent protection for 24V DC, fix 4A with supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-154be8b20cc6ac14d753e3c4",
+      "recordPath": "equipment/eaton-article-154be8b20cc6ac14d753e3c4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-154be8b20cc6ac14d753e3c4.json"
+    },
+    {
+      "id": "eaton-article-ce1a03e08d6670d445c20b3a",
+      "name": "PXS24E-e6/F-IT — Electronic overcurrent protection for 24V DC, fix 6A with supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ce1a03e08d6670d445c20b3a",
+      "recordPath": "equipment/eaton-article-ce1a03e08d6670d445c20b3a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ce1a03e08d6670d445c20b3a.json"
+    },
+    {
+      "id": "eaton-article-76aba5a8e65e22cb769a64d9",
+      "name": "PXS24E-e8/F-IT — Electronic overcurrent protection for 24V DC, fix 8A with supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-76aba5a8e65e22cb769a64d9",
+      "recordPath": "equipment/eaton-article-76aba5a8e65e22cb769a64d9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-76aba5a8e65e22cb769a64d9.json"
+    },
+    {
+      "id": "eaton-article-6769bbe5ecbebbbed2fc9492",
+      "name": "PXS24E-e10/F-IT — Electronic overcurrent protection for 24V DC, fix 10A with supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6769bbe5ecbebbbed2fc9492",
+      "recordPath": "equipment/eaton-article-6769bbe5ecbebbbed2fc9492.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-6769bbe5ecbebbbed2fc9492.json"
+    },
+    {
+      "id": "eaton-article-7598a66e3694433390fc08bf",
+      "name": "PXS24S-e2/F/ORT — Electronic overcurrent protection for 24V DC, fix 2A with tripped signal out-, control in-put, w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7598a66e3694433390fc08bf",
+      "recordPath": "equipment/eaton-article-7598a66e3694433390fc08bf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7598a66e3694433390fc08bf.json"
+    },
+    {
+      "id": "eaton-article-3c36960047442d9ab93600a8",
+      "name": "PXS24S-e4/F/ORT — Electronic overcurrent protection for 24V DC, fix 4A with tripped signal out-, control in-put, w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3c36960047442d9ab93600a8",
+      "recordPath": "equipment/eaton-article-3c36960047442d9ab93600a8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3c36960047442d9ab93600a8.json"
+    },
+    {
+      "id": "eaton-article-a3dac0f60df9db8ee5d587e7",
+      "name": "PXS24S-e6/F/ORT — Electronic overcurrent protection for 24V DC, fix 6A with tripped signal out-, control in-put, w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a3dac0f60df9db8ee5d587e7",
+      "recordPath": "equipment/eaton-article-a3dac0f60df9db8ee5d587e7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a3dac0f60df9db8ee5d587e7.json"
+    },
+    {
+      "id": "eaton-article-323b2796d8c9b55ae1d87f08",
+      "name": "PXS24S-e8/F/ORT — Electronic overcurrent protection for 24V DC, fix 8A with tripped signal out-, control in-put, w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-323b2796d8c9b55ae1d87f08",
+      "recordPath": "equipment/eaton-article-323b2796d8c9b55ae1d87f08.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-323b2796d8c9b55ae1d87f08.json"
+    },
+    {
+      "id": "eaton-article-398e95766b18066c9e31ae5a",
+      "name": "PXS24S-e10/F/ORT — Electronic overcurrent protection for 24V DC, fix 10A with tripped signal out-, control in-put, w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-398e95766b18066c9e31ae5a",
+      "recordPath": "equipment/eaton-article-398e95766b18066c9e31ae5a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-398e95766b18066c9e31ae5a.json"
+    },
+    {
+      "id": "eaton-article-365ac6792d252dbc5ad32062",
+      "name": "PXS24S-e13/F/ORT — Electronic overcurrent protection for 24V DC, fix 13A with tripped signal out-, control in-put, w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-365ac6792d252dbc5ad32062",
+      "recordPath": "equipment/eaton-article-365ac6792d252dbc5ad32062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-365ac6792d252dbc5ad32062.json"
+    },
+    {
+      "id": "eaton-article-c0de50d02fab0ff078d8aaeb",
+      "name": "PXS24S-e16/F/ORT — Electronic overcurrent protection for 24V DC, fix 16A with tripped signal out-, control in-put, w/o supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c0de50d02fab0ff078d8aaeb",
+      "recordPath": "equipment/eaton-article-c0de50d02fab0ff078d8aaeb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c0de50d02fab0ff078d8aaeb.json"
+    },
+    {
+      "id": "eaton-article-b496c5a79b2f7deadfb702b8",
+      "name": "PXS24S-e2/F/ORT-IT — Electronic overcurrent protection for 24V DC, fix 2A with tripped signal out-, control in-put and supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b496c5a79b2f7deadfb702b8",
+      "recordPath": "equipment/eaton-article-b496c5a79b2f7deadfb702b8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b496c5a79b2f7deadfb702b8.json"
+    },
+    {
+      "id": "eaton-article-0c9f45aee0b29abed8b2d6a7",
+      "name": "PXS24S-e4/F/ORT-IT — Electronic overcurrent protection for 24V DC, fix 4A with tripped signal out-, control in-put and supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0c9f45aee0b29abed8b2d6a7",
+      "recordPath": "equipment/eaton-article-0c9f45aee0b29abed8b2d6a7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0c9f45aee0b29abed8b2d6a7.json"
+    },
+    {
+      "id": "eaton-article-8786fc1b288726f0e63e14a1",
+      "name": "PXS24S-e6/F/ORT-IT — Electronic overcurrent protection for 24V DC, fix 6A with tripped signal out-, control in-put and supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8786fc1b288726f0e63e14a1",
+      "recordPath": "equipment/eaton-article-8786fc1b288726f0e63e14a1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8786fc1b288726f0e63e14a1.json"
+    },
+    {
+      "id": "eaton-article-9dc6880f99e37fbe37e89532",
+      "name": "PXS24S-e8/F/ORT-IT — Electronic overcurrent protection for 24V DC, fix 8A with tripped signal out-, control in-put and supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9dc6880f99e37fbe37e89532",
+      "recordPath": "equipment/eaton-article-9dc6880f99e37fbe37e89532.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9dc6880f99e37fbe37e89532.json"
+    },
+    {
+      "id": "eaton-article-81c0bdb9d0838a63c8391d59",
+      "name": "PXS24S-e10/F/ORT-IT — Electronic overcurrent protection for 24V DC, fix 10A with tripped signal out-, control in-put and supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-81c0bdb9d0838a63c8391d59",
+      "recordPath": "equipment/eaton-article-81c0bdb9d0838a63c8391d59.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-81c0bdb9d0838a63c8391d59.json"
+    },
+    {
+      "id": "eaton-article-42bdffaaabae5fc1c24e0cfa",
+      "name": "PXS24S-e13/F/ORT-IT — Electronic overcurrent protection for 24V DC, fix 13A with tripped signal out-, control in-put and supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42bdffaaabae5fc1c24e0cfa",
+      "recordPath": "equipment/eaton-article-42bdffaaabae5fc1c24e0cfa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-42bdffaaabae5fc1c24e0cfa.json"
+    },
+    {
+      "id": "eaton-article-53ed7d4d88c7c4e979e489fa",
+      "name": "PXS24S-e16/F/ORT-IT — Electronic overcurrent protection for 24V DC, fix 16A with tripped signal out-, control in-put and supply terminals",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-53ed7d4d88c7c4e979e489fa",
+      "recordPath": "equipment/eaton-article-53ed7d4d88c7c4e979e489fa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-53ed7d4d88c7c4e979e489fa.json"
+    },
+    {
+      "id": "eaton-article-116024",
+      "name": "SWD4-8SFF2-5 — Coupling, SmartWire-DT, for connecting ribbon cables via blade terminal SWD4-8MF 2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116024",
+      "recordPath": "equipment/eaton-article-116024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-116024.json"
+    },
+    {
+      "id": "schneider-electric-article-lu9bn11l",
+      "name": "LU9BN11L — Prewired connection, Tesys Ultra, for LUB - coil to communication module - Profibus",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432476",
-      "recordPath": "equipment/schneider-electric-article-lv432476.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432476.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lu9bn11l",
+      "recordPath": "equipment/schneider-electric-article-lu9bn11l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lu9bn11l.json"
     },
     {
-      "id": "schneider-electric-article-lv432485",
-      "name": "LV432485 — right angle terminal extensions, ComPact NSX 400/630, set of 4 parts",
+      "id": "schneider-electric-article-gv2af3",
+      "name": "GV2AF3 — TeSys GV2, interconnection block, to connect GV2 and LC1D09 to D38 contactor",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432485",
-      "recordPath": "equipment/schneider-electric-article-lv432485.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432485.json"
-    },
-    {
-      "id": "schneider-electric-article-lv432505",
-      "name": "LV432505 — Crimp lugs for aluminium cable, ComPacT NSX400/630, 240mm², set of 4 parts",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432505",
-      "recordPath": "equipment/schneider-electric-article-lv432505.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432505.json"
-    },
-    {
-      "id": "danfoss-article-130b5776",
-      "name": "130B5776 — LCP Cable, 3m",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5776",
-      "recordPath": "equipment/danfoss-article-130b5776.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5776.json"
-    },
-    {
-      "id": "mennekes-article-1136a",
-      "name": "Wall mounted socket 1136A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1136a",
-      "recordPath": "equipment/mennekes-article-1136a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1136a.json"
-    },
-    {
-      "id": "mennekes-article-1137a",
-      "name": "Wall mounted socket 1137A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1137a",
-      "recordPath": "equipment/mennekes-article-1137a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1137a.json"
-    },
-    {
-      "id": "mennekes-article-1140a",
-      "name": "Wall mounted receptacle 1140A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1140a",
-      "recordPath": "equipment/mennekes-article-1140a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1140a.json"
-    },
-    {
-      "id": "mennekes-article-1141a",
-      "name": "Wall mounted socket 1141A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1141a",
-      "recordPath": "equipment/mennekes-article-1141a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1141a.json"
-    },
-    {
-      "id": "mennekes-article-1142a",
-      "name": "Wall mounted receptacle 1142A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1142a",
-      "recordPath": "equipment/mennekes-article-1142a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1142a.json"
-    },
-    {
-      "id": "mennekes-article-1145a",
-      "name": "Wall mounted receptacle 1145A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1145a",
-      "recordPath": "equipment/mennekes-article-1145a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1145a.json"
-    },
-    {
-      "id": "mennekes-article-128a",
-      "name": "Wall mounted receptacle 128A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-128a",
-      "recordPath": "equipment/mennekes-article-128a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-128a.json"
-    },
-    {
-      "id": "mennekes-article-129a",
-      "name": "Wandsteckdose 129A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-129a",
-      "recordPath": "equipment/mennekes-article-129a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-129a.json"
-    },
-    {
-      "id": "mennekes-article-131a",
-      "name": "Wandsteckdose 131A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-131a",
-      "recordPath": "equipment/mennekes-article-131a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-131a.json"
-    },
-    {
-      "id": "mennekes-article-132a",
-      "name": "Wall mounted receptacle 132A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-132a",
-      "recordPath": "equipment/mennekes-article-132a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-132a.json"
-    },
-    {
-      "id": "mennekes-article-133a",
-      "name": "Wall mounted receptacle 133A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-133a",
-      "recordPath": "equipment/mennekes-article-133a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-133a.json"
-    },
-    {
-      "id": "mennekes-article-134a",
-      "name": "Wandsteckdose 134A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-134a",
-      "recordPath": "equipment/mennekes-article-134a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-134a.json"
-    },
-    {
-      "id": "mennekes-article-135a",
-      "name": "Wandsteckdose 135A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-135a",
-      "recordPath": "equipment/mennekes-article-135a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-135a.json"
-    },
-    {
-      "id": "mennekes-article-137",
-      "name": "Wandsteckdose 137",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-137",
-      "recordPath": "equipment/mennekes-article-137.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-137.json"
-    },
-    {
-      "id": "mennekes-article-138",
-      "name": "Wandsteckdose 138",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-138",
-      "recordPath": "equipment/mennekes-article-138.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-138.json"
-    },
-    {
-      "id": "mennekes-article-139",
-      "name": "Wall mounted receptacle 139",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-139",
-      "recordPath": "equipment/mennekes-article-139.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-139.json"
-    },
-    {
-      "id": "mennekes-article-140",
-      "name": "Wall mounted receptacle 140",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-140",
-      "recordPath": "equipment/mennekes-article-140.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-140.json"
-    },
-    {
-      "id": "mennekes-article-142",
-      "name": "Wall mounted receptacle 142",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-142",
-      "recordPath": "equipment/mennekes-article-142.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-142.json"
-    },
-    {
-      "id": "mennekes-article-2007a",
-      "name": "Wall mounted socket 2007A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-2007a",
-      "recordPath": "equipment/mennekes-article-2007a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-2007a.json"
-    },
-    {
-      "id": "mennekes-article-21233",
-      "name": "Wall mounted receptacle 21233",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21233",
-      "recordPath": "equipment/mennekes-article-21233.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21233.json"
-    },
-    {
-      "id": "mennekes-article-21253a",
-      "name": "Wall mounted receptacle 21253A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21253a",
-      "recordPath": "equipment/mennekes-article-21253a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21253a.json"
-    },
-    {
-      "id": "mennekes-article-21361a",
-      "name": "Wall mounted receptacle 21361A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21361a",
-      "recordPath": "equipment/mennekes-article-21361a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21361a.json"
-    },
-    {
-      "id": "mennekes-article-21468",
-      "name": "Wall mounted receptacle 21468",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21468",
-      "recordPath": "equipment/mennekes-article-21468.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21468.json"
-    },
-    {
-      "id": "mennekes-article-23964",
-      "name": "Wall mounted receptacles 23964",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-23964",
-      "recordPath": "equipment/mennekes-article-23964.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-23964.json"
-    },
-    {
-      "id": "mennekes-article-24315",
-      "name": "Base mural 24315",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-24315",
-      "recordPath": "equipment/mennekes-article-24315.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-24315.json"
-    },
-    {
-      "id": "mennekes-article-3773",
-      "name": "Wall mounted receptacle 3773",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3773",
-      "recordPath": "equipment/mennekes-article-3773.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3773.json"
-    },
-    {
-      "id": "mennekes-article-3774",
-      "name": "Wall mounted receptacle 3774",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3774",
-      "recordPath": "equipment/mennekes-article-3774.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3774.json"
-    },
-    {
-      "id": "mennekes-article-5519a",
-      "name": "Wall mounted socket 5519A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-5519a",
-      "recordPath": "equipment/mennekes-article-5519a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-5519a.json"
-    },
-    {
-      "id": "mennekes-article-856",
-      "name": "Wall mounted socket 856",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-856",
-      "recordPath": "equipment/mennekes-article-856.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-856.json"
-    },
-    {
-      "id": "mennekes-article-11033f",
-      "name": "Presa da pannello SCHUKO® 11033F",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-11033f",
-      "recordPath": "equipment/mennekes-article-11033f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-11033f.json"
-    },
-    {
-      "id": "mennekes-article-11080",
-      "name": "Inbouwcontactdoos SCHUKO® 11080",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-11080",
-      "recordPath": "equipment/mennekes-article-11080.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-11080.json"
-    },
-    {
-      "id": "mennekes-article-1123a",
-      "name": "Panel mounted socket 1123A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1123a",
-      "recordPath": "equipment/mennekes-article-1123a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1123a.json"
-    },
-    {
-      "id": "mennekes-article-1125a",
-      "name": "Panel mounted socket 1125A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1125a",
-      "recordPath": "equipment/mennekes-article-1125a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1125a.json"
-    },
-    {
-      "id": "mennekes-article-1127a",
-      "name": "Panel mounted socket 1127A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1127a",
-      "recordPath": "equipment/mennekes-article-1127a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1127a.json"
-    },
-    {
-      "id": "mennekes-article-1150a",
-      "name": "Panel mounted socket 1150A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1150a",
-      "recordPath": "equipment/mennekes-article-1150a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1150a.json"
-    },
-    {
-      "id": "mennekes-article-1152a",
-      "name": "Panel mounted receptacle 1152A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1152a",
-      "recordPath": "equipment/mennekes-article-1152a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1152a.json"
-    },
-    {
-      "id": "mennekes-article-1154a",
-      "name": "Panel mounted socket 1154A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1154a",
-      "recordPath": "equipment/mennekes-article-1154a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1154a.json"
-    },
-    {
-      "id": "mennekes-article-1247a",
-      "name": "Panel mounted receptacle 1247A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1247a",
-      "recordPath": "equipment/mennekes-article-1247a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1247a.json"
-    },
-    {
-      "id": "mennekes-article-1249a",
-      "name": "Panel mounted socket 1249A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1249a",
-      "recordPath": "equipment/mennekes-article-1249a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1249a.json"
-    },
-    {
-      "id": "mennekes-article-1251a",
-      "name": "Panel mounted socket 1251A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1251a",
-      "recordPath": "equipment/mennekes-article-1251a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1251a.json"
-    },
-    {
-      "id": "mennekes-article-1260a",
-      "name": "Panel mounted receptacle 1260A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1260a",
-      "recordPath": "equipment/mennekes-article-1260a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1260a.json"
-    },
-    {
-      "id": "mennekes-article-1263a",
-      "name": "Panel mounted receptacle 1263A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1263a",
-      "recordPath": "equipment/mennekes-article-1263a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1263a.json"
-    },
-    {
-      "id": "mennekes-article-1455",
-      "name": "Panel mounted receptacle 1455",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1455",
-      "recordPath": "equipment/mennekes-article-1455.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1455.json"
-    },
-    {
-      "id": "mennekes-article-1456",
-      "name": "Panel mounted receptacle 1456",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1456",
-      "recordPath": "equipment/mennekes-article-1456.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1456.json"
-    },
-    {
-      "id": "mennekes-article-1458",
-      "name": "Anbausteckdose 1458",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1458",
-      "recordPath": "equipment/mennekes-article-1458.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1458.json"
-    },
-    {
-      "id": "mennekes-article-1460",
-      "name": "Panel mounted receptacle 1460",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1460",
-      "recordPath": "equipment/mennekes-article-1460.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1460.json"
-    },
-    {
-      "id": "mennekes-article-1788",
-      "name": "Anbausteckdose mit TwinCONTACT 1788",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1788",
-      "recordPath": "equipment/mennekes-article-1788.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1788.json"
-    },
-    {
-      "id": "mennekes-article-204a",
-      "name": "Panel mounted receptacle 204A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-204a",
-      "recordPath": "equipment/mennekes-article-204a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-204a.json"
-    },
-    {
-      "id": "mennekes-article-206a",
-      "name": "Panel mounted receptacle 206A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-206a",
-      "recordPath": "equipment/mennekes-article-206a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-206a.json"
-    },
-    {
-      "id": "mennekes-article-208a",
-      "name": "Panel mounted socket 208A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-208a",
-      "recordPath": "equipment/mennekes-article-208a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-208a.json"
-    },
-    {
-      "id": "mennekes-article-211a",
-      "name": "Panel mounted socket 211A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-211a",
-      "recordPath": "equipment/mennekes-article-211a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-211a.json"
-    },
-    {
-      "id": "mennekes-article-213a",
-      "name": "Panel mounted socket 213A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-213a",
-      "recordPath": "equipment/mennekes-article-213a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-213a.json"
-    },
-    {
-      "id": "mennekes-article-215a",
-      "name": "Panel mounted receptacle 215A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-215a",
-      "recordPath": "equipment/mennekes-article-215a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-215a.json"
-    },
-    {
-      "id": "mennekes-article-2179a",
-      "name": "Panel mounted socket 2179A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-2179a",
-      "recordPath": "equipment/mennekes-article-2179a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-2179a.json"
-    },
-    {
-      "id": "mennekes-article-2181a",
-      "name": "Panel mounted receptacle 2181A",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-2181a",
-      "recordPath": "equipment/mennekes-article-2181a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-2181a.json"
-    },
-    {
-      "id": "mennekes-article-3283",
-      "name": "Panel mounted socket 3283",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3283",
-      "recordPath": "equipment/mennekes-article-3283.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3283.json"
-    },
-    {
-      "id": "mennekes-article-3507",
-      "name": "Panel mounted receptacle 3507",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3507",
-      "recordPath": "equipment/mennekes-article-3507.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3507.json"
-    },
-    {
-      "id": "mennekes-article-7525",
-      "name": "Panel mounted receptacle 7525",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7525",
-      "recordPath": "equipment/mennekes-article-7525.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7525.json"
-    },
-    {
-      "id": "mennekes-article-7534",
-      "name": "Panel mounted socket 7534",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7534",
-      "recordPath": "equipment/mennekes-article-7534.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7534.json"
-    },
-    {
-      "id": "mennekes-article-7535",
-      "name": "Anbausteckdose 7535",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7535",
-      "recordPath": "equipment/mennekes-article-7535.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7535.json"
-    },
-    {
-      "id": "mennekes-article-6303565",
-      "name": "Mounting plate for power post 6303565",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-6303565",
-      "recordPath": "equipment/mennekes-article-6303565.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-6303565.json"
-    },
-    {
-      "id": "mennekes-article-6304597",
-      "name": "Modulblech für Energiepoller 6304597",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-6304597",
-      "recordPath": "equipment/mennekes-article-6304597.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-6304597.json"
-    },
-    {
-      "id": "mennekes-article-6305047",
-      "name": "Mounting plate for power post 6305047",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
+        "PDF",
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-6305047",
-      "recordPath": "equipment/mennekes-article-6305047.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-6305047.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gv2af3",
+      "recordPath": "equipment/schneider-electric-article-gv2af3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gv2af3.json"
     },
     {
-      "id": "mennekes-article-70640",
-      "name": "EverGUM® Steckdosenkombination 70640",
-      "manufacturer": "MENNEKES",
+      "id": "abb-article-1sam201907r1101",
+      "name": "1SAM201907R1101 — S1-M1-25 Power Infeed Block",
+      "manufacturer": "ABB",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70640",
-      "recordPath": "equipment/mennekes-article-70640.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70640.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201907r1101",
+      "recordPath": "equipment/abb-article-1sam201907r1101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201907r1101.json"
     },
     {
-      "id": "danfoss-article-175z0929",
-      "name": "175Z0929 — LCP Cable, 3m",
-      "manufacturer": "Danfoss",
+      "id": "abb-article-1sam201914r1002",
+      "name": "1SAM201914R1002 — S1-PB1-25",
+      "manufacturer": "ABB",
       "formats": [
+        "EDZ",
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-175z0929",
-      "recordPath": "equipment/danfoss-article-175z0929.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-175z0929.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201914r1002",
+      "recordPath": "equipment/abb-article-1sam201914r1002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201914r1002.json"
     }
   ]
 }

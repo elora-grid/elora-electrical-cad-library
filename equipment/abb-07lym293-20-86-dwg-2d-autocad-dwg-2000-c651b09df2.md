@@ -34,7 +34,7 @@ The supplied configuration is “07LYM293\_20.86”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,38 +50,37 @@ The supplied configuration is “07LYM293\_20.86”. Keep those frame, mounting 
 - Manufacturer reference: 07LYM293\_20.86; 07LYM293 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
 
-## Using the 07LYM293\_20.86 reference
+## What the equipment does
 
-ABB 07LYM293\_20.86: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 07LYM293\_20.86; 07LYM293.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 07LYM293\_20.86.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 07LYM293\_20.86.dwg (revision B) to insert the supplied editable drawing into your layout.
 
-Use 07LYM293\_20.86.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 07LYM293.pdf revision B to read the original manufacturer sheet and its annotations. Use 07LYM293\_20.86.step revision B for the supplied solid assembly in your 3D layout. 07LYM293\_20.86.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 07LYM293\_20.86.dwg (revision B) to insert the supplied editable drawing into your layout. Use 07LYM293\_20.86.dxf (revision B) to insert the supplied editable drawing into your layout. Use 07LYM293.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 07LYM293\_20.86.step (revision B) to place the original solid geometry in your 3D assembly. Use 07LYM293\_20.86.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 07LYM293\_20.86.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “07LYM293\_20.86”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 213-5TC TENV V\*S MASTER VECTOR W/ BEI HS35.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 07LYM293\_20.86.step has approximate model bounds of 529.7 × 327.7 × 384.2 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “07LYM293: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 07LYM293\_20.86 reference for?
+- Match ABB 07LYM293\_20.86 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 07LYM293\_20.86.dwg — B; 07LYM293\_20.86.dxf — B; 07LYM293.pdf — B; 07LYM293\_20.86.step — B; 07LYM293\_20.86.sldprt — B; 07LYM293\_20.86.dxf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “07LYM293\_20.86”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 07LYM293\_20.86?
 
-### Which manufacturer reference identifies this drawing?
+6 inspected originals for ABB 07LYM293\_20.86: 07LYM293\_20.86.dwg (DWG); 07LYM293\_20.86.dxf (DXF); 07LYM293.pdf (PDF); 07LYM293\_20.86.step (STEP); 07LYM293\_20.86.sldprt (SLDPRT); 07LYM293\_20.86.dxf (DXF).
 
-ABB reference 07LYM293\_20.86; 07LYM293. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=07LYM293\_20.86&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYM293_20.86&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 07LYM293\_20.86.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 07LYM293.pdf revision B to read the original manufacturer sheet and its annotations. Use 07LYM293\_20.86.step revision B for the supplied solid assembly in your 3D layout. 07LYM293\_20.86.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 07LYM293\_20.86.dwg (revision B) to insert the supplied editable drawing into your layout. Use 07LYM293\_20.86.dxf (revision B) to insert the supplied editable drawing into your layout. Use 07LYM293.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 07LYM293\_20.86.step (revision B) to place the original solid geometry in your 3D assembly. Use 07LYM293\_20.86.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 07LYM293\_20.86.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 07LYM293\_20.86: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2/e52e2c6e53171a1575c3?asset=e52e2c6e53171a1575c35a75dd56b713dc292f7cfe0cd2750a677431ac21aa40&view=thumb&v=11e0aa5314c1e333)
+![ABB 07LYM293\_20.86: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ea/ea738ea05280304b4ce7cd8156c6a7404254e1e5295de710085b026e5414551f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-07lym293-20-86-dwg-2d-autocad-dwg-2000-c651b09df2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -103,7 +102,7 @@ Related GA references provide equipment context; a related category does not est
 - 07LYM293\_20.86.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 07LYM293\_20.86.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 07LYM293\_20.86.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

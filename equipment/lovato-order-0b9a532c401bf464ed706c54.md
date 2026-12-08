@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,7 +42,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use 2d\_GLX803.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_GLX803.dwg.
 
-Use 2d\_GLX803.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_GLX803.dwg. Use 3d\_GLX803.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_GLX803.stp. Use 2D\_ROZI\_046.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_ROZI\_046.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
+Use 2d\_GLX803.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_GLX803.dwg. Use 3d\_GLX803.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_GLX803.stp. Use 2D\_ROZI\_046.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_ROZI\_046.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers. Use 3d\_GLX803.3mf to open the manufacturer package and select its exact named drawing. Use 3d\_GLX803.igs to place the original solid geometry in your 3D assembly. Use 3d\_GLX803.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -52,7 +52,7 @@ Use 2d\_GLX803.dwg to insert the supplied editable drawing into your layout. The
 
 ### Which original files are supplied for GLX803 — One-pole terminal cover. 4-piece set, each covers 1 pole for GL0320...GL0630?
 
-3 inspected originals for LOVATO Electric GLX803 — One-pole terminal cover. 4-piece set, each covers 1 pole for GL0320...GL0630: 2d\_GLX803.dwg (DWG); 3d\_GLX803.stp (STEP); 2D\_ROZI\_046.dxf (DXF).
+6 inspected originals for LOVATO Electric GLX803 — One-pole terminal cover. 4-piece set, each covers 1 pole for GL0320...GL0630: 2d\_GLX803.dwg (DWG); 3d\_GLX803.stp (STEP); 2D\_ROZI\_046.dxf (DXF); 3d\_GLX803.3mf (3MF); 3d\_GLX803.igs (IGES); 3d\_GLX803.stl (STL).
 
 ### Where did these LOVATO Electric files come from?
 
@@ -62,11 +62,11 @@ LOVATO Electric supplied the original files through https://catalogue.lovatoelec
 
 ## Choosing a file
 
-Use 2d\_GLX803.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_GLX803.dwg. Use 3d\_GLX803.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_GLX803.stp. Use 2D\_ROZI\_046.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_ROZI\_046.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
+Use 2d\_GLX803.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_GLX803.dwg. Use 3d\_GLX803.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_GLX803.stp. Use 2D\_ROZI\_046.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_ROZI\_046.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers. Use 3d\_GLX803.3mf to open the manufacturer package and select its exact named drawing. Use 3d\_GLX803.igs to place the original solid geometry in your 3D assembly. Use 3d\_GLX803.stl to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![LOVATO Electric GLX803 — One-pole terminal cover. 4-piece set, each covers 1 pole for GL0320...GL0630: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-0b9a532c401bf464ed706c54/native-e19dffd849924bb90142fa15-dxf?asset=e19dffd849924bb90142fa152ab4140908684e62325a1abf7604373d8bc464c4)
+![LOVATO Electric GLX803 — One-pole terminal cover. 4-piece set, each covers 1 pole for GL0320...GL0630: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5e/5e00d319784370634fe42d083cbdf6dd949a7ad10203f04f25a65f5c97ccd6d6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0b9a532c401bf464ed706c54). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 3d\_GLX803.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 3d\_GLX803.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 3d\_GLX803.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

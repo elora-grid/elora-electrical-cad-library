@@ -31,7 +31,7 @@ Use the manufacturer configuration named CURRENT TRANSFORMER STD 1250/5A.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADDE0000058\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric CURRENT TRANSFORMER STD 1250/5A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9/se-dfd3d135ab0dbb0bc57d?asset=512bc4d5c262faeaff26fcefc78965a8e9c86c9dcc26d7249f4529a35fdf2184&view=thumb&v=a4e3bfd04de4d2c0)
+![Schneider Electric CURRENT TRANSFORMER STD 1250/5A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2f/2ff5bb12ddb45b51c0d0a6a5aa4da97571995f193924c8c53b89e331bcd11fa4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-current-transformer-std-1250-5a-77b40f7ea9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADDE0000058\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADDE0000058\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

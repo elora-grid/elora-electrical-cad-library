@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A fused terminal combines a wire connection point with a fuse holder so a branch circuit can be connected and protected in one assembly.
 
-In a switchgear control panel, it can provide an identified fused supply connection to an auxiliary device.
+2460120000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2460120000\_back.DXF, 2460120000\_bottom.DXF, 2460120000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2460120000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2460120000\_back.DXF, 2460120000\_bottom.DXF, 2460120000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it. 2460120000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2460120000\_back.DWG, 2460120000\_bottom.DWG, 2460120000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it. Use 2460120000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2460120000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2460120000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige?
+
+3 inspected originals for Weidmüller AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige: 2460120000\_DXF.zip (ZIP); 2460120000\_DWG.zip (ZIP); 2460120000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/aap22-4-li-fs-100-250v/p/2460120000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/aap22-4-li-fs-100-250v/p/2460120000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2460120000. The files above belong to Weidmüller's AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2460120000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2460120000\_back.DXF, 2460120000\_bottom.DXF, 2460120000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it. 2460120000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2460120000\_back.DWG, 2460120000\_bottom.DWG, 2460120000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it. Use 2460120000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2460120000.stp.
 
 ## Preview
 
-![Weidmüller AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2460120000/native-f69d1267dd2bb00f14b03f6e-zip?asset=8e07cd7def0a529e6761df67a566e2422dd2af46b8bbc2c54eac4e46464befb0)
+![Weidmüller AAP22 4 LI-FS 100-250V — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2a/2a9e8e9583ff1d2e25bbfa043e47a50de4072d7b6045ed939f4399e994f5ac48.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2460120000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2460120000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2460120000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2460120000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

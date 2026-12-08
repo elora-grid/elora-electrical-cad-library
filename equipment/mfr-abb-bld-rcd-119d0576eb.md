@@ -29,7 +29,7 @@ Use the manufacturer configuration named BLD RCD.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2TFH001239A1001.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB BLD RCD: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-bld-rcd-119d0576eb/abb-958c0b300ba5e54455de?asset=4320932e4560ae357fc4825f3bc5ba9496449e8206cae93dc0453ce45ac1f027)
+![ABB BLD RCD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/70b9fffa129f4db67b73def12ec5190d3d76627038c165a67b589331fbc642b6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-bld-rcd-119d0576eb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-bld-rcd-119d0576eb)
 
 - 2TFH001239A1001.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

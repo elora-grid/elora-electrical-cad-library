@@ -29,7 +29,7 @@ Use the manufacturer configuration named CONTROLLER; 2 SPEED 1 WINDING VERT. MEC
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1SQC913530D0201.pdf (revision E) to read the original sheet, including its a
 
 ## Preview
 
-![ABB CONTROLLER; 2 SPEED 1 WINDING VERT. MECH. INTLK CR109T(549A148S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-controller-2-speed-1-winding-vert-mech-intlk-cr109t-549a148s1-9d8ced70f5/abb-632f6f8f4e454fea2fdf?asset=6f04b70c1a87ab193bca4ea33b02c907b68e2613881035928143f095e8a4ba32)
+![ABB CONTROLLER; 2 SPEED 1 WINDING VERT. MECH. INTLK CR109T(549A148S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/06/061f57d7aa1d5bb1e668987709f22e74488c290f460d1541a06b706a3bd13a19.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-controller-2-speed-1-winding-vert-mech-intlk-cr109t-549a148s1-9d8ced70f5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-controller-2-speed-1-winding-vert-mech-intlk-cr109t-549a148s1-9d8ced70f5)
 
 - 1SQC913530D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

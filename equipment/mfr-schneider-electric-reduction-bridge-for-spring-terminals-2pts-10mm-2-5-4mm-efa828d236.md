@@ -31,7 +31,7 @@ Use the manufacturer configuration named Reduction Bridge, for spring terminals,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010421\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Reduction Bridge, for spring terminals, 2pts, 10mm² -\> 2,5/4mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-10mm-2-5-4mm-efa828d236/se-099136ccfd9fd147d8ae?asset=c575e4796a81b131aa0b9f230f2534e86bb1ac6ff1aa3e33d65afbe74326e3c5&view=thumb&v=a145d9484d190e8e)
+![Schneider Electric Reduction Bridge, for spring terminals, 2pts, 10mm² -\> 2,5/4mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0b/0b98c6dea9bfd3a55935a13e6c51452150d3f506f1ef409cdeb80629d31b9043.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-reduction-bridge-for-spring-terminals-2pts-10mm-2-5-4mm-efa828d236). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010421\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010421\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

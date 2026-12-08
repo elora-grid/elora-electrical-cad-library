@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ ES2225VC4K.zip is the original ABB archive. Open ES2225VC4K.stp inside it to pla
 
 ## Preview
 
-![ABB IS2 component ES2225VC4K: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-is2-es2225vc4k/native-948cfdbbdf17038d82f3af4e-dwg?asset=948cfdbbdf17038d82f3af4e08940f8459517e22c9d61bcddca3b162d92be1e5)
+![ABB IS2 component ES2225VC4K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6b/6b4c9d317dff69944f868e2fbddd36a75f328ac8b715fd3f43bfeac1e6d5e207.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-is2-es2225vc4k). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ES2225VC4K.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - ES2225VC4K.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

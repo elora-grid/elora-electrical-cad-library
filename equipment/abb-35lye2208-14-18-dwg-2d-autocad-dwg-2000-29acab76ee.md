@@ -35,7 +35,7 @@ The supplied configuration is “35LYE2208\_14.18”. Keep those frame, mounting
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -56,39 +56,37 @@ The supplied configuration is “35LYE2208\_14.18”. Keep those frame, mounting
 - Manufacturer reference: 35LYE2208\_13.28; 35LYE2208 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2208_13.28&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2208_13.28&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=F))
 
-## Using the 35LYE2208\_14.18 reference
+## What the equipment does
 
-ABB 35LYE2208\_14.18: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYE2208\_14.18; 35LYE2208.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYE2208\_14.18.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 35LYE2208\_14.18.dwg (revision F) to insert the supplied editable drawing into your layout.
 
-Use 35LYE2208\_14.18.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYE2208.pdf revision F to read the original manufacturer sheet and its annotations. Use 35LYE2208\_14.18.step revision F for the supplied solid assembly in your 3D layout. Use 35LYE2208\_13.31.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 35LYE2208\_14.18.sat is the manufacturer’s ACIS SAT solid file for “35LYE2208\_14.18”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 35LYE2208\_14.18.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 35LYE2208\_13.28.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 35LYE2208\_14.18.dwg (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208\_14.18.dxf (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 35LYE2208\_14.18.step (revision F) to place the original solid geometry in your 3D assembly. Use 35LYE2208\_13.31.dwg (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208\_13.31.dxf (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208\_14.18.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 35LYE2208\_14.18.sldprt (revision F) to open the manufacturer package and select its exact named drawing. Use 35LYE2208\_13.28.igs (revision F) to place the original solid geometry in your 3D assembly. Use 35LYE2208\_14.18.dxf (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208\_13.31.dxf (revision F) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “35LYE2208\_14.18”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 35LYE2208\_14.18.step has approximate model bounds of 360.3 × 184.1 × 234.9 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “35LYE2208\_13.31”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “35LYE2208: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “35LYE2208\_13.28”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 7 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYE2208\_14.18 reference for?
+- Match ABB 35LYE2208\_14.18 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYE2208\_14.18.dwg — F; 35LYE2208\_14.18.dxf — F; 35LYE2208.pdf — F; 35LYE2208\_14.18.step — F; 35LYE2208\_13.31.dwg — F; 35LYE2208\_13.31.dxf — F; 35LYE2208\_14.18.sat — F; 35LYE2208\_14.18.sldprt — F; 35LYE2208\_13.28.igs — F; 35LYE2208\_14.18.dxf — F; 35LYE2208\_13.31.dxf — F. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYE2208\_14.18”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYE2208\_14.18?
 
-### Which manufacturer reference identifies this drawing?
+11 inspected originals for ABB 35LYE2208\_14.18: 35LYE2208\_14.18.dwg (DWG); 35LYE2208\_14.18.dxf (DXF); 35LYE2208.pdf (PDF); 35LYE2208\_14.18.step (STEP); 35LYE2208\_13.31.dwg (DWG); 35LYE2208\_13.31.dxf (DXF); 35LYE2208\_14.18.sat (SAT); 35LYE2208\_14.18.sldprt (SLDPRT); 35LYE2208\_13.28.igs (IGS); 35LYE2208\_14.18.dxf (DXF); 35LYE2208\_13.31.dxf (DXF).
 
-ABB reference 35LYE2208\_14.18; 35LYE2208. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2208_14.18&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYE2208\_14.18&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2208_14.18&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
 
 ## Choosing a file
 
-Use 35LYE2208\_14.18.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYE2208.pdf revision F to read the original manufacturer sheet and its annotations. Use 35LYE2208\_14.18.step revision F for the supplied solid assembly in your 3D layout. Use 35LYE2208\_13.31.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 35LYE2208\_14.18.sat is the manufacturer’s ACIS SAT solid file for “35LYE2208\_14.18”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 35LYE2208\_14.18.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 35LYE2208\_13.28.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 35LYE2208\_14.18.dwg (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208\_14.18.dxf (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 35LYE2208\_14.18.step (revision F) to place the original solid geometry in your 3D assembly. Use 35LYE2208\_13.31.dwg (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208\_13.31.dxf (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208\_14.18.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 35LYE2208\_14.18.sldprt (revision F) to open the manufacturer package and select its exact named drawing. Use 35LYE2208\_13.28.igs (revision F) to place the original solid geometry in your 3D assembly. Use 35LYE2208\_14.18.dxf (revision F) to insert the supplied editable drawing into your layout. Use 35LYE2208\_13.31.dxf (revision F) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 35LYE2208\_14.18: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-35lye2208-14-18-dwg-2d-autocad-dwg-2000-29acab76ee/66014096c11fc7cd508e?asset=66014096c11fc7cd508e6523b77792a233097328f4c7ec94baaca645a1012750&view=thumb&v=be60324e2978d2a9)
+![ABB 35LYE2208\_14.18: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/12/12b4f966dd6665132e2c8b9b0722ad217880632e3126065fc923dc30ebc8cd26.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lye2208-14-18-dwg-2d-autocad-dwg-2000-29acab76ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -115,7 +113,7 @@ Related GA references provide equipment context; a related category does not est
 - 35LYE2208\_13.28.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 35LYE2208\_14.18.dxf: public (official\_source); delivered format DXF, contained formats DXF.
 - 35LYE2208\_13.31.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

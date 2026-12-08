@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 4GC0Q0%2C%204GC0R0.dxf to insert the supplied editable drawing into your lay
 
 ## Preview
 
-![Fuji Electric 4NC0Q0, 4NC0R0: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/oem-native-cdb3f43024e50dcc90c80612/native-84bc1c2bd64d0aa48c628a93-dxf?asset=84bc1c2bd64d0aa48c628a9322808ce5397165862f6d9dc423cc91dcca66a5bf)
+![Fuji Electric 4NC0Q0, 4NC0R0: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b34064400895150184b8a39fa9883740f88fe675d03210bd28a5051f3d91eec5.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/oem-native-cdb3f43024e50dcc90c80612). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/oem-native-cdb3f43024e50dcc90c80612)
 
 - 4GC0Q0%2C%204GC0R0.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -26,42 +26,35 @@ The acquired source archive contains ENYSTAR\_Montageplatten/FP\_MP\_10.stp, a 2
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Mounting hardware holds equipment in its intended position. Rails, plates, adapters and supports each provide a particular attachment or support arrangement.
 
-For example, in a control cabinet with a removable equipment mounting plate, use the FP\_MP\_10 reference to coordinate enclosure mounting points, equipment fixing and plate removal. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+ENYSTAR\_gesamt.ZIP is the original Hensel archive. Open ENYSTAR\_Montageplatten.zip!/ENYSTAR\_Montageplatten/FP\_MP\_10.stp inside it to place the original solid geometry in your 3D assembly.
 
-The acquired source archive contains ENYSTAR\_Montageplatten/FP\_MP\_10.stp, a 23,189-byte STP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Use the original drawing annotations and current installation instructions to confirm units, revision and service space. Additional verified grouped archive paths: ENYSTAR\_Montageplatten.zip!/ENYSTAR\_Montageplatten/FP\_MP\_10.stp. These paths retain their own archive and native checksums in the file evidence.
+ENYSTAR\_gesamt.ZIP is the original Hensel archive. Open ENYSTAR\_Montageplatten.zip!/ENYSTAR\_Montageplatten/FP\_MP\_10.stp inside it to place the original solid geometry in your 3D assembly. ENYSTAR\_Montageplatten.zip is the original Hensel archive. Open ENYSTAR\_Montageplatten/FP\_MP\_10.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that FP\_MP\_10 is the intended drawing identity for the selected distribution mounting plate.
-- Check native drawing units and import scale before taking any dimensions.
-- Check the usable fixing area and all mounting offsets before arranging rails, terminals or power equipment.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match Hensel FP\_MP\_10 enclosure mounting subpanel and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### What does the FP\_MP\_10 file identify?
+### Which original files are supplied for FP\_MP\_10 enclosure mounting subpanel?
 
-It identifies the named distribution mounting plate drawing in the official ENYSTAR enclosure and distribution-system STEP archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+2 inspected originals for Hensel FP\_MP\_10 enclosure mounting subpanel: ENYSTAR\_gesamt.ZIP (ZIP); ENYSTAR\_Montageplatten.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these Hensel files come from?
 
-A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+Hensel supplied the original files through https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hensel official source](https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php)
 
 ## Choosing a file
 
-The acquired source archive contains ENYSTAR\_Montageplatten/FP\_MP\_10.stp, a 23,189-byte STP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Use the original drawing annotations and current installation instructions to confirm units, revision and service space. Additional verified grouped archive paths: ENYSTAR\_Montageplatten.zip!/ENYSTAR\_Montageplatten/FP\_MP\_10.stp. These paths retain their own archive and native checksums in the file evidence.
+ENYSTAR\_gesamt.ZIP is the original Hensel archive. Open ENYSTAR\_Montageplatten.zip!/ENYSTAR\_Montageplatten/FP\_MP\_10.stp inside it to place the original solid geometry in your 3D assembly. ENYSTAR\_Montageplatten.zip is the original Hensel archive. Open ENYSTAR\_Montageplatten/FP\_MP\_10.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -80,31 +73,13 @@ The acquired source archive contains ENYSTAR\_Montageplatten/FP\_MP\_10.stp, a 2
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### ENYSTAR\_Montageplatten/FP\_MP\_10.stp
-
-- Format: STP
-- Original bytes: 23189
-- Original SHA-256: 7e70ffc4ede9ec239ef9b44e4bbf9ca785b9022f98565eb9825dc620752d0541
-- Containing archive SHA-256: a808cc9f25598d591c5e352cd07c5aaa109cdc8f43a56036d9c18d6d16b38c07
-- [Original publisher source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Montageplatten.zip)
-
-### ENYSTAR\_Montageplatten.zip!/ENYSTAR\_Montageplatten/FP\_MP\_10.stp
-
-- Format: STP
-- Original bytes: 23189
-- Original SHA-256: 7e70ffc4ede9ec239ef9b44e4bbf9ca785b9022f98565eb9825dc620752d0541
-- Containing archive SHA-256: 121a049909039cf740e36fdefaffeeb50804718738ebbdc8430e7a9e42b2a836
-- [Original publisher source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-fp-mp-10-60f98a014986)
 
 - ENYSTAR\_gesamt.ZIP: public (official\_source); delivered format ZIP, contained formats STEP.
 - ENYSTAR\_Montageplatten.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

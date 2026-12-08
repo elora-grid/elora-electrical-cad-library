@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use eaton-easy\_rtd\_dc\_43-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-easy\_rtd\_dc\_43-3d-model.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-easy\_rtd\_dc\_43-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-easy\_rtd\_dc\_43-3d-model.stp. Use eaton-easy\_rtd\_dc\_43-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-easy\_rtd\_dc\_43-drawing.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton EP-401057 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EASY-RTD-DC-43-03B2-00 — easyE Remote Touch Display, Advanced, 24 V DC, 4.3 inch, TFTcolor, 480x272 px, resistive, Ethernet?
+
+2 inspected originals for Eaton EASY-RTD-DC-43-03B2-00 — easyE Remote Touch Display, Advanced, 24 V DC, 4.3 inch, TFTcolor, 480x272 px, resistive, Ethernet: eaton-easy\_rtd\_dc\_43-3d-model.stp (STEP); eaton-easy\_rtd\_dc\_43-drawing.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with EP-401057. The files above belong to Eaton's EASY-RTD-DC-43-03B2-00 — easyE Remote Touch Display, Advanced, 24 V DC, 4.3 inch, TFTcolor, 480x272 px, resistive, Ethernet resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-easy\_rtd\_dc\_43-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-easy\_rtd\_dc\_43-3d-model.stp. Use eaton-easy\_rtd\_dc\_43-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-easy\_rtd\_dc\_43-drawing.dwg.
 
 ## Preview
 
-![Eaton EASY-RTD-DC-43-03B2-00 — easyE Remote Touch Display, Advanced, 24 V DC, 4.3 inch, TFTcolor, 480x272 px, resistive, Ethernet: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-5e998617cd520be98f15f15c/native-85a2a9ef18092b646bdda5f2-dwg?asset=85a2a9ef18092b646bdda5f27c5185a4fb400c31606d5c1a4573fd41f4806b5e)
+![Eaton EASY-RTD-DC-43-03B2-00 — easyE Remote Touch Display, Advanced, 24 V DC, 4.3 inch, TFTcolor, 480x272 px, resistive, Ethernet: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/71/719d76e09a5979472335e4ffb9742860bd44f952afc7d5b8e6a0a640e1e67ce8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5e998617cd520be98f15f15c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-easy\_rtd\_dc\_43-3d-model.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-easy\_rtd\_dc\_43-drawing.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

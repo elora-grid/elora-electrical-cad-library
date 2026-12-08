@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC912772D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912772D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912772D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the Wiring Diagram, FVNR, 306, W/O CPT (55-539776) reference
+## What the equipment does
 
-ABB Wiring Diagram, FVNR, 306, W/O CPT (55-539776): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use 1SQC912772D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC912772D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC912772D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC912772D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Wiring Diagram, FVNR, 306, W/O CPT (55-539776) reference for?
+- Match ABB Wiring Diagram, FVNR, 306, W/O CPT (55-539776) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC912772D0201.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Wiring Diagram, FVNR, 306, W/O CPT (55-539776)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Wiring Diagram, FVNR, 306, W/O CPT (55-539776): 1SQC912772D0201.pdf (PDF).
 
-ABB reference 1SQC912772D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912772D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC912772D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912772D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SQC912772D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC912772D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Wiring Diagram, FVNR, 306, W/O CPT (55-539776): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-fvnr-306-w-o-cpt-55-539776-pdf-bbda9640e7/87fea49028196bf981ab?asset=e042bc286dff278f1b97aa3cdf6d98f6a82114a36149af2fd4d73050d775fdfc)
+![ABB Wiring Diagram, FVNR, 306, W/O CPT (55-539776): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/491ba862f9347f85307d24d5cf3f84a9cba92924864879a85ef803c9763dd724.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-fvnr-306-w-o-cpt-55-539776-pdf-bbda9640e7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-wiring-diagram-fvnr-306-w-o-cpt-55-539776-pdf-bbda9640e7)
 
 - 1SQC912772D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

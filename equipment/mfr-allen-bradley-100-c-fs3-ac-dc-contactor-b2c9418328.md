@@ -31,7 +31,7 @@ Use the manufacturer configuration named 100-C FS3 AC DC Contactor.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-100-C-FS3-AC-DC-Contactor-DXF-2D-CAD-Block.dxf to insert the s
 
 ## Preview
 
-![Allen-Bradley 100-C FS3 AC DC Contactor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-100-c-fs3-ac-dc-contactor-b2c9418328/nhp-197756?asset=d2c0e9b4c99357c440cba49dd7730a4973456970b7dbde1534b534cc69901718&view=thumb&v=ad79fe2f06d18c1f)
+![Allen-Bradley 100-C FS3 AC DC Contactor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4b/4b2e2cd10f3e3ffe0f88176a0ba28132716b466cf5141c4dc88a53383df17e0b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-100-c-fs3-ac-dc-contactor-b2c9418328). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-100-C-FS3-AC-DC-Contactor-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - Allen-Bradley-100-C-FS3-AC-DC-Contactor-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Original PDF drawing for TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transf
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,30 +44,29 @@ Original PDF drawing for TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transf
 
 A UPS uses stored energy or another designed supply arrangement to keep selected loads powered when the normal supply is interrupted.
 
-When coordinating TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 9AKK108471A7884.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-This source-only entry identifies TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer, manufacturer document 9AKK108471A7884. Open the manufacturer link to inspect the drawing, or use Request CAD for the exact configuration and preferred file format.
+Use 9AKK108471A7884.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108471A7884, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 9AKK108471A7884.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 9AKK108471A7884.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer?
+### Which original files are supplied for TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer?
 
-The acquired file is 9AKK108471A7884.pdf, document 9AKK108471A7884, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer: 9AKK108471A7884.pdf (PDF).
 
-### How do I request the matching drawing?
+### Where did these ABB files come from?
 
-Request CAD keeps the selected TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer and manufacturer document 9AKK108471A7884. Enter your email and specify the format and configuration you need; our team can follow up with the manufacturer.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7884&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A7884&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-This source-only entry identifies TLE HP 250kVA - 300kVA 3 CB MBC with output 208V transformer, manufacturer document 9AKK108471A7884. Open the manufacturer link to inspect the drawing, or use Request CAD for the exact configuration and preferred file format.
+Use 9AKK108471A7884.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -82,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-tle-hp-250kva-300kva-3-cb-mbc-with-output-208v-transformer-14a68d34)
 
 - 9AKK108471A7884.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

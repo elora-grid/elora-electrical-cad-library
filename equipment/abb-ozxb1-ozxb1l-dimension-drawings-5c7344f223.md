@@ -30,41 +30,44 @@ The supplied configuration is “OZXB1, OZXB1L, Dimension drawings”. Keep thos
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: S00176.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=S00176.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=S00176.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the OZXB1, OZXB1L, Dimension drawings reference
+## What the equipment does
 
-ABB OZXB1, OZXB1L, Dimension drawings: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference S00176.PDF.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use S00176.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use S00176.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use S00176.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use S00176.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “OZXB1, OZXB1L, Dimension drawings”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OZXB1, OZXB1L, Dimension drawings reference for?
+- Match ABB OZXB1, OZXB1L, Dimension drawings and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: S00176.PDF — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OZXB1, OZXB1L, Dimension drawings”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OZXB1, OZXB1L, Dimension drawings?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OZXB1, OZXB1L, Dimension drawings: S00176.PDF (PDF).
 
-ABB reference S00176.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=S00176.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=S00176.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=S00176.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use S00176.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use S00176.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB OZXB1, OZXB1L, Dimension drawings: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-ozxb1-ozxb1l-dimension-drawings-5c7344f223/e05beaff97dd17e590f6?asset=6f4d5330b08a6746cabb5c9abc8e295359afc3cc67daf770c88324bc07226e56)
+![ABB OZXB1, OZXB1L, Dimension drawings: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c2d5e5d01d29fcbfd9063e6399a6e09cdae7fcbad442f7d537ecc5af04b8faa.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ozxb1-ozxb1l-dimension-drawings-5c7344f223). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ozxb1-ozxb1l-dimension-drawings-5c7344f223)
 
 - S00176.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

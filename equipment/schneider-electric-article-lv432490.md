@@ -33,7 +33,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,23 +48,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use LV432490 STP to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use LV432490 STP to place the original solid geometry in your 3D assembly. Use LV432490 DXF to insert the supplied editable drawing into your layout. Use LV432490 alternate DXF to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric LV432490 and the exact source filename shown above.
+- Poles: 3
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LV432490 — spreaders 45 mm to 52.5 mm pitch, ComPact NSX 400/630, 3 poles, set of 3 parts?
+
+3 inspected originals for Schneider Electric LV432490 — spreaders 45 mm to 52.5 mm pitch, ComPact NSX 400/630, 3 poles, set of 3 parts: LV432490 STP (STEP); LV432490 DXF (DXF); LV432490 alternate DXF (DXF).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/uk/en/product/LV432490/spreaders-45-mm-to-52-5-mm-pitch-compact-nsx-400-630-3-poles-set-of-3-parts/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/uk/en/product/LV432490/spreaders-45-mm-to-52-5-mm-pitch-compact-nsx-400-630-3-poles-set-of-3-parts/)
 
 ## Choosing a file
 
-Start with LV432490. The files above belong to Schneider Electric's LV432490 — spreaders 45 mm to 52.5 mm pitch, ComPact NSX 400/630, 3 poles, set of 3 parts resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DXF. The individual filenames above distinguish the supplied variants.
+Use LV432490 STP to place the original solid geometry in your 3D assembly. Use LV432490 DXF to insert the supplied editable drawing into your layout. Use LV432490 alternate DXF to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Schneider Electric LV432490 — spreaders 45 mm to 52.5 mm pitch, ComPact NSX 400/630, 3 poles, set of 3 parts: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-lv432490/native-9be0bd042a03b964ee598400-step?asset=9be0bd042a03b964ee598400bf44e58515737fdcde984f4980284495ec52c2c9&view=thumb&v=a6745bb906d2e8a4)
+![Schneider Electric LV432490 — spreaders 45 mm to 52.5 mm pitch, ComPact NSX 400/630, 3 poles, set of 3 parts: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d9/d9909913cbda2c31545d14b156539a98b731e678b27fd36a5ceb0b9e05b4a958.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432490). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 - LV432490 STP: public (public\_original); delivered format STEP, contained formats STEP.
 - LV432490 DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - LV432490 alternate DXF: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

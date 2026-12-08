@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GS - cage terminal.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003819\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GS - cage terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c/se-32f48535c4a75f5637ea?asset=ccc0eb8141a27801295dfc040c20e1498e61f6e81cc16928cc2f500dfa55d8ea&view=thumb&v=1a8473fab0a49ccc)
+![Schneider Electric TeSys GS - cage terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ed/ede07a7be280c5370333289543e5c018443c05a7bf59083475a5149ce4087938.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gs-cage-terminal-2994536c1c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003819\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003819\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

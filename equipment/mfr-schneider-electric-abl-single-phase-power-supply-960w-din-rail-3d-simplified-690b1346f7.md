@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use ABLS1A24400E\_2D-front.dxf to insert the supplied editable drawing into your
 
 ## Preview
 
-![Schneider Electric ABL Single phase power supply, 960W, Din-rail 3D Simplified: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7/native-da6d36a883361e3e435e7d68-dxf?asset=da6d36a883361e3e435e7d68fb207b31fe5ccaadc875e5ea88d32b83a1882d02)
+![Schneider Electric ABL Single phase power supply, 960W, Din-rail 3D Simplified: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3a/3a3080adb8960d22d857637b90a6c7fbaa54dbffcda641234a4d90e492969c83.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-abl-single-phase-power-supply-960w-din-rail-3d-simplified-690b1346f7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ABLS1A24400E\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - ABLS1A24400E\_3D-simpl.STEP: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

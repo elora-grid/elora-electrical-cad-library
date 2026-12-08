@@ -29,7 +29,7 @@ Use the manufacturer configuration named CIWR8198.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-CIWR8198-2D-CAD-Block.dxf to insert the supplied editable drawing into
 
 ## Preview
 
-![nVent HOFFMAN CIWR8198: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-ciwr8198-36b885e01a/nhp-178772?asset=0b7c6c2b67936e865ba30ec3d2eb7fda5e2215fae3e8c59862f4eb355e6145d9&view=thumb&v=ae75b0422f4de98b)
+![nVent HOFFMAN CIWR8198: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ed/edb9a6e5812fb0198690017d3f143c20e7417c725c6091e4bac089a71da24577.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ciwr8198-36b885e01a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-ciwr8198-36b885e01a)
 
 - NVENT-CIWR8198-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

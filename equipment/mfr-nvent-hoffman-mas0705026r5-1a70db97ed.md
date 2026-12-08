@@ -30,7 +30,7 @@ Use the manufacturer configuration named MAS0705026R5.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use NVENT-MAS0705026R5-2D-CAD-Block.dxf to insert the supplied editable drawing 
 
 ## Preview
 
-![nVent HOFFMAN MAS0705026R5: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-mas0705026r5-1a70db97ed/nhp-178954?asset=2705eb726679ca1a90d62dd5683246c5aa3df26d6227db27408d5b682d98b649&view=thumb&v=0b030f1e4071d1cc)
+![nVent HOFFMAN MAS0705026R5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/79960405c549d357a02c514a1f23cfd82ae61207131d42280530238f2d956d49.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0705026r5-1a70db97ed). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-mas0705026r5-1a70db97ed)
 
 - NVENT-MAS0705026R5-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

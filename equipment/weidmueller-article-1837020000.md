@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1837020000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1837020000\_back.DWG, 1837020000\_bottom.DWG, 1837020000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1837020000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1837020000\_back.DWG, 1837020000\_bottom.DWG, 1837020000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box before placing it. 1837020000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1837020000\_back.DXF, 1837020000\_bottom.DXF, 1837020000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box before placing it. Use 1837020000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1837020000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1837020000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box?
+
+3 inspected originals for Weidmüller BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box: 1837020000\_DWG.zip (ZIP); 1837020000\_DXF.zip (ZIP); 1837020000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/bcz-3-8107180f-sn-bk-bx/p/1837020000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/bcz-3-8107180f-sn-bk-bx/p/1837020000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1837020000. The files above belong to Weidmüller's BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1837020000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1837020000\_back.DWG, 1837020000\_bottom.DWG, 1837020000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box before placing it. 1837020000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1837020000\_back.DXF, 1837020000\_bottom.DXF, 1837020000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box before placing it. Use 1837020000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1837020000.stp.
 
 ## Preview
 
-![Weidmüller BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1837020000/native-cab8663bc8bade9d5a582ebf-zip?asset=a296e7d6706aab04072b518da8f03f455b75f2ffab36fdfc3a08c09d160403dc)
+![Weidmüller BCZ 3.81/07/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.81, 1.5 mm², Number of poles: 7, Clamping yoke connection, Box: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2b/2b6dd8c0528cf11c9affbab3bb334b508951cb56e956440d0069ca1e2d64dbe7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1837020000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1837020000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1837020000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1837020000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

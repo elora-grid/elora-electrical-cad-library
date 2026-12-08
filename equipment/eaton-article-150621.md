@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use eaton-xv-102-70-2-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-xv-102-70-2-drawing.dwg.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-xv-102-70-2-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-xv-102-70-2-drawing.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 150621 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XV-102-D4-70TWR-10 — Touch panel, 24 V DC, 7z, TFTcolor, ethernet, RS232, RS485, (PLC)?
+
+1 inspected original for Eaton XV-102-D4-70TWR-10 — Touch panel, 24 V DC, 7z, TFTcolor, ethernet, RS232, RS485, (PLC): eaton-xv-102-70-2-drawing.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 150621. The files above belong to Eaton's XV-102-D4-70TWR-10 — Touch panel, 24 V DC, 7z, TFTcolor, ethernet, RS232, RS485, (PLC) resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG. The original filename is eaton-xv-102-70-2-drawing.dwg.
+Use eaton-xv-102-70-2-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-xv-102-70-2-drawing.dwg.
 
 ## Preview
 
-![Eaton XV-102-D4-70TWR-10 — Touch panel, 24 V DC, 7z, TFTcolor, ethernet, RS232, RS485, (PLC): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-150621/native-d6c43a44fb5dcd22722db6c8-dwg?asset=d6c43a44fb5dcd22722db6c8a012079bdc59ed1ddddc92bd664c05f7f37a189b)
+![Eaton XV-102-D4-70TWR-10 — Touch panel, 24 V DC, 7z, TFTcolor, ethernet, RS232, RS485, (PLC): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e1/e11e3064f6787233773e17e6138a5596a94f8f3a2afbd0612677e8e5753c1558.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150621). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -75,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/eaton-article-150621)
 
 - eaton-xv-102-70-2-drawing.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

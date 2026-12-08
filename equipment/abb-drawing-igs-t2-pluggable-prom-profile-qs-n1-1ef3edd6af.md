@@ -30,41 +30,44 @@ The supplied configuration is “Drawing IGS T2 Pluggable ProM Profile QS N1”.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2CTC800021F0303.IGS; 2CTC800021F0300.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0303.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0303.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing IGS T2 Pluggable ProM Profile QS N1 reference
+## What the equipment does
 
-ABB Drawing IGS T2 Pluggable ProM Profile QS N1: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2CTC800021F0303.IGS; 2CTC800021F0300.PDF.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-2CTC800021F0303.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 2CTC800021F0303.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-2CTC800021F0303.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use 2CTC800021F0300.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800021F0303.igs (revision A) to place the original solid geometry in your 3D assembly. Use 2CTC800021F0300.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing IGS T2 Pluggable ProM Profile QS N1”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing IGS T2 Pluggable ProM Profile QS N1 reference for?
+- Match ABB Drawing IGS T2 Pluggable ProM Profile QS N1 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800021F0303.igs — A; 2CTC800021F0300.PDF — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing IGS T2 Pluggable ProM Profile QS N1”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing IGS T2 Pluggable ProM Profile QS N1?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Drawing IGS T2 Pluggable ProM Profile QS N1: 2CTC800021F0303.igs (IGS); 2CTC800021F0300.PDF (PDF).
 
-ABB reference 2CTC800021F0303.IGS; 2CTC800021F0300.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0303.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0303.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F0303.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-2CTC800021F0303.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use 2CTC800021F0300.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800021F0303.igs (revision A) to place the original solid geometry in your 3D assembly. Use 2CTC800021F0300.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing IGS T2 Pluggable ProM Profile QS N1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-drawing-igs-t2-pluggable-prom-profile-qs-n1-1ef3edd6af/388c39ddd7c4906f24d5?asset=388c39ddd7c4906f24d516825b061a3628a893854b2e8cfe203934bf099f6017&view=thumb&v=0902ce49079a1046)
+![ABB Drawing IGS T2 Pluggable ProM Profile QS N1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9d8deb81a9aa8b98f7f880a0d323f8aeae99809ec50e43440d6b17941cc413eb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-igs-t2-pluggable-prom-profile-qs-n1-1ef3edd6af). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2CTC800021F0303.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 2CTC800021F0300.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

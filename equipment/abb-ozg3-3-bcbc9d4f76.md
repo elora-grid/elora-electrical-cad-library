@@ -32,7 +32,7 @@ The supplied configuration is “OZG3-3”. Keep those frame, mounting and acces
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OZG3-3”. Keep those frame, mounting and acces
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZG3-3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OZG3\_3.stp: 87.8 × 3 × 68.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZG3-3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OZG3-3 reference
+## What the equipment does
 
-ABB OZG3-3: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OZG3-3.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OZG3\_3.stp revision A for the supplied solid assembly in your 3D layout. Match the OZG3-3 configuration named by ABB.
+Use OZG3\_3.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OZG3\_3.stp revision A for the supplied solid assembly in your 3D layout.
+Use OZG3\_3.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OZG3-3”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OZG3\_3.stp has approximate model bounds of 87.8 × 3 × 68.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OZG3-3 reference for?
+- Match ABB 1SCA164533R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OZG3\_3.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OZG3-3”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OZG3-3?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OZG3-3: OZG3\_3.stp (STEP).
 
-ABB reference OZG3-3.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OZG3-3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OZG3-3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OZG3-3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OZG3\_3.stp revision A for the supplied solid assembly in your 3D layout.
+Use OZG3\_3.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OZG3-3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ozg3-3-bcbc9d4f76/0f0ff45d13f06389fa71?asset=0f0ff45d13f06389fa71b8518d9328c1ef93f5779c904cfcbba62f3398e1dd68&view=thumb&v=b649b5f259bd2825)
+![ABB OZG3-3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/898a5e55b64cffb5b1939c51654ff0c15b4ff07f961a2a02f4d6bb0d2fd7cced.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ozg3-3-bcbc9d4f76). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ozg3-3-bcbc9d4f76)
 
 - OZG3\_3.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

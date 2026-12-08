@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT PLA - NSYPMP7502DLP - 2rows mo
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYPMP7502DLP\_2D-front.dxf (revision V1) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric PanelSeT PLA - NSYPMP7502DLP - 2rows mounting plate f/DLP /PLAx7: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a/se-3a0848a218ce6e899efb?asset=ace2bf7a1d18fc21258de4290bb0f6abafb6e9d7cbed26abd91dab7fe826707d&view=thumb&v=b8a24cf0c1ec1c3b)
+![Schneider Electric PanelSeT PLA - NSYPMP7502DLP - 2rows mounting plate f/DLP /PLAx7: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/da/da136cfd5967b008394b7d6570dca52745518c986b3d4b97c914d7e14d11f03f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-pla-nsypmp7502dlp-2rows-mounting-plate-f-dlp-plax7-10b278377a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYPMP7502DLP\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYPMP7502DLP\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,41 +29,39 @@ Original DXF drawing for Technical drawing - E3 25 4p Withdrawable ANSI vertical
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use ITSCE\_601933878.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use ITSCE\_601933878.dxf for Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document ITSCE-601933878 revision E when checking a replacement.
+Use ITSCE\_601933878.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document ITSCE-601933878, revision E, to check the mounting and connection details before placing this item in the assembly.
-- This is the withdrawable arrangement named in the source. Coordinate the cradle and the space needed to withdraw the device; the model envelope does not include that movement.
-- Read the actual dimensions and notes in ITSCE\_601933878.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: ITSCE\_601933878.dxf — E. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals?
+### Which original files are supplied for Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals?
 
-The acquired file is ITSCE\_601933878.dxf, document ITSCE-601933878, revision E. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals: ITSCE\_601933878.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601933878&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601933878&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use ITSCE\_601933878.dxf for Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document ITSCE-601933878 revision E when checking a replacement.
+Use ITSCE\_601933878.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-technical-drawing-e3-25-4p-withdrawable-ansi-vertical-terminals-8521bb9f/original?asset=62940504a14004e5b3863dda8639df17fbd6f550ebf407e8ab5490d4c404e650)
+![ABB Technical drawing - E3 25 4p Withdrawable ANSI vertical terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8a/8af12803aa12102c3b74fe9c93582f728f4517f7e56a58b8849cf1126f5e4683.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-technical-drawing-e3-25-4p-withdrawable-ansi-vertical-terminals-8521bb9f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-technical-drawing-e3-25-4p-withdrawable-ansi-vertical-terminals-8521bb9f)
 
 - ITSCE\_601933878.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

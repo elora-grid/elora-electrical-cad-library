@@ -31,7 +31,7 @@ Use the manufacturer configuration named Thermal overload relay LR9G 500A Spring
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use LR9G500\_3D-simplified.stp (revision 01) to place the original solid geometr
 
 ## Preview
 
-![Schneider Electric Thermal overload relay LR9G 500A Spring: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-spring-f8c3cbd48b/se-ba11d1dcdabca5b02b50?asset=7aea81d5752ea87d251e905228f22772c5e17931cec66580fe84680045bf2f01&view=thumb&v=f37a16c9f64a4432)
+![Schneider Electric Thermal overload relay LR9G 500A Spring: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/04/04975fc492f1959297aa28561355547d4e6055b84b0dfe8d66d1dc9bd947e15b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-spring-f8c3cbd48b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-thermal-overload-relay-lr9g-500a-spring-f8c3cbd48b)
 
 - LR9G500\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

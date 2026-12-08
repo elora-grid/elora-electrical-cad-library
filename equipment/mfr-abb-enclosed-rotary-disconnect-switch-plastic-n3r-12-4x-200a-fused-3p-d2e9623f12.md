@@ -30,7 +30,7 @@ Use the manufacturer configuration named Enclosed Rotary Disconnect Switch , Pla
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use 1SQC920130D0201.dxf (revision C) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB Enclosed Rotary Disconnect Switch , Plastic, N3R/12/4X, 200A Fused 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-200a-fused-3p-d2e9623f12/abb-11a09783799927125d13?asset=5c0c0a82ace6ab7b9e78c2f131606893ec3a61cb3cb9b2cc3bf40ca962ec7bca)
+![ABB Enclosed Rotary Disconnect Switch , Plastic, N3R/12/4X, 200A Fused 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c8/c810b1bb997315d46c8dcb96e7ad56c69d9b0f8363f6c7c6207ad8af46d07b98.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-200a-fused-3p-d2e9623f12). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SQC920130D0201.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SQC920130D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

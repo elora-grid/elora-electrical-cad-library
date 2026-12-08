@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-acb-mcad-3d-models-izmx40-4p-fixed.stp to place the original solid geo
 
 ## Preview
 
-![Eaton IZMX40B4-P10F-1 — Circuit-breaker, 4 pole, 1000A, 66 kA, P measurement, IEC, Fixed: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-183811/native-cc5dd73d02195be3ea39fe1e-dwg?asset=cc5dd73d02195be3ea39fe1e3332dfbb77b1980f2d45ce50b3b278bbfb1b4724)
+![Eaton IZMX40B4-P10F-1 — Circuit-breaker, 4 pole, 1000A, 66 kA, P measurement, IEC, Fixed: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d7/d7ac90da01acf7c5e8e7e19f135cec6fde49720b66fe27d02a2f71321f079506.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183811). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-acb-mcad-3d-models-izmx40-4p-fixed.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-acb-mcad-drawings-izmx40-4p-fixed.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

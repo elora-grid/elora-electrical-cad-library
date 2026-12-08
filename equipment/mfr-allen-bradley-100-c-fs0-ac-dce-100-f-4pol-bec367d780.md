@@ -31,7 +31,7 @@ Use the manufacturer configuration named 100-C FS0 AC DCE 100-F 4POL.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-100-C-FS0-AC-DCE-100-F-4POL-DXF-2D-CAD-Block.dxf to insert the
 
 ## Preview
 
-![Allen-Bradley 100-C FS0 AC DCE 100-F 4POL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-100-c-fs0-ac-dce-100-f-4pol-bec367d780/nhp-197779?asset=3f15a2ab56e0c733ee906e8682127cc1ee4bc221c79b35b9762940cba62cf95c&view=thumb&v=eb52dffeeba6c403)
+![Allen-Bradley 100-C FS0 AC DCE 100-F 4POL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8f/8f312c576c61591f4b36c5c6c4aff8095c462675fd54f7015e45852a738e9f49.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-100-c-fs0-ac-dce-100-f-4pol-bec367d780). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-100-C-FS0-AC-DCE-100-F-4POL-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - Allen-Bradley-100-C-FS0-AC-DCE-100-F-4POL-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

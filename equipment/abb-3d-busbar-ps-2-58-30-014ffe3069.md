@@ -31,7 +31,7 @@ Manufacturer reference 9AKK107992A7069 identifies this busbar-system reference.
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 9AKK107992A7069 identifies this busbar-system reference.
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK107992A7069.stp: 15.1 × 42 × 1020 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Busbar PS 2/58/30 reference
+## What the equipment does
 
-ABB Busbar PS 2/58/30: busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 9AKK107992A7069.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Use 9AKK107992A7069.stp revision A for the supplied solid assembly in your 3D layout. Match the 3D\_Busbar PS 2/58/30 configuration named by ABB.
+Use 9AKK107992A7069.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK107992A7069.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7069.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
-- 9AKK107992A7069.stp has approximate model bounds of 15.1 × 42 × 1020 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Busbar PS 2/58/30 reference for?
+- Match ABB Busbar PS 2/58/30 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107992A7069.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for Busbar PS 2/58/30?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Busbar PS 2/58/30: 9AKK107992A7069.stp (STEP).
 
-ABB reference 9AKK107992A7069. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7069&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK107992A7069.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7069.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB Busbar PS 2/58/30: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-busbar-ps-2-58-30-014ffe3069/f6f3a454cdaa6c0e73fb?asset=f6f3a454cdaa6c0e73fbc9f5bf4e53b1576959070458d618162b08c484861c55&view=thumb&v=b7ed449abd4e1a2b)
+![ABB Busbar PS 2/58/30: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7f/7f36a187ae58806dee37898170260eb58816fde15cd486755d203319e9d0e82a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-busbar-ps-2-58-30-014ffe3069). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-busbar-ps-2-58-30-014ffe3069)
 
 - 9AKK107992A7069.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

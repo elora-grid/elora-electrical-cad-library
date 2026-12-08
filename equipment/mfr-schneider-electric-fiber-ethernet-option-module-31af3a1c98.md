@@ -31,7 +31,7 @@ Use the manufacturer configuration named Fiber-Ethernet Option Module.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use METSEPMFIBER\_2D-front.dxf (revision 1.0) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric Fiber-Ethernet Option Module: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98/se-9825262cce2e5b1d0565?asset=2b168710cba5d086483fa2e4a37163a02a186c345897ad3764bf3edeaa418417&view=thumb&v=4f6bee7f41524e80)
+![Schneider Electric Fiber-Ethernet Option Module: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e0/e0e320ac62f30fa92d7f63c722c11e7a4d6e949f462c17fe01eef408ed8dc5e2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-fiber-ethernet-option-module-31af3a1c98). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - METSEPMFIBER\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - METSEPMFIBER\_3D-SIMPLIFIED.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,41 +31,44 @@ The supplied configuration is “OT30...OT60F3”. Keep those frame, mounting an
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT30-60F3.IGS; OT30-60F3.STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT30-60F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT30-60F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT30...OT60F3 reference
+## What the equipment does
 
-ABB OT30...OT60F3: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT30-60F3.IGS; OT30-60F3.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OT30\_60F3.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT30\_60F3.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OT30\_60F3.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use OT30\_60F3.stp revision A for the supplied solid assembly in your 3D layout.
+Use OT30\_60F3.igs (revision A) to place the original solid geometry in your 3D assembly. Use OT30\_60F3.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT30...OT60F3”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT30...OT60F3 reference for?
+- Match ABB OT30...OT60F3 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT30\_60F3.igs — A; OT30\_60F3.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT30...OT60F3”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT30...OT60F3?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB OT30...OT60F3: OT30\_60F3.igs (IGS); OT30\_60F3.stp (STEP).
 
-ABB reference OT30-60F3.IGS; OT30-60F3.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT30-60F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT30-60F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT30-60F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OT30\_60F3.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use OT30\_60F3.stp revision A for the supplied solid assembly in your 3D layout.
+Use OT30\_60F3.igs (revision A) to place the original solid geometry in your 3D assembly. Use OT30\_60F3.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT30...OT60F3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot30-ot60f3-igs-file-31cb653046/e2e52ca79401f517e745?asset=e2e52ca79401f517e7450c84b4520ca92d8e3c4a2ea7dcf1651fb2a09f945cc0&view=thumb&v=2b74a5a422639e7e)
+![ABB OT30...OT60F3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d1/d1af0652caa9acfd741a40a5e3424215e62f9432ae94beccc340059089707eea.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot30-ot60f3-igs-file-31cb653046). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - OT30\_60F3.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - OT30\_60F3.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

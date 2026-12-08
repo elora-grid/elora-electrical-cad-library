@@ -33,7 +33,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC303776F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OSM125GF4M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-osm125gf4m-c2963f2e19/abb-8f4cb7fe013c6d753016?asset=2b49ac1c364b0a346c2063ed50b8e4b75bbb77700afd1666924fd3a8631594d3&view=thumb&v=78302bb13d5baac8)
+![ABB OSM125GF4M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dc/dc4a8f8f90ccc39aca151cf6b7379173b23021e33d1155e2f4267e659a599602.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-osm125gf4m-c2963f2e19). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC303776F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - OSM125GF4.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

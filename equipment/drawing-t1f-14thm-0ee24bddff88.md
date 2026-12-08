@@ -26,42 +26,35 @@ The verified native member is Other PLC Products/Terminator Field IO/T1F-14THM.d
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A programmable controller reads equipment signals, follows its program and sends commands to other devices. Input and output modules connect it to the equipment.
 
-For distributed I/O cabinet coordination, place the T1F-14THM outline alongside the actual enclosure and adjacent hardware. Use the device outline to coordinate the I/O station, its terminals and the service access needed beside cable duct. Review that physical arrangement against the project connection drawing before construction issue.
+tio.zip is the original AutomationDirect archive. Open Other PLC Products/Terminator Field IO/T1F-14THM.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Other PLC Products/Terminator Field IO/T1F-14THM.dwg. Its identity was checked against the acquired manufacturer archive. Use the device outline to coordinate the I/O station, its terminals and the service access needed beside cable duct. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+tio.zip is the original AutomationDirect archive. Open Other PLC Products/Terminator Field IO/T1F-14THM.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for T1F-14THM or an explicitly documented associated drawing identity.
-- Use the device outline to coordinate the I/O station, its terminals and the service access needed beside cable duct.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Map the shown hardware to the intended station position, terminal approach and control drawing; reserve access to ports and removable terminals.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect T1F-14THM Terminator field-I/O hardware CAD drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the T1F-14THM reference verify?
+### Which original files are supplied for T1F-14THM Terminator field-I/O hardware CAD drawing?
 
-It verifies the acquired native drawing identity and its place in the official Terminator field-I/O hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect T1F-14THM Terminator field-I/O hardware CAD drawing: tio.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Other PLC Products/Terminator Field IO/T1F-14THM.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Other PLC Products/Terminator Field IO/T1F-14THM.dwg. Its identity was checked against the acquired manufacturer archive. Use the device outline to coordinate the I/O station, its terminals and the service access needed beside cable duct. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+tio.zip is the original AutomationDirect archive. Open Other PLC Products/Terminator Field IO/T1F-14THM.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -78,22 +71,12 @@ The verified native member is Other PLC Products/Terminator Field IO/T1F-14THM.d
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Other PLC Products/Terminator Field IO/T1F-14THM.dwg
-
-- Format: DWG
-- Original bytes: 252165
-- Original SHA-256: 8c9003b2fc1ed22c6b49dac52b972e37c8688345f217d0a74bdb56f171985690
-- Containing archive SHA-256: 9ae4da496d59934a7f46e262100ffe1d1704f4e0c1f69d2341d289966bb4b007
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/tio.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-t1f-14thm-0ee24bddff88)
 
 - tio.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

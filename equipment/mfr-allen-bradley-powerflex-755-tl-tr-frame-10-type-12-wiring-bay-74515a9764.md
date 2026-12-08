@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use Allen-Bradley-PowerFlex-755-TL-TR-Frame-10-Type-12-Wiring-Bay-DXF-2D-CAD-Blo
 
 ## Preview
 
-![Allen-Bradley PowerFlex 755 TL/TR Frame 10 TYPE 12 WIRING BAY: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-powerflex-755-tl-tr-frame-10-type-12-wiring-bay-74515a9764/native-f8da65f88ff53818f61e80c0-dxf?asset=f8da65f88ff53818f61e80c0b583d5f0ad780751c81124c289581ed32c713b79)
+![Allen-Bradley PowerFlex 755 TL/TR Frame 10 TYPE 12 WIRING BAY: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a8d0214d88cdb6e49b5ab09840af5a8800ea46a5a7e38fe0fd81bb864fa7758d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-powerflex-755-tl-tr-frame-10-type-12-wiring-bay-74515a9764). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-PowerFlex-755-TL-TR-Frame-10-Type-12-Wiring-Bay-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - Allen-Bradley-PowerFlex-755-TL-TR-Frame-10-TYPE-12-WIRING-BAY-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

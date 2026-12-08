@@ -30,7 +30,7 @@ Use the manufacturer configuration named PanelView Plus 7 2711P12T.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ An enclosure houses equipment and its connections. Its construction provides the
 
 Use Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Allen-Bradley-2711P12T-STEP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 2711P12T.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-2711P12T-STEP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 2711P12T.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -56,7 +56,7 @@ Use Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg to insert the supplied editable 
 
 ### Which original files are supplied for PanelView Plus 7 2711P12T?
 
-2 inspected originals for Allen-Bradley PanelView Plus 7 2711P12T: Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-2711P12T-STEP-3D-CAD-Block.zip (ZIP).
+3 inspected originals for Allen-Bradley PanelView Plus 7 2711P12T: Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dxf (DXF); Allen-Bradley-2711P12T-STEP-3D-CAD-Block.zip (ZIP).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -66,11 +66,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Allen-Bradley-2711P12T-STEP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 2711P12T.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-2711P12T-STEP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 2711P12T.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Allen-Bradley PanelView Plus 7 2711P12T: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-panelview-plus-7-2711p12t-32730f5f44/nhp-196698?asset=8268860a6fd5160ab3ee4af9ddbbb90c087425c0399f2941b42b7cd29756e8f6&view=thumb&v=6a56305ee8c3c4fd)
+![Allen-Bradley PanelView Plus 7 2711P12T: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0ee6d48212583531b88b07b489a6bf68a346b702fba18c29c0c215cd57a6a2e2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-panelview-plus-7-2711p12t-32730f5f44). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 - Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Allen-Bradley-2711P12T-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - Allen-Bradley-2711P12T-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

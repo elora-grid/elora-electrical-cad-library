@@ -33,7 +33,7 @@ The supplied configuration is “40LYE295\_25.69”. Keep those frame, mounting 
 - Available previews: 2 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,37 +48,37 @@ The supplied configuration is “40LYE295\_25.69”. Keep those frame, mounting 
 - Manufacturer reference: 40LYE295\_25.69; 40LYE295 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
 
-## Using the 40LYE295\_25.69 reference
+## What the equipment does
 
-ABB 40LYE295\_25.69: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 40LYE295\_25.69; 40LYE295.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 40LYE295\_25.69.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 40LYE295\_25.69.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 40LYE295\_25.69.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LYE295.pdf revision B to read the original manufacturer sheet and its annotations. 40LYE295\_25.69.sat is the manufacturer’s ACIS SAT solid file for “40LYE295\_25.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LYE295\_25.69.sldprt is the manufacturer’s SOLIDWORKS part file for “40LYE295\_25.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 40LYE295\_25.69.dxf (revision B) to insert the supplied editable drawing into your layout. Use 40LYE295.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 40LYE295\_25.69.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 40LYE295\_25.69.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “40LYE295\_25.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 40LYE295.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “40LYE295: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 40LYE295\_25.69 reference for?
+- Match ABB 40LYE295\_25.69 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 40LYE295\_25.69.dxf — B; 40LYE295.pdf — B; 40LYE295\_25.69.sat — B; 40LYE295\_25.69.sldprt — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “40LYE295\_25.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 40LYE295\_25.69?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB 40LYE295\_25.69: 40LYE295\_25.69.dxf (DXF); 40LYE295.pdf (PDF); 40LYE295\_25.69.sat (SAT); 40LYE295\_25.69.sldprt (SLDPRT).
 
-ABB reference 40LYE295\_25.69; 40LYE295. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=40LYE295\_25.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE295_25.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 40LYE295\_25.69.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LYE295.pdf revision B to read the original manufacturer sheet and its annotations. 40LYE295\_25.69.sat is the manufacturer’s ACIS SAT solid file for “40LYE295\_25.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LYE295\_25.69.sldprt is the manufacturer’s SOLIDWORKS part file for “40LYE295\_25.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 40LYE295\_25.69.dxf (revision B) to insert the supplied editable drawing into your layout. Use 40LYE295.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 40LYE295\_25.69.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 40LYE295\_25.69.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 40LYE295\_25.69: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9/5848f887de951e01ae31?asset=294f670664c699f7b6989238ba74d933dd411ab7ed30444ef5d0ccaed6e453ca)
+![ABB 40LYE295\_25.69: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/624e3d77e3ca21a6cd2d1b476cfcc7fb4d4ad937c39c2d6aaa987b3572db26e7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-40lye295-25-69-dxf-2d-autocad-dxf-2000-c1c2750dd9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 40LYE295.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 40LYE295\_25.69.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 40LYE295\_25.69.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

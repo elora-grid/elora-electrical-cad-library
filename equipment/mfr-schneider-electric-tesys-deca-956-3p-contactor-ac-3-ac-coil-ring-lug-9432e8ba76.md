@@ -33,7 +33,7 @@ TeSys Deca 956 -3P contactor AC-3 AC Coil RING LUG EN
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 02
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -78,7 +78,7 @@ Use LC1D806F7\_2D-front.dxf (revision 02) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric TeSys Deca 956 -3P contactor AC-3 AC Coil RING LUG: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-deca-956-3p-contactor-ac-3-ac-coil-ring-lug-9432e8ba76/se-b2196628973775b06aa5?asset=80a7adf4b559a6cd017d8a9359df9bf89cf8718b3bf05f46c0ce39fd4acc8f8e&view=thumb&v=420db02b5f997aa4)
+![Schneider Electric TeSys Deca 956 -3P contactor AC-3 AC Coil RING LUG: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e7/e7a1a352da34ec44d6a29796284e32ec00e87793941b0d57c84758e5f14b97fb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-deca-956-3p-contactor-ac-3-ac-coil-ring-lug-9432e8ba76). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1D806F7\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LC1D806F7\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

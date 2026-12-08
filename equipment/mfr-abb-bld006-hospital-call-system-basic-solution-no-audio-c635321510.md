@@ -30,7 +30,7 @@ Tipico impianto chiamata ospedaliera con prodotti Clinos
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,17 +44,17 @@ Switchgear groups the devices that connect, disconnect and protect power circuit
 
 Use 9AKK108471A8920.dwg (revision B) to insert the supplied editable drawing into your layout.
 
-Use 9AKK108471A8920.dwg (revision B) to insert the supplied editable drawing into your layout.
+Use 9AKK108471A8920.dwg (revision B) to insert the supplied editable drawing into your layout. Use 9AKK108471A8920.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match the recorded manufacturer configuration: Tipico impianto chiamata ospedaliera con prodotti Clinos
-- The source was checked on 2026-11-11; recorded file revisions: 9AKK108471A8920.dwg — B. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 9AKK108471A8920.dwg — B; 9AKK108471A8920.dxf — B. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for BLD006 Hospital call system, basic solution (no audio)?
 
-1 inspected original for ABB BLD006 Hospital call system, basic solution (no audio): 9AKK108471A8920.dwg (DWG). The manufacturer describes this configuration as Tipico impianto chiamata ospedaliera con prodotti Clinos.
+2 inspected originals for ABB BLD006 Hospital call system, basic solution (no audio): 9AKK108471A8920.dwg (DWG); 9AKK108471A8920.dxf (DXF). The manufacturer describes this configuration as Tipico impianto chiamata ospedaliera con prodotti Clinos.
 
 ### Where did these ABB files come from?
 
@@ -64,11 +64,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 9AKK108471A8920.dwg (revision B) to insert the supplied editable drawing into your layout.
+Use 9AKK108471A8920.dwg (revision B) to insert the supplied editable drawing into your layout. Use 9AKK108471A8920.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB BLD006 Hospital call system, basic solution (no audio): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-bld006-hospital-call-system-basic-solution-no-audio-c635321510/abb-8b43d7d7565b70baa745?asset=570f646ec83b72d012af0f85c6323d722a381ee6a91314ea8677169d6b738d3e)
+![ABB BLD006 Hospital call system, basic solution (no audio): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1f/1f537b0e8fc4743845ae9bc49c67a381ebcb8394392192864b0092701266273c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-bld006-hospital-call-system-basic-solution-no-audio-c635321510). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK108471A8920.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 9AKK108471A8920.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

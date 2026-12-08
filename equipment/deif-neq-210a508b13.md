@@ -30,35 +30,35 @@ Manufacturer reference NEQ identifies this protection or metering reference.
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the NEQ reference
+## What the equipment does
+
+A measuring instrument turns a quantity such as current, voltage or power into a reading or signal that people and control systems can use.
 
 DEIF NEQ: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference NEQ.
 
-The official source identifies DEIF NEQ. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-The official source identifies DEIF NEQ. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
+- Match DEIF NEQ and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for NEQ?
 
-### What can I use the NEQ reference for?
+0 inspected originals for DEIF NEQ: .
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Where did these DEIF files come from?
 
-### Which manufacturer reference identifies this drawing?
+DEIF supplied the original files through https://www.deif.com/documentation/neq/. The source reference, revision, original bytes and checksum are retained with each download.
 
-DEIF reference NEQ. The file list retains the original source and recorded revision.
-
-- [DEIF source](https://www.deif.com/documentation/neq/)
+- [DEIF official source](https://www.deif.com/documentation/neq/)
 
 ## Choosing a file
-
-The official source identifies DEIF NEQ. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
 
 ## Equipment references and drawing guides
 
@@ -72,7 +72,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/deif-neq-210a508b13)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

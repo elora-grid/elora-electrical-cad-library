@@ -29,41 +29,39 @@ Original DXF drawing for T7 3p 4p withdrawable spread terminals for cables; ABB 
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating T7 3p 4p withdrawable spread terminals for cables in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SDH000529R0121.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000529R0121.dxf for T7 3p 4p withdrawable spread terminals for cables. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH000529R0121 revision E when checking a replacement.
+Use 1SDH000529R0121.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “T7 3p 4p withdrawable spread terminals for cables”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH000529R0121, revision E, to check the mounting and connection details before placing this item in the assembly.
-- This is the withdrawable arrangement named in the source. Coordinate the cradle and the space needed to withdraw the device; the model envelope does not include that movement.
-- Read the actual dimensions and notes in 1SDH000529R0121.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB T7 3p 4p withdrawable spread terminals for cables and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH000529R0121.dxf — E. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies T7 3p 4p withdrawable spread terminals for cables?
+### Which original files are supplied for T7 3p 4p withdrawable spread terminals for cables?
 
-The acquired file is 1SDH000529R0121.dxf, document 1SDH000529R0121, revision E. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB T7 3p 4p withdrawable spread terminals for cables: 1SDH000529R0121.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for T7 3p 4p withdrawable spread terminals for cables and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000529R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000529R0121&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SDH000529R0121.dxf for T7 3p 4p withdrawable spread terminals for cables. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH000529R0121 revision E when checking a replacement.
+Use 1SDH000529R0121.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB T7 3p 4p withdrawable spread terminals for cables: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t7-3p-4p-withdrawable-spread-terminals-for-cables-9cbe3664/original?asset=59b3525375de3f6b99c9e99788639f3e9299283e8b56fbeeff578890530fd50f)
+![ABB T7 3p 4p withdrawable spread terminals for cables: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5a7177f3a99b74f1841c0e515bcde906761857d93e9fe2e335847efd64dcd854.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t7-3p-4p-withdrawable-spread-terminals-for-cables-9cbe3664). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t7-3p-4p-withdrawable-spread-terminals-for-cables-9cbe3664)
 
 - 1SDH000529R0121.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

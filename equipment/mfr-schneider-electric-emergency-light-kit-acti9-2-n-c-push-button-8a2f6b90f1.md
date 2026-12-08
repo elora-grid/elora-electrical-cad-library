@@ -31,7 +31,7 @@ Use the manufacturer configuration named Emergency Light Kit, Acti9, 2 N/C, Push
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use PBELKIT2PB\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Emergency Light Kit, Acti9, 2 N/C, Push Button: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1/se-d99fec3f49addb1e77d9?asset=e3fb90f2e596e5f3733e8ad88a376f475bc7b2f2f00c8b880ae47a7bb98b40b7&view=thumb&v=154e3ba424079145)
+![Schneider Electric Emergency Light Kit, Acti9, 2 N/C, Push Button: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d0/d070fcef5a4daf33ae3963e5efe6822c86869163e49b6a12f25af0edc46d4fd8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-emergency-light-kit-acti9-2-n-c-push-button-8a2f6b90f1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - PBELKIT2PB\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - PBELKIT2PB\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

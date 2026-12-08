@@ -30,40 +30,44 @@ Manufacturer reference 9AKK2017-106865 identifies this instrumentation or contro
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK2017-106865 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK2017-106865&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK2017-106865&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing (.DWG) AM/S12.1 reference
+## What the equipment does
 
-ABB Drawing (.DWG) AM/S12.1: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference 9AKK2017-106865.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg (revision A) to insert the supplied editable drawing into your layout. Use AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing (.DWG) AM/S12.1 reference for?
+- Match ABB Drawing (.DWG) AM/S12.1 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg — A; AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing (.DWG) AM/S12.1?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Drawing (.DWG) AM/S12.1: AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg (DWG); AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dxf (DXF).
 
-ABB reference 9AKK2017-106865. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK2017-106865&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK2017-106865&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK2017-106865&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg (revision A) to insert the supplied editable drawing into your layout. Use AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Drawing (.DWG) AM/S12.1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-cad-drawing-dwg-am-s12-1-3d123f36f3/afe4cd46fdc0e854b9b8?asset=afe4cd46fdc0e854b9b8aa0e95dda85dbc156f80b292a6f1b85074a6c84641b4)
+![ABB Drawing (.DWG) AM/S12.1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0f4b6f4a98bc791f1813052841ce5b0eae59830806cf84d558468c0a3ddf4465.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-cad-drawing-dwg-am-s12-1-3d123f36f3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - AMS\_121\_CAD\_XX\_V1\_1\_NGL\_9AKK2017\_106865\_Rev\_A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

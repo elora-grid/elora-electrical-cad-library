@@ -31,7 +31,7 @@ Use the manufacturer configuration named oezxr159.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use OEZXR159.STP.stp (revision A) to place the original solid geometry in your 3
 
 ## Preview
 
-![ABB oezxr159: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oezxr159-55d11d495e/abb-3fbd860b52a4e7e56dc9?asset=dbf41d53e898163d2a52d154c1250038dfc6148bf282021aa845c25797eef05a&view=thumb&v=c7cf8e6b7f448e60)
+![ABB oezxr159: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c2bc231ce27e78362b1991ad69f58f4d92dce28416a72cd852f551e8df33f899.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oezxr159-55d11d495e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oezxr159-55d11d495e)
 
 - OEZXR159.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

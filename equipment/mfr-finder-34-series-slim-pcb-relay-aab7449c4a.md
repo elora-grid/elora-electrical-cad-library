@@ -31,7 +31,7 @@ Use the manufacturer configuration named 34 Series Slim PCB Relay.
 - Available previews: 6 drawing previews; 3 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Finder-34-Series-Slim-PCB-Relay-DXF-2D-CAD-Block.zip is the original NHP Electri
 
 ## Preview
 
-![Finder 34 Series Slim PCB Relay: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-finder-34-series-slim-pcb-relay-aab7449c4a/nhp-188163?asset=f5d2b2022e0731a52a404046379e818b81c98735c7492bef404a411552434cdb&view=thumb&v=4cae6872b92d08a7)
+![Finder 34 Series Slim PCB Relay: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d8/d8f3a5fbacafb31171f7b0b331d8c535213bc4d76e5813cd68e639665d1b9692.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-finder-34-series-slim-pcb-relay-aab7449c4a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Finder-34-Series-Slim-PCB-Relay-DXF-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - Finder-34-Series-Slim-PCB-Relay-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

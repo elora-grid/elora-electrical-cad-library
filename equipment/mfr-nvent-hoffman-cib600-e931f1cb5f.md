@@ -29,7 +29,7 @@ Use the manufacturer configuration named CIB600.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-CIB600-2D-CAD-Block.dxf to insert the supplied editable drawing into y
 
 ## Preview
 
-![nVent HOFFMAN CIB600: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-cib600-e931f1cb5f/nhp-178767?asset=8ee9d3a2479002790cc4ade5f9d9d0385095e075ccd9010b3bcbf83055bd381a&view=thumb&v=c3f22937fe095589)
+![nVent HOFFMAN CIB600: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/70cffcd55b4e52bfe0bf66702408f15b135d2cd2218b1dc4c3de867d3097ffb9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-cib600-e931f1cb5f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-cib600-e931f1cb5f)
 
 - NVENT-CIB600-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named OT160EVLCC4BZ.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use OT160EVLCC4BZ\_STEP.STP.stp (revision A) to place the original solid geometr
 
 ## Preview
 
-![ABB OT160EVLCC4BZ: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot160evlcc4bz-a7131b21e1/abb-37cd3fc7a04cfccba8d9?asset=5eac8815d4796c88df56cc6b1105aee6c4f8844db5666da57aac3a1db4234aec&view=thumb&v=c9223c59b4b5e26e)
+![ABB OT160EVLCC4BZ: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1b/1b6e21ac4e12fe32414cd13800bdd5213c92911be745ad6f8001bd116762309f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160evlcc4bz-a7131b21e1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ot160evlcc4bz-a7131b21e1)
 
 - OT160EVLCC4BZ\_STEP.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

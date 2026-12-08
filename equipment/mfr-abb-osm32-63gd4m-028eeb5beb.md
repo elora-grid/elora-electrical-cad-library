@@ -33,7 +33,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC303762F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OSM32-63GD4M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-osm32-63gd4m-028eeb5beb/abb-ba9a59f42d274fdf68ec?asset=b4a6ae0847357c7aaee2a4d9afb9cd1dc7af68ed86411e8d9377a8007cd81a60&view=thumb&v=8a7135059a2464cd)
+![ABB OSM32-63GD4M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/21/2159ceaad243630453f0b60eb9990d313580bc4f177fc4e80ab4eafb82d276c5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-osm32-63gd4m-028eeb5beb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC303762F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OS32-63GD4.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named OT125GDUU3BZ.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use OT125GDUU3BZ\_STEP.STP.stp (revision A) to place the original solid geometry
 
 ## Preview
 
-![ABB OT125GDUU3BZ: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot125gduu3bz-bbb1306654/abb-9fc5f587fdf38e1721d5?asset=552aa819679a4cd7764be9ed36bd44c05240d6e6428d98c245a6388a69297205&view=thumb&v=126150359b62383d)
+![ABB OT125GDUU3BZ: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/94/947881d564cf80a88e38e946dc306064c11d63cb03a9e77ee0c5cc1309152a7c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot125gduu3bz-bbb1306654). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ot125gduu3bz-bbb1306654)
 
 - OT125GDUU3BZ\_STEP.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

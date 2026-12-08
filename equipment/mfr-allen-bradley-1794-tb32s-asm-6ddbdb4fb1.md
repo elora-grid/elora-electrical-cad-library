@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1794 TB32S ASM.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1794-TB32S-ASM-STEP-3D-CAD-Block.zip is the original NHP Electrica
 
 ## Preview
 
-![Allen-Bradley 1794 TB32S ASM: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1794-tb32s-asm-6ddbdb4fb1/nhp-205296?asset=06f052e12a094b59916b258ccad31849a6074ee1a686a1f61a6eb4fbccfbadd1&view=thumb&v=98aecfbf10814f06)
+![Allen-Bradley 1794 TB32S ASM: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9db4025b7815c30f27296d4b6a2b11f13a1e6ab7762f3a97eba9d58248670504.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1794-tb32s-asm-6ddbdb4fb1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1794-tb32s-asm-6ddbdb4fb1)
 
 - Allen-Bradley-1794-TB32S-ASM-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

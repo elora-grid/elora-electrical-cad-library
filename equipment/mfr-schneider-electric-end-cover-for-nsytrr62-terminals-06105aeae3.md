@@ -31,7 +31,7 @@ Use the manufacturer configuration named End Cover, for NSYTRR62 terminals.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010364\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric End Cover, for NSYTRR62 terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-end-cover-for-nsytrr62-terminals-06105aeae3/se-613fb074faca47c12421?asset=0dec9c961fdfd5840be654e05364768299a0bcfc7f3dd844151aff76f6735381&view=thumb&v=6673e91d35a53f6e)
+![Schneider Electric End Cover, for NSYTRR62 terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/52/52e626ba17cf5c5cf363f0fac50c88df89296c594beeaeaab6ee518caa546a6f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-end-cover-for-nsytrr62-terminals-06105aeae3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010364\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010364\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

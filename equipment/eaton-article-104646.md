@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use nzm1\_xci43\_2\_tvdvr.stp to place the original solid geometry in your 3D as
 
 ## Preview
 
-![Eaton NZM1-XCI43/2-TVDVR — Insulated enclosure, box size HxWxD=375x250x225mm, for NZM size 1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-104646/native-86c9c00b8a2a7e9787d90227-dwg?asset=86c9c00b8a2a7e9787d902270a60cc764ea2ed9beeaf52f1ddd8482f3f6d3820)
+![Eaton NZM1-XCI43/2-TVDVR — Insulated enclosure, box size HxWxD=375x250x225mm, for NZM size 1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a8a6597107e32a9dd7011252732d22c95575762ebd2e6ff51eb78d56a65c87dc.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-104646). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - nzm1\_xci43\_2\_tvdvr.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-enclosure-mcad-drawings-nzm1-xci23-tvdvr.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-insulated-switchboard-mcad-drawings-nzm1-xci43-2-tvdvr-tvd.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

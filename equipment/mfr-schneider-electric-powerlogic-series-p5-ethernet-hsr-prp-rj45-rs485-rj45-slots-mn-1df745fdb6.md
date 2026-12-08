@@ -31,7 +31,7 @@ Use the manufacturer configuration named PowerLogic Series P5 Ethernet HSR/PRP R
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use REL51048\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric PowerLogic Series P5 Ethernet HSR/PRP RJ45 RS485 RJ45 slots MN: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6/se-44eae3f2db04dd6b8d4e?asset=0f75ecf48c3e506a5c13174c2fbe6b8a8c06975d2fe52b67b5edf931cf4c2fb5&view=thumb&v=7ab3b7ec6da4bc27)
+![Schneider Electric PowerLogic Series P5 Ethernet HSR/PRP RJ45 RS485 RJ45 slots MN: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6b/6b4466043ad7d9f8c6564d669b542034c04fe258ce801f6e568883474f81c64e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-powerlogic-series-p5-ethernet-hsr-prp-rj45-rs485-rj45-slots-mn-1df745fdb6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - REL51048\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - REL51048\_3D-CAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

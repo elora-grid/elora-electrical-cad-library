@@ -33,7 +33,7 @@ OS100GJ22, OS100GJ22P, dxf-file, 1SCC301852F0001
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC301852F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS100GJ22: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os100gj22-491a0dacda/abb-289a4231562ccad5d281?asset=4fb3a4a021fa2904940a6c9433eebb696ae3b76d43f442ed38183d83d9d98474&view=thumb&v=5c203111d82f5128)
+![ABB OS100GJ22: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e8/e88ce51ae7c1078acbb80139dc15c855f5db1ba54fa472240269199e789f945e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os100gj22-491a0dacda). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC301852F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OS100GJ22.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

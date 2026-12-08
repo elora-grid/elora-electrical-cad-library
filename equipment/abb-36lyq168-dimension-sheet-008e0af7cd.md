@@ -31,7 +31,7 @@ The supplied configuration is “36LYQ168: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “36LYQ168: Dimension Sheet”. Keep those frame,
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ168&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Motor drawing designation: HOR TEFC L-LC NEMA 182T-184T, 1.00 MTO IN KOBX ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ168&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the 36LYQ168 motor dimension drawing reference
+## What the equipment does
 
-ABB 36LYQ168 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYQ168.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYQ168.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 36LYQ168.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 36LYQ168.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 36LYQ168.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “36LYQ168: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HOR TEFC L-LC NEMA 182T-184T, 1.00 MTO IN KOBX.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYQ168 motor dimension drawing reference for?
+- Match ABB 36LYQ168 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYQ168.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYQ168: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYQ168 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 36LYQ168 motor dimension drawing: 36LYQ168.pdf (PDF).
 
-ABB reference 36LYQ168. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ168&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYQ168&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ168&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 36LYQ168.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 36LYQ168.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 36LYQ168 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-36lyq168-dimension-sheet-008e0af7cd/9715eefebc0175949b71?asset=09a6147df58bb712ed92add4dc6f2b8ceedd918afb90f87255e79d21cc5f2187)
+![ABB 36LYQ168 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/38/380977c556e1ac5ab46a4ad9656102c82a809aef7a0c9aa7a30cb83f4ac0fb38.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyq168-dimension-sheet-008e0af7cd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-36lyq168-dimension-sheet-008e0af7cd)
 
 - 36LYQ168.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

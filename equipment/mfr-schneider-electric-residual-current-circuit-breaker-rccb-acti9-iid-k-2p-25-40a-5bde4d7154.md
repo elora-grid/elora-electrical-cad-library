@@ -32,7 +32,7 @@ Use the manufacturer configuration named Residual current circuit breaker (RCCB)
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 2.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use SB100478\_2D-front.dxf (revision 2.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Residual current circuit breaker (RCCB), Acti9 iID K, 2P, 25-40A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-residual-current-circuit-breaker-rccb-acti9-iid-k-2p-25-40a-5bde4d7154/se-c0dc78b688356cdb0607?asset=0d15d0663537db82479dd2cd87d104d4340dace14af2eec0ba2ad78ac7792ace&view=thumb&v=cdaa40bc22dbbd56)
+![Schneider Electric Residual current circuit breaker (RCCB), Acti9 iID K, 2P, 25-40A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ec/ecd1c3b3fed13e10c4bbc149192c05c8a72b7ffbbfdfd4b3aba2967f51516660.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-residual-current-circuit-breaker-rccb-acti9-iid-k-2p-25-40a-5bde4d7154). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB100478\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB100478\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

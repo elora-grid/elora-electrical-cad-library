@@ -33,7 +33,7 @@ Use the manufacturer configuration named 1400A CONTACTOR 3P 220V DC.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use LC1F1400MD\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric 1400A CONTACTOR 3P 220V DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226/se-07dcbf7fd97a0472ef53?asset=6b7b1caaf845cc62092ee60f32e0ba37d00e8727bdf5c26c66507ef93de77d97&view=thumb&v=d77acab73eb9b54a)
+![Schneider Electric 1400A CONTACTOR 3P 220V DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/30/309219715f361c14c3461af8975064daea7566a2811729bd989fef6dd66e0250.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-1400a-contactor-3p-220v-dc-e157efa226). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1F1400MD\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LC1F1400MD\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

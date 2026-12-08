@@ -31,7 +31,7 @@ OS125GD40, OS125GD40P, OS160GD40, OS160GD40P, OS125GF40, OS125GF40P, dxf-file, 1
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use 1SCC301820F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS125...160GD40, OS125GF40: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os125-160gd40-os125gf40-d9bfbbb0ce/abb-55a6d7fbff48f443c55d?asset=e72bbea6ef6226394f2720c22a7ebea2791224a081df443023b9007290b52601&view=thumb&v=14f62edc3a62e90e)
+![ABB OS125...160GD40, OS125GF40: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c084387fe0c1937a1e01ec9b845f8fc1ce642d1d3d2ca2bfa045c3ce1cc63567.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os125-160gd40-os125gf40-d9bfbbb0ce). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os125-160gd40-os125gf40-d9bfbbb0ce)
 
 - 1SCC301820F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB RG SWBD Frame 48X 30 1S - IF4830S2B: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-rg-swbd-frame-48x-30-1s-if4830s2b-a52c904e14/abb-aee0bc9a4272950ffae9?asset=b5df7d1fb0e881f7eebc0b6f6b9596bd92cf066afaf9cec17bfd6475c8ec20c5&view=thumb&v=17c58139c49bfd48)
+![ABB RG SWBD Frame 48X 30 1S - IF4830S2B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/92/923777d8e9e555c562692f2381328929f8b528261dd3803ecc3a5bd99e1edb9d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-rg-swbd-frame-48x-30-1s-if4830s2b-a52c904e14). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-rg-swbd-frame-48x-30-1s-if4830s2b-a52c904e14)
 
 - 1SQC900778D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

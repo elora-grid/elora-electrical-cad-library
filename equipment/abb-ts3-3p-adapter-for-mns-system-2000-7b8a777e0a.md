@@ -30,40 +30,44 @@ Manufacturer reference 1SDH000637R0128 identifies this switchboard or switchgear
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH000637R0128 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000637R0128&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000637R0128&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the Ts3 3p Adapter for MNS system 2000 reference
+## What the equipment does
 
-ABB Ts3 3p Adapter for MNS system 2000: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1SDH000637R0128.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use 1SDH000637R0128.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000637R0128.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000637R0128.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000637R0128.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Ts3 3p Adapter for MNS system 2000 reference for?
+- Match ABB Ts3 3p Adapter for MNS system 2000 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH000637R0128.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for Ts3 3p Adapter for MNS system 2000?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Ts3 3p Adapter for MNS system 2000: 1SDH000637R0128.dxf (DXF).
 
-ABB reference 1SDH000637R0128. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000637R0128&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000637R0128&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000637R0128&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SDH000637R0128.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000637R0128.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Ts3 3p Adapter for MNS system 2000: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-ts3-3p-adapter-for-mns-system-2000-7b8a777e0a/fd546aecc2382cc5fd83?asset=fd546aecc2382cc5fd83af7b450f9cf70d5fa68b4e3c1a9fdfbe8f9a18fcf7cc)
+![ABB Ts3 3p Adapter for MNS system 2000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e3/e39ef97221936f3e48d69b5dd46d08c42d590df2a07b8c88a710037e04894afa.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ts3-3p-adapter-for-mns-system-2000-7b8a777e0a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ts3-3p-adapter-for-mns-system-2000-7b8a777e0a)
 
 - 1SDH000637R0128.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

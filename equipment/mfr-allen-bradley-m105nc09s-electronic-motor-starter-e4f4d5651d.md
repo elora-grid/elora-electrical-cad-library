@@ -31,7 +31,7 @@ Use the manufacturer configuration named M105NC09S Electronic Motor Starter.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-M105NC09S-Electronic-Motor-Starter-3D-CAD-Block.stp to place t
 
 ## Preview
 
-![Allen-Bradley M105NC09S Electronic Motor Starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-m105nc09s-electronic-motor-starter-e4f4d5651d/nhp-181414?asset=4e34a42b14b913e8ba68045e321ab20e4605ca49bbca8322383b931bf76ccca8&view=thumb&v=9b29164517c5e4da)
+![Allen-Bradley M105NC09S Electronic Motor Starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b2/b2374ab7db043f0a2595942add2108684f3788d1cef4bd129dbc63940f0b5831.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-m105nc09s-electronic-motor-starter-e4f4d5651d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-m105nc09s-electronic-motor-starter-e4f4d5651d)
 
 - Allen-Bradley-M105NC09S-Electronic-Motor-Starter-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

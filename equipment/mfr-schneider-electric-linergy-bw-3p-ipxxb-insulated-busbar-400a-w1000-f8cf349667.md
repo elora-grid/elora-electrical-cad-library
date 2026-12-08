@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use MCADPE0010635\_2D-front.dxf to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric Linergy BW 3P IPXXB insulated busbar 400A W1000: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-linergy-bw-3p-ipxxb-insulated-busbar-400a-w1000-f8cf349667/native-9dfec9c42d3950b78cd2e455-dxf?asset=9dfec9c42d3950b78cd2e455fd26094f3feaf6f22d0b59045a0f29caa8957cde)
+![Schneider Electric Linergy BW 3P IPXXB insulated busbar 400A W1000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0ec762d7b3ded04020bbf21b91a4cdd62afc12b12669f8526f1cd9bf4e42f399.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-linergy-bw-3p-ipxxb-insulated-busbar-400a-w1000-f8cf349667). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010635\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADPE0010634\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

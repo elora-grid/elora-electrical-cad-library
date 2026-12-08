@@ -30,41 +30,44 @@ The supplied configuration is “DCT880 T1-T8 - Dimensioning Drawings - 3D”. K
 - Available previews: 8 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3ADW000829R ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADW000829R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=3ADW000829R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the DCT880 T1-T8 - Dimensioning Drawings - 3D reference
+## What the equipment does
 
-ABB DCT880 T1-T8 - Dimensioning Drawings - 3D: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 3ADW000829R.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-3ADW000829R.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3ADW000829R.zip (revision C) is the original ABB archive. Its 11 indexed drawing/model members include 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T1.stp, 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T2.stp, 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T3.stp. Open the unmodified archive for its complete contents. Match the member to DCT880 T1-T8 - Dimensioning Drawings - 3D before placing it.
 
-3ADW000829R.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3ADW000829R.zip (revision C) is the original ABB archive. Its 11 indexed drawing/model members include 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T1.stp, 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T2.stp, 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T3.stp. Open the unmodified archive for its complete contents. Match the member to DCT880 T1-T8 - Dimensioning Drawings - 3D before placing it.
 
-- The supplied configuration is “DCT880 T1-T8 - Dimensioning Drawings - 3D”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the DCT880 T1-T8 - Dimensioning Drawings - 3D reference for?
+- Match ABB DCT880 T1-T8 - Dimensioning Drawings - 3D and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3ADW000829R.zip — C. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “DCT880 T1-T8 - Dimensioning Drawings - 3D”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for DCT880 T1-T8 - Dimensioning Drawings - 3D?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB DCT880 T1-T8 - Dimensioning Drawings - 3D: 3ADW000829R.zip (ZIP).
 
-ABB reference 3ADW000829R. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3ADW000829R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3ADW000829R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3ADW000829R&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-3ADW000829R.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3ADW000829R.zip (revision C) is the original ABB archive. Its 11 indexed drawing/model members include 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T1.stp, 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T2.stp, 3ADW000829R0301 - DCT880 T1-T8 - Dimensioning Drawings - 3D - STEP/DCT880 T3.stp. Open the unmodified archive for its complete contents. Match the member to DCT880 T1-T8 - Dimensioning Drawings - 3D before placing it.
 
 ## Preview
 
-![ABB DCT880 T1-T8 - Dimensioning Drawings - 3D: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-dct880-t1-t8-dimensioning-drawings-3d-step-7103e931b6/bd58fcbd50ee7b5f14ab?asset=2928ab4ba45729836c8cbec259225a1a778b24e6e5fc90fdc84e5af20960c648&view=thumb&v=97c40987362c734f)
+![ABB DCT880 T1-T8 - Dimensioning Drawings - 3D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c8/c8940b2ab2b6af579b23c5feb1889a0b22dfaf661c6a51e40101d6c5642ec45c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dct880-t1-t8-dimensioning-drawings-3d-step-7103e931b6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dct880-t1-t8-dimensioning-drawings-3d-step-7103e931b6)
 
 - 3ADW000829R.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

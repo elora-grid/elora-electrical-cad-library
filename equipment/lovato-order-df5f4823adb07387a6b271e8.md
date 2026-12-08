@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_GE0160T4P.dwg to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric GE0160T4P — Four pole switch disconnector, to complete with extension shaft and handle, 160A (Ith/AC21A) IP20 standard: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-df5f4823adb07387a6b271e8/native-9c225e375c9a8e1ed4d0d189-dxf?asset=9c225e375c9a8e1ed4d0d18914c9982b17caa6d4145caf7817b40896f8c02d46)
+![LOVATO Electric GE0160T4P — Four pole switch disconnector, to complete with extension shaft and handle, 160A (Ith/AC21A) IP20 standard: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e2/e20727fd201c7afea3051a36bcd0802501f12b7ca86fac187c8415f9bb80172d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-df5f4823adb07387a6b271e8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_GE0160T4P.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_GE0160T4P.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_ROZI\_025C.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

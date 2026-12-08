@@ -31,7 +31,7 @@ The supplied configuration is “OTPE40FP”. Keep those frame, mounting and acc
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “OTPE40FP”. Keep those frame, mounting and acc
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPE40FP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OTPE40FP.stp: 54 × 16 × 44.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPE40FP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTPE40FP reference
+## What the equipment does
 
-ABB OTPE40FP: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTPE40FP.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OTPE40FP.stp revision A for the supplied solid assembly in your 3D layout. Match the OTPE40FP configuration named by ABB.
+Use OTPE40FP.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OTPE40FP.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTPE40FP.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTPE40FP”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OTPE40FP.stp has approximate model bounds of 54 × 16 × 44.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTPE40FP reference for?
+- Match ABB OTPE40FP and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTPE40FP.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTPE40FP”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTPE40FP?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTPE40FP: OTPE40FP.stp (STEP).
 
-ABB reference OTPE40FP.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTPE40FP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTPE40FP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTPE40FP.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OTPE40FP.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTPE40FP.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTPE40FP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otpe40fp-ea89a642f9/4e410b17de9fe4f9341a?asset=4e410b17de9fe4f9341aa0daaa222a997c360cff905688fe11c4e30847f4290f&view=thumb&v=f1321d2ab64b4fed)
+![ABB OTPE40FP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6c/6ce690c878738197590d2bd326897170990b04e9f1fadd45e6d9addffa82e6fd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otpe40fp-ea89a642f9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otpe40fp-ea89a642f9)
 
 - OTPE40FP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

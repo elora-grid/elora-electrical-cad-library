@@ -40,7 +40,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -62,23 +62,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+STEP model 920002 is the original MENNEKES archive. Open 920002.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+STEP model 920002 is the original MENNEKES archive. Open 920002.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 920002 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AMAXX receptacle combination 920002?
+
+1 inspected original for MENNEKES AMAXX receptacle combination 920002: STEP model 920002 (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.org/industry/product-details/920002/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.org/industry/product-details/920002/)
 
 ## Choosing a file
 
-Start with 920002. The files above belong to MENNEKES's AMAXX receptacle combination 920002 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is STEP model 920002.
+STEP model 920002 is the original MENNEKES archive. Open 920002.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MENNEKES AMAXX receptacle combination 920002: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-920002/native-60ad16eb728ae47b174f2370-zip?asset=7e178dffc7cf49393c4564ae3490ce062efedc7756b2ca1a03dac9a38f976342&view=thumb&v=c4948c32531eee61)
+![MENNEKES AMAXX receptacle combination 920002: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/03/03185255e29f36f87da1fa455f57c1e57de154806e314da6b625ae4796d86a75.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-920002). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +105,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-920002)
 
 - STEP model 920002: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

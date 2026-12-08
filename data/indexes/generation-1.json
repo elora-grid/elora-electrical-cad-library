@@ -51,18 +51,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dagartech-bgpsw-15-st-complete-diesel-genset.json"
     },
     {
-      "id": "dagartech-dgb-415-st-complete-diesel-genset",
-      "name": "DGB 415 ST complete diesel genset",
-      "manufacturer": "Dagartech",
-      "formats": [
-        "DWG",
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/dagartech-dgb-415-st-complete-diesel-genset",
-      "recordPath": "equipment/dagartech-dgb-415-st-complete-diesel-genset.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dagartech-dgb-415-st-complete-diesel-genset.json"
-    },
-    {
       "id": "genelite-australia-purpose-built-generator-drawings-request",
       "name": "Australia purpose-built generator drawings request",
       "manufacturer": "Genelite",
@@ -83,28 +71,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-bi-fuel-generators-bim.json"
     },
     {
-      "id": "generac-diesel-generators-bim",
-      "name": "Diesel generators BIM",
-      "manufacturer": "Generac",
-      "formats": [
-        "Revit"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/generac-diesel-generators-bim",
-      "recordPath": "equipment/generac-diesel-generators-bim.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-diesel-generators-bim.json"
-    },
-    {
-      "id": "generac-gaseous-generators-bim",
-      "name": "Gaseous generators BIM",
-      "manufacturer": "Generac",
-      "formats": [
-        "Revit"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/generac-gaseous-generators-bim",
-      "recordPath": "equipment/generac-gaseous-generators-bim.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-gaseous-generators-bim.json"
-    },
-    {
       "id": "innio-jenbacher-gas-biogas-chp-package-geometry-request",
       "name": "Jenbacher gas/biogas CHP package geometry request",
       "manufacturer": "INNIO",
@@ -121,6 +87,74 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mtu-rolls-royce-ps-spec-generator-selection",
       "recordPath": "equipment/mtu-rolls-royce-ps-spec-generator-selection.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mtu-rolls-royce-ps-spec-generator-selection.json"
+    },
+    {
+      "id": "europe-nidec-leroy-somer-alternator-lsa-40",
+      "name": "Leroy-Somer LSA 40",
+      "manufacturer": "Nidec Leroy-Somer",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-nidec-leroy-somer-alternator-lsa-40",
+      "recordPath": "equipment/europe-nidec-leroy-somer-alternator-lsa-40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-nidec-leroy-somer-alternator-lsa-40.json"
+    },
+    {
+      "id": "europe-mecc-alte-engineering",
+      "name": "Alternator 2D/3D engineering library",
+      "manufacturer": "Mecc Alte",
+      "formats": [
+        "STEP",
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-mecc-alte-engineering",
+      "recordPath": "equipment/europe-mecc-alte-engineering.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-mecc-alte-engineering.json"
+    },
+    {
+      "id": "uk-fg-wilson-power-centre",
+      "name": "Power Centre configured generator drawings",
+      "manufacturer": "FG Wilson",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/uk-fg-wilson-power-centre",
+      "recordPath": "equipment/uk-fg-wilson-power-centre.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/uk-fg-wilson-power-centre.json"
+    },
+    {
+      "id": "stamford-avk-general-arrangement-alternator-drawing-finder",
+      "name": "General-arrangement alternator drawing finder",
+      "manufacturer": "STAMFORD AvK",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/stamford-avk-general-arrangement-alternator-drawing-finder",
+      "recordPath": "equipment/stamford-avk-general-arrangement-alternator-drawing-finder.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/stamford-avk-general-arrangement-alternator-drawing-finder.json"
+    },
+    {
+      "id": "dagartech-dgb-415-st-complete-diesel-genset",
+      "name": "DGB 415 ST complete diesel genset",
+      "manufacturer": "Dagartech",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/dagartech-dgb-415-st-complete-diesel-genset",
+      "recordPath": "equipment/dagartech-dgb-415-st-complete-diesel-genset.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dagartech-dgb-415-st-complete-diesel-genset.json"
+    },
+    {
+      "id": "generac-diesel-generators-bim",
+      "name": "Diesel generators BIM",
+      "manufacturer": "Generac",
+      "formats": [
+        "Revit"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/generac-diesel-generators-bim",
+      "recordPath": "equipment/generac-diesel-generators-bim.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-diesel-generators-bim.json"
     },
     {
       "id": "mtu-rolls-royce-series-1600-2000-and-4000-generator-bim",
@@ -147,40 +181,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rehlko-diesel-generators-bim.json"
     },
     {
-      "id": "rehlko-gaseous-generators-bim",
-      "name": "Gaseous generators BIM",
-      "manufacturer": "Rehlko",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/rehlko-gaseous-generators-bim",
-      "recordPath": "equipment/rehlko-gaseous-generators-bim.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rehlko-gaseous-generators-bim.json"
-    },
-    {
-      "id": "stamford-avk-general-arrangement-alternator-drawing-finder",
-      "name": "General-arrangement alternator drawing finder",
-      "manufacturer": "STAMFORD AvK",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/stamford-avk-general-arrangement-alternator-drawing-finder",
-      "recordPath": "equipment/stamford-avk-general-arrangement-alternator-drawing-finder.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/stamford-avk-general-arrangement-alternator-drawing-finder.json"
-    },
-    {
-      "id": "europe-nidec-leroy-somer-alternator-lsa-40",
-      "name": "Leroy-Somer LSA 40",
-      "manufacturer": "Nidec Leroy-Somer",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-nidec-leroy-somer-alternator-lsa-40",
-      "recordPath": "equipment/europe-nidec-leroy-somer-alternator-lsa-40.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-nidec-leroy-somer-alternator-lsa-40.json"
-    },
-    {
       "id": "europe-nidec-leroy-somer-alternator-lsa-42-3",
       "name": "Leroy-Somer LSA 42.3",
       "manufacturer": "Nidec Leroy-Somer",
@@ -193,6 +193,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-nidec-leroy-somer-alternator-lsa-42-3.json"
     },
     {
+      "id": "generac-gaseous-generators-bim",
+      "name": "Gaseous generators BIM",
+      "manufacturer": "Generac",
+      "formats": [
+        "Revit"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/generac-gaseous-generators-bim",
+      "recordPath": "equipment/generac-gaseous-generators-bim.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-gaseous-generators-bim.json"
+    },
+    {
       "id": "europe-nidec-leroy-somer-alternator-lsa-44-3",
       "name": "Leroy-Somer LSA 44.3",
       "manufacturer": "Nidec Leroy-Somer",
@@ -202,6 +213,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-nidec-leroy-somer-alternator-lsa-44-3",
       "recordPath": "equipment/europe-nidec-leroy-somer-alternator-lsa-44-3.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-nidec-leroy-somer-alternator-lsa-44-3.json"
+    },
+    {
+      "id": "rehlko-gaseous-generators-bim",
+      "name": "Gaseous generators BIM",
+      "manufacturer": "Rehlko",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/rehlko-gaseous-generators-bim",
+      "recordPath": "equipment/rehlko-gaseous-generators-bim.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rehlko-gaseous-generators-bim.json"
     },
     {
       "id": "europe-nidec-leroy-somer-alternator-lsa-46-3",
@@ -248,6 +270,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-nidec-leroysomeralternatorlsa502.json"
     },
     {
+      "id": "ls-doc-36545",
+      "name": "[Susol VCB for Generator Applications]_VH_17.5kV 50kA 4000A, P275, H type VCB",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/ls-doc-36545",
+      "recordPath": "equipment/ls-doc-36545.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-doc-36545.json"
+    },
+    {
       "id": "europe-nidec-leroysomeralternatorlsa523",
       "name": "Leroy-Somer LSA 52.3",
       "manufacturer": "Nidec Leroy-Somer",
@@ -255,6 +289,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-nidec-leroysomeralternatorlsa523",
       "recordPath": "equipment/europe-nidec-leroysomeralternatorlsa523.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-nidec-leroysomeralternatorlsa523.json"
+    },
+    {
+      "id": "ls-doc-37055",
+      "name": "[Susol VCB for Generator Applications]_VH_17.5kV 50kA 5000A, P275, P type VCB",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/ls-doc-37055",
+      "recordPath": "equipment/ls-doc-37055.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-doc-37055.json"
     },
     {
       "id": "europe-nidec-leroy-somer-alternator-lsa-53-2",
@@ -275,39 +320,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-nidec-leroy-somer-alternator-lsa-54.json"
     },
     {
-      "id": "europe-mecc-alte-engineering",
-      "name": "Alternator 2D/3D engineering library",
-      "manufacturer": "Mecc Alte",
-      "formats": [
-        "STEP",
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-mecc-alte-engineering",
-      "recordPath": "equipment/europe-mecc-alte-engineering.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-mecc-alte-engineering.json"
-    },
-    {
-      "id": "uk-fg-wilson-power-centre",
-      "name": "Power Centre configured generator drawings",
-      "manufacturer": "FG Wilson",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/uk-fg-wilson-power-centre",
-      "recordPath": "equipment/uk-fg-wilson-power-centre.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/uk-fg-wilson-power-centre.json"
-    },
-    {
-      "id": "mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4",
-      "name": "MAIN DIMENSIONS SHAFT GENERATOR 1120 MNM",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4",
-      "recordPath": "equipment/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4.json"
-    },
-    {
       "id": "mfr-schneider-electric-pulse-output-generator-module-177f213b32",
       "name": "Pulse Output Generator Module",
       "manufacturer": "Schneider Electric",
@@ -318,73 +330,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-pulse-output-generator-module-177f213b32",
       "recordPath": "equipment/mfr-schneider-electric-pulse-output-generator-module-177f213b32.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-pulse-output-generator-module-177f213b32.json"
-    },
-    {
-      "id": "ls-doc-36545",
-      "name": "[Susol VCB for Generator Applications]_VH_17.5kV 50kA 4000A, P275, H type VCB",
-      "manufacturer": "LS ELECTRIC",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/ls-doc-36545",
-      "recordPath": "equipment/ls-doc-36545.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-doc-36545.json"
-    },
-    {
-      "id": "ls-doc-37055",
-      "name": "[Susol VCB for Generator Applications]_VH_17.5kV 50kA 5000A, P275, P type VCB",
-      "manufacturer": "LS ELECTRIC",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/ls-doc-37055",
-      "recordPath": "equipment/ls-doc-37055.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-doc-37055.json"
-    },
-    {
-      "id": "lovato-order-c8900a720780d1d56cd66dd9",
-      "name": "11G323 — Paralleling links, for 2 poles, for BG... (without BGX8000)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c8900a720780d1d56cd66dd9",
-      "recordPath": "equipment/lovato-order-c8900a720780d1d56cd66dd9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c8900a720780d1d56cd66dd9.json"
-    },
-    {
-      "id": "lovato-order-129c7ae9f7cb5416c0c14f1b",
-      "name": "11G324 — Paralleling links, for 2 poles, for BG... (with BGX8000)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-129c7ae9f7cb5416c0c14f1b",
-      "recordPath": "equipment/lovato-order-129c7ae9f7cb5416c0c14f1b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-129c7ae9f7cb5416c0c14f1b.json"
-    },
-    {
-      "id": "lovato-order-973addc9a16b6257b854c172",
-      "name": "11G325 — Paralleling links, for 4 poles, for BG... (without BGX8000)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-973addc9a16b6257b854c172",
-      "recordPath": "equipment/lovato-order-973addc9a16b6257b854c172.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-973addc9a16b6257b854c172.json"
-    },
-    {
-      "id": "lovato-order-810ec9a17fd8b990bad18415",
-      "name": "11G326 — Paralleling links, for 4 poles, for BG... (with BGX8000)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-810ec9a17fd8b990bad18415",
-      "recordPath": "equipment/lovato-order-810ec9a17fd8b990bad18415.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-810ec9a17fd8b990bad18415.json"
     },
     {
       "id": "weidmueller-article-2082310000",
@@ -712,6 +657,50 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2082430000.json"
     },
     {
+      "id": "lovato-order-c8900a720780d1d56cd66dd9",
+      "name": "11G323 — Paralleling links, for 2 poles, for BG... (without BGX8000)",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c8900a720780d1d56cd66dd9",
+      "recordPath": "equipment/lovato-order-c8900a720780d1d56cd66dd9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c8900a720780d1d56cd66dd9.json"
+    },
+    {
+      "id": "lovato-order-129c7ae9f7cb5416c0c14f1b",
+      "name": "11G324 — Paralleling links, for 2 poles, for BG... (with BGX8000)",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-129c7ae9f7cb5416c0c14f1b",
+      "recordPath": "equipment/lovato-order-129c7ae9f7cb5416c0c14f1b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-129c7ae9f7cb5416c0c14f1b.json"
+    },
+    {
+      "id": "lovato-order-973addc9a16b6257b854c172",
+      "name": "11G325 — Paralleling links, for 4 poles, for BG... (without BGX8000)",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-973addc9a16b6257b854c172",
+      "recordPath": "equipment/lovato-order-973addc9a16b6257b854c172.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-973addc9a16b6257b854c172.json"
+    },
+    {
+      "id": "lovato-order-810ec9a17fd8b990bad18415",
+      "name": "11G326 — Paralleling links, for 4 poles, for BG... (with BGX8000)",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-810ec9a17fd8b990bad18415",
+      "recordPath": "equipment/lovato-order-810ec9a17fd8b990bad18415.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-810ec9a17fd8b990bad18415.json"
+    },
+    {
       "id": "weidmueller-article-2500760000",
       "name": "AMG EP KIT — End and partition plate for terminals / End and partition plate for terminals, Electronic fuse",
       "manufacturer": "Weidmüller",
@@ -723,6 +712,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2500760000",
       "recordPath": "equipment/weidmueller-article-2500760000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2500760000.json"
+    },
+    {
+      "id": "mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4",
+      "name": "MAIN DIMENSIONS SHAFT GENERATOR 1120 MNM",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4",
+      "recordPath": "equipment/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-main-dimensions-shaft-generator-1120-mnm-189d9c2ae4.json"
     },
     {
       "id": "eaton-article-101059",

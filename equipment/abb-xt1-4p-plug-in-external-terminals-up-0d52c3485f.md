@@ -31,7 +31,7 @@ This reference covers the connection or accessory named in “XT1 4p PLUG-IN EXT
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,36 +39,38 @@ This reference covers the connection or accessory named in “XT1 4p PLUG-IN EXT
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0147&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp: 96 × 40.5 × 47.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0147&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT1 4p PLUG-IN EXTERNAL TERMINALS UP reference
+## What the equipment does
 
-ABB XT1 4p PLUG-IN EXTERNAL TERMINALS UP: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001295R0147.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp revision A for the supplied solid assembly in your 3D layout. Match the XT1 4p PLUG-IN EXTERNAL TERMINALS UP configuration named by ABB.
+Use 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “XT1 4p PLUG-IN EXTERNAL TERMINALS UP”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “XT1 4p PLUG-IN EXTERNAL TERMINALS UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp has approximate model bounds of 96 × 40.5 × 47.8 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT1 4p PLUG-IN EXTERNAL TERMINALS UP reference for?
+- Match ABB XT1 4p PLUG-IN EXTERNAL TERMINALS UP and the exact source filename shown above.
+- Model envelope: 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp: 96 × 40.5 × 47.8 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp — A; 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “XT1 4p PLUG-IN EXTERNAL TERMINALS UP”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for XT1 4p PLUG-IN EXTERNAL TERMINALS UP?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT1 4p PLUG-IN EXTERNAL TERMINALS UP: 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp (STEP); 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.dxf (DXF).
 
-ABB reference 1SDH001295R0147. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0147&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0147&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0147&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT1 4p PLUG-IN EXTERNAL TERMINALS UP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt1-4p-plug-in-external-terminals-up-0d52c3485f/a3ccbb9279586d5352b2?asset=a3ccbb9279586d5352b2b96887eb3a63d31240800e11beb25602883cde403d9c&view=thumb&v=41f3f759b9f52375)
+![ABB XT1 4p PLUG-IN EXTERNAL TERMINALS UP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/29/29217b71dc97b9bc7b2d36cdbb0d1a1a4bd167547219eb00ba5c19a764d40b1a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt1-4p-plug-in-external-terminals-up-0d52c3485f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0147\_1PA\_001\_00\_XT1\_4P\_PLUG\_IN\_TERMINALI\_ESTERNI\_S.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

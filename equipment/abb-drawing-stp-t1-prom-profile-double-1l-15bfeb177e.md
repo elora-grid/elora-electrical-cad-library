@@ -31,7 +31,7 @@ The supplied configuration is “Drawing STP T1 ProM Profile Double 1L”. Keep 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “Drawing STP T1 ProM Profile Double 1L”. Keep 
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 2CTC800010F0102.stp: 64.8 × 85 × 35.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing STP T1 ProM Profile Double 1L reference
+## What the equipment does
 
-ABB Drawing STP T1 ProM Profile Double 1L: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2CTC800010F0102.STP; 2CTC800010F0100.PDF.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2CTC800010F0102.stp revision A for the supplied solid assembly in your 3D layout. Match the Drawing STP T1 ProM Profile Double 1L configuration named by ABB.
+Use 2CTC800010F0102.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 2CTC800010F0102.stp revision A for the supplied solid assembly in your 3D layout. Use 2CTC800010F0100.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800010F0102.stp (revision A) to place the original solid geometry in your 3D assembly. Use 2CTC800010F0100.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing STP T1 ProM Profile Double 1L”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 2CTC800010F0102.stp has approximate model bounds of 64.8 × 85 × 35.6 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing STP T1 ProM Profile Double 1L reference for?
+- Match ABB Drawing STP T1 ProM Profile Double 1L and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800010F0102.stp — A; 2CTC800010F0100.PDF — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing STP T1 ProM Profile Double 1L”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing STP T1 ProM Profile Double 1L?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Drawing STP T1 ProM Profile Double 1L: 2CTC800010F0102.stp (STEP); 2CTC800010F0100.PDF (PDF).
 
-ABB reference 2CTC800010F0102.STP; 2CTC800010F0100.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2CTC800010F0102.stp revision A for the supplied solid assembly in your 3D layout. Use 2CTC800010F0100.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800010F0102.stp (revision A) to place the original solid geometry in your 3D assembly. Use 2CTC800010F0100.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing STP T1 ProM Profile Double 1L: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-drawing-stp-t1-prom-profile-double-1l-15bfeb177e/c5a63d0bf90100032063?asset=c5a63d0bf9010003206394dc9ad567f5113efc8f0cee227ecf3e9576ce17fc58&view=thumb&v=52ccd3cee36d1e05)
+![ABB Drawing STP T1 ProM Profile Double 1L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/54/54b860824e7b48525b3caa336a7fed9f9f2c84dc1d5fd832424c343631a79717.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-stp-t1-prom-profile-double-1l-15bfeb177e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2CTC800010F0102.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 2CTC800010F0100.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

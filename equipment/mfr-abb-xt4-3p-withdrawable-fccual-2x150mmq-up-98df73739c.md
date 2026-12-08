@@ -32,7 +32,7 @@ Use the manufacturer configuration named XT4 3p WITHDRAWABLE FCCuAl 2x150mmq UP.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,7 +48,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use 1SDH001295R0633.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0633.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001295R0633.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0633.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,11 +57,11 @@ Use 1SDH001295R0633.stp (revision A) to place the original solid geometry in you
 - Named pole configuration: 3p
 - The supplied model has approximate X × Y × Z bounds of 98 × 53 × 71 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0633.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0633.stp — A; 1SDH001295R0633.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for XT4 3p WITHDRAWABLE FCCuAl 2x150mmq UP?
 
-1 inspected original for ABB XT4 3p WITHDRAWABLE FCCuAl 2x150mmq UP: 1SDH001295R0633.stp (STEP).
+2 inspected originals for ABB XT4 3p WITHDRAWABLE FCCuAl 2x150mmq UP: 1SDH001295R0633.stp (STEP); 1SDH001295R0633.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -71,11 +71,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001295R0633.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001295R0633.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0633.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT4 3p WITHDRAWABLE FCCuAl 2x150mmq UP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c/abb-8b3b08ce8b7e2c89009b?asset=69917fc1f49bce30af6b8f5420a873bbb37cb804005e18ca935da6f8479cc20d&view=thumb&v=b230f2cf8d43df2e)
+![ABB XT4 3p WITHDRAWABLE FCCuAl 2x150mmq UP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/53/5390e3fb5ccabf8e6d2bd04ec4c5bd5ee1ca1d35de46ccb5f0abc2755c04d90a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-xt4-3p-withdrawable-fccual-2x150mmq-up-98df73739c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0633.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0633.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

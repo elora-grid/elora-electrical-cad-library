@@ -31,7 +31,7 @@ The supplied configuration is “MIR-V XT6”. Keep those frame, mounting and ac
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “MIR-V XT6”. Keep those frame, mounting and ac
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFR001410A1801_ASM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 2tfr001410a1801\_asm.stp: 348 × 66.5 × 820 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFR001410A1801_ASM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the MIR-V XT6 reference
+## What the equipment does
 
-ABB MIR-V XT6: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2TFR001410A1801\_ASM.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2tfr001410a1801\_asm.stp revision A for the supplied solid assembly in your 3D layout. Match the MIR-V XT6 configuration named by ABB.
+Use 2tfr001410a1801\_asm.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 2tfr001410a1801\_asm.stp revision A for the supplied solid assembly in your 3D layout.
+Use 2tfr001410a1801\_asm.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “MIR-V XT6”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 2tfr001410a1801\_asm.stp has approximate model bounds of 348 × 66.5 × 820 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the MIR-V XT6 reference for?
+- Match ABB MIR-V XT6 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 2tfr001410a1801\_asm.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “MIR-V XT6”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for MIR-V XT6?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB MIR-V XT6: 2tfr001410a1801\_asm.stp (STEP).
 
-ABB reference 2TFR001410A1801\_ASM. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2TFR001410A1801_ASM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2TFR001410A1801\_ASM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2TFR001410A1801_ASM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2tfr001410a1801\_asm.stp revision A for the supplied solid assembly in your 3D layout.
+Use 2tfr001410a1801\_asm.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB MIR-V XT6: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-mir-v-xt6-53e7080fc6/39b51c39fe51035a6aaf?asset=39b51c39fe51035a6aaf36ad4416b0c146b75a7ea4cfea2540fe7bf15f47b1f0&view=thumb&v=bf917ac3e5ad616e)
+![ABB MIR-V XT6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/75/75ab42a4416a4288b55e498633201150db3184aae554b70584c47c87913a9bdb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-mir-v-xt6-53e7080fc6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-mir-v-xt6-53e7080fc6)
 
 - 2tfr001410a1801\_asm.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A variable-speed drive changes the electrical supply to a motor so its speed can be controlled.
 
-In a switchroom, a ventilation fan drive can increase airflow as the room's cooling demand rises.
+Use dx\_spl\_rj45\_2sl1pl.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dx\_spl\_rj45\_2sl1pl.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use dx\_spl\_rj45\_2sl1pl.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dx\_spl\_rj45\_2sl1pl.stp. Use eaton-accessories-mcad-drawings-dx-spl-rj45-2sl1pl.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessories-mcad-drawings-dx-spl-rj45-2sl1pl.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 174621 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DXE-EXT-SET — Configuration module for configuring ramp time, Motor protection, terminal mode of operation for DE1 variable speed starter?
+
+2 inspected originals for Eaton DXE-EXT-SET — Configuration module for configuring ramp time, Motor protection, terminal mode of operation for DE1 variable speed starter: dx\_spl\_rj45\_2sl1pl.stp (STEP); eaton-accessories-mcad-drawings-dx-spl-rj45-2sl1pl.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/fbcd8005-fc5b-4c3f-91b9-b1a2d05283c7/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/fbcd8005-fc5b-4c3f-91b9-b1a2d05283c7/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 174621. The files above belong to Eaton's DXE-EXT-SET — Configuration module for configuring ramp time, Motor protection, terminal mode of operation for DE1 variable speed starter resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use dx\_spl\_rj45\_2sl1pl.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dx\_spl\_rj45\_2sl1pl.stp. Use eaton-accessories-mcad-drawings-dx-spl-rj45-2sl1pl.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessories-mcad-drawings-dx-spl-rj45-2sl1pl.dwg.
 
 ## Preview
 
-![Eaton DXE-EXT-SET — Configuration module for configuring ramp time, Motor protection, terminal mode of operation for DE1 variable speed starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-174621/native-f7685636a85532ff28915f98-dwg?asset=f7685636a85532ff28915f982b5d55facf312ef5ad5a8e2017446375b036e5ff)
+![Eaton DXE-EXT-SET — Configuration module for configuring ramp time, Motor protection, terminal mode of operation for DE1 variable speed starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/cc5089d8a7895c2346cb9578daf87fd30d4a91ece734f97a1b853b70dc373c90.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174621). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - dx\_spl\_rj45\_2sl1pl.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessories-mcad-drawings-dx-spl-rj45-2sl1pl.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

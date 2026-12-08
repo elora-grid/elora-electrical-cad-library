@@ -31,41 +31,44 @@ The supplied configuration is “OTS63T3”. Keep those frame, mounting and acce
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OTS63T3\_IGS.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTS63T3_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTS63T3_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTS63T3 reference
+## What the equipment does
 
-ABB OTS63T3: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTS63T3\_IGS.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OTS63T3\_igs.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTS63T3\_igs.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OTS63T3\_igs.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTS63T3\_igs.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTS63T3”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTS63T3 reference for?
+- Match ABB 1SCA022353R6750 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTS63T3\_igs.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTS63T3”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTS63T3?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTS63T3: OTS63T3\_igs.igs (IGS).
 
-ABB reference OTS63T3\_IGS.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTS63T3_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTS63T3\_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTS63T3_IGS.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OTS63T3\_igs.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTS63T3\_igs.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTS63T3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ots63t3-igs-file-96e34cf0b9/baa7ed03cff92b9d48bc?asset=baa7ed03cff92b9d48bc7b90c31ed510b305018d798ce32ce8459e09b86f09a5&view=thumb&v=5e2d911c4af367c5)
+![ABB OTS63T3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c5/c50b43c88797aef86aa0d28fa8c892890fc484f53ae2a80c81da2f0f489ccdee.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ots63t3-igs-file-96e34cf0b9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ots63t3-igs-file-96e34cf0b9)
 
 - OTS63T3\_igs.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

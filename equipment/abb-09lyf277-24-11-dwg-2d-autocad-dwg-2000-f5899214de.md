@@ -33,7 +33,7 @@ The supplied configuration is “09LYF277\_24.11”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: J
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “09LYF277\_24.11”. Keep those frame, mounting 
 - Manufacturer reference: 09LYF277\_24.11; 09LYF277 ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=J))
 - Document revision: J ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=J))
 
-## Using the 09LYF277\_24.11 reference
+## What the equipment does
 
-ABB 09LYF277\_24.11: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 09LYF277\_24.11; 09LYF277.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 09LYF277\_24.11.dwg revision J for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 09LYF277\_24.11.dwg (revision J) to insert the supplied editable drawing into your layout.
 
-Use 09LYF277\_24.11.dwg revision J for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 09LYF277.pdf revision J to read the original manufacturer sheet and its annotations. Use 09LYF277\_24.11.step revision J for the supplied solid assembly in your 3D layout. 09LYF277\_24.11.sat is the manufacturer’s ACIS SAT solid file for “09LYF277\_24.11”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 09LYF277\_24.11.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 09LYF277\_24.11.dwg (revision J) to insert the supplied editable drawing into your layout. Use 09LYF277\_24.11.dxf (revision J) to insert the supplied editable drawing into your layout. Use 09LYF277.pdf (revision J) to read the original sheet, including its annotations and any marked dimensions. Use 09LYF277\_24.11.step (revision J) to place the original solid geometry in your 3D assembly. Use 09LYF277\_24.11.sat (revision J) to open the manufacturer package and select its exact named drawing. Use 09LYF277\_24.11.sldprt (revision J) to open the manufacturer package and select its exact named drawing. Use 09LYF277\_24.11.dxf (revision J) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “09LYF277\_24.11”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TENV 254-6TC VECTOR W/THRU SH ENC & COVER.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “09LYF277: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 09LYF277\_24.11 reference for?
+- Match ABB 09LYF277\_24.11 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 09LYF277\_24.11.dwg — J; 09LYF277\_24.11.dxf — J; 09LYF277.pdf — J; 09LYF277\_24.11.step — J; 09LYF277\_24.11.sat — J; 09LYF277\_24.11.sldprt — J; 09LYF277\_24.11.dxf — J. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “09LYF277\_24.11”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 09LYF277\_24.11?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 09LYF277\_24.11: 09LYF277\_24.11.dwg (DWG); 09LYF277\_24.11.dxf (DXF); 09LYF277.pdf (PDF); 09LYF277\_24.11.step (STEP); 09LYF277\_24.11.sat (SAT); 09LYF277\_24.11.sldprt (SLDPRT); 09LYF277\_24.11.dxf (DXF).
 
-ABB reference 09LYF277\_24.11; 09LYF277. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=J)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=09LYF277\_24.11&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=J. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYF277_24.11&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=J)
 
 ## Choosing a file
 
-Use 09LYF277\_24.11.dwg revision J for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 09LYF277.pdf revision J to read the original manufacturer sheet and its annotations. Use 09LYF277\_24.11.step revision J for the supplied solid assembly in your 3D layout. 09LYF277\_24.11.sat is the manufacturer’s ACIS SAT solid file for “09LYF277\_24.11”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 09LYF277\_24.11.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 09LYF277\_24.11.dwg (revision J) to insert the supplied editable drawing into your layout. Use 09LYF277\_24.11.dxf (revision J) to insert the supplied editable drawing into your layout. Use 09LYF277.pdf (revision J) to read the original sheet, including its annotations and any marked dimensions. Use 09LYF277\_24.11.step (revision J) to place the original solid geometry in your 3D assembly. Use 09LYF277\_24.11.sat (revision J) to open the manufacturer package and select its exact named drawing. Use 09LYF277\_24.11.sldprt (revision J) to open the manufacturer package and select its exact named drawing. Use 09LYF277\_24.11.dxf (revision J) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 09LYF277\_24.11: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de/27f2e500445c5dc8edde?asset=27f2e500445c5dc8edde3ac47c4757c7aa1231c828ad7b9d1c5150c049fb9578&view=thumb&v=96bc8826ee222fca)
+![ABB 09LYF277\_24.11: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f962507afa5f704acc2a61076901d59f90830c66de098964cf1d5fe6d282c174.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-09lyf277-24-11-dwg-2d-autocad-dwg-2000-f5899214de). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -103,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 - 09LYF277\_24.11.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 09LYF277\_24.11.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 09LYF277\_24.11.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

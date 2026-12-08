@@ -31,7 +31,7 @@ The supplied configuration is “Drawing STP T3 Classic Profile 1N”. Keep thos
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “Drawing STP T3 Classic Profile 1N”. Keep thos
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800028F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 2CTC800028F0102.stp: 68.4 × 87.5 × 35.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800028F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing STP T3 Classic Profile 1N reference
+## What the equipment does
 
-ABB Drawing STP T3 Classic Profile 1N: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2CTC800028F0102.STP; 2CTC800028F0100.PDF.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2CTC800028F0102.stp revision A for the supplied solid assembly in your 3D layout. Match the Drawing STP T3 Classic Profile 1N configuration named by ABB.
+Use 2CTC800028F0102.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 2CTC800028F0102.stp revision A for the supplied solid assembly in your 3D layout. Use 2CTC800028F0100.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800028F0102.stp (revision A) to place the original solid geometry in your 3D assembly. Use 2CTC800028F0100.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing STP T3 Classic Profile 1N”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 2CTC800028F0102.stp has approximate model bounds of 68.4 × 87.5 × 35.6 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing STP T3 Classic Profile 1N reference for?
+- Match ABB Drawing STP T3 Classic Profile 1N and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800028F0102.stp — A; 2CTC800028F0100.PDF — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing STP T3 Classic Profile 1N”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing STP T3 Classic Profile 1N?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Drawing STP T3 Classic Profile 1N: 2CTC800028F0102.stp (STEP); 2CTC800028F0100.PDF (PDF).
 
-ABB reference 2CTC800028F0102.STP; 2CTC800028F0100.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800028F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800028F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800028F0102.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2CTC800028F0102.stp revision A for the supplied solid assembly in your 3D layout. Use 2CTC800028F0100.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800028F0102.stp (revision A) to place the original solid geometry in your 3D assembly. Use 2CTC800028F0100.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing STP T3 Classic Profile 1N: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-drawing-stp-t3-classic-profile-1n-7a0811903d/39cf4a38793036bc997e?asset=39cf4a38793036bc997e932ece0b4f5a067a6716249ccf22390af726c283d59f&view=thumb&v=6f2923df1721a0aa)
+![ABB Drawing STP T3 Classic Profile 1N: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7f/7fc7b87878fcc62b69160fb65a7d977d62f4f96a924c655aac756e8707e457e1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-stp-t3-classic-profile-1n-7a0811903d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2CTC800028F0102.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 2CTC800028F0100.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

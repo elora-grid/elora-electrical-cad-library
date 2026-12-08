@@ -31,7 +31,7 @@ Use the manufacturer configuration named Push-in terminal, Ground, green-yellow,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010487\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Push-in terminal, Ground, green-yellow, 3pts, 4mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-push-in-terminal-ground-green-yellow-3pts-4mm-e1dc8ccf06/se-386926b4a6b716868727?asset=05304147c95f157a793b6d132e82f26e082d0673a170833ca2f49a68cf55b60d&view=thumb&v=bd0e7a6ec26d772f)
+![Schneider Electric Push-in terminal, Ground, green-yellow, 3pts, 4mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a0/a0e13ff1f722f2cbe34499f9698b0aeda7a972a114c9fffd403326fd24a08129.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-push-in-terminal-ground-green-yellow-3pts-4mm-e1dc8ccf06). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010487\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010487\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

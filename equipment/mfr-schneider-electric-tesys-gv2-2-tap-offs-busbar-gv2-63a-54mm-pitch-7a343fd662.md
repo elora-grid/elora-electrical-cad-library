@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GV2 - 2 TAP-OFFS BUSBAR GV2 63A 5
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003980\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GV2 - 2 TAP-OFFS BUSBAR GV2 63A 54MM PITCH: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gv2-2-tap-offs-busbar-gv2-63a-54mm-pitch-7a343fd662/se-180920a61a6fbcbe9dbd?asset=1912b243597bd828dd734412c48111c013c557c66f1bc35061fb81a693279e2b&view=thumb&v=6dc708f79fa725aa)
+![Schneider Electric TeSys GV2 - 2 TAP-OFFS BUSBAR GV2 63A 54MM PITCH: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b1/b1c1f04e3c91c784f16174fd545149ed12119fea713bb802a09c171e01e4767a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gv2-2-tap-offs-busbar-gv2-63a-54mm-pitch-7a343fd662). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003980\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003980\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

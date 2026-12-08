@@ -39,7 +39,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -55,36 +55,37 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Drawing units (1TQC1333E0370.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0370&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Drawing views (1TQC1333E0370.pdf, page 1): bottom view, front view, side view, top view ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0370&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the RMMC1BH12R Outline reference
+## What the equipment does
 
-ABB RMMC1BH12R Outline: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1TQC1333E0370.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use 1TQC1333E0370.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC1333E0370.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC1333E0370.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC1333E0370.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- 1TQC1333E0370.pdf, page 1, includes bottom view, front view, side view, top view. Select the view matching your GA orientation.
-- The unit note on 1TQC1333E0370.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- The manufacturer sheet identifies voltage: 120/240V BONDING; enclosure: N3R Outdoor; phase: 1-Phase 3-Wire; voltage: 120/240V; amperage: 1200A - With Arc Reduction.
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the RMMC1BH12R Outline reference for?
+- Match ABB RMMC1BH12R Outline and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1TQC1333E0370.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. 1TQC1333E0370.pdf, page 1, includes bottom view, front view, side view, top view. Select the view matching your GA orientation.
+### Which original files are supplied for RMMC1BH12R Outline?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB RMMC1BH12R Outline: 1TQC1333E0370.pdf (PDF).
 
-ABB reference 1TQC1333E0370. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0370&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0370&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0370&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1TQC1333E0370.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC1333E0370.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB RMMC1BH12R Outline: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-rmmc1bh12r-outline-2190627981/e481485f1e88444dd3d0?asset=686a5833b22b538e52803c5f01372271e53084e6109dfe2d4b4267b6b1d503c5)
+![ABB RMMC1BH12R Outline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/32a29044532fdfd6d23c6fe3b0a975b9b6297aac4abd9a511be7b93c733d5f66.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-rmmc1bh12r-outline-2190627981). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -102,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-rmmc1bh12r-outline-2190627981)
 
 - 1TQC1333E0370.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named PowerPact MultiStandard Circuit Breaker
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0005209\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric PowerPact MultiStandard Circuit Breaker Terminal Shield: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9/se-46b9391d489418663e03?asset=dff6932c9d285bfd6b5fa5c7e178aa1710701f76e53112f38b15d52029ae3d57&view=thumb&v=3f7be3e59052e97d)
+![Schneider Electric PowerPact MultiStandard Circuit Breaker Terminal Shield: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d5/d5b8ce4a40d9319f90729f184aa795f5455d53ac7aa13bc2b9066dccf29ef888.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-powerpact-multistandard-circuit-breaker-terminal-shield-b198f18ca9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0005209\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0005209\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

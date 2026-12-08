@@ -31,7 +31,7 @@ Use the manufacturer configuration named Screw terminal, Feed through, blue, 4pt
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010616\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Screw terminal, Feed through, blue, 4pts, 4mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518/se-c9917a8ec23dccb4489a?asset=09234b8c389d33b3a74ea4644f4ec56f4fbac4f1527e52ca066bc1444b1e4442&view=thumb&v=61439df0e4cd4d5a)
+![Schneider Electric Screw terminal, Feed through, blue, 4pts, 4mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d6/d6c46136a7d606bf57ed2322933ca4f97af0c3f4e46f12d53bb0c4d555f67dd7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-screw-terminal-feed-through-blue-4pts-4mm-5a1d700518). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010616\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010616\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

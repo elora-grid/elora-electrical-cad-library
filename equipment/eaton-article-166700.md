@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use cds\_xv\_152\_5.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified cds\_xv\_152\_5.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use cds\_xv\_152\_5.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified cds\_xv\_152\_5.stp. Use cds\_xv\_152\_5.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified cds\_xv\_152\_5.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 166700 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XV-152-E6-57TVRC-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS485, CAN, SWDT, PLC?
+
+2 inspected originals for Eaton XV-152-E6-57TVRC-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS485, CAN, SWDT, PLC: cds\_xv\_152\_5.stp (STEP); cds\_xv\_152\_5.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 166700. The files above belong to Eaton's XV-152-E6-57TVRC-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS485, CAN, SWDT, PLC resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use cds\_xv\_152\_5.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified cds\_xv\_152\_5.stp. Use cds\_xv\_152\_5.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified cds\_xv\_152\_5.dwg.
 
 ## Preview
 
-![Eaton XV-152-E6-57TVRC-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS485, CAN, SWDT, PLC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-166700/native-c7a352ebbfebd90681e37dfb-dwg?asset=c7a352ebbfebd90681e37dfbc9aafdb40ed3e42f122ea53d86ffd1539d1ceaae)
+![Eaton XV-152-E6-57TVRC-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS485, CAN, SWDT, PLC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c4/c4f09eff6e54a5812c1716520eb140c44faa00c7f38c5b6f9bbf917bea26baef.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-166700). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - cds\_xv\_152\_5.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - cds\_xv\_152\_5.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

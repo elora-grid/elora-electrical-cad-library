@@ -30,7 +30,7 @@ Use the manufacturer configuration named Load Break Switch 194E HE4N 175.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use Allen-Bradley-Load-Break-Switch-194E-HE4N-175-DXF-2D-CAD-Block.dxf to insert
 
 ## Preview
 
-![Allen-Bradley Load Break Switch 194E HE4N 175: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-load-break-switch-194e-he4n-175-98c7bfc892/nhp-198463?asset=8a0ac2161421eb7c93bb95cf4de2b046642c3e573835264fda0a17868fb5ca0d&view=thumb&v=d55d83c2d3fba697)
+![Allen-Bradley Load Break Switch 194E HE4N 175: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/06/06601fca193f52d695db20939049e9dbb1b1d79e3ee9052547cf95071ab77be1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-load-break-switch-194e-he4n-175-98c7bfc892). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-Load-Break-Switch-194E-HE4N-175-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - Allen-Bradley-Load-Break-Switch-194E-HE4N-175-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

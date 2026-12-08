@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A conductor mark tells the reader something about the physical or electrical connection, such as a paired cable arrangement or an overhead route.
 
-On a substation communication drawing, a twisted-pair mark identifies a pair of conductors that must be treated as the specified cable pair.
+Use 2659000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2659000000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2659000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2659000000.stp. 2659000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2659000000\_back.DXF, 2659000000\_bottom.DXF, 2659000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey before placing it. 2659000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2659000000\_back.DWG, 2659000000\_bottom.DWG, 2659000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2659000000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey?
+
+3 inspected originals for Weidmüller END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey: 2659000000.stp (STEP); 2659000000\_DXF.zip (ZIP); 2659000000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/end-cap-gs-3l10/p/2659000000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/end-cap-gs-3l10/p/2659000000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2659000000. The files above belong to Weidmüller's END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2659000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2659000000.stp. 2659000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2659000000\_back.DXF, 2659000000\_bottom.DXF, 2659000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey before placing it. 2659000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2659000000\_back.DWG, 2659000000\_bottom.DWG, 2659000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey before placing it.
 
 ## Preview
 
-![Weidmüller END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2659000000/native-2093bf5362246cafee80abbf-zip?asset=e7df9344eacdeb0c312dcab025c4f95a2b40a5c61570525338533aa62f7df51b)
+![Weidmüller END CAP G+S 3L/10 — Terminal (not overhead line, accessories) / Terminal cover, grey: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a6/a6cb1d22c74b13df1772ba15a859c2954ab1e471dec778cf4ff804160bb5a07d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2659000000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2659000000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2659000000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2659000000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

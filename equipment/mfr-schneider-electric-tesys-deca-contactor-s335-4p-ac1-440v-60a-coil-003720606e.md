@@ -34,7 +34,7 @@ TeSys Deca contactor S335 4P AC1 440V 60A COIL EN
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 10
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -78,7 +78,7 @@ Use LC1D40004M7S335\_3D-simplified.stp (revision 10) to place the original solid
 
 ## Preview
 
-![Schneider Electric TeSys Deca contactor S335 4P AC1 440V 60A COIL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-deca-contactor-s335-4p-ac1-440v-60a-coil-003720606e/se-709d0b4016b6e9ba2391?asset=e196ab014902dc4144912e49d630ed6574fc8347b052d7e722d968d70c8cd831&view=thumb&v=04dfb8b040adb48f)
+![Schneider Electric TeSys Deca contactor S335 4P AC1 440V 60A COIL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e9716fb42688f399d54757e0bc39e1585021e1f450ba1ddd9d731e1ebbf4060.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-deca-contactor-s335-4p-ac1-440v-60a-coil-003720606e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-tesys-deca-contactor-s335-4p-ac1-440v-60a-coil-003720606e)
 
 - LC1D40004M7S335\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

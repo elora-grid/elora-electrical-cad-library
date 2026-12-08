@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An input/output assembly connects field devices to a controller. Inputs report measurements or status; outputs pass the controller's commands to equipment.
 
-In a switchroom, a remote I/O station can collect fan-status contacts and send ventilation-control commands without every signal returning to the main controller rack.
+Use eaton-modular-system-digital-mcad-3d-models-eu8e-octal-with-power.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-modular-system-digital-mcad-3d-models-eu8e-octal-with-power.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-modular-system-digital-mcad-3d-models-eu8e-octal-with-power.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-modular-system-digital-mcad-3d-models-eu8e-octal-with-power.stp. Use eaton-modular-system-digital-mcad-drawings-eu8e-octal-with-power.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-modular-system-digital-mcad-drawings-eu8e-octal-with-power.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 183273 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EU8E-SWD-8D8D-1 — SWD Block module I/O module IP69K, 24 V DC, 8 inputs with power supply, 8 outputs with separate power supply, 8 M12 I/O sockets?
+
+2 inspected originals for Eaton EU8E-SWD-8D8D-1 — SWD Block module I/O module IP69K, 24 V DC, 8 inputs with power supply, 8 outputs with separate power supply, 8 M12 I/O sockets: eaton-modular-system-digital-mcad-3d-models-eu8e-octal-with-power.stp (STEP); eaton-modular-system-digital-mcad-drawings-eu8e-octal-with-power.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/2fe8902c-a4a5-4172-9f02-0e03dc9ade19/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/2fe8902c-a4a5-4172-9f02-0e03dc9ade19/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 183273. The files above belong to Eaton's EU8E-SWD-8D8D-1 — SWD Block module I/O module IP69K, 24 V DC, 8 inputs with power supply, 8 outputs with separate power supply, 8 M12 I/O sockets resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-modular-system-digital-mcad-3d-models-eu8e-octal-with-power.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-modular-system-digital-mcad-3d-models-eu8e-octal-with-power.stp. Use eaton-modular-system-digital-mcad-drawings-eu8e-octal-with-power.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-modular-system-digital-mcad-drawings-eu8e-octal-with-power.dwg.
 
 ## Preview
 
-![Eaton EU8E-SWD-8D8D-1 — SWD Block module I/O module IP69K, 24 V DC, 8 inputs with power supply, 8 outputs with separate power supply, 8 M12 I/O sockets: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-183273/native-6fbf826c521f0cb270605071-dwg?asset=6fbf826c521f0cb270605071c19316fe4dab6e4c5f2b15b587a9b1289a8bb5bb)
+![Eaton EU8E-SWD-8D8D-1 — SWD Block module I/O module IP69K, 24 V DC, 8 inputs with power supply, 8 outputs with separate power supply, 8 M12 I/O sockets: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c3/c32fb1deae47a2d35bcaffafd59248caee07c58d668fcd7b2c522a048595020d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183273). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-modular-system-digital-mcad-3d-models-eu8e-octal-with-power.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-modular-system-digital-mcad-drawings-eu8e-octal-with-power.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

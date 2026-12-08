@@ -34,7 +34,7 @@ OS125GD12BB, OS125GD12BBP, OS160GD12BB, OS160GD12BBP, dxf-file, 1SCC318223F0001
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use 1SCC318223F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS125...160GD12BB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os125-160gd12bb-83e8fc6dd7/abb-bb545b630b0db2de1f5a?asset=492df275fcf46dd1a2eff0093fe0365753ede3c5827484a1adce6cedd73c23a4&view=thumb&v=9107ea6ce8d69c37)
+![ABB OS125...160GD12BB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dc/dcc24355c1f4ced148dddc0fc5adcfda7925218552acaa2ac51984d4e6310b9b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os125-160gd12bb-83e8fc6dd7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC318223F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - OS125-160GD12BB.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

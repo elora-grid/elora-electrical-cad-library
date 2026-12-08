@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use 7904180000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 7904180000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 7904180000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 7904180000.stp. 7904180000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 7904180000\_back.DWG, 7904180000\_bottom.DWG, 7904180000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0 before placing it. 7904180000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 7904180000\_back.DXF, 7904180000\_bottom.DXF, 7904180000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 7904180000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0?
+
+3 inspected originals for Weidmüller ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0: 7904180000.stp (STEP); 7904180000\_DWG.zip (ZIP); 7904180000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/zdu-43an/p/7904180000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/zdu-43an/p/7904180000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 7904180000. The files above belong to Weidmüller's ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 7904180000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 7904180000.stp. 7904180000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 7904180000\_back.DWG, 7904180000\_bottom.DWG, 7904180000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0 before placing it. 7904180000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 7904180000\_back.DXF, 7904180000\_bottom.DXF, 7904180000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0 before placing it.
 
 ## Preview
 
-![Weidmüller ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-7904180000/native-3d6d0d9f6550145fc2d22ad2-zip?asset=be3615a0577140d8ad010e918870a9141640c2f495303cc60a09718831a1bbd9)
+![Weidmüller ZDU 4/3AN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 4 mm², 32 A, 800 V, Number of connections: 3, Number of levels: 1, TS 35, V-0: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/27/27bfe94a8586deb4fcfc447e8525381f0e3932498b4b816e8f96ed72c6bea4d1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-7904180000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 7904180000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 7904180000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 7904180000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

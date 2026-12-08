@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use t5(b)\_5\_e.stp to place the original solid geometry in your 3D assembly. Th
 
 ## Preview
 
-![Eaton T5B-5-15896/E — Reversing star-delta switches, T5B, 63 A, flush mounting, 5 contact unit(s), Contacts: 10, 60 °, maintained, With 0 (Off) position, D-Y-0-Y-D, Design number 15896: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-091953/native-7e5fda244706f1d707c6810d-dwg?asset=7e5fda244706f1d707c6810deabfa74d58cebacef6e4ca662de402fe734fa682)
+![Eaton T5B-5-15896/E — Reversing star-delta switches, T5B, 63 A, flush mounting, 5 contact unit(s), Contacts: 10, 60 °, maintained, With 0 (Off) position, D-Y-0-Y-D, Design number 15896: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cf/cfae307ca431c12bdf6562aa615b9f3971ac2ae12441d465d182d8273863955b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-091953). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - t5(b)\_5\_e.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-cam-switches-mcad-drawings-t5-b-5-e.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

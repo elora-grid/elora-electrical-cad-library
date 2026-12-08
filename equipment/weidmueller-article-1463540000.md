@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1463540000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1463540000\_back.DWG, 1463540000\_bottom.DWG, 1463540000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1463540000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1463540000\_back.DWG, 1463540000\_bottom.DWG, 1463540000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA before placing it. Use 1463540000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1463540000.stp. 1463540000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1463540000\_back.DXF, 1463540000\_bottom.DXF, 1463540000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1463540000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA?
+
+3 inspected originals for Weidmüller TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA: 1463540000\_DWG.zip (ZIP); 1463540000.stp (STEP); 1463540000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/tial-f10/p/1463540000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/tial-f10/p/1463540000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1463540000. The files above belong to Weidmüller's TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1463540000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1463540000\_back.DWG, 1463540000\_bottom.DWG, 1463540000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA before placing it. Use 1463540000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1463540000.stp. 1463540000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1463540000\_back.DXF, 1463540000\_bottom.DXF, 1463540000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA before placing it.
 
 ## Preview
 
-![Weidmüller TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1463540000/native-0730e34fbdacf1444e40678c-zip?asset=41eb032aa4d2a43d702b11654023ec2a8e683dd8d0be57257ef367dd58e67b81)
+![Weidmüller TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/33/332cd46d126ef9aa01ab2d64a92a901a13d6b9d6f1ded3d7721f6c707e82c9f6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1463540000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1463540000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1463540000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1463540000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

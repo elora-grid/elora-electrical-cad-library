@@ -33,7 +33,7 @@ The supplied configuration is “06LYH928\_20.23”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,37 +48,37 @@ The supplied configuration is “06LYH928\_20.23”. Keep those frame, mounting 
 - Manufacturer reference: 06LYH928\_20.23; 06LYH928 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH928_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH928_20.23&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=C))
 
-## Using the 06LYH928\_20.23 reference
+## What the equipment does
 
-ABB 06LYH928\_20.23: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 06LYH928\_20.23; 06LYH928.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 06LYH928\_20.23.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 06LYH928\_20.23.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-Use 06LYH928\_20.23.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 06LYH928.pdf revision C to read the original manufacturer sheet and its annotations. Use 06LYH928\_20.23.step revision C for the supplied solid assembly in your 3D layout. 06LYH928\_20.23.sat is the manufacturer’s ACIS SAT solid file for “06LYH928\_20.23”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 06LYH928\_20.23.dxf (revision C) to insert the supplied editable drawing into your layout. Use 06LYH928.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 06LYH928\_20.23.step (revision C) to place the original solid geometry in your 3D assembly. Use 06LYH928\_20.23.sat (revision C) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “06LYH928\_20.23”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 182-4TC TEFC V\*S MASTER VECTOR W/ BEI HS35.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “06LYH928: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 06LYH928\_20.23 reference for?
+- Match ABB 06LYH928\_20.23 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 06LYH928\_20.23.dxf — C; 06LYH928.pdf — C; 06LYH928\_20.23.step — C; 06LYH928\_20.23.sat — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “06LYH928\_20.23”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 06LYH928\_20.23?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB 06LYH928\_20.23: 06LYH928\_20.23.dxf (DXF); 06LYH928.pdf (PDF); 06LYH928\_20.23.step (STEP); 06LYH928\_20.23.sat (SAT).
 
-ABB reference 06LYH928\_20.23; 06LYH928. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH928_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=06LYH928\_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH928_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 06LYH928\_20.23.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 06LYH928.pdf revision C to read the original manufacturer sheet and its annotations. Use 06LYH928\_20.23.step revision C for the supplied solid assembly in your 3D layout. 06LYH928\_20.23.sat is the manufacturer’s ACIS SAT solid file for “06LYH928\_20.23”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 06LYH928\_20.23.dxf (revision C) to insert the supplied editable drawing into your layout. Use 06LYH928.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 06LYH928\_20.23.step (revision C) to place the original solid geometry in your 3D assembly. Use 06LYH928\_20.23.sat (revision C) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 06LYH928\_20.23: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-06lyh928-20-23-dxf-2d-autocad-dxf-2000-a5b87a7b92/ebf17dfaab2569ad2e50?asset=ebf17dfaab2569ad2e504d6713ab98371f26531b3808fb5454162c8a0960ce40&view=thumb&v=58e7013eaae4eb07)
+![ABB 06LYH928\_20.23: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/da/dab85685ea3dc4961f29ca516ee6265b4a0fa2c8e800e1c1990708ed2ff07b5b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-06lyh928-20-23-dxf-2d-autocad-dxf-2000-a5b87a7b92). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 06LYH928.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 06LYH928\_20.23.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 06LYH928\_20.23.sat: public (public\_original); delivered format SAT, contained formats SAT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An interlock prevents a specified action unless the required conditions are satisfied. Its mechanical or electrical arrangement determines what it supervises.
 
-In switchgear, an interlock can prevent a particular switching operation while the associated equipment is in an incompatible position.
+Use drucktaste\_4\_fach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_4\_fach.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use drucktaste\_4\_fach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_4\_fach.stp. Use drucktaste\_4\_fach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified drucktaste\_4\_fach.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 286341 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22S-DI4-\*-\* — Position pushbutton, RMQ-Titan, Actuators non-flush, momentary, 4-fold, opposing pushbuttons mechanically interlocked, selectable, individual facility for inscription, Bezel: black?
+
+2 inspected originals for Eaton M22S-DI4-\*-\* — Position pushbutton, RMQ-Titan, Actuators non-flush, momentary, 4-fold, opposing pushbuttons mechanically interlocked, selectable, individual facility for inscription, Bezel: black: drucktaste\_4\_fach.stp (STEP); drucktaste\_4\_fach.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/a741c305-3b68-484e-87b3-cdd9c23ff6ce/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/a741c305-3b68-484e-87b3-cdd9c23ff6ce/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 286341. The files above belong to Eaton's M22S-DI4-\*-\* — Position pushbutton, RMQ-Titan, Actuators non-flush, momentary, 4-fold, opposing pushbuttons mechanically interlocked, selectable, individual facility for inscription, Bezel: black resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use drucktaste\_4\_fach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_4\_fach.stp. Use drucktaste\_4\_fach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified drucktaste\_4\_fach.dwg.
 
 ## Preview
 
-![Eaton M22S-DI4-\*-\* — Position pushbutton, RMQ-Titan, Actuators non-flush, momentary, 4-fold, opposing pushbuttons mechanically interlocked, selectable, individual facility for inscription, Bezel: black: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-286341/native-165ad13f7dabdcbc658c7d38-dwg?asset=165ad13f7dabdcbc658c7d386658c15717c841fa83198af294d7b16d4403913a)
+![Eaton M22S-DI4-\*-\* — Position pushbutton, RMQ-Titan, Actuators non-flush, momentary, 4-fold, opposing pushbuttons mechanically interlocked, selectable, individual facility for inscription, Bezel: black: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4b/4b321f36bbdc16a8530a99f827185cfbbe2e82070e00a56245656e43acba19f5.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-286341). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - drucktaste\_4\_fach.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - drucktaste\_4\_fach.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

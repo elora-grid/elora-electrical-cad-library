@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+Use eaton-power-supply-modules-mcad-3d-models-eu1s-swd-pf1-2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-power-supply-modules-mcad-3d-models-eu1s-swd-pf1-2.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-power-supply-modules-mcad-3d-models-eu1s-swd-pf1-2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-power-supply-modules-mcad-3d-models-eu1s-swd-pf1-2.stp. Use eu1s\_swd\_pf1\_2.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eu1s\_swd\_pf1\_2.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 174724 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EU1S-SWD-PF1-2 — SWD power supply IP67 for 24VDC feeding 4 A in the SWD network?
+
+2 inspected originals for Eaton EU1S-SWD-PF1-2 — SWD power supply IP67 for 24VDC feeding 4 A in the SWD network: eaton-power-supply-modules-mcad-3d-models-eu1s-swd-pf1-2.stp (STEP); eu1s\_swd\_pf1\_2.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 174724. The files above belong to Eaton's EU1S-SWD-PF1-2 — SWD power supply IP67 for 24VDC feeding 4 A in the SWD network resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-power-supply-modules-mcad-3d-models-eu1s-swd-pf1-2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-power-supply-modules-mcad-3d-models-eu1s-swd-pf1-2.stp. Use eu1s\_swd\_pf1\_2.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eu1s\_swd\_pf1\_2.dwg.
 
 ## Preview
 
-![Eaton EU1S-SWD-PF1-2 — SWD power supply IP67 for 24VDC feeding 4 A in the SWD network: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-174724/native-5028e2c407ed877156ff6af9-dwg?asset=5028e2c407ed877156ff6af9526901d0f09f7563551baa8d72dd857d9e5bef91)
+![Eaton EU1S-SWD-PF1-2 — SWD power supply IP67 for 24VDC feeding 4 A in the SWD network: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a89bc0587c2837cf64974b3f855ef109f1db290f628f17be3bae520c9d9f0750.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174724). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-power-supply-modules-mcad-3d-models-eu1s-swd-pf1-2.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eu1s\_swd\_pf1\_2.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

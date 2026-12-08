@@ -34,7 +34,7 @@ The supplied configuration is “36LYT259\_22.25”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -59,38 +59,37 @@ The supplied configuration is “36LYT259\_22.25”. Keep those frame, mounting 
 - Manufacturer reference: 36LYT259\_23.76; 36LYT259 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_23.76&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
 
-## Using the 36LYT259\_22.25 reference
+## What the equipment does
 
-ABB 36LYT259\_22.25: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYT259\_22.25; 36LYT259.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYT259\_22.25.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 36LYT259\_22.25.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 36LYT259\_22.25.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT259.pdf revision E to read the original manufacturer sheet and its annotations. Use 36LYT259\_22.25.step revision E for the supplied solid assembly in your 3D layout. Use 36LYT259\_23.76.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT259\_23.76.step revision E for the supplied solid assembly in your 3D layout. Match the 36LYT259\_23.76.DWG: 2D AutoCAD DWG \>=2000 configuration named by ABB. 36LYT259\_22.25.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 36LYT259\_22.25.sat is the manufacturer’s ACIS SAT solid file for “36LYT259\_22.25”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYT259\_22.25.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 36LYT259\_23.76.sat is the manufacturer’s ACIS SAT solid file for “36LYT259\_23.76”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 36LYT259\_23.76.step revision E for the supplied solid assembly in your 3D layout. Match the 36LYT259\_23.76.sat: 3D ACIS configuration named by ABB. 36LYT259\_23.76.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 36LYT259\_23.76.step revision E for the supplied solid assembly in your 3D layout. Match the 36LYT259\_23.76.SLDPRT: 3D SOLIDWORKS 2016 configuration named by ABB. Use 36LYT259\_23.76.step revision E for the supplied solid assembly in your 3D layout. Match the 36LYT259\_23.76.STEP: 3D STEP configuration named by ABB.
+Use 36LYT259\_22.25.dxf (revision E) to insert the supplied editable drawing into your layout. Use 36LYT259.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT259\_22.25.step (revision E) to place the original solid geometry in your 3D assembly. Use 36LYT259\_23.76.dwg (revision E) to insert the supplied editable drawing into your layout. Use 36LYT259\_23.76.step (revision E) to place the original solid geometry in your 3D assembly. Use 36LYT259\_22.25.igs (revision E) to place the original solid geometry in your 3D assembly. Use 36LYT259\_22.25.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 36LYT259\_22.25.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 36LYT259\_23.76.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 36LYT259\_23.76.sldprt (revision E) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “36LYT259\_22.25”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HOR 182-4T TEFC B ODE MOUNT DRV INT SH GND ECS.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “36LYT259\_23.76”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “36LYT259: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 9 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYT259\_22.25 reference for?
+- Match ABB 36LYT259\_22.25 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYT259\_22.25.dxf — E; 36LYT259.pdf — E; 36LYT259\_22.25.step — E; 36LYT259\_23.76.dwg — E; 36LYT259\_23.76.step — E; 36LYT259\_22.25.igs — E; 36LYT259\_22.25.sat — E; 36LYT259\_22.25.sldprt — E; 36LYT259\_23.76.sat — E; 36LYT259\_23.76.sldprt — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYT259\_22.25”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYT259\_22.25?
 
-### Which manufacturer reference identifies this drawing?
+10 inspected originals for ABB 36LYT259\_22.25: 36LYT259\_22.25.dxf (DXF); 36LYT259.pdf (PDF); 36LYT259\_22.25.step (STEP); 36LYT259\_23.76.dwg (DWG); 36LYT259\_23.76.step (STEP); 36LYT259\_22.25.igs (IGS); 36LYT259\_22.25.sat (SAT); 36LYT259\_22.25.sldprt (SLDPRT); 36LYT259\_23.76.sat (SAT); 36LYT259\_23.76.sldprt (SLDPRT).
 
-ABB reference 36LYT259\_22.25; 36LYT259. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYT259\_22.25&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT259_22.25&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 36LYT259\_22.25.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT259.pdf revision E to read the original manufacturer sheet and its annotations. Use 36LYT259\_22.25.step revision E for the supplied solid assembly in your 3D layout. Use 36LYT259\_23.76.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT259\_23.76.step revision E for the supplied solid assembly in your 3D layout. Match the 36LYT259\_23.76.DWG: 2D AutoCAD DWG \>=2000 configuration named by ABB. 36LYT259\_22.25.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 36LYT259\_22.25.sat is the manufacturer’s ACIS SAT solid file for “36LYT259\_22.25”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYT259\_22.25.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 36LYT259\_23.76.sat is the manufacturer’s ACIS SAT solid file for “36LYT259\_23.76”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 36LYT259\_23.76.step revision E for the supplied solid assembly in your 3D layout. Match the 36LYT259\_23.76.sat: 3D ACIS configuration named by ABB. 36LYT259\_23.76.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 36LYT259\_23.76.step revision E for the supplied solid assembly in your 3D layout. Match the 36LYT259\_23.76.SLDPRT: 3D SOLIDWORKS 2016 configuration named by ABB. Use 36LYT259\_23.76.step revision E for the supplied solid assembly in your 3D layout. Match the 36LYT259\_23.76.STEP: 3D STEP configuration named by ABB.
+Use 36LYT259\_22.25.dxf (revision E) to insert the supplied editable drawing into your layout. Use 36LYT259.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT259\_22.25.step (revision E) to place the original solid geometry in your 3D assembly. Use 36LYT259\_23.76.dwg (revision E) to insert the supplied editable drawing into your layout. Use 36LYT259\_23.76.step (revision E) to place the original solid geometry in your 3D assembly. Use 36LYT259\_22.25.igs (revision E) to place the original solid geometry in your 3D assembly. Use 36LYT259\_22.25.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 36LYT259\_22.25.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 36LYT259\_23.76.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 36LYT259\_23.76.sldprt (revision E) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 36LYT259\_22.25: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2/8fc51d801625c08cca09?asset=8fc51d801625c08cca09782c61b0878f9fc1b845a2216b2ea80f5821a50c91e0&view=thumb&v=d275b8c609e6e9a7)
+![ABB 36LYT259\_22.25: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d7/d75a9d753361d270a0ca72e4633ef90e09cf9ba272674a6c36d1fce10891ed8b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyt259-22-25-dxf-2d-autocad-dxf-2000-69580ed1c2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -116,7 +115,7 @@ Related GA references provide equipment context; a related category does not est
 - 36LYT259\_22.25.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 36LYT259\_23.76.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 36LYT259\_23.76.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

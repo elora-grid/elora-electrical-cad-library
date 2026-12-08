@@ -30,40 +30,44 @@ Manufacturer reference 1SBB505014D4501.PDF identifies this motor-control referen
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SBB505014D4501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505014D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505014D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the 1-pole CA4, CC4 auxiliary contact block with AF09...AF96 3- and 4pole contactors and NF contactor relays reference
+## What the equipment does
 
-ABB 1-pole CA4, CC4 auxiliary contact block with AF09...AF96 3- and 4pole contactors and NF contactor relays: motor-control reference for control-panel wiring and component arrangement. Manufacturer reference 1SBB505014D4501.PDF.
+An auxiliary contact reports a device's state or provides a related control connection. It is separate from the main power contacts.
 
-Use 1SBB505014D4501.PDF.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SBB505014D4501.PDF (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SBB505014D4501.PDF.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SBB505014D4501.PDF (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1-pole CA4, CC4 auxiliary contact block with AF09...AF96 3- and 4pole contactors and NF contactor relays reference for?
+- Match ABB 1-pole CA4, CC4 auxiliary contact block with AF09...AF96 3- and 4pole contactors and NF contactor relays and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SBB505014D4501.PDF — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor-control reference for control-panel wiring and component arrangement. Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+### Which original files are supplied for 1-pole CA4, CC4 auxiliary contact block with AF09...AF96 3- and 4pole contactors and NF contactor relays?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1-pole CA4, CC4 auxiliary contact block with AF09...AF96 3- and 4pole contactors and NF contactor relays: 1SBB505014D4501.PDF (PDF).
 
-ABB reference 1SBB505014D4501.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505014D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SBB505014D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505014D4501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SBB505014D4501.PDF.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SBB505014D4501.PDF (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 1-pole CA4, CC4 auxiliary contact block with AF09...AF96 3- and 4pole contactors and NF contactor relays: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-1-pole-ca4-cc4-auxiliary-contact-block-with-af09-af96-3-and-4pole-contactors-and-nf-contact-cf097062c6/88b542c808d4db7dc38b?asset=27b52da45e0e3879eb31c5cc08e86759d55fb06fd2c2c687f7198be53744a326)
+![ABB 1-pole CA4, CC4 auxiliary contact block with AF09...AF96 3- and 4pole contactors and NF contactor relays: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b3f863fbeff0711e0c23a05344fe86c83f7f62b95f25f9be8288fd37e489b723.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1-pole-ca4-cc4-auxiliary-contact-block-with-af09-af96-3-and-4pole-contactors-and-nf-contact-cf097062c6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1-pole-ca4-cc4-auxiliary-contact-block-with-af09-af96-3-and-4pole-contactors-and-nf-contact-cf097062c6)
 
 - 1SBB505014D4501.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

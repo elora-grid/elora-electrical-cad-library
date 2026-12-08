@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “XT2 3p-4p fixed re
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH000721R0104 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000721R0104&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000721R0104&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the XT2 3p-4p fixed rear terminals reference
+## What the equipment does
 
-ABB XT2 3p-4p fixed rear terminals: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH000721R0104.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH000721R0104.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000721R0104.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000721R0104.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000721R0104.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “XT2 3p-4p fixed rear terminals”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “XT2 3p-4p fixed rear terminals”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT2 3p-4p fixed rear terminals reference for?
+- Match ABB XT2 3p-4p fixed rear terminals and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH000721R0104.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “XT2 3p-4p fixed rear terminals”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for XT2 3p-4p fixed rear terminals?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XT2 3p-4p fixed rear terminals: 1SDH000721R0104.dxf (DXF).
 
-ABB reference 1SDH000721R0104. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000721R0104&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000721R0104&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000721R0104&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SDH000721R0104.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000721R0104.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT2 3p-4p fixed rear terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-xt2-3p-4p-fixed-rear-terminals-164af07fd2/7e2157b460cdc3865e82?asset=7e2157b460cdc3865e82b08eaa332c174b9cf35ebd436d242c3c010affb7485c)
+![ABB XT2 3p-4p fixed rear terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9e/9ee8783ef69d3a4a3a2fb8b9e445a24502729c20eb183bdc1ae084c47b0dd034.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt2-3p-4p-fixed-rear-terminals-164af07fd2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xt2-3p-4p-fixed-rear-terminals-164af07fd2)
 
 - 1SDH000721R0104.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

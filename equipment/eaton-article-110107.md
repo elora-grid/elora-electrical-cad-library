@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm1-xs-u.stp to place the original s
 
 ## Preview
 
-![Eaton NZM1-XSR-U — Main switch assembly kit, bottom, red/yellow: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-110107/native-674621087e7ee0be75e4bca3-dwg?asset=674621087e7ee0be75e4bca31d0b9a36b36442b8a7582f109cb21e4e4e4237ed)
+![Eaton NZM1-XSR-U — Main switch assembly kit, bottom, red/yellow: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f2/f23a12f6974d426661bac2d814bb3f83d01d0b0e21f1929804a34b3436582177.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110107). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-handle-mechanisms-mcad-3d-models-nzm1-xs-u.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-handle-mechanisms-mcad-drawings-nzm1-xs-u.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

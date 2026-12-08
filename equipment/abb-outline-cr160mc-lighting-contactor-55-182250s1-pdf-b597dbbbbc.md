@@ -30,40 +30,44 @@ Manufacturer reference 1SQC911095D0201 identifies this motor-control reference.
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC911095D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911095D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911095D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
 
-## Using the OUTLINE CR160MC LIGHTING CONTACTOR(55-182250S1) reference
+## What the equipment does
 
-ABB OUTLINE CR160MC LIGHTING CONTACTOR(55-182250S1): motor-control reference for control-panel wiring and component arrangement. Manufacturer reference 1SQC911095D0201.
+A luminaire is a complete light fitting. Emergency versions provide the lighting behaviour specified for a loss of normal supply.
 
-Use 1SQC911095D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC911095D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC911095D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC911095D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OUTLINE CR160MC LIGHTING CONTACTOR(55-182250S1) reference for?
+- Match ABB OUTLINE CR160MC LIGHTING CONTACTOR(55-182250S1) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC911095D0201.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor-control reference for control-panel wiring and component arrangement. Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+### Which original files are supplied for OUTLINE CR160MC LIGHTING CONTACTOR(55-182250S1)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OUTLINE CR160MC LIGHTING CONTACTOR(55-182250S1): 1SQC911095D0201.pdf (PDF).
 
-ABB reference 1SQC911095D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911095D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC911095D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911095D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SQC911095D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC911095D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB OUTLINE CR160MC LIGHTING CONTACTOR(55-182250S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-outline-cr160mc-lighting-contactor-55-182250s1-pdf-b597dbbbbc/4cdea2ef5f863c82d018?asset=47c1fd12c6d8be23f940cb67be5612326f416c06f0d5cc814a2cc56f8dbf02fc)
+![ABB OUTLINE CR160MC LIGHTING CONTACTOR(55-182250S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ee/eee1486961824992676da7aa62d25361c4950b1cee1dfee2c3b4f01483229a3b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-outline-cr160mc-lighting-contactor-55-182250s1-pdf-b597dbbbbc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-outline-cr160mc-lighting-contactor-55-182250s1-pdf-b597dbbbbc)
 
 - 1SQC911095D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

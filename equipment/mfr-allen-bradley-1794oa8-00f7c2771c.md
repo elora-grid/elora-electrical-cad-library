@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1794OA8.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ An enclosure houses equipment and its connections. Its construction provides the
 
 Use Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg.
 
-Use Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg. Allen-Bradley-1794OA8-STEP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1794\_OA8\_Assy.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg. Use Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-1794OA8-STEP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1794\_OA8\_Assy.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg to insert the supplied editable d
 
 ### Which original files are supplied for 1794OA8?
 
-2 inspected originals for Allen-Bradley 1794OA8: Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1794OA8-STEP-3D-CAD-Block.zip (ZIP).
+3 inspected originals for Allen-Bradley 1794OA8: Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dxf (DXF); Allen-Bradley-1794OA8-STEP-3D-CAD-Block.zip (ZIP).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg. Allen-Bradley-1794OA8-STEP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1794\_OA8\_Assy.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg. Use Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-1794OA8-STEP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1794\_OA8\_Assy.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Allen-Bradley 1794OA8: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1794oa8-00f7c2771c/nhp-206547?asset=b7ca5f31e836149786150d8f9c4fb19a1103459293b80fccac3d829e5e72fa80&view=thumb&v=4040969f6a23ba3e)
+![Allen-Bradley 1794OA8: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d1/d1ecaaf5dd0570481bf75fbc05e47942a6c17e0fc59431b23ccb8f5371853eb9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1794oa8-00f7c2771c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - Allen-Bradley-1794OA8-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - Allen-Bradley-1794OA8-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

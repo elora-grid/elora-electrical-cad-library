@@ -31,7 +31,7 @@ Use the manufacturer configuration named PUSHBUTTON OPERATOR HEAD.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ZB4BH01\_3DCAD.stp (revision 1.0) to place the original solid geometry in yo
 
 ## Preview
 
-![Schneider Electric PUSHBUTTON OPERATOR HEAD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-pushbutton-operator-head-febad5e642/se-34b5cfab18e35a56aa1b?asset=4c35aa136ad8f3be94d0dc5b78eaa81f94ad8d592ecc03c03ceeeb9c03b2890e&view=thumb&v=895f260d22adaf40)
+![Schneider Electric PUSHBUTTON OPERATOR HEAD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f7984e72749be7292393d1eff8ef6c5665e29694e85b803107a3f7111fe19fad.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-pushbutton-operator-head-febad5e642). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-pushbutton-operator-head-febad5e642)
 
 - ZB4BH01\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

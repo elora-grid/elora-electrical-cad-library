@@ -30,7 +30,7 @@ Use the manufacturer configuration named P160 Terminal Cover Short 3P.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,7 +43,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg to insert the supplie
 
 ### Which original files are supplied for P160 Terminal Cover Short 3P?
 
-1 inspected original for Terasaki P160 Terminal Cover Short 3P: Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg (DWG).
+2 inspected originals for Terasaki P160 Terminal Cover Short 3P: Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg (DWG); Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dxf (DXF).
 
 ### Where did these Terasaki files come from?
 
@@ -64,11 +64,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Terasaki P160 Terminal Cover Short 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-terasaki-p160-terminal-cover-short-3p-1a71290c96/nhp-183187?asset=11790add8103445c97c9135cd7c7c52cffed46b798b30fed6b9d806f261d7c1b&view=thumb&v=059f24ab6715e218)
+![Terasaki P160 Terminal Cover Short 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/de/dedc64f73e843c923728e3cd45e3886474e87269b6befa207d0df369cade8e48.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-p160-terminal-cover-short-3p-1a71290c96). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Terasaki-P160-Terminal-Cover-Short-3P-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

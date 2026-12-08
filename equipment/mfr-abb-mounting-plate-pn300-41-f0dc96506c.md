@@ -29,7 +29,7 @@ Use the manufacturer configuration named Mounting Plate, PN300-41.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 53540919-96.PDF.pdf to read the original sheet, including its annotations an
 
 ## Preview
 
-![ABB Mounting Plate, PN300-41: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-mounting-plate-pn300-41-f0dc96506c/abb-ba8fc25da5b5844612d9?asset=53c93c35a3d383b66a6548f3e37774189f47409a49871932d168c0d02d07bd18)
+![ABB Mounting Plate, PN300-41: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fb/fbc0bbe5d12db30e5e6058a77c79da05a9e5e4c9284dc91532f5399e703f5e2c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mounting-plate-pn300-41-f0dc96506c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-mounting-plate-pn300-41-f0dc96506c)
 
 - 53540919-96.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

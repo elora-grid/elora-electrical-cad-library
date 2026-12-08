@@ -26,29 +26,39 @@ Legacy package covers multiple family products; match drawing to exact part.
 - Available previews: 1251 drawing previews; 13 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Tembreak-1-MCCB-XS2000-XS2500-XS3200-3D-CAD-Blocks-STP-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 12 indexed drawing/model members include Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3D.stp, Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3F.stp, Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3P.stp. Open the unmodified archive for its complete contents. Match the member to TemBreak 1 MCCB legacy CAD collection before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Tembreak-1-MCCB-XS2000-XS2500-XS3200-3D-CAD-Blocks-STP-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 12 indexed drawing/model members include Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3D.stp, Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3F.stp, Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3P.stp. Open the unmodified archive for its complete contents. Match the member to TemBreak 1 MCCB legacy CAD collection before placing it. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 1251 indexed drawing/model members include Tembreak 1/BTS/BTS WITH XMD/BTS-1250\_1250-3P3P-Bottom.dwg, Tembreak 1/BTS/BTS WITH XMD/BTS-1250\_1250-3P3P-Front.dwg, Tembreak 1/BTS/BTS WITH XMD/BTS-1250\_1250-3P3P-LH-Side.dwg. Open the unmodified archive for its complete contents. Match the member to TemBreak 1 MCCB legacy CAD collection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Terasaki TemBreak 1 MCCB legacy CAD collection and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TemBreak 1 MCCB legacy CAD collection?
+
+2 inspected originals for Terasaki TemBreak 1 MCCB legacy CAD collection: Tembreak-1-MCCB-XS2000-XS2500-XS3200-3D-CAD-Blocks-STP-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP).
+
+### Where did these Terasaki files come from?
+
+NHP Electrical Engineering Products supplied the original files through https://www.nhp.com.au/product/tl1250ne12503fc. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Terasaki official source](https://www.nhp.com.au/product/tl1250ne12503fc)
 
 ## Choosing a file
 
-This is Terasaki's TemBreak 1 MCCB legacy CAD collection collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+Tembreak-1-MCCB-XS2000-XS2500-XS3200-3D-CAD-Blocks-STP-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 12 indexed drawing/model members include Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3D.stp, Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3F.stp, Tembreak1\_MCCB\_2000\_to\_3200Amp-3D.STP/Terasaki MCCB 2000 to 3200 Amp 3D/Terasaki XS2000NE XS2000NN/XS2000NE3P.stp. Open the unmodified archive for its complete contents. Match the member to TemBreak 1 MCCB legacy CAD collection before placing it. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 1251 indexed drawing/model members include Tembreak 1/BTS/BTS WITH XMD/BTS-1250\_1250-3P3P-Bottom.dwg, Tembreak 1/BTS/BTS WITH XMD/BTS-1250\_1250-3P3P-Front.dwg, Tembreak 1/BTS/BTS WITH XMD/BTS-1250\_1250-3P3P-LH-Side.dwg. Open the unmodified archive for its complete contents. Match the member to TemBreak 1 MCCB legacy CAD collection before placing it.
 
 ## Preview
 
-![Terasaki TemBreak 1 MCCB legacy CAD collection: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/nhp-terasaki-tembreak1/nhp-terasaki-tembreak1-0?asset=f19af2cc04f0692470a565bdbe65adb1e328d688d6e89ecd57c70e331e6381a3&view=thumb&v=183494fc81b602b9)
+![Terasaki TemBreak 1 MCCB legacy CAD collection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e1/e1b9324d7fd2bbab0a800b6a37d138475620d79980bd2863854c24524ef946c3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/nhp-terasaki-tembreak1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -67,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Tembreak-1-MCCB-XS2000-XS2500-XS3200-3D-CAD-Blocks-STP-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

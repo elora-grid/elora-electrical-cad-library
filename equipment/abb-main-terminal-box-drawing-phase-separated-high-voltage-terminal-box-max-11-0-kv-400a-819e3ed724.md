@@ -30,40 +30,44 @@ Manufacturer reference 3GYB3916372 identifies this connection-hardware reference
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GYB3916372 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3916372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3916372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Main terminal box drawing: Phase separated high voltage terminal box, max 11.0 kV / 400A reference
+## What the equipment does
 
-ABB Main terminal box drawing: Phase separated high voltage terminal box, max 11.0 kV / 400A: connection-hardware reference for terminal and conductor routing. Manufacturer reference 3GYB3916372.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 3GYB3916372.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GYB3916372.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GYB3916372.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GYB3916372.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Main terminal box drawing: Phase separated high voltage terminal box, max 11.0 kV / 400A reference for?
+- Match ABB Main terminal box drawing: Phase separated high voltage terminal box, max 11.0 kV / 400A and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GYB3916372.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Main terminal box drawing: Phase separated high voltage terminal box, max 11.0 kV / 400A?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Main terminal box drawing: Phase separated high voltage terminal box, max 11.0 kV / 400A: 3GYB3916372.pdf (PDF).
 
-ABB reference 3GYB3916372. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3916372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GYB3916372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3916372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 3GYB3916372.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GYB3916372.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Main terminal box drawing: Phase separated high voltage terminal box, max 11.0 kV / 400A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-main-terminal-box-drawing-phase-separated-high-voltage-terminal-box-max-11-0-kv-400a-819e3ed724/b923b6be35d8f624e5fc?asset=147f39460c14a1faba917d36adf69397e3bd026d51716635cb3c6081fe82bab8)
+![ABB Main terminal box drawing: Phase separated high voltage terminal box, max 11.0 kV / 400A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/88/880dbc9942fda1a1b01b0a1b0c05e6955e8d0773adf989b0d069edff491fc44b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-main-terminal-box-drawing-phase-separated-high-voltage-terminal-box-max-11-0-kv-400a-819e3ed724). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-main-terminal-box-drawing-phase-separated-high-voltage-terminal-box-max-11-0-kv-400a-819e3ed724)
 
 - 3GYB3916372.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

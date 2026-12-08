@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use msc\_dm.stp to place the original solid geometry in your 3D assembly. The ZI
 
 ## Preview
 
-![Eaton MSC-DM-0,25-M7(230V50HZ) — DOL starter, 380 V 400 V 415 V: 0.06 kW, Ir= 0.16 - 0.25 A, 230 V 50 Hz, 240 V 60 Hz, Alternating voltage: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-188279/native-a67e93297cb02c8f978caeea-dwg?asset=a67e93297cb02c8f978caeeadac9a7f9b9afc73f6032b002b5e724308f02fbce)
+![Eaton MSC-DM-0,25-M7(230V50HZ) — DOL starter, 380 V 400 V 415 V: 0.06 kW, Ir= 0.16 - 0.25 A, 230 V 50 Hz, 240 V 60 Hz, Alternating voltage: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3b2c717be9cceaed2a8efc4cb7fa0299cfd2d7058fcbd501e8c16ab24827926e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188279). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - msc\_dm.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-motor-starter-mcad-drawings-msc-dm.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ The supplied configuration is “06LYK520: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “06LYK520: Dimension Sheet”. Keep those frame,
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK520&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Motor drawing designation: HOR 182-4T TEFC M CP 306 PU BRG ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK520&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the 06LYK520 motor dimension drawing reference
+## What the equipment does
 
-ABB 06LYK520 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 06LYK520.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 06LYK520.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 06LYK520.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 06LYK520.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 06LYK520.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “06LYK520: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HOR 182-4T TEFC M CP 306 PU BRG.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 06LYK520 motor dimension drawing reference for?
+- Match ABB 06LYK520 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 06LYK520.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “06LYK520: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 06LYK520 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 06LYK520 motor dimension drawing: 06LYK520.pdf (PDF).
 
-ABB reference 06LYK520. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK520&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=06LYK520&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK520&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 06LYK520.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 06LYK520.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 06LYK520 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-06lyk520-dimension-sheet-6afe6fc479/e36412583a22bd3ab578?asset=0952fd104fd4f02e8d5d6d4f2f7c2cfd6ff3ce01c886fea6ad002c6a87c0c24c)
+![ABB 06LYK520 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ee/ee7c0fb25fbf97d2a59ccc3daa232d283622430d8e613337969228cfd7e3b850.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-06lyk520-dimension-sheet-6afe6fc479). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-06lyk520-dimension-sheet-6afe6fc479)
 
 - 06LYK520.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named 2085 OA8.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-2085-OA8-DXF-2D-CAD-Block.dxf to insert the supplied editable 
 
 ## Preview
 
-![Allen-Bradley 2085 OA8: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-2085-oa8-7c5c26d916/nhp-199563?asset=5451b68a41b31600e7727bfa20fc756863010e76c03be61ac0758aede701dc88&view=thumb&v=8acbb2cf6e498f72)
+![Allen-Bradley 2085 OA8: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/85/858e4938784b69e926766d617c980c809cb72477f21de03eb64f15a55e6d0734.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-2085-oa8-7c5c26d916). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-2085-OA8-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - Allen-Bradley-2085-OA8-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

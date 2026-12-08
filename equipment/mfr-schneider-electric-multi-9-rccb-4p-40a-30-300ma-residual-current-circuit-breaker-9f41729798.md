@@ -32,7 +32,7 @@ Use the manufacturer configuration named Multi 9 RCCB 4P 40A 30/300mA Residual C
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADFD0002517\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Multi 9 RCCB 4P 40A 30/300mA Residual Current Circuit Breaker: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798/se-2c7ad70d6a87ee49afa4?asset=09fa812ef545e511f06a87db7ebf27cdeec21347f78cc7cb098c446dbc12a90d&view=thumb&v=26e0c9c054295a58)
+![Schneider Electric Multi 9 RCCB 4P 40A 30/300mA Residual Current Circuit Breaker: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a1fbe65349347aefc62061945c0ed9b23867817272146213f563cfd8d18b4237.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-multi-9-rccb-4p-40a-30-300ma-residual-current-circuit-breaker-9f41729798). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002517\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0002517\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

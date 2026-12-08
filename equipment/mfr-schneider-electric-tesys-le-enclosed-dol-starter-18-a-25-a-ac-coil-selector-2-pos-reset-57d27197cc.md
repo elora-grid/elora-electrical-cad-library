@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys LE - enclosed DOL starter - 18 A 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPP0003399\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys LE - enclosed DOL starter - 18 A 25 A - AC coil - selector 2 pos + reset: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc/se-2dc799fd351b97c4c083?asset=c2ef6e0cc2ec925da09e10f59a68f7242ad2facaf9f9c9e540d74b787f6e5191&view=thumb&v=dc127635cd049274)
+![Schneider Electric TeSys LE - enclosed DOL starter - 18 A 25 A - AC coil - selector 2 pos + reset: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ae/ae69e8ad511c705aec5c7a6963abf5fcdd5e86d177dadb7c065f9783a963f5ca.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-le-enclosed-dol-starter-18-a-25-a-ac-coil-selector-2-pos-reset-57d27197cc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0003399\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPP0003399\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

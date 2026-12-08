@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1292170300\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1292170300\_back.DXF, 1292170300\_bottom.DXF, 1292170300\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1292170300\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1292170300\_back.DXF, 1292170300\_bottom.DXF, 1292170300\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight before placing it. Use 1292170300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1292170300.stp. 1292170300\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1292170300\_back.DWG, 1292170300\_bottom.DWG, 1292170300\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1292170300 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight?
+
+3 inspected originals for Weidmüller SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight: 1292170300\_DXF.zip (ZIP); 1292170300.stp (STEP); 1292170300\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sail-78g-5-3-0u/p/1292170300/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sail-78g-5-3-0u/p/1292170300/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1292170300. The files above belong to Weidmüller's SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1292170300\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1292170300\_back.DXF, 1292170300\_bottom.DXF, 1292170300\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight before placing it. Use 1292170300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1292170300.stp. 1292170300\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1292170300\_back.DWG, 1292170300\_bottom.DWG, 1292170300\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight before placing it.
 
 ## Preview
 
-![Weidmüller SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1292170300/native-38cece600695de8fbf4182b3-zip?asset=da13621f0559f038e2e9974a1af92bb79508f938c64e6a7c36b83caa01b9ed59)
+![Weidmüller SAIL-7/8G-5-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, 7/8", Number of poles: 5, Cable length: 3 m, pin, straight: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2b/2bc6e4de2c308fc19bd0122b912bf9cfa6d70c473038405e26a48b25391a54de.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1292170300). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1292170300\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1292170300.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1292170300\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E4.3 WITHDRAWABLE 
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002310A1305 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1305&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1305&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the E4.3 WITHDRAWABLE TERMINALS VR 3200A UL reference
+## What the equipment does
 
-ABB E4.3 WITHDRAWABLE TERMINALS VR 3200A UL: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002310A1305.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1sdh002310a1305.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sdh002310a1305.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-Use 1sdh002310a1305.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SDH002310A1305.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1sdh002310a1305.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SDH002310A1305.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- This reference covers the connection or accessory named in “E4.3 WITHDRAWABLE TERMINALS VR 3200A UL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E4.3 WITHDRAWABLE TERMINALS VR 3200A UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E4.3 WITHDRAWABLE TERMINALS VR 3200A UL reference for?
+- Match ABB E4.3 WITHDRAWABLE TERMINALS VR 3200A UL and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1sdh002310a1305.dxf — C; 1SDH002310A1305.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E4.3 WITHDRAWABLE TERMINALS VR 3200A UL”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E4.3 WITHDRAWABLE TERMINALS VR 3200A UL?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E4.3 WITHDRAWABLE TERMINALS VR 3200A UL: 1sdh002310a1305.dxf (DXF); 1SDH002310A1305.pdf (PDF).
 
-ABB reference 1SDH002310A1305. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1305&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1305&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1305&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1sdh002310a1305.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SDH002310A1305.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1sdh002310a1305.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SDH002310A1305.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E4.3 WITHDRAWABLE TERMINALS VR 3200A UL: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e4-3-withdrawable-terminals-vr-3200a-ul-6790b5337b/710a4dfba6c4e1da66f5?asset=083ceee8bb2b267123c6504a4d70b43022241a3dda1b622e10eaf28035314d27)
+![ABB E4.3 WITHDRAWABLE TERMINALS VR 3200A UL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e7/e71870d61a7d030cc99120fe8c02114849f6a927d239f6577763356fd7fef7f3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-3-withdrawable-terminals-vr-3200a-ul-6790b5337b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1sdh002310a1305.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 1SDH002310A1305.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

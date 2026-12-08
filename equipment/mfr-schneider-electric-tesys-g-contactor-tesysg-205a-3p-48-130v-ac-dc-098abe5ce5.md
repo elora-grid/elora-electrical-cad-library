@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use MCADPD0004528\_2D-front.dxf to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric TeSys G - Contactor TeSysG 205A 3P 48-130V AC-DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5/native-8ad00407cd1908d2396ab744-dxf?asset=8ad00407cd1908d2396ab74464a41a57fcd287599bc5c7a1af1b920d5e0873ab)
+![Schneider Electric TeSys G - Contactor TeSysG 205A 3P 48-130V AC-DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/53/5389cc09fecb52d4c0ee36a0a11d23145facbf03c5d74ed89eb4ad19d0835659.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-g-contactor-tesysg-205a-3p-48-130v-ac-dc-098abe5ce5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004528\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADPD0004528\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

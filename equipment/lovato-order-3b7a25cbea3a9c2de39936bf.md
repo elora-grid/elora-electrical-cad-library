@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_WYKR\_070.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric PLNA1H — Metal limit switch, roller lever push limit switches, IP40, roller centre, 1NC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-3b7a25cbea3a9c2de39936bf/native-230583cdf905160bfe663142-dxf?asset=230583cdf905160bfe66314288ba8528d504429fa21eb69eb2bb020814bd242f)
+![LOVATO Electric PLNA1H — Metal limit switch, roller lever push limit switches, IP40, roller centre, 1NC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/35/35f65f833e33c53b2c19d2762d3a32def157ca968c3d287ed2be32138bd4cd22.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3b7a25cbea3a9c2de39936bf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-3b7a25cbea3a9c2de39936bf)
 
 - 2D\_WYKR\_070.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

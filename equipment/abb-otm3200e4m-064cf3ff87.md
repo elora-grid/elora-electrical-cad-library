@@ -33,7 +33,7 @@ The supplied configuration is “OTM3200E4M”. Keep those frame, mounting and a
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,35 +41,37 @@ The supplied configuration is “OTM3200E4M”. Keep those frame, mounting and a
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM3200E4M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OTM3200E4M.stp: 230 × 410 × 839.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTM3200E4M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTM3200E4M reference
+## What the equipment does
 
-ABB OTM3200E4M: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTM3200E4M.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OTM3200E4M.stp revision A for the supplied solid assembly in your 3D layout. Match the OTM3200E4M configuration named by ABB.
+Use OTM3200E4M.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OTM3200E4M.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTM3200E4M.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTM3200E4M”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OTM3200E4M.stp has approximate model bounds of 230 × 410 × 839.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTM3200E4M reference for?
+- Match ABB 1SCA129198R1001, 1SCA162461R1001, 1SCA163294R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTM3200E4M.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTM3200E4M”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTM3200E4M?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTM3200E4M: OTM3200E4M.stp (STEP).
 
-ABB reference OTM3200E4M.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTM3200E4M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTM3200E4M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTM3200E4M.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OTM3200E4M.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTM3200E4M.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTM3200E4M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otm3200e4m-064cf3ff87/32de47514bc6bdce58db?asset=32de47514bc6bdce58dbf67c00b8e197a3248f322594dc7b7cc252d4c661f65e&view=thumb&v=2cf109bf77236d2b)
+![ABB OTM3200E4M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d1/d1d6429e76c62304d9d9f369c7228ea52c28f9672b225faa7b28a126a54195a5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otm3200e4m-064cf3ff87). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otm3200e4m-064cf3ff87)
 
 - OTM3200E4M.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

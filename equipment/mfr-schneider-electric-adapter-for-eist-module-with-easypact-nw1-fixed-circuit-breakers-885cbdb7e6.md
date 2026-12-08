@@ -31,7 +31,7 @@ Use the manufacturer configuration named Adapter for EIST Module with EasyPact N
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use LV454015\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Adapter for EIST Module with EasyPact NW1 Fixed Circuit Breakers: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6/se-c5d3eac54d763557206f?asset=19eaf5fd8b9c6f93e7537bead7af156e2bb8ee8de0daa8b1792880ac1e6a2c96&view=thumb&v=66bbda8e297de8e6)
+![Schneider Electric Adapter for EIST Module with EasyPact NW1 Fixed Circuit Breakers: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/69/690bf510e9dbea465bb9685e33cb73d6068a7d3c61027512dc6c32d68f48e473.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-adapter-for-eist-module-with-easypact-nw1-fixed-circuit-breakers-885cbdb7e6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LV454015\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LV454015\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

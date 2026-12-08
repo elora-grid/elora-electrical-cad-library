@@ -31,7 +31,7 @@ Use the manufacturer configuration named Push-in terminal, Feed through, orange,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010469\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Push-in terminal, Feed through, orange, 3pts, 2,5mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-push-in-terminal-feed-through-orange-3pts-2-5mm-4c81cd09ff/se-dda9e8d5e929f9303283?asset=8f9be0a189fb54a7ad05347dd01e5f8ab84f1e53a59d3e7d71e2e962a4d55372&view=thumb&v=58c00c958b712332)
+![Schneider Electric Push-in terminal, Feed through, orange, 3pts, 2,5mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/3602a42b23c8e0a8bc8f3e93aaac3445208440a0acc199861c57bb71e8fe3b4e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-push-in-terminal-feed-through-orange-3pts-2-5mm-4c81cd09ff). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010469\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010469\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -35,7 +35,7 @@ Manufacturer reference mib-mic-2-mounting-instructions-4189320052-uk.pdf; mib-80
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,31 +48,33 @@ Manufacturer reference mib-mic-2-mounting-instructions-4189320052-uk.pdf; mib-80
 - Manufacturer reference: mib-mic-2d-cad-drawing.dwg; mic-2-mkii-3d-pdf.pdf; mic-2-mkii-3d-step-file.stp ([source](https://www.deif.com/documentation/mic-2-mkii-din/))
 - Manufacturer reference: mib-mic-2d-cad-drawing.dwg; mic-2-mkii-3d-pdf.pdf; mic-2-mkii-3d-step-file.stp ([source](https://www.deif.com/documentation/mic-2-mkii-fct-din/))
 
-## Using the MIB 8000C reference
+## What the equipment does
 
-DEIF MIB 8000C: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference mib-mic-2-mounting-instructions-4189320052-uk.pdf; mib-8000c-3d-pdf.pdf; mib-8000c-3d-step-file.stp.
+A measuring instrument turns a quantity such as current, voltage or power into a reading or signal that people and control systems can use.
 
-Use mib-mic-2-mounting-instructions-4189320052-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use mib-mic-2-mounting-instructions-4189320052-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use mib-mic-2-mounting-instructions-4189320052-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document. mib-8000c-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use mib-8000c-3d-step-file.stp for the supplied solid assembly in your 3D layout. Use mib-mic-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use mic-2-mkii-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MIC-2 MKII configuration named by DEIF. mic-2-mkii-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use mic-2-mkii-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MIC-2 MKII FCT configuration named by DEIF. Use mic-2-mkii-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MIC-2 MKII DIN configuration named by DEIF. Use mic-2-mkii-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MIC-2 MKII FCT DIN configuration named by DEIF.
+Use mib-mic-2-mounting-instructions-4189320052-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use mib-8000c-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use mib-8000c-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use mib-mic-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
-- mic-2-mkii-3d-step-file.stp has approximate model bounds of 108 × 64.8 × 99.8 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the MIB 8000C reference for?
+- Match DEIF MIB 8000C and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for MIB 8000C?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF MIB 8000C: mib-mic-2-mounting-instructions-4189320052-uk.pdf (PDF); mib-8000c-3d-pdf.pdf (PDF); mib-8000c-3d-step-file.stp (STEP); mib-mic-2d-cad-drawing.dwg (DWG).
 
-DEIF reference mib-mic-2-mounting-instructions-4189320052-uk.pdf; mib-8000c-3d-pdf.pdf; mib-8000c-3d-step-file.stp. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/mib-8000c/)
+DEIF supplied the original files through https://www.deif.com/documentation/mib-8000c/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/mib-8000c/)
 
 ## Choosing a file
 
-Use mib-mic-2-mounting-instructions-4189320052-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document. mib-8000c-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use mib-8000c-3d-step-file.stp for the supplied solid assembly in your 3D layout. Use mib-mic-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use mic-2-mkii-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MIC-2 MKII configuration named by DEIF. mic-2-mkii-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use mic-2-mkii-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MIC-2 MKII FCT configuration named by DEIF. Use mic-2-mkii-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MIC-2 MKII DIN configuration named by DEIF. Use mic-2-mkii-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MIC-2 MKII FCT DIN configuration named by DEIF.
+Use mib-mic-2-mounting-instructions-4189320052-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use mib-8000c-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use mib-8000c-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use mib-mic-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -90,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 - mib-8000c-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - mib-8000c-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - mib-mic-2d-cad-drawing.dwg: public (official\_source); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

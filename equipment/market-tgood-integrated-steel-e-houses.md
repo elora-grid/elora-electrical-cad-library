@@ -27,7 +27,7 @@ TGOOD Integrated steel E-Houses: use the manufacturer family or project route to
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -37,32 +37,25 @@ TGOOD Integrated steel E-Houses: use the manufacturer family or project route to
 
 Switchroom services provide the lighting, ventilation, detection and other support needed around the electrical equipment.
 
-For TGOOD Integrated steel E-Houses, use this source to coordinate building services with the switchroom layout. Choose the exact model before transferring dimensions into the project layout.
-
-TGOOD Integrated steel E-Houses: check overall installation envelope; building and equipment interfaces; access, service and replacement space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Manufacturer evidence supports this family or project route. Verify exact geometry, interfaces, revision and access; request-only routes are not downloadable CAD.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact TGOOD family, model and revision.
-- Check overall installation envelope against the selected original.
-- Check building and equipment interfaces against the selected original.
-- Check access, service and replacement space against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match TGOOD TGOOD Integrated steel E-Houses and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for TGOOD Integrated steel E-Houses?
 
-TGOOD is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for TGOOD TGOOD Integrated steel E-Houses: .
 
-### Does this cover every manufacturer model?
+### Where did these TGOOD files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+TGOOD supplied the original files through https://www.tgood.com/our-offer/ehouses/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [TGOOD official source](https://www.tgood.com/our-offer/ehouses/)
 
 ## Choosing a file
-
-TGOOD Integrated steel E-Houses: check overall installation envelope; building and equipment interfaces; access, service and replacement space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -76,7 +69,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-tgood-integrated-steel-e-houses)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

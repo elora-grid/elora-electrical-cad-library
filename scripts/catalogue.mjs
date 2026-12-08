@@ -57,7 +57,7 @@ const record = object({
   files:{type:'array',items:file},artifacts:{type:'array',items:artifact},relationships:{type:'array',items:object({targetId:id,type:enumeration(['same_equipment_file','revision_of','documented_accessory','family_member','similar_item']),evidenceUrls:{type:'array',items:url},reviewedAt:str})},standards:strings,standardNote:str,fileClasses:strings,configurationNote:str,canonicalUrl:url,canonicalPath:{type:'string',pattern:'^/equipment-library/equipment/[a-z0-9_-]+$'},documentKeywords:str,
   fileChoiceGuidance:strings,requestTopic:id,
   equipmentFacts:{type:'array',items:object({label:str,value:str})},
-  previewImage:{type:'string',pattern:'^/tools/cad-library/(preview|drawing-preview)/'},
+  previewImage:{type:'string',pattern:'^(?:/tools/cad-library/(preview|drawing-preview)/|https://storage\\.googleapis\\.com/elora-site-cad-library-public-previews/v1/[a-f0-9]{2}/[a-f0-9]{64}\\.(?:svg|webp|png)$)'},
   relatedReferences:{type:'array',items:object({name:str,url})},
   drawingReference:object({family:str,filenames:strings,parentId:id}),
   nativeFiles:{type:'array',items:object({filename:str,format:str,bytes:{type:'integer',minimum:1},sha256:hash,signature:str,archiveSha256:hash,sourceUrl:url})},
@@ -68,7 +68,7 @@ export const SCHEMA = {
   $id:'https://raw.githubusercontent.com/elora-grid/elora-electrical-cad-library/main/schema/catalogue.schema.json',
   title:'Elora official electrical CAD catalogue',
   description:'Public metadata only. Manufacturer CAD licences are recorded per file and are separate from the catalogue licence.',
-  ...object({schemaVersion:{const:3},canonical:{const:BASE},scope:str,query:{const:''},total:{type:'integer',minimum:1},page:{const:1},limit:{type:'integer',minimum:1},returned:{type:'integer',minimum:1},equipment:{type:'array',items:record}},['schemaVersion','canonical','scope','total','page','limit','returned','equipment'])
+  ...object({schemaVersion:{const:3},canonical:{const:BASE},scope:str,query:{const:''},total:{type:'integer',minimum:1},page:{const:1},limit:{type:'integer',minimum:1},returned:{type:'integer',minimum:1},equipment:{type:'array',items:record}},['schemaVersion','canonical','total','page','limit','returned','equipment'])
 };
 // Deliberately implements only the schema keywords used above. No dependencies.
 export function validateSchema(value,schema,path='$') {
@@ -108,9 +108,9 @@ export function validateCatalogue(catalogue) {
     if(r.canonicalPath!==undefined&&r.canonicalPath!==`/equipment-library/equipment/${r.id}`)throw Error('Unexpected canonical path');
     if(r.canonicalUrl!==canonical)throw Error('Unexpected canonical URL');
     if(r.previewImage){
-      const preview=new URL(r.previewImage,'https://eloragrid.ai');
+      const preview=new URL(previewUrl(r.previewImage));
       const route=r.previewImage.includes('/drawing-preview/')?'drawing-preview':'preview';
-      if(preview.origin!=='https://eloragrid.ai'||![r.id,r.drawingReference?.parentId].filter(Boolean).some(id=>preview.pathname.startsWith(`/tools/cad-library/${route}/${id}/`)))throw Error('Unexpected preview image URL');
+      if(preview.origin==='https://eloragrid.ai'&&![r.id,r.drawingReference?.parentId].filter(Boolean).some(id=>preview.pathname.startsWith(`/tools/cad-library/${route}/${id}/`)))throw Error('Unexpected preview image URL');
       if(preview.pathname.includes('/preview/')&&preview.searchParams.get('view')!=='thumb')throw Error('Model binary cannot be used as a preview image');
     }
     for(const reference of r.relatedReferences||[])if(!/^https:\/\/eloragrid\.ai\/objects\/[a-z0-9_-]+$/.test(reference.url))throw Error('Unexpected GA reference URL');
@@ -130,9 +130,18 @@ export function validateCatalogue(catalogue) {
   // Reject credentials, user filesystem paths, private cloud buckets and contact records.
   for(const part of [{...catalogue,equipment:[]},...rows]){
   const text=JSON.stringify(part);
-  if(/\/Users\/|\/private\/tmp\/|service_role|sb_secret_|eyJ[a-zA-Z0-9_-]{24,}|[?&](token|signature|X-Amz-Signature)=|\/storage\/v1\//i.test(text))throw Error('Private or ephemeral data in public export');
+  if(/\/Users\/|\/private\/tmp\/|service_role|sb_secret_|eyJ[a-zA-Z0-9_-]{24,}|[?&](token|signature|X-Amz-Signature|X-Goog-Signature|X-Goog-Credential)=|\/storage\/v1\//i.test(text))throw Error('Private or ephemeral data in public export');
   }
   return catalogue;
+}
+// Only published image assets are allowed; private buckets, model binaries and signed URLs stay out.
+export function previewUrl(value){
+  const url=new URL(value,'https://eloragrid.ai');
+  if(url.username||url.password)throw Error('Unexpected preview image URL');
+  if(url.origin==='https://eloragrid.ai'&&/^\/tools\/cad-library\/(preview|drawing-preview)\//.test(url.pathname))return url.href;
+  const match=/^\/elora-site-cad-library-public-previews\/v1\/([a-f0-9]{2})\/([a-f0-9]{64})\.(svg|webp|png)$/.exec(url.pathname);
+  if(url.origin==='https://storage.googleapis.com'&&!url.username&&!url.password&&!url.search&&!url.hash&&match&&match[1]===match[2].slice(0,2))return url.href;
+  throw Error('Unexpected preview image URL');
 }
 export function snapshotCounts(records){return {
   entries:records.length,manufacturers:new Set(records.map(r=>r.manufacturer)).size,
@@ -174,7 +183,7 @@ export function entryMarkdown(r){return [
   ]:[]),
   ...(r.fileChoiceGuidance?.length?['## Choosing a file','',...r.fileChoiceGuidance.map(md),'']:[]),
   ...(r.drawingReference?['## Drawing family','',`- Family: ${md(r.drawingReference.family)}`,`- [Parent equipment collection](${BASE}/equipment/${r.drawingReference.parentId})`,...r.drawingReference.filenames.map(n=>`- Original filename: ${md(n)}`),'']:[]),
-  ...(r.previewImage?['## Preview','',`![${md(r.manufacturer)} ${md(r.name)}: drawing or model preview](https://eloragrid.ai${r.previewImage})`,'',`[View the preview and available controls on Elora](${r.canonicalUrl}). Illustrations and simplified models are for orientation; use the original CAD for dimensions.`,'']:[]),
+  ...(r.previewImage?['## Preview','',`![${md(r.manufacturer)} ${md(r.name)}: drawing or model preview](${previewUrl(r.previewImage)})`,'',`[View the preview and available controls on Elora](${r.canonicalUrl}). Illustrations and simplified models are for orientation; use the original CAD for dimensions.`,'']:[]),
   '## Equipment references and drawing guides','',
   ...(r.relatedReferences||[]).map(reference=>`- [${md(reference.name)}](${reference.url})`),
   `- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)`,'',
@@ -182,7 +191,7 @@ export function entryMarkdown(r){return [
   ...(r.nativeFiles?.length?['## Identified native files','',...r.nativeFiles.flatMap(f=>[
     `### ${md(f.filename)}`,'',`- Format: ${md(f.format)}`,`- Original bytes: ${f.bytes}`,`- Original SHA-256: ${f.sha256}`,`- Containing archive SHA-256: ${f.archiveSha256}`,`- [Original publisher source](${f.sourceUrl})`,''
   ])]:[]),
-  ...(r.artifacts?['## Current artifact access','',`[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/${r.id})`,'',...r.artifacts.map(a=>`- ${md(a.name)}: ${a.access.access} (${md(a.access.reason)}); delivered format ${md(a.downloadFormat)}, contained formats ${a.containedFormats.map(md).join(', ')||'not recorded'}.`),'Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.','']:[]),
+  ...(r.artifacts?['## Current artifact access','',`[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/${r.id})`,'',...r.artifacts.map(a=>`- ${md(a.name)}: ${a.access.access} (${md(a.access.reason)}); delivered format ${md(a.downloadFormat)}, contained formats ${a.containedFormats.map(md).join(', ')||'not recorded'}.`),'Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.','']:[]),
   '## Files','',...(r.files.length?r.files.flatMap(f=>[
     `### ${md(f.name)}`,'',`- Format: ${f.format}`,`- Purpose: ${md(f.purpose)}`,`- [Official source](${f.url})`,
     ...(f.archiveMember?[`- Archive member: ${md(f.archiveMember)}`]:[]),

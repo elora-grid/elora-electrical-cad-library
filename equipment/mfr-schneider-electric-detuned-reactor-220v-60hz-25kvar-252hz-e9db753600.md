@@ -28,7 +28,7 @@ Use the manufacturer configuration named DETUNED REACTOR 220V 60HZ 25KVAR 252HZ.
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use LVR05250B22T\_2D-front.dxf (revision 1.0) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric DETUNED REACTOR 220V 60HZ 25KVAR 252HZ: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-detuned-reactor-220v-60hz-25kvar-252hz-e9db753600/se-a782577c629d40ae6b70?asset=33aa337707f853c1233660f575b7f7c5f6cc26f08cbe60251048f8259aaec6b9)
+![Schneider Electric DETUNED REACTOR 220V 60HZ 25KVAR 252HZ: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/cc6ae1fcc15c77a3701a96350953a15db7137a64ca8ea76914e40f428f7e8700.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-detuned-reactor-220v-60hz-25kvar-252hz-e9db753600). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-detuned-reactor-220v-60hz-25kvar-252hz-e9db753600)
 
 - LVR05250B22T\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

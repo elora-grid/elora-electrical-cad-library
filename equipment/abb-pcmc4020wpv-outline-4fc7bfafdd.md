@@ -30,41 +30,44 @@ The supplied configuration is “PCMC4020WPV Outline”. Keep those frame, mount
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1TQC163300E0729 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the PCMC4020WPV Outline reference
+## What the equipment does
 
-ABB PCMC4020WPV Outline: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1TQC163300E0729.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1TQC163300E0729.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0729.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC163300E0729.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0729.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “PCMC4020WPV Outline”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the PCMC4020WPV Outline reference for?
+- Match ABB PCMC4020WPV Outline and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1TQC163300E0729.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “PCMC4020WPV Outline”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for PCMC4020WPV Outline?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB PCMC4020WPV Outline: 1TQC163300E0729.pdf (PDF).
 
-ABB reference 1TQC163300E0729. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0729&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1TQC163300E0729.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0729.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB PCMC4020WPV Outline: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-pcmc4020wpv-outline-4fc7bfafdd/fe3938930d227bbb0a09?asset=c1beb3a2db61619e9d92a624056cb7e3068b8b94a3a01e88f7a036c13f23abf5)
+![ABB PCMC4020WPV Outline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/66/66eb556f637197a8307fd2573b68a0431558829e6a0a7f716299f4061a8f9a7d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-pcmc4020wpv-outline-4fc7bfafdd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-pcmc4020wpv-outline-4fc7bfafdd)
 
 - 1TQC163300E0729.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

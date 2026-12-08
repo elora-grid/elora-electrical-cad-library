@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An electric-vehicle charging interface manages the connection and exchange of information or power between a vehicle and charging equipment. The named interface identifies which part of that job it performs.
 
-In a microgrid serving an industrial site, charging equipment can coordinate vehicle charging with the site's available power.
+Use Schneider Charge with 5 m attached cable simplified model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Schneider Charge with 5 m attached cable simplified model to place the original solid geometry in your 3D assembly. Use Schneider Charge with 5 m attached cable dimension drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric EVH5A11N2C5 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EVH5A11N2C5 — Schneider Charge?
+
+2 inspected originals for Schneider Electric EVH5A11N2C5 — Schneider Charge: Schneider Charge with 5 m attached cable simplified model (STEP); Schneider Charge with 5 m attached cable dimension drawing (PDF).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.pdl.co.nz/products/electric-vehicle-chargers/schneider-charge/charging-station-3p-n-attached-cable-5m-11kw-16a-evh5a11n2c5?itemno=EVH5A11N2C5. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.pdl.co.nz/products/electric-vehicle-chargers/schneider-charge/charging-station-3p-n-attached-cable-5m-11kw-16a-evh5a11n2c5?itemno=EVH5A11N2C5)
 
 ## Choosing a file
 
-Start with EVH5A11N2C5. The files above belong to Schneider Electric's EVH5A11N2C5 — Schneider Charge resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, PDF. The individual filenames above distinguish the supplied variants.
+Use Schneider Charge with 5 m attached cable simplified model to place the original solid geometry in your 3D assembly. Use Schneider Charge with 5 m attached cable dimension drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Schneider Electric EVH5A11N2C5 — Schneider Charge: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-evh5a11n2c5/native-251228285c47ef8bc49355f9-step?asset=251228285c47ef8bc49355f94ff074bf45dbaad2259cf5d7ff10b876a47c361b&view=thumb&v=21f79ee3b780d147)
+![Schneider Electric EVH5A11N2C5 — Schneider Charge: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/63b911dccc972323b082b1c47fbf3b36062ae2b9437dcb965c1564fd3eff4e97.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evh5a11n2c5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Schneider Charge with 5 m attached cable simplified model: public (public\_original); delivered format STEP, contained formats STEP.
 - Schneider Charge with 5 m attached cable dimension drawing: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

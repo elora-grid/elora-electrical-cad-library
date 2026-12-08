@@ -31,7 +31,7 @@ Use the manufacturer configuration named CMC101 Fuse Holder.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ A fuse holder supports a replaceable fuse and connects it into the circuit. The 
 
 Use Mersen-CMC101-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Mersen-CMC101-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Mersen-CMC101-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
+Use Mersen-CMC101-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Mersen-CMC101-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Mersen-CMC101-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use Mersen-CMC101-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing i
 
 ### Which original files are supplied for CMC101 Fuse Holder?
 
-2 inspected originals for Mersen CMC101 Fuse Holder: Mersen-CMC101-DWG-2D-CAD-Block.dwg (DWG); Mersen-CMC101-STEP-3D-CAD-Block.step (STEP).
+3 inspected originals for Mersen CMC101 Fuse Holder: Mersen-CMC101-DWG-2D-CAD-Block.dwg (DWG); Mersen-CMC101-DWG-2D-CAD-Block.dxf (DXF); Mersen-CMC101-STEP-3D-CAD-Block.step (STEP).
 
 ### Where did these Mersen files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Mersen-CMC101-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Mersen-CMC101-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
+Use Mersen-CMC101-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Mersen-CMC101-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Mersen-CMC101-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Mersen CMC101 Fuse Holder: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-mersen-cmc101-fuse-holder-1dfa31631e/nhp-196033?asset=81b3c845ac732c246e15d2423535a90e518bb2e0b197b681ebec60cbe7f167a5&view=thumb&v=8f329e69dae85435)
+![Mersen CMC101 Fuse Holder: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f5/f505b40f5336321f82fc20d9f770d529cb6454a76ac4392f38e4bbe720f2c74e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-mersen-cmc101-fuse-holder-1dfa31631e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - Mersen-CMC101-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Mersen-CMC101-DWG-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - Mersen-CMC101-STEP-3D-CAD-Block.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

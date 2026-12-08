@@ -35,7 +35,7 @@ The supplied configuration is “617435-912: Dimension Sheet”. Keep those fram
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -47,36 +47,39 @@ The supplied configuration is “617435-912: Dimension Sheet”. Keep those fram
 - MOUNTING: FOOT, F-1 SIDE ([source](https://search.abb.com/library/Download.aspx?DocumentID=617435-912&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Drawing units (617435-912.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=617435-912&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 617435-912 motor dimension drawing reference
+## What the equipment does
 
-ABB 617435-912 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 617435-912.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 617435-912.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 617435-912.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 617435-912.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 617435-912.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “617435-912: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The unit note on 617435-912.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- The manufacturer sheet identifies enclosure: TOTALLY ENCLOSED SQUIRREL-CAGE INDUCTION; mounting: FOOT, F-1 SIDE G444TS/G445TS FRAME MOUNTING HOLES COOLING: FAN COOLED F; enclosure: TOTALLY ENCLOSED; mounting: FOOT, F-1 SIDE.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 617435-912 motor dimension drawing reference for?
+- Match ABB 617435-912 motor dimension drawing and the exact source filename shown above.
+- MOUNTING: FOOT, F-1 SIDE G444TS/G445TS FRAME MOUNTING HOLES COOLING: FAN COOLED F
+- MOUNTING: FOOT, F-1 SIDE
+- The source was checked on 2026-11-04; recorded file revisions: 617435-912.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “617435-912: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 617435-912 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 617435-912 motor dimension drawing: 617435-912.pdf (PDF).
 
-ABB reference 617435-912. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=617435-912&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=617435-912&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=617435-912&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 617435-912.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 617435-912.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 617435-912 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-617435-912-dimension-sheet-f374ccbbb3/61536df6a9ea5170eee1?asset=8bab5d68106ab6fb6f27f4bd023ad3d6c4fc23f5247d971f2b9952ed55f425d3)
+![ABB 617435-912 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5d/5de5f54bfcba6111d1db0a7aa69147d1393033eaa471d1bbf39dbe15e2237591.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-617435-912-dimension-sheet-f374ccbbb3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-617435-912-dimension-sheet-f374ccbbb3)
 
 - 617435-912.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

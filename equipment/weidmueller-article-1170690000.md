@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use 1170690000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1170690000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1170690000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1170690000.stp. 1170690000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1170690000\_back.DWG, 1170690000\_bottom.DWG, 1170690000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TS 35 PT6 — Terminal rail / Terminal rail, Steel before placing it. 1170690000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1170690000\_back.DXF, 1170690000\_bottom.DXF, 1170690000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TS 35 PT6 — Terminal rail / Terminal rail, Steel before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1170690000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TS 35 PT6 — Terminal rail / Terminal rail, Steel?
+
+3 inspected originals for Weidmüller TS 35 PT6 — Terminal rail / Terminal rail, Steel: 1170690000.stp (STEP); 1170690000\_DWG.zip (ZIP); 1170690000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ts-35-pt6/p/1170690000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ts-35-pt6/p/1170690000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1170690000. The files above belong to Weidmüller's TS 35 PT6 — Terminal rail / Terminal rail, Steel resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1170690000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1170690000.stp. 1170690000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1170690000\_back.DWG, 1170690000\_bottom.DWG, 1170690000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TS 35 PT6 — Terminal rail / Terminal rail, Steel before placing it. 1170690000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1170690000\_back.DXF, 1170690000\_bottom.DXF, 1170690000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TS 35 PT6 — Terminal rail / Terminal rail, Steel before placing it.
 
 ## Preview
 
-![Weidmüller TS 35 PT6 — Terminal rail / Terminal rail, Steel: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1170690000/native-da8bd380136b696dab15bb0c-zip?asset=855188c461839e1379cbed0706786f31d64470dafb57fb4acfa64ee362210e8a)
+![Weidmüller TS 35 PT6 — Terminal rail / Terminal rail, Steel: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c8/c84b5028e6eaec0f210394596779e40f06f3b9211248173951b4a387f7abd480.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1170690000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1170690000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1170690000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1170690000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

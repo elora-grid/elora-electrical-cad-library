@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An input/output assembly connects field devices to a controller. Inputs report measurements or status; outputs pass the controller's commands to equipment.
 
-In a switchroom, a remote I/O station can collect fan-status contacts and send ventilation-control commands without every signal returning to the main controller rack.
+2512830000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2512830000\_back.DXF, 2512830000\_bottom.DXF, 2512830000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2512830000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2512830000\_back.DXF, 2512830000\_bottom.DXF, 2512830000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module before placing it. 2512830000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2512830000\_back.DWG, 2512830000\_bottom.DWG, 2512830000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module before placing it. Use 2512830000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2512830000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2512830000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module?
+
+3 inspected originals for Weidmüller UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module: 2512830000\_DXF.zip (ZIP); 2512830000\_DWG.zip (ZIP); 2512830000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ur67-mp-78-16dio-12-60m/p/2512830000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ur67-mp-78-16dio-12-60m/p/2512830000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2512830000. The files above belong to Weidmüller's UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2512830000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2512830000\_back.DXF, 2512830000\_bottom.DXF, 2512830000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module before placing it. 2512830000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2512830000\_back.DWG, 2512830000\_bottom.DWG, 2512830000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module before placing it. Use 2512830000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2512830000.stp.
 
 ## Preview
 
-![Weidmüller UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2512830000/native-ba1cfbf161ed350e8f3153aa-zip?asset=997ed17141fe9b737d0c6e1774ff2e6cac09ce3894e4f56496b1f51143f2a4aa)
+![Weidmüller UR67-MP-78-16DIO-12-60M — Field bus, decentralized peripheral- analogue/digital I/O module / I/O module: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c2786a88b1bd2a155bfc97b2a3a2ed489ac74c9780d694abc036fdf0f9ee829d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2512830000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2512830000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2512830000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2512830000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

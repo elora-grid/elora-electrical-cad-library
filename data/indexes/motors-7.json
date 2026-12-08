@@ -4,6 +4,1266 @@
   "page": 7,
   "entries": [
     {
+      "id": "abb-37lyq242-dimension-sheet-fcee61efc0",
+      "name": "37LYQ242 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYQ242",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyq242-dimension-sheet-fcee61efc0",
+      "recordPath": "equipment/abb-37lyq242-dimension-sheet-fcee61efc0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyq242-dimension-sheet-fcee61efc0.json"
+    },
+    {
+      "id": "abb-37lyq321-dimension-sheet-2ac12ddc1b",
+      "name": "37LYQ321 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYQ321",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyq321-dimension-sheet-2ac12ddc1b",
+      "recordPath": "equipment/abb-37lyq321-dimension-sheet-2ac12ddc1b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyq321-dimension-sheet-2ac12ddc1b.json"
+    },
+    {
+      "id": "abb-37lyq466-dimension-sheet-f185c62299",
+      "name": "37LYQ466 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYQ466",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyq466-dimension-sheet-f185c62299",
+      "recordPath": "equipment/abb-37lyq466-dimension-sheet-f185c62299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyq466-dimension-sheet-f185c62299.json"
+    },
+    {
+      "id": "abb-37lyq488-dimension-sheet-f7b3fdfe32",
+      "name": "37LYQ488 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYQ488",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyq488-dimension-sheet-f7b3fdfe32",
+      "recordPath": "equipment/abb-37lyq488-dimension-sheet-f7b3fdfe32.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyq488-dimension-sheet-f7b3fdfe32.json"
+    },
+    {
+      "id": "abb-37lyq497-dimension-sheet-d87567b115",
+      "name": "37LYQ497 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYQ497",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyq497-dimension-sheet-d87567b115",
+      "recordPath": "equipment/abb-37lyq497-dimension-sheet-d87567b115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyq497-dimension-sheet-d87567b115.json"
+    },
+    {
+      "id": "abb-37lyr071-dimension-sheet-7a57db8126",
+      "name": "37LYR071 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYR071",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyr071-dimension-sheet-7a57db8126",
+      "recordPath": "equipment/abb-37lyr071-dimension-sheet-7a57db8126.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyr071-dimension-sheet-7a57db8126.json"
+    },
+    {
+      "id": "abb-37lyr088-dimension-sheet-3bdba06dc6",
+      "name": "37LYR088 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYR088",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyr088-dimension-sheet-3bdba06dc6",
+      "recordPath": "equipment/abb-37lyr088-dimension-sheet-3bdba06dc6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyr088-dimension-sheet-3bdba06dc6.json"
+    },
+    {
+      "id": "abb-37lyt528-dimension-sheet-bbf099aa8e",
+      "name": "37LYT528 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYT528",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyt528-dimension-sheet-bbf099aa8e",
+      "recordPath": "equipment/abb-37lyt528-dimension-sheet-bbf099aa8e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyt528-dimension-sheet-bbf099aa8e.json"
+    },
+    {
+      "id": "abb-37lyt617-dimension-sheet-514191840c",
+      "name": "37LYT617 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "37LYT617",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-37lyt617-dimension-sheet-514191840c",
+      "recordPath": "equipment/abb-37lyt617-dimension-sheet-514191840c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-37lyt617-dimension-sheet-514191840c.json"
+    },
+    {
+      "id": "abb-39lyd101-dimension-sheet-1d02609188",
+      "name": "39LYD101 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYD101",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyd101-dimension-sheet-1d02609188",
+      "recordPath": "equipment/abb-39lyd101-dimension-sheet-1d02609188.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyd101-dimension-sheet-1d02609188.json"
+    },
+    {
+      "id": "abb-39lyd102-dimension-sheet-759336d387",
+      "name": "39LYD102 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYD102",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyd102-dimension-sheet-759336d387",
+      "recordPath": "equipment/abb-39lyd102-dimension-sheet-759336d387.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyd102-dimension-sheet-759336d387.json"
+    },
+    {
+      "id": "abb-39lye119-dimension-sheet-55a5513df6",
+      "name": "39LYE119 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE119",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye119-dimension-sheet-55a5513df6",
+      "recordPath": "equipment/abb-39lye119-dimension-sheet-55a5513df6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye119-dimension-sheet-55a5513df6.json"
+    },
+    {
+      "id": "abb-39lye172-dimension-sheet-1f47c8b45d",
+      "name": "39LYE172 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE172",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye172-dimension-sheet-1f47c8b45d",
+      "recordPath": "equipment/abb-39lye172-dimension-sheet-1f47c8b45d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye172-dimension-sheet-1f47c8b45d.json"
+    },
+    {
+      "id": "abb-39lye303-dimension-sheet-4ac23dcb91",
+      "name": "39LYE303 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE303",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye303-dimension-sheet-4ac23dcb91",
+      "recordPath": "equipment/abb-39lye303-dimension-sheet-4ac23dcb91.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye303-dimension-sheet-4ac23dcb91.json"
+    },
+    {
+      "id": "abb-39lye312-dimension-sheet-6b5cf15f1d",
+      "name": "39LYE312 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE312",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye312-dimension-sheet-6b5cf15f1d",
+      "recordPath": "equipment/abb-39lye312-dimension-sheet-6b5cf15f1d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye312-dimension-sheet-6b5cf15f1d.json"
+    },
+    {
+      "id": "abb-39lye318-dimension-sheet-c52210ba87",
+      "name": "39LYE318 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE318",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye318-dimension-sheet-c52210ba87",
+      "recordPath": "equipment/abb-39lye318-dimension-sheet-c52210ba87.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye318-dimension-sheet-c52210ba87.json"
+    },
+    {
+      "id": "abb-39lye447-dimension-sheet-b029bcf3e7",
+      "name": "39LYE447 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE447",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye447-dimension-sheet-b029bcf3e7",
+      "recordPath": "equipment/abb-39lye447-dimension-sheet-b029bcf3e7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye447-dimension-sheet-b029bcf3e7.json"
+    },
+    {
+      "id": "abb-39lye468-dimension-sheet-251549ffd2",
+      "name": "39LYE468 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE468",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye468-dimension-sheet-251549ffd2",
+      "recordPath": "equipment/abb-39lye468-dimension-sheet-251549ffd2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye468-dimension-sheet-251549ffd2.json"
+    },
+    {
+      "id": "abb-39lye619-dimension-sheet-bc7212600a",
+      "name": "39LYE619 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE619",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye619-dimension-sheet-bc7212600a",
+      "recordPath": "equipment/abb-39lye619-dimension-sheet-bc7212600a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye619-dimension-sheet-bc7212600a.json"
+    },
+    {
+      "id": "abb-39lye646-dimension-sheet-3870f89d59",
+      "name": "39LYE646 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE646",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye646-dimension-sheet-3870f89d59",
+      "recordPath": "equipment/abb-39lye646-dimension-sheet-3870f89d59.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye646-dimension-sheet-3870f89d59.json"
+    },
+    {
+      "id": "abb-39lye736-dimension-sheet-74a5a7e806",
+      "name": "39LYE736 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE736",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye736-dimension-sheet-74a5a7e806",
+      "recordPath": "equipment/abb-39lye736-dimension-sheet-74a5a7e806.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye736-dimension-sheet-74a5a7e806.json"
+    },
+    {
+      "id": "abb-39lye739-dimension-sheet-326bd03cc1",
+      "name": "39LYE739 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE739",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye739-dimension-sheet-326bd03cc1",
+      "recordPath": "equipment/abb-39lye739-dimension-sheet-326bd03cc1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye739-dimension-sheet-326bd03cc1.json"
+    },
+    {
+      "id": "abb-39lye754-dimension-sheet-328bffda10",
+      "name": "39LYE754 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE754",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye754-dimension-sheet-328bffda10",
+      "recordPath": "equipment/abb-39lye754-dimension-sheet-328bffda10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye754-dimension-sheet-328bffda10.json"
+    },
+    {
+      "id": "abb-39lye761-dimension-sheet-bbf2193d88",
+      "name": "39LYE761 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE761",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye761-dimension-sheet-bbf2193d88",
+      "recordPath": "equipment/abb-39lye761-dimension-sheet-bbf2193d88.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye761-dimension-sheet-bbf2193d88.json"
+    },
+    {
+      "id": "abb-39lye762-dimension-sheet-069baf5cbe",
+      "name": "39LYE762 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYE762",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lye762-dimension-sheet-069baf5cbe",
+      "recordPath": "equipment/abb-39lye762-dimension-sheet-069baf5cbe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lye762-dimension-sheet-069baf5cbe.json"
+    },
+    {
+      "id": "abb-39lyj010-dimension-sheet-bec79cb484",
+      "name": "39LYJ010 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYJ010",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyj010-dimension-sheet-bec79cb484",
+      "recordPath": "equipment/abb-39lyj010-dimension-sheet-bec79cb484.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyj010-dimension-sheet-bec79cb484.json"
+    },
+    {
+      "id": "abb-39lyk057-dimension-sheet-e4d1edb8f1",
+      "name": "39LYK057 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYK057",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyk057-dimension-sheet-e4d1edb8f1",
+      "recordPath": "equipment/abb-39lyk057-dimension-sheet-e4d1edb8f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyk057-dimension-sheet-e4d1edb8f1.json"
+    },
+    {
+      "id": "abb-39lyk061-dimension-sheet-aaec2629fa",
+      "name": "39LYK061 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYK061",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyk061-dimension-sheet-aaec2629fa",
+      "recordPath": "equipment/abb-39lyk061-dimension-sheet-aaec2629fa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyk061-dimension-sheet-aaec2629fa.json"
+    },
+    {
+      "id": "abb-39lyk062-dimension-sheet-ce6f63e211",
+      "name": "39LYK062 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYK062",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyk062-dimension-sheet-ce6f63e211",
+      "recordPath": "equipment/abb-39lyk062-dimension-sheet-ce6f63e211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyk062-dimension-sheet-ce6f63e211.json"
+    },
+    {
+      "id": "abb-39lyk068-dimension-sheet-3da6938a76",
+      "name": "39LYK068 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYK068",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyk068-dimension-sheet-3da6938a76",
+      "recordPath": "equipment/abb-39lyk068-dimension-sheet-3da6938a76.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyk068-dimension-sheet-3da6938a76.json"
+    },
+    {
+      "id": "abb-39lyk070-dimension-sheet-7f36e4296f",
+      "name": "39LYK070 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYK070",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyk070-dimension-sheet-7f36e4296f",
+      "recordPath": "equipment/abb-39lyk070-dimension-sheet-7f36e4296f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyk070-dimension-sheet-7f36e4296f.json"
+    },
+    {
+      "id": "abb-39lyl035-dimension-sheet-e38656dd54",
+      "name": "39LYL035 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYL035",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyl035-dimension-sheet-e38656dd54",
+      "recordPath": "equipment/abb-39lyl035-dimension-sheet-e38656dd54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyl035-dimension-sheet-e38656dd54.json"
+    },
+    {
+      "id": "abb-39lyn074-dimension-sheet-0faaaaa188",
+      "name": "39LYN074 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYN074",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyn074-dimension-sheet-0faaaaa188",
+      "recordPath": "equipment/abb-39lyn074-dimension-sheet-0faaaaa188.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyn074-dimension-sheet-0faaaaa188.json"
+    },
+    {
+      "id": "abb-39lyn092-dimension-sheet-8c47482b23",
+      "name": "39LYN092 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYN092",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyn092-dimension-sheet-8c47482b23",
+      "recordPath": "equipment/abb-39lyn092-dimension-sheet-8c47482b23.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyn092-dimension-sheet-8c47482b23.json"
+    },
+    {
+      "id": "abb-39lyp021-dimension-sheet-22dab19b8a",
+      "name": "39LYP021 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYP021",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyp021-dimension-sheet-22dab19b8a",
+      "recordPath": "equipment/abb-39lyp021-dimension-sheet-22dab19b8a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyp021-dimension-sheet-22dab19b8a.json"
+    },
+    {
+      "id": "abb-39lyr006-dimension-sheet-decf2aa311",
+      "name": "39LYR006 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYR006",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyr006-dimension-sheet-decf2aa311",
+      "recordPath": "equipment/abb-39lyr006-dimension-sheet-decf2aa311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyr006-dimension-sheet-decf2aa311.json"
+    },
+    {
+      "id": "abb-39lyr082-dimension-sheet-555a4d5865",
+      "name": "39LYR082 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYR082",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyr082-dimension-sheet-555a4d5865",
+      "recordPath": "equipment/abb-39lyr082-dimension-sheet-555a4d5865.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyr082-dimension-sheet-555a4d5865.json"
+    },
+    {
+      "id": "abb-39lyr098-dimension-sheet-158bab9e4a",
+      "name": "39LYR098 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYR098",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyr098-dimension-sheet-158bab9e4a",
+      "recordPath": "equipment/abb-39lyr098-dimension-sheet-158bab9e4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyr098-dimension-sheet-158bab9e4a.json"
+    },
+    {
+      "id": "abb-39lyr099-dimension-sheet-e371dbbfbf",
+      "name": "39LYR099 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYR099",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyr099-dimension-sheet-e371dbbfbf",
+      "recordPath": "equipment/abb-39lyr099-dimension-sheet-e371dbbfbf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyr099-dimension-sheet-e371dbbfbf.json"
+    },
+    {
+      "id": "abb-39lys001-dimension-sheet-0e0a6a2743",
+      "name": "39LYS001 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYS001",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lys001-dimension-sheet-0e0a6a2743",
+      "recordPath": "equipment/abb-39lys001-dimension-sheet-0e0a6a2743.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lys001-dimension-sheet-0e0a6a2743.json"
+    },
+    {
+      "id": "abb-39lyt017-dimension-sheet-6a3fffa8d7",
+      "name": "39LYT017 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYT017",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyt017-dimension-sheet-6a3fffa8d7",
+      "recordPath": "equipment/abb-39lyt017-dimension-sheet-6a3fffa8d7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyt017-dimension-sheet-6a3fffa8d7.json"
+    },
+    {
+      "id": "abb-39lyt043-dimension-sheet-b1bb961edd",
+      "name": "39LYT043 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYT043",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyt043-dimension-sheet-b1bb961edd",
+      "recordPath": "equipment/abb-39lyt043-dimension-sheet-b1bb961edd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyt043-dimension-sheet-b1bb961edd.json"
+    },
+    {
+      "id": "abb-39lyt044-dimension-sheet-9357c72439",
+      "name": "39LYT044 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "39LYT044",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-39lyt044-dimension-sheet-9357c72439",
+      "recordPath": "equipment/abb-39lyt044-dimension-sheet-9357c72439.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-39lyt044-dimension-sheet-9357c72439.json"
+    },
+    {
+      "id": "abb-3d-amxe200l-marine-8f422ff2e1",
+      "name": "AMXE200L Marine",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK108471A1578",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-3d-amxe200l-marine-8f422ff2e1",
+      "recordPath": "equipment/abb-3d-amxe200l-marine-8f422ff2e1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-3d-amxe200l-marine-8f422ff2e1.json"
+    },
+    {
+      "id": "abb-3d-amxe200s-marine-b1a7a41ffb",
+      "name": "AMXE200S Marine",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK108471A1579",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-3d-amxe200s-marine-b1a7a41ffb",
+      "recordPath": "equipment/abb-3d-amxe200s-marine-b1a7a41ffb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-3d-amxe200s-marine-b1a7a41ffb.json"
+    },
+    {
+      "id": "abb-3gzh500010-3-m2bax100-132-ie2-ie3-ie4-terminal-box-2fc8c0d010",
+      "name": "3GZH500010-3-M2BAX100-132 IE2, IE3, IE4- Terminal Box",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK108472A9596",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-3gzh500010-3-m2bax100-132-ie2-ie3-ie4-terminal-box-2fc8c0d010",
+      "recordPath": "equipment/abb-3gzh500010-3-m2bax100-132-ie2-ie3-ie4-terminal-box-2fc8c0d010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-3gzh500010-3-m2bax100-132-ie2-ie3-ie4-terminal-box-2fc8c0d010.json"
+    },
+    {
+      "id": "abb-40ly-000-066-dimension-sheet-c9dd3b7b37",
+      "name": "40LY-000-066 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LY-000-066",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40ly-000-066-dimension-sheet-c9dd3b7b37",
+      "recordPath": "equipment/abb-40ly-000-066-dimension-sheet-c9dd3b7b37.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40ly-000-066-dimension-sheet-c9dd3b7b37.json"
+    },
+    {
+      "id": "abb-40ly-000-069-dimension-sheet-c856706e19",
+      "name": "40LY-000-069 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LY-000-069",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40ly-000-069-dimension-sheet-c856706e19",
+      "recordPath": "equipment/abb-40ly-000-069-dimension-sheet-c856706e19.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40ly-000-069-dimension-sheet-c856706e19.json"
+    },
+    {
+      "id": "abb-40lyd101-dimension-sheet-17e5cedb6d",
+      "name": "40LYD101 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYD101",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyd101-dimension-sheet-17e5cedb6d",
+      "recordPath": "equipment/abb-40lyd101-dimension-sheet-17e5cedb6d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyd101-dimension-sheet-17e5cedb6d.json"
+    },
+    {
+      "id": "abb-40lyd102-dimension-sheet-ebe9cf406c",
+      "name": "40LYD102 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYD102",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyd102-dimension-sheet-ebe9cf406c",
+      "recordPath": "equipment/abb-40lyd102-dimension-sheet-ebe9cf406c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyd102-dimension-sheet-ebe9cf406c.json"
+    },
+    {
+      "id": "abb-40lye101-dimension-sheet-f3341755b1",
+      "name": "40LYE101 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE101",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye101-dimension-sheet-f3341755b1",
+      "recordPath": "equipment/abb-40lye101-dimension-sheet-f3341755b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye101-dimension-sheet-f3341755b1.json"
+    },
+    {
+      "id": "abb-40lye141-dimension-sheet-d68898992a",
+      "name": "40LYE141 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE141",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye141-dimension-sheet-d68898992a",
+      "recordPath": "equipment/abb-40lye141-dimension-sheet-d68898992a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye141-dimension-sheet-d68898992a.json"
+    },
+    {
+      "id": "abb-40lye208-dimension-sheet-0d88f9cbf9",
+      "name": "40LYE208 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE208",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye208-dimension-sheet-0d88f9cbf9",
+      "recordPath": "equipment/abb-40lye208-dimension-sheet-0d88f9cbf9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye208-dimension-sheet-0d88f9cbf9.json"
+    },
+    {
+      "id": "abb-40lye210-dimension-sheet-d93925efe6",
+      "name": "40LYE210 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE210",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye210-dimension-sheet-d93925efe6",
+      "recordPath": "equipment/abb-40lye210-dimension-sheet-d93925efe6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye210-dimension-sheet-d93925efe6.json"
+    },
+    {
+      "id": "abb-40lye211-dimension-sheet-a9d2ce5d0b",
+      "name": "40LYE211 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE211",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye211-dimension-sheet-a9d2ce5d0b",
+      "recordPath": "equipment/abb-40lye211-dimension-sheet-a9d2ce5d0b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye211-dimension-sheet-a9d2ce5d0b.json"
+    },
+    {
+      "id": "abb-40lye212-dimension-sheet-1b0f86153b",
+      "name": "40LYE212 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE212",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye212-dimension-sheet-1b0f86153b",
+      "recordPath": "equipment/abb-40lye212-dimension-sheet-1b0f86153b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye212-dimension-sheet-1b0f86153b.json"
+    },
+    {
+      "id": "abb-40lye213-dimension-sheet-111f394394",
+      "name": "40LYE213 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE213",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye213-dimension-sheet-111f394394",
+      "recordPath": "equipment/abb-40lye213-dimension-sheet-111f394394.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye213-dimension-sheet-111f394394.json"
+    },
+    {
+      "id": "abb-40lye214-dimension-sheet-e8bb6bfae5",
+      "name": "40LYE214 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE214",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye214-dimension-sheet-e8bb6bfae5",
+      "recordPath": "equipment/abb-40lye214-dimension-sheet-e8bb6bfae5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye214-dimension-sheet-e8bb6bfae5.json"
+    },
+    {
+      "id": "abb-40lye217-dimension-sheet-b13a826947",
+      "name": "40LYE217 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE217",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye217-dimension-sheet-b13a826947",
+      "recordPath": "equipment/abb-40lye217-dimension-sheet-b13a826947.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye217-dimension-sheet-b13a826947.json"
+    },
+    {
+      "id": "abb-40lye218-dimension-sheet-bac46ce88a",
+      "name": "40LYE218 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE218",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye218-dimension-sheet-bac46ce88a",
+      "recordPath": "equipment/abb-40lye218-dimension-sheet-bac46ce88a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye218-dimension-sheet-bac46ce88a.json"
+    },
+    {
+      "id": "abb-40lye235-dimension-sheet-24e4d9c8b5",
+      "name": "40LYE235 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE235",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye235-dimension-sheet-24e4d9c8b5",
+      "recordPath": "equipment/abb-40lye235-dimension-sheet-24e4d9c8b5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye235-dimension-sheet-24e4d9c8b5.json"
+    },
+    {
+      "id": "abb-40lye282-dimension-sheet-73f5e34cd2",
+      "name": "40LYE282 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE282",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye282-dimension-sheet-73f5e34cd2",
+      "recordPath": "equipment/abb-40lye282-dimension-sheet-73f5e34cd2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye282-dimension-sheet-73f5e34cd2.json"
+    },
+    {
+      "id": "abb-40lye283-dimension-sheet-711e296ec4",
+      "name": "40LYE283 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE283",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye283-dimension-sheet-711e296ec4",
+      "recordPath": "equipment/abb-40lye283-dimension-sheet-711e296ec4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye283-dimension-sheet-711e296ec4.json"
+    },
+    {
+      "id": "abb-40lye285-dimension-sheet-1122a9af48",
+      "name": "40LYE285 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE285",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye285-dimension-sheet-1122a9af48",
+      "recordPath": "equipment/abb-40lye285-dimension-sheet-1122a9af48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye285-dimension-sheet-1122a9af48.json"
+    },
+    {
+      "id": "abb-40lye304-dimension-sheet-c40911aa0f",
+      "name": "40LYE304 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE304",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye304-dimension-sheet-c40911aa0f",
+      "recordPath": "equipment/abb-40lye304-dimension-sheet-c40911aa0f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye304-dimension-sheet-c40911aa0f.json"
+    },
+    {
+      "id": "abb-40lye329-dimension-sheet-79a5be4f65",
+      "name": "40LYE329 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE329",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye329-dimension-sheet-79a5be4f65",
+      "recordPath": "equipment/abb-40lye329-dimension-sheet-79a5be4f65.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye329-dimension-sheet-79a5be4f65.json"
+    },
+    {
+      "id": "abb-40lye402-dimension-sheet-3175948020",
+      "name": "40LYE402 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE402",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye402-dimension-sheet-3175948020",
+      "recordPath": "equipment/abb-40lye402-dimension-sheet-3175948020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye402-dimension-sheet-3175948020.json"
+    },
+    {
+      "id": "abb-40lye429-dimension-sheet-c719292b69",
+      "name": "40LYE429 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE429",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye429-dimension-sheet-c719292b69",
+      "recordPath": "equipment/abb-40lye429-dimension-sheet-c719292b69.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye429-dimension-sheet-c719292b69.json"
+    },
+    {
+      "id": "abb-40lye430-dimension-sheet-56e496ce2d",
+      "name": "40LYE430 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE430",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye430-dimension-sheet-56e496ce2d",
+      "recordPath": "equipment/abb-40lye430-dimension-sheet-56e496ce2d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye430-dimension-sheet-56e496ce2d.json"
+    },
+    {
+      "id": "abb-40lye464-dimension-sheet-ce9fa8eb43",
+      "name": "40LYE464 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYE464",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lye464-dimension-sheet-ce9fa8eb43",
+      "recordPath": "equipment/abb-40lye464-dimension-sheet-ce9fa8eb43.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lye464-dimension-sheet-ce9fa8eb43.json"
+    },
+    {
+      "id": "abb-40lyg048-dimension-sheet-01666548e1",
+      "name": "40LYG048 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYG048",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyg048-dimension-sheet-01666548e1",
+      "recordPath": "equipment/abb-40lyg048-dimension-sheet-01666548e1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyg048-dimension-sheet-01666548e1.json"
+    },
+    {
+      "id": "abb-40lyg049-dimension-sheet-825e657dc7",
+      "name": "40LYG049 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYG049",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyg049-dimension-sheet-825e657dc7",
+      "recordPath": "equipment/abb-40lyg049-dimension-sheet-825e657dc7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyg049-dimension-sheet-825e657dc7.json"
+    },
+    {
+      "id": "abb-40lyg051-dimension-sheet-edd128a062",
+      "name": "40LYG051 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYG051",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyg051-dimension-sheet-edd128a062",
+      "recordPath": "equipment/abb-40lyg051-dimension-sheet-edd128a062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyg051-dimension-sheet-edd128a062.json"
+    },
+    {
+      "id": "abb-40lyh006-dimension-sheet-a7db6621bd",
+      "name": "40LYH006 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYH006",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyh006-dimension-sheet-a7db6621bd",
+      "recordPath": "equipment/abb-40lyh006-dimension-sheet-a7db6621bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyh006-dimension-sheet-a7db6621bd.json"
+    },
+    {
+      "id": "abb-40lyh007-dimension-sheet-c01f23a71d",
+      "name": "40LYH007 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYH007",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyh007-dimension-sheet-c01f23a71d",
+      "recordPath": "equipment/abb-40lyh007-dimension-sheet-c01f23a71d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyh007-dimension-sheet-c01f23a71d.json"
+    },
+    {
+      "id": "abb-40lyh024-dimension-sheet-96d39e1f13",
+      "name": "40LYH024 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYH024",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyh024-dimension-sheet-96d39e1f13",
+      "recordPath": "equipment/abb-40lyh024-dimension-sheet-96d39e1f13.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyh024-dimension-sheet-96d39e1f13.json"
+    },
+    {
+      "id": "abb-40lyj002-dimension-sheet-491c3dcc9e",
+      "name": "40LYJ002 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYJ002",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyj002-dimension-sheet-491c3dcc9e",
+      "recordPath": "equipment/abb-40lyj002-dimension-sheet-491c3dcc9e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyj002-dimension-sheet-491c3dcc9e.json"
+    },
+    {
+      "id": "abb-40lyj098-dimension-sheet-7eb097f3bc",
+      "name": "40LYJ098 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYJ098",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyj098-dimension-sheet-7eb097f3bc",
+      "recordPath": "equipment/abb-40lyj098-dimension-sheet-7eb097f3bc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyj098-dimension-sheet-7eb097f3bc.json"
+    },
+    {
+      "id": "abb-40lyj100-dimension-sheet-e9e538e0b0",
+      "name": "40LYJ100 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "40LYJ100",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-40lyj100-dimension-sheet-e9e538e0b0",
+      "recordPath": "equipment/abb-40lyj100-dimension-sheet-e9e538e0b0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-40lyj100-dimension-sheet-e9e538e0b0.json"
+    },
+    {
+      "id": "abb-42ly-000-021-dimension-sheet-46d3c2bb15",
+      "name": "42LY-000-021 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LY-000-021",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42ly-000-021-dimension-sheet-46d3c2bb15",
+      "recordPath": "equipment/abb-42ly-000-021-dimension-sheet-46d3c2bb15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42ly-000-021-dimension-sheet-46d3c2bb15.json"
+    },
+    {
+      "id": "abb-42ly-000-047-dimension-sheet-4503e90c4a",
+      "name": "42LY-000-047 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LY-000-047",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42ly-000-047-dimension-sheet-4503e90c4a",
+      "recordPath": "equipment/abb-42ly-000-047-dimension-sheet-4503e90c4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42ly-000-047-dimension-sheet-4503e90c4a.json"
+    },
+    {
+      "id": "abb-42lyd102-dimension-sheet-3e8ecc81be",
+      "name": "42LYD102 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYD102",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyd102-dimension-sheet-3e8ecc81be",
+      "recordPath": "equipment/abb-42lyd102-dimension-sheet-3e8ecc81be.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyd102-dimension-sheet-3e8ecc81be.json"
+    },
+    {
+      "id": "abb-42lye133-dimension-sheet-9a07500e98",
+      "name": "42LYE133 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYE133",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lye133-dimension-sheet-9a07500e98",
+      "recordPath": "equipment/abb-42lye133-dimension-sheet-9a07500e98.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lye133-dimension-sheet-9a07500e98.json"
+    },
+    {
+      "id": "abb-42lye213-dimension-sheet-ad163e1bf6",
+      "name": "42LYE213 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYE213",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lye213-dimension-sheet-ad163e1bf6",
+      "recordPath": "equipment/abb-42lye213-dimension-sheet-ad163e1bf6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lye213-dimension-sheet-ad163e1bf6.json"
+    },
+    {
+      "id": "abb-42lye214-dimension-sheet-f04c264671",
+      "name": "42LYE214 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYE214",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lye214-dimension-sheet-f04c264671",
+      "recordPath": "equipment/abb-42lye214-dimension-sheet-f04c264671.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lye214-dimension-sheet-f04c264671.json"
+    },
+    {
+      "id": "abb-42lye338-dimension-sheet-b68bd66649",
+      "name": "42LYE338 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYE338",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lye338-dimension-sheet-b68bd66649",
+      "recordPath": "equipment/abb-42lye338-dimension-sheet-b68bd66649.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lye338-dimension-sheet-b68bd66649.json"
+    },
+    {
+      "id": "abb-42lye345-dimension-sheet-60e8cddbe1",
+      "name": "42LYE345 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYE345",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lye345-dimension-sheet-60e8cddbe1",
+      "recordPath": "equipment/abb-42lye345-dimension-sheet-60e8cddbe1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lye345-dimension-sheet-60e8cddbe1.json"
+    },
+    {
+      "id": "abb-42lye360-dimension-sheet-56dd7dccdc",
+      "name": "42LYE360 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYE360",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lye360-dimension-sheet-56dd7dccdc",
+      "recordPath": "equipment/abb-42lye360-dimension-sheet-56dd7dccdc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lye360-dimension-sheet-56dd7dccdc.json"
+    },
+    {
+      "id": "abb-42lye361-dimension-sheet-2f4b9d3a01",
+      "name": "42LYE361 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYE361",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lye361-dimension-sheet-2f4b9d3a01",
+      "recordPath": "equipment/abb-42lye361-dimension-sheet-2f4b9d3a01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lye361-dimension-sheet-2f4b9d3a01.json"
+    },
+    {
+      "id": "abb-42lyf058-dimension-sheet-c399e95b16",
+      "name": "42LYF058 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYF058",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyf058-dimension-sheet-c399e95b16",
+      "recordPath": "equipment/abb-42lyf058-dimension-sheet-c399e95b16.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyf058-dimension-sheet-c399e95b16.json"
+    },
+    {
+      "id": "abb-42lyf059-dimension-sheet-8017f64b8c",
+      "name": "42LYF059 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYF059",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyf059-dimension-sheet-8017f64b8c",
+      "recordPath": "equipment/abb-42lyf059-dimension-sheet-8017f64b8c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyf059-dimension-sheet-8017f64b8c.json"
+    },
+    {
+      "id": "abb-42lyf069-dimension-sheet-e0cfd51e67",
+      "name": "42LYF069 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYF069",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyf069-dimension-sheet-e0cfd51e67",
+      "recordPath": "equipment/abb-42lyf069-dimension-sheet-e0cfd51e67.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyf069-dimension-sheet-e0cfd51e67.json"
+    },
+    {
+      "id": "abb-42lyf095-dimension-sheet-2011f65a07",
+      "name": "42LYF095 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYF095",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyf095-dimension-sheet-2011f65a07",
+      "recordPath": "equipment/abb-42lyf095-dimension-sheet-2011f65a07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyf095-dimension-sheet-2011f65a07.json"
+    },
+    {
+      "id": "abb-42lyf100-dimension-sheet-ab619110df",
+      "name": "42LYF100 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYF100",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyf100-dimension-sheet-ab619110df",
+      "recordPath": "equipment/abb-42lyf100-dimension-sheet-ab619110df.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyf100-dimension-sheet-ab619110df.json"
+    },
+    {
+      "id": "abb-42lyg038-dimension-sheet-d8789d820f",
+      "name": "42LYG038 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYG038",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyg038-dimension-sheet-d8789d820f",
+      "recordPath": "equipment/abb-42lyg038-dimension-sheet-d8789d820f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyg038-dimension-sheet-d8789d820f.json"
+    },
+    {
+      "id": "abb-42lyh067-dimension-sheet-e53eed6f71",
+      "name": "42LYH067 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYH067",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyh067-dimension-sheet-e53eed6f71",
+      "recordPath": "equipment/abb-42lyh067-dimension-sheet-e53eed6f71.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyh067-dimension-sheet-e53eed6f71.json"
+    },
+    {
+      "id": "abb-42lyh068-dimension-sheet-876627a803",
+      "name": "42LYH068 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "42LYH068",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-42lyh068-dimension-sheet-876627a803",
+      "recordPath": "equipment/abb-42lyh068-dimension-sheet-876627a803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-42lyh068-dimension-sheet-876627a803.json"
+    },
+    {
+      "id": "abb-44ly-000-014-dimension-sheet-52ce40627a",
+      "name": "44LY-000-014 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "44LY-000-014",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-44ly-000-014-dimension-sheet-52ce40627a",
+      "recordPath": "equipment/abb-44ly-000-014-dimension-sheet-52ce40627a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-44ly-000-014-dimension-sheet-52ce40627a.json"
+    },
+    {
+      "id": "abb-44lyd052-dimension-sheet-f17569ad09",
+      "name": "44LYD052 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "44LYD052",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-44lyd052-dimension-sheet-f17569ad09",
+      "recordPath": "equipment/abb-44lyd052-dimension-sheet-f17569ad09.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-44lyd052-dimension-sheet-f17569ad09.json"
+    },
+    {
+      "id": "abb-44lye012-dimension-sheet-1bf5d6b90b",
+      "name": "44LYE012 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "44LYE012",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-44lye012-dimension-sheet-1bf5d6b90b",
+      "recordPath": "equipment/abb-44lye012-dimension-sheet-1bf5d6b90b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-44lye012-dimension-sheet-1bf5d6b90b.json"
+    },
+    {
+      "id": "abb-44lye013-dimension-sheet-f23dd4a31d",
+      "name": "44LYE013 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "44LYE013",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-44lye013-dimension-sheet-f23dd4a31d",
+      "recordPath": "equipment/abb-44lye013-dimension-sheet-f23dd4a31d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-44lye013-dimension-sheet-f23dd4a31d.json"
+    },
+    {
+      "id": "abb-44lye018-dimension-sheet-f4917d860f",
+      "name": "44LYE018 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "44LYE018",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-44lye018-dimension-sheet-f4917d860f",
+      "recordPath": "equipment/abb-44lye018-dimension-sheet-f4917d860f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-44lye018-dimension-sheet-f4917d860f.json"
+    },
+    {
+      "id": "abb-44lye021-dimension-sheet-f6170b20aa",
+      "name": "44LYE021 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "44LYE021",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-44lye021-dimension-sheet-f6170b20aa",
+      "recordPath": "equipment/abb-44lye021-dimension-sheet-f6170b20aa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-44lye021-dimension-sheet-f6170b20aa.json"
+    },
+    {
+      "id": "abb-44lye066-dimension-sheet-93b64c7f73",
+      "name": "44LYE066 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "44LYE066",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-44lye066-dimension-sheet-93b64c7f73",
+      "recordPath": "equipment/abb-44lye066-dimension-sheet-93b64c7f73.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-44lye066-dimension-sheet-93b64c7f73.json"
+    },
+    {
+      "id": "abb-44lye125-dimension-sheet-68a98f10d8",
+      "name": "44LYE125 motor dimension drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "44LYE125",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-44lye125-dimension-sheet-68a98f10d8",
+      "recordPath": "equipment/abb-44lye125-dimension-sheet-68a98f10d8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-44lye125-dimension-sheet-68a98f10d8.json"
+    },
+    {
       "id": "abb-44lye192-dimension-sheet-bd2621db7f",
       "name": "44LYE192 motor dimension drawing",
       "manufacturer": "ABB",
@@ -1742,1266 +3002,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617435-555-dimension-sheet-1affde9cfc",
       "recordPath": "equipment/abb-617435-555-dimension-sheet-1affde9cfc.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617435-555-dimension-sheet-1affde9cfc.json"
-    },
-    {
-      "id": "abb-617435-912-dimension-sheet-f374ccbbb3",
-      "name": "617435-912 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617435-912",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617435-912-dimension-sheet-f374ccbbb3",
-      "recordPath": "equipment/abb-617435-912-dimension-sheet-f374ccbbb3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617435-912-dimension-sheet-f374ccbbb3.json"
-    },
-    {
-      "id": "abb-617435-945-dimension-sheet-89cdc921ed",
-      "name": "617435-945 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617435-945",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617435-945-dimension-sheet-89cdc921ed",
-      "recordPath": "equipment/abb-617435-945-dimension-sheet-89cdc921ed.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617435-945-dimension-sheet-89cdc921ed.json"
-    },
-    {
-      "id": "abb-617436-346-dimension-sheet-d6a00d086d",
-      "name": "617436-346 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617436-346",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617436-346-dimension-sheet-d6a00d086d",
-      "recordPath": "equipment/abb-617436-346-dimension-sheet-d6a00d086d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617436-346-dimension-sheet-d6a00d086d.json"
-    },
-    {
-      "id": "abb-617436-590-dimension-sheet-295cb4ec5d",
-      "name": "617436-590 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617436-590",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617436-590-dimension-sheet-295cb4ec5d",
-      "recordPath": "equipment/abb-617436-590-dimension-sheet-295cb4ec5d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617436-590-dimension-sheet-295cb4ec5d.json"
-    },
-    {
-      "id": "abb-617437-217-dimension-sheet-51a6758551",
-      "name": "617437-217 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617437-217",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617437-217-dimension-sheet-51a6758551",
-      "recordPath": "equipment/abb-617437-217-dimension-sheet-51a6758551.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617437-217-dimension-sheet-51a6758551.json"
-    },
-    {
-      "id": "abb-617437-218-dimension-sheet-3fd55dc09b",
-      "name": "617437-218 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617437-218",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617437-218-dimension-sheet-3fd55dc09b",
-      "recordPath": "equipment/abb-617437-218-dimension-sheet-3fd55dc09b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617437-218-dimension-sheet-3fd55dc09b.json"
-    },
-    {
-      "id": "abb-617438-414-dimension-sheet-a12994a0bb",
-      "name": "617438-414 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617438-414",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617438-414-dimension-sheet-a12994a0bb",
-      "recordPath": "equipment/abb-617438-414-dimension-sheet-a12994a0bb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617438-414-dimension-sheet-a12994a0bb.json"
-    },
-    {
-      "id": "abb-617438-415-dimension-sheet-37cf382a5a",
-      "name": "617438-415 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617438-415",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617438-415-dimension-sheet-37cf382a5a",
-      "recordPath": "equipment/abb-617438-415-dimension-sheet-37cf382a5a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617438-415-dimension-sheet-37cf382a5a.json"
-    },
-    {
-      "id": "abb-617438-426-dimension-sheet-d5f69ff9ad",
-      "name": "617438-426 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617438-426",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617438-426-dimension-sheet-d5f69ff9ad",
-      "recordPath": "equipment/abb-617438-426-dimension-sheet-d5f69ff9ad.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617438-426-dimension-sheet-d5f69ff9ad.json"
-    },
-    {
-      "id": "abb-617438-427-dimension-sheet-b314b57788",
-      "name": "617438-427 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617438-427",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617438-427-dimension-sheet-b314b57788",
-      "recordPath": "equipment/abb-617438-427-dimension-sheet-b314b57788.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617438-427-dimension-sheet-b314b57788.json"
-    },
-    {
-      "id": "abb-617438-428-dimension-sheet-2d10e14182",
-      "name": "617438-428 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617438-428",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617438-428-dimension-sheet-2d10e14182",
-      "recordPath": "equipment/abb-617438-428-dimension-sheet-2d10e14182.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617438-428-dimension-sheet-2d10e14182.json"
-    },
-    {
-      "id": "abb-617439-171-dimension-sheet-21a34f9e34",
-      "name": "617439-171 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-171",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-171-dimension-sheet-21a34f9e34",
-      "recordPath": "equipment/abb-617439-171-dimension-sheet-21a34f9e34.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-171-dimension-sheet-21a34f9e34.json"
-    },
-    {
-      "id": "abb-617439-173-dimension-sheet-547f399325",
-      "name": "617439-173 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-173",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-173-dimension-sheet-547f399325",
-      "recordPath": "equipment/abb-617439-173-dimension-sheet-547f399325.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-173-dimension-sheet-547f399325.json"
-    },
-    {
-      "id": "abb-617439-174-dimension-sheet-571e0b3089",
-      "name": "617439-174 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-174",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-174-dimension-sheet-571e0b3089",
-      "recordPath": "equipment/abb-617439-174-dimension-sheet-571e0b3089.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-174-dimension-sheet-571e0b3089.json"
-    },
-    {
-      "id": "abb-617439-175-dimension-sheet-ab6ced1203",
-      "name": "617439-175 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-175",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-175-dimension-sheet-ab6ced1203",
-      "recordPath": "equipment/abb-617439-175-dimension-sheet-ab6ced1203.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-175-dimension-sheet-ab6ced1203.json"
-    },
-    {
-      "id": "abb-617439-176-dimension-sheet-0c8d343577",
-      "name": "617439-176 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-176",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-176-dimension-sheet-0c8d343577",
-      "recordPath": "equipment/abb-617439-176-dimension-sheet-0c8d343577.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-176-dimension-sheet-0c8d343577.json"
-    },
-    {
-      "id": "abb-617439-177-dimension-sheet-29b0c63378",
-      "name": "617439-177 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-177",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-177-dimension-sheet-29b0c63378",
-      "recordPath": "equipment/abb-617439-177-dimension-sheet-29b0c63378.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-177-dimension-sheet-29b0c63378.json"
-    },
-    {
-      "id": "abb-617439-178-dimension-sheet-983f981605",
-      "name": "617439-178 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-178",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-178-dimension-sheet-983f981605",
-      "recordPath": "equipment/abb-617439-178-dimension-sheet-983f981605.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-178-dimension-sheet-983f981605.json"
-    },
-    {
-      "id": "abb-617439-179-dimension-sheet-f08359ddec",
-      "name": "617439-179 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-179",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-179-dimension-sheet-f08359ddec",
-      "recordPath": "equipment/abb-617439-179-dimension-sheet-f08359ddec.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-179-dimension-sheet-f08359ddec.json"
-    },
-    {
-      "id": "abb-617439-183-dimension-sheet-913375e5a5",
-      "name": "617439-183 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-183",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-183-dimension-sheet-913375e5a5",
-      "recordPath": "equipment/abb-617439-183-dimension-sheet-913375e5a5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-183-dimension-sheet-913375e5a5.json"
-    },
-    {
-      "id": "abb-617439-185-dimension-sheet-842f8b5bbf",
-      "name": "617439-185 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-185",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-185-dimension-sheet-842f8b5bbf",
-      "recordPath": "equipment/abb-617439-185-dimension-sheet-842f8b5bbf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-185-dimension-sheet-842f8b5bbf.json"
-    },
-    {
-      "id": "abb-617439-226-dimension-sheet-54be6a8061",
-      "name": "617439-226 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617439-226",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617439-226-dimension-sheet-54be6a8061",
-      "recordPath": "equipment/abb-617439-226-dimension-sheet-54be6a8061.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617439-226-dimension-sheet-54be6a8061.json"
-    },
-    {
-      "id": "abb-617444-079-dimension-sheet-cd55586372",
-      "name": "617444-079 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "617444-079",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-617444-079-dimension-sheet-cd55586372",
-      "recordPath": "equipment/abb-617444-079-dimension-sheet-cd55586372.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-617444-079-dimension-sheet-cd55586372.json"
-    },
-    {
-      "id": "abb-619738-001-dimension-sheet-f026ba14e1",
-      "name": "619738-001 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-001",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-001-dimension-sheet-f026ba14e1",
-      "recordPath": "equipment/abb-619738-001-dimension-sheet-f026ba14e1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-001-dimension-sheet-f026ba14e1.json"
-    },
-    {
-      "id": "abb-619738-002-dimension-sheet-a08decf64d",
-      "name": "619738-002 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-002",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-002-dimension-sheet-a08decf64d",
-      "recordPath": "equipment/abb-619738-002-dimension-sheet-a08decf64d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-002-dimension-sheet-a08decf64d.json"
-    },
-    {
-      "id": "abb-619738-003-dimension-sheet-ce09489126",
-      "name": "619738-003 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-003",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-003-dimension-sheet-ce09489126",
-      "recordPath": "equipment/abb-619738-003-dimension-sheet-ce09489126.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-003-dimension-sheet-ce09489126.json"
-    },
-    {
-      "id": "abb-619738-004-dimension-sheet-e76f17eac1",
-      "name": "619738-004 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-004",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-004-dimension-sheet-e76f17eac1",
-      "recordPath": "equipment/abb-619738-004-dimension-sheet-e76f17eac1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-004-dimension-sheet-e76f17eac1.json"
-    },
-    {
-      "id": "abb-619738-005-dimension-sheet-7a96d4e20f",
-      "name": "619738-005 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-005",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-005-dimension-sheet-7a96d4e20f",
-      "recordPath": "equipment/abb-619738-005-dimension-sheet-7a96d4e20f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-005-dimension-sheet-7a96d4e20f.json"
-    },
-    {
-      "id": "abb-619738-006-dimension-sheet-85346a8946",
-      "name": "619738-006 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-006",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-006-dimension-sheet-85346a8946",
-      "recordPath": "equipment/abb-619738-006-dimension-sheet-85346a8946.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-006-dimension-sheet-85346a8946.json"
-    },
-    {
-      "id": "abb-619738-007-dimension-sheet-154e2d7c94",
-      "name": "619738-007 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-007",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-007-dimension-sheet-154e2d7c94",
-      "recordPath": "equipment/abb-619738-007-dimension-sheet-154e2d7c94.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-007-dimension-sheet-154e2d7c94.json"
-    },
-    {
-      "id": "abb-619738-008-dimension-sheet-40d5d5aee7",
-      "name": "619738-008 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-008",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-008-dimension-sheet-40d5d5aee7",
-      "recordPath": "equipment/abb-619738-008-dimension-sheet-40d5d5aee7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-008-dimension-sheet-40d5d5aee7.json"
-    },
-    {
-      "id": "abb-619738-018-dimension-sheet-c4f36a0ec7",
-      "name": "619738-018 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-018",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-018-dimension-sheet-c4f36a0ec7",
-      "recordPath": "equipment/abb-619738-018-dimension-sheet-c4f36a0ec7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-018-dimension-sheet-c4f36a0ec7.json"
-    },
-    {
-      "id": "abb-619738-019-dimension-sheet-b590996eb4",
-      "name": "619738-019 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "619738-019",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-619738-019-dimension-sheet-b590996eb4",
-      "recordPath": "equipment/abb-619738-019-dimension-sheet-b590996eb4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-619738-019-dimension-sheet-b590996eb4.json"
-    },
-    {
-      "id": "abb-75lyj035-dimension-sheet-a30cab737a",
-      "name": "75LYJ035 motor dimension drawing",
-      "manufacturer": "ABB",
-      "drawingNumber": "75LYJ035",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-75lyj035-dimension-sheet-a30cab737a",
-      "recordPath": "equipment/abb-75lyj035-dimension-sheet-a30cab737a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-75lyj035-dimension-sheet-a30cab737a.json"
-    },
-    {
-      "id": "abb-amxe160l-b14-9cb90bf95c",
-      "name": "AMXE160L B14",
-      "manufacturer": "ABB",
-      "drawingNumber": "3BSM616000-15",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-amxe160l-b14-9cb90bf95c",
-      "recordPath": "equipment/abb-amxe160l-b14-9cb90bf95c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-amxe160l-b14-9cb90bf95c.json"
-    },
-    {
-      "id": "abb-amxe160l-b5-6ef2af61c4",
-      "name": "AMXE160L B5",
-      "manufacturer": "ABB",
-      "drawingNumber": "3BSM616000-5",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-amxe160l-b5-6ef2af61c4",
-      "recordPath": "equipment/abb-amxe160l-b5-6ef2af61c4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-amxe160l-b5-6ef2af61c4.json"
-    },
-    {
-      "id": "abb-amxe160s-b14-fb48e36846",
-      "name": "AMXE160S B14",
-      "manufacturer": "ABB",
-      "drawingNumber": "3BSM616000-16",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-amxe160s-b14-fb48e36846",
-      "recordPath": "equipment/abb-amxe160s-b14-fb48e36846.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-amxe160s-b14-fb48e36846.json"
-    },
-    {
-      "id": "abb-amxe160s-b5-543dc9f299",
-      "name": "AMXE160S B5",
-      "manufacturer": "ABB",
-      "drawingNumber": "3BSM616000-6",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-amxe160s-b5-543dc9f299",
-      "recordPath": "equipment/abb-amxe160s-b5-543dc9f299.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-amxe160s-b5-543dc9f299.json"
-    },
-    {
-      "id": "abb-amxe200l-b5-4e369c086e",
-      "name": "AMXE200L B5",
-      "manufacturer": "ABB",
-      "drawingNumber": "3BSM620000-26",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-amxe200l-b5-4e369c086e",
-      "recordPath": "equipment/abb-amxe200l-b5-4e369c086e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-amxe200l-b5-4e369c086e.json"
-    },
-    {
-      "id": "abb-amxe200s-b5-4cdb96facc",
-      "name": "AMXE200S B5",
-      "manufacturer": "ABB",
-      "drawingNumber": "3BSM620000-27",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-amxe200s-b5-4cdb96facc",
-      "recordPath": "equipment/abb-amxe200s-b5-4cdb96facc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-amxe200s-b5-4cdb96facc.json"
-    },
-    {
-      "id": "abb-ds-0-09kw-8p-ie3-49bfed1269",
-      "name": "DS 0.09KW 8P IE3",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A0867",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-ds-0-09kw-8p-ie3-49bfed1269",
-      "recordPath": "equipment/abb-ds-0-09kw-8p-ie3-49bfed1269.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-ds-0-09kw-8p-ie3-49bfed1269.json"
-    },
-    {
-      "id": "abb-dim-print-for-main-terminal-box-1200-adapt-type-e-2d-and-cable-box-vc279-m3bp-m3gp-400-450-392f7e8a4b",
-      "name": "Dim.Print for main terminal box 1200, adapt type E-2D and cable box. (VC279), M3BP/M3GP 400-450",
-      "manufacturer": "ABB",
-      "drawingNumber": "3GZF500740-227",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dim-print-for-main-terminal-box-1200-adapt-type-e-2d-and-cable-box-vc279-m3bp-m3gp-400-450-392f7e8a4b",
-      "recordPath": "equipment/abb-dim-print-for-main-terminal-box-1200-adapt-type-e-2d-and-cable-box-vc279-m3bp-m3gp-400-450-392f7e8a4b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dim-print-for-main-terminal-box-1200-adapt-type-e-2d-and-cable-box-vc279-m3bp-m3gp-400-450-392f7e8a4b.json"
-    },
-    {
-      "id": "abb-dim-print-for-main-terminal-box-750-adapt-type-e-d-and-cable-box-vc279-m3bp-m3gp-315-400-d364f6b9f4",
-      "name": "Dim.Print for main terminal box 750, adapt type E-D and cable box. (VC279), M3BP/M3GP 315-400",
-      "manufacturer": "ABB",
-      "drawingNumber": "3GZF500731-345",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dim-print-for-main-terminal-box-750-adapt-type-e-d-and-cable-box-vc279-m3bp-m3gp-315-400-d364f6b9f4",
-      "recordPath": "equipment/abb-dim-print-for-main-terminal-box-750-adapt-type-e-d-and-cable-box-vc279-m3bp-m3gp-315-400-d364f6b9f4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dim-print-for-main-terminal-box-750-adapt-type-e-d-and-cable-box-vc279-m3bp-m3gp-315-400-d364f6b9f4.json"
-    },
-    {
-      "id": "abb-dim-print-for-terminal-box-dimensions-and-connections-m3bp-112-132-2a463cca8c",
-      "name": "Dim.Print for terminal box, dimensions and connections M3BP 112-132",
-      "manufacturer": "ABB",
-      "drawingNumber": "3GZF500011-54",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dim-print-for-terminal-box-dimensions-and-connections-m3bp-112-132-2a463cca8c",
-      "recordPath": "equipment/abb-dim-print-for-terminal-box-dimensions-and-connections-m3bp-112-132-2a463cca8c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dim-print-for-terminal-box-dimensions-and-connections-m3bp-112-132-2a463cca8c.json"
-    },
-    {
-      "id": "abb-dim-print-for-terminal-box-inner-dimensions-m3bp-m3gp-m3hp-355-400-1aa97cc1ad",
-      "name": "Dim.Print for terminal box, inner dimensions, M3BP/ M3GP/ M3HP 355-400",
-      "manufacturer": "ABB",
-      "drawingNumber": "3GZF500735-243",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dim-print-for-terminal-box-inner-dimensions-m3bp-m3gp-m3hp-355-400-1aa97cc1ad",
-      "recordPath": "equipment/abb-dim-print-for-terminal-box-inner-dimensions-m3bp-m3gp-m3hp-355-400-1aa97cc1ad.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dim-print-for-terminal-box-inner-dimensions-m3bp-m3gp-m3hp-355-400-1aa97cc1ad.json"
-    },
-    {
-      "id": "abb-dim-print-for-terminal-box-inner-dimensions-m3bp-m3gp-m3hp-355-450-e48070886b",
-      "name": "Dim.Print for terminal box, inner dimensions, M3BP/ M3GP/ M3HP 355-450",
-      "manufacturer": "ABB",
-      "drawingNumber": "3GZF500735-6",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dim-print-for-terminal-box-inner-dimensions-m3bp-m3gp-m3hp-355-450-e48070886b",
-      "recordPath": "equipment/abb-dim-print-for-terminal-box-inner-dimensions-m3bp-m3gp-m3hp-355-450-e48070886b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dim-print-for-terminal-box-inner-dimensions-m3bp-m3gp-m3hp-355-450-e48070886b.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-100l-b34t-c-din-160-29171ca004",
-      "name": "Dimensional Motor M2VAB 100L B34T C-DIN 160",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4849",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-100l-b34t-c-din-160-29171ca004",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-100l-b34t-c-din-160-29171ca004.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-100l-b34t-c-din-160-29171ca004.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-100l-b34t-fc-149-7ca42c4707",
-      "name": "Dimensional Motor M2VAB 100L B34T FC-149",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4990",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-100l-b34t-fc-149-7ca42c4707",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-100l-b34t-fc-149-7ca42c4707.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-100l-b34t-fc-149-7ca42c4707.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-100l-b35t-ff-215-29793e0662",
-      "name": "Dimensional Motor M2VAB 100L B35T FF-215",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4902",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-100l-b35t-ff-215-29793e0662",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-100l-b35t-ff-215-29793e0662.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-100l-b35t-ff-215-29793e0662.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-100l-b3t-sem-flange-fdc5ede6b9",
-      "name": "Dimensional Motor M2VAB 100L B3T Sem flange",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4828",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-100l-b3t-sem-flange-fdc5ede6b9",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-100l-b3t-sem-flange-fdc5ede6b9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-100l-b3t-sem-flange-fdc5ede6b9.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-112m-b34t-c-din-160-13bc91c3c3",
-      "name": "Dimensional Motor M2VAB 112M B34T C-DIN 160",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A0924",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-112m-b34t-c-din-160-13bc91c3c3",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-112m-b34t-c-din-160-13bc91c3c3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-112m-b34t-c-din-160-13bc91c3c3.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-112m-b34t-fc-184-55bcd8d6e2",
-      "name": "Dimensional Motor M2VAB 112M B34T FC-184",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A0916",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-112m-b34t-fc-184-55bcd8d6e2",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-112m-b34t-fc-184-55bcd8d6e2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-112m-b34t-fc-184-55bcd8d6e2.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-112m-b35t-ff-215-a8e26280b9",
-      "name": "Dimensional Motor M2VAB 112M B35T FF-215",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A0919",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-112m-b35t-ff-215-a8e26280b9",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-112m-b35t-ff-215-a8e26280b9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-112m-b35t-ff-215-a8e26280b9.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-112m-b3t-sem-flange-698cdffabe",
-      "name": "Dimensional Motor M2VAB 112M B3T Sem flange",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A0920",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-112m-b3t-sem-flange-698cdffabe",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-112m-b3t-sem-flange-698cdffabe.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-112m-b3t-sem-flange-698cdffabe.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-132ml-b34t-c-din-200-ae767bcaff",
-      "name": "Dimensional Motor M2VAB 132ML B34T C-DIN 200",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4851",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-132ml-b34t-c-din-200-ae767bcaff",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-132ml-b34t-c-din-200-ae767bcaff.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-132ml-b34t-c-din-200-ae767bcaff.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-132ml-b34t-fc-184-1ad7515f3f",
-      "name": "Dimensional Motor M2VAB 132ML B34T FC-184",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4935",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-132ml-b34t-fc-184-1ad7515f3f",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-132ml-b34t-fc-184-1ad7515f3f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-132ml-b34t-fc-184-1ad7515f3f.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-132ml-b35t-ff-265-fe06a94d0a",
-      "name": "Dimensional Motor M2VAB 132ML B35T FF-265",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4904",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-132ml-b35t-ff-265-fe06a94d0a",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-132ml-b35t-ff-265-fe06a94d0a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-132ml-b35t-ff-265-fe06a94d0a.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-132ml-b3t-sem-flange-b55e93d280",
-      "name": "Dimensional Motor M2VAB 132ML B3T Sem flange",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4831",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-132ml-b3t-sem-flange-b55e93d280",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-132ml-b3t-sem-flange-b55e93d280.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-132ml-b3t-sem-flange-b55e93d280.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-132sm-b34t-c-din-200-d2f8ae2b62",
-      "name": "Dimensional Motor M2VAB 132SM B34T C-DIN 200",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4852",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-132sm-b34t-c-din-200-d2f8ae2b62",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-132sm-b34t-c-din-200-d2f8ae2b62.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-132sm-b34t-c-din-200-d2f8ae2b62.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-132sm-b34t-fc-184-4454e26cae",
-      "name": "Dimensional Motor M2VAB 132SM B34T FC-184",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A1523",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-132sm-b34t-fc-184-4454e26cae",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-132sm-b34t-fc-184-4454e26cae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-132sm-b34t-fc-184-4454e26cae.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-132sm-b35t-ff-265-91603a07d5",
-      "name": "Dimensional Motor M2VAB 132SM B35T FF-265",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4905",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-132sm-b35t-ff-265-91603a07d5",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-132sm-b35t-ff-265-91603a07d5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-132sm-b35t-ff-265-91603a07d5.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-132sm-b3t-sem-flange-e45a366d31",
-      "name": "Dimensional Motor M2VAB 132SM B3T Sem flange",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4832",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-132sm-b3t-sem-flange-e45a366d31",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-132sm-b3t-sem-flange-e45a366d31.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-132sm-b3t-sem-flange-e45a366d31.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-63m-b34t-c-din-90-eda34cd4c5",
-      "name": "Dimensional Motor M2VAB 63M B34T C-DIN 90",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4833",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-63m-b34t-c-din-90-eda34cd4c5",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-63m-b34t-c-din-90-eda34cd4c5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-63m-b34t-c-din-90-eda34cd4c5.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-63m-b34t-fc-95-9a0d03334e",
-      "name": "Dimensional Motor M2VAB 63M B34T FC-95",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4870",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-63m-b34t-fc-95-9a0d03334e",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-63m-b34t-fc-95-9a0d03334e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-63m-b34t-fc-95-9a0d03334e.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-63m-b35t-ff-115-ca1429f89d",
-      "name": "Dimensional Motor M2VAB 63M B35T FF-115",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4898",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-63m-b35t-ff-115-ca1429f89d",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-63m-b35t-ff-115-ca1429f89d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-63m-b35t-ff-115-ca1429f89d.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-63m-b3t-sem-flange-04a23c8095",
-      "name": "Dimensional Motor M2VAB 63M B3T Sem flange",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4761",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-63m-b3t-sem-flange-04a23c8095",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-63m-b3t-sem-flange-04a23c8095.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-63m-b3t-sem-flange-04a23c8095.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-71m-b34t-c-din-105-21192d5bce",
-      "name": "Dimensional Motor M2VAB 71M B34T C-DIN 105",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4834",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-71m-b34t-c-din-105-21192d5bce",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-71m-b34t-c-din-105-21192d5bce.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-71m-b34t-c-din-105-21192d5bce.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-71m-b34t-fc-95-55fe320456",
-      "name": "Dimensional Motor M2VAB 71M B34T FC-95",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4873",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-71m-b34t-fc-95-55fe320456",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-71m-b34t-fc-95-55fe320456.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-71m-b34t-fc-95-55fe320456.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-71m-b35t-ff-130-6c6ca991ff",
-      "name": "Dimensional Motor M2VAB 71M B35T FF-130",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4899",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-71m-b35t-ff-130-6c6ca991ff",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-71m-b35t-ff-130-6c6ca991ff.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-71m-b35t-ff-130-6c6ca991ff.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-71m-b3t-sem-flange-1e804c6550",
-      "name": "Dimensional Motor M2VAB 71M B3T Sem flange",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4819",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-71m-b3t-sem-flange-1e804c6550",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-71m-b3t-sem-flange-1e804c6550.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-71m-b3t-sem-flange-1e804c6550.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-80m-b34t-c-din-120-ec1fd9c300",
-      "name": "Dimensional Motor M2VAB 80M B34T C-DIN 120",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4845",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-80m-b34t-c-din-120-ec1fd9c300",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-80m-b34t-c-din-120-ec1fd9c300.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-80m-b34t-c-din-120-ec1fd9c300.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-80m-b34t-fc-95-0acb6b9403",
-      "name": "Dimensional Motor M2VAB 80M B34T FC-95",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A0973",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-80m-b34t-fc-95-0acb6b9403",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-80m-b34t-fc-95-0acb6b9403.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-80m-b34t-fc-95-0acb6b9403.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-80m-b35t-ff-165-0c32e5b0dd",
-      "name": "Dimensional Motor M2VAB 80M B35T FF-165",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A0981",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-80m-b35t-ff-165-0c32e5b0dd",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-80m-b35t-ff-165-0c32e5b0dd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-80m-b35t-ff-165-0c32e5b0dd.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-80m-b3t-sem-flange-3bef2685fb",
-      "name": "Dimensional Motor M2VAB 80M B3T Sem flange",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4824",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-80m-b3t-sem-flange-3bef2685fb",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-80m-b3t-sem-flange-3bef2685fb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-80m-b3t-sem-flange-3bef2685fb.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-90sl-b34t-c-din-140-ad874aded7",
-      "name": "Dimensional Motor M2VAB 90SL B34T C-DIN 140",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A0988",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-90sl-b34t-c-din-140-ad874aded7",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-90sl-b34t-c-din-140-ad874aded7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-90sl-b34t-c-din-140-ad874aded7.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-90sl-b34t-fc-149-9dc0455848",
-      "name": "Dimensional Motor M2VAB 90SL B34T FC-149",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A1522",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-90sl-b34t-fc-149-9dc0455848",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-90sl-b34t-fc-149-9dc0455848.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-90sl-b34t-fc-149-9dc0455848.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-90sl-b35t-ff-165-3cfa1c17be",
-      "name": "Dimensional Motor M2VAB 90SL B35T FF-165",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108473A0982",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-90sl-b35t-ff-165-3cfa1c17be",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-90sl-b35t-ff-165-3cfa1c17be.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-90sl-b35t-ff-165-3cfa1c17be.json"
-    },
-    {
-      "id": "abb-dimensional-motor-m2vab-90sl-b3t-sem-flange-6f775cee99",
-      "name": "Dimensional Motor M2VAB 90SL B3T Sem flange",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A4826",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-90sl-b3t-sem-flange-6f775cee99",
-      "recordPath": "equipment/abb-dimensional-motor-m2vab-90sl-b3t-sem-flange-6f775cee99.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-dimensional-motor-m2vab-90sl-b3t-sem-flange-6f775cee99.json"
-    },
-    {
-      "id": "abb-gad-110kw-2p-ie2-m2bax-94b3b6077a",
-      "name": "GAD 110KW 2P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6021",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-110kw-2p-ie2-m2bax-94b3b6077a",
-      "recordPath": "equipment/abb-gad-110kw-2p-ie2-m2bax-94b3b6077a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-110kw-2p-ie2-m2bax-94b3b6077a.json"
-    },
-    {
-      "id": "abb-gad-110kw-2p-ie3-m2bax-68d320d526",
-      "name": "GAD 110KW 2P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6882",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-110kw-2p-ie3-m2bax-68d320d526",
-      "recordPath": "equipment/abb-gad-110kw-2p-ie3-m2bax-68d320d526.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-110kw-2p-ie3-m2bax-68d320d526.json"
-    },
-    {
-      "id": "abb-gad-110kw-4p-ie2-m2bax-41bb47896f",
-      "name": "GAD 110KW 4P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6853",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-110kw-4p-ie2-m2bax-41bb47896f",
-      "recordPath": "equipment/abb-gad-110kw-4p-ie2-m2bax-41bb47896f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-110kw-4p-ie2-m2bax-41bb47896f.json"
-    },
-    {
-      "id": "abb-gad-110kw-4p-ie3-m2bax-61ce0cc6b8",
-      "name": "GAD 110KW 4P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6891",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-110kw-4p-ie3-m2bax-61ce0cc6b8",
-      "recordPath": "equipment/abb-gad-110kw-4p-ie3-m2bax-61ce0cc6b8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-110kw-4p-ie3-m2bax-61ce0cc6b8.json"
-    },
-    {
-      "id": "abb-gad-110kw-6p-ie2-m2bax-c9d496b8b6",
-      "name": "GAD 110KW 6P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6864",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-110kw-6p-ie2-m2bax-c9d496b8b6",
-      "recordPath": "equipment/abb-gad-110kw-6p-ie2-m2bax-c9d496b8b6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-110kw-6p-ie2-m2bax-c9d496b8b6.json"
-    },
-    {
-      "id": "abb-gad-110kw-6p-ie3-m2bax-920ac2c68d",
-      "name": "GAD 110KW 6P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6940",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-110kw-6p-ie3-m2bax-920ac2c68d",
-      "recordPath": "equipment/abb-gad-110kw-6p-ie3-m2bax-920ac2c68d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-110kw-6p-ie3-m2bax-920ac2c68d.json"
-    },
-    {
-      "id": "abb-gad-110kw-8p-ie2-m2bax-4b1428f15b",
-      "name": "GAD 110KW 8P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6876",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-110kw-8p-ie2-m2bax-4b1428f15b",
-      "recordPath": "equipment/abb-gad-110kw-8p-ie2-m2bax-4b1428f15b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-110kw-8p-ie2-m2bax-4b1428f15b.json"
-    },
-    {
-      "id": "abb-gad-110kw-8p-ie3-m2bax-1535c58347",
-      "name": "GAD 110KW 8P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6953",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-110kw-8p-ie3-m2bax-1535c58347",
-      "recordPath": "equipment/abb-gad-110kw-8p-ie3-m2bax-1535c58347.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-110kw-8p-ie3-m2bax-1535c58347.json"
-    },
-    {
-      "id": "abb-gad-132kw-2p-ie2-m2bax-3c2e9a5a3f",
-      "name": "GAD 132KW 2P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6022",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-132kw-2p-ie2-m2bax-3c2e9a5a3f",
-      "recordPath": "equipment/abb-gad-132kw-2p-ie2-m2bax-3c2e9a5a3f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-132kw-2p-ie2-m2bax-3c2e9a5a3f.json"
-    },
-    {
-      "id": "abb-gad-132kw-2p-ie3-m2bax-56a806f374",
-      "name": "GAD 132KW 2P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6883",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-132kw-2p-ie3-m2bax-56a806f374",
-      "recordPath": "equipment/abb-gad-132kw-2p-ie3-m2bax-56a806f374.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-132kw-2p-ie3-m2bax-56a806f374.json"
-    },
-    {
-      "id": "abb-gad-132kw-4p-ie2-m2bax-b544b2b38e",
-      "name": "GAD 132KW 4P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6854",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-132kw-4p-ie2-m2bax-b544b2b38e",
-      "recordPath": "equipment/abb-gad-132kw-4p-ie2-m2bax-b544b2b38e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-132kw-4p-ie2-m2bax-b544b2b38e.json"
-    },
-    {
-      "id": "abb-gad-132kw-4p-ie3-m2bax-9bb1aea2be",
-      "name": "GAD 132KW 4P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6892",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-132kw-4p-ie3-m2bax-9bb1aea2be",
-      "recordPath": "equipment/abb-gad-132kw-4p-ie3-m2bax-9bb1aea2be.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-132kw-4p-ie3-m2bax-9bb1aea2be.json"
-    },
-    {
-      "id": "abb-gad-132kw-6p-ie2-m2bax-45b0e3a8f9",
-      "name": "GAD 132KW 6P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6865",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-132kw-6p-ie2-m2bax-45b0e3a8f9",
-      "recordPath": "equipment/abb-gad-132kw-6p-ie2-m2bax-45b0e3a8f9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-132kw-6p-ie2-m2bax-45b0e3a8f9.json"
-    },
-    {
-      "id": "abb-gad-132kw-6p-ie3-m2bax-3b0f036dd3",
-      "name": "GAD 132KW 6P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6941",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-132kw-6p-ie3-m2bax-3b0f036dd3",
-      "recordPath": "equipment/abb-gad-132kw-6p-ie3-m2bax-3b0f036dd3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-132kw-6p-ie3-m2bax-3b0f036dd3.json"
-    },
-    {
-      "id": "abb-gad-132kw-8p-ie2-m2bax-be2e572eb8",
-      "name": "GAD 132KW 8P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6877",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-132kw-8p-ie2-m2bax-be2e572eb8",
-      "recordPath": "equipment/abb-gad-132kw-8p-ie2-m2bax-be2e572eb8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-132kw-8p-ie2-m2bax-be2e572eb8.json"
-    },
-    {
-      "id": "abb-gad-132kw-8p-ie3-m2bax-da0d028528",
-      "name": "GAD 132KW 8P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6954",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-132kw-8p-ie3-m2bax-da0d028528",
-      "recordPath": "equipment/abb-gad-132kw-8p-ie3-m2bax-da0d028528.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-132kw-8p-ie3-m2bax-da0d028528.json"
-    },
-    {
-      "id": "abb-gad-160kw-2p-ie2-m2bax-bff0c16427",
-      "name": "GAD 160KW 2P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6846",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-160kw-2p-ie2-m2bax-bff0c16427",
-      "recordPath": "equipment/abb-gad-160kw-2p-ie2-m2bax-bff0c16427.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-160kw-2p-ie2-m2bax-bff0c16427.json"
-    },
-    {
-      "id": "abb-gad-160kw-2p-ie3-m2bax-5feb98427b",
-      "name": "GAD 160KW 2P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6884",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-160kw-2p-ie3-m2bax-5feb98427b",
-      "recordPath": "equipment/abb-gad-160kw-2p-ie3-m2bax-5feb98427b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-160kw-2p-ie3-m2bax-5feb98427b.json"
-    },
-    {
-      "id": "abb-gad-160kw-4p-ie2-m2bax-3a2c41a315",
-      "name": "GAD 160KW 4P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6855",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-160kw-4p-ie2-m2bax-3a2c41a315",
-      "recordPath": "equipment/abb-gad-160kw-4p-ie2-m2bax-3a2c41a315.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-160kw-4p-ie2-m2bax-3a2c41a315.json"
-    },
-    {
-      "id": "abb-gad-160kw-4p-ie3-m2bax-c95a45f706",
-      "name": "GAD 160KW 4P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6893",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-160kw-4p-ie3-m2bax-c95a45f706",
-      "recordPath": "equipment/abb-gad-160kw-4p-ie3-m2bax-c95a45f706.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-160kw-4p-ie3-m2bax-c95a45f706.json"
-    },
-    {
-      "id": "abb-gad-160kw-6p-ie2-m2bax-6f5833eca1",
-      "name": "GAD 160KW 6P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6868",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-160kw-6p-ie2-m2bax-6f5833eca1",
-      "recordPath": "equipment/abb-gad-160kw-6p-ie2-m2bax-6f5833eca1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-160kw-6p-ie2-m2bax-6f5833eca1.json"
-    },
-    {
-      "id": "abb-gad-160kw-6p-ie3-m2bax-5a5522ad35",
-      "name": "GAD 160KW 6P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6942",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-160kw-6p-ie3-m2bax-5a5522ad35",
-      "recordPath": "equipment/abb-gad-160kw-6p-ie3-m2bax-5a5522ad35.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-160kw-6p-ie3-m2bax-5a5522ad35.json"
-    },
-    {
-      "id": "abb-gad-160kw-8p-ie2-m2bax-3f0f392001",
-      "name": "GAD 160KW 8P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6878",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-160kw-8p-ie2-m2bax-3f0f392001",
-      "recordPath": "equipment/abb-gad-160kw-8p-ie2-m2bax-3f0f392001.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-160kw-8p-ie2-m2bax-3f0f392001.json"
-    },
-    {
-      "id": "abb-gad-160kw-8p-ie3-m2bax-0b2233db54",
-      "name": "GAD 160KW 8P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6955",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-160kw-8p-ie3-m2bax-0b2233db54",
-      "recordPath": "equipment/abb-gad-160kw-8p-ie3-m2bax-0b2233db54.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-160kw-8p-ie3-m2bax-0b2233db54.json"
-    },
-    {
-      "id": "abb-gad-200kw-2p-ie2-m2bax-9fb694ff4f",
-      "name": "GAD 200KW 2P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6847",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-200kw-2p-ie2-m2bax-9fb694ff4f",
-      "recordPath": "equipment/abb-gad-200kw-2p-ie2-m2bax-9fb694ff4f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-200kw-2p-ie2-m2bax-9fb694ff4f.json"
-    },
-    {
-      "id": "abb-gad-200kw-2p-ie3-m2bax-6b5fb675fd",
-      "name": "GAD 200KW 2P IE3 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6885",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-200kw-2p-ie3-m2bax-6b5fb675fd",
-      "recordPath": "equipment/abb-gad-200kw-2p-ie3-m2bax-6b5fb675fd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-200kw-2p-ie3-m2bax-6b5fb675fd.json"
-    },
-    {
-      "id": "abb-gad-200kw-4p-ie2-m2bax-f4925e6398",
-      "name": "GAD 200KW 4P IE2 M2BAX",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK107492A6856",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-gad-200kw-4p-ie2-m2bax-f4925e6398",
-      "recordPath": "equipment/abb-gad-200kw-4p-ie2-m2bax-f4925e6398.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-gad-200kw-4p-ie2-m2bax-f4925e6398.json"
     }
   ]
 }

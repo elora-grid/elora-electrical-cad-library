@@ -32,7 +32,7 @@ The supplied configuration is “OHZX6”. Keep those frame, mounting and access
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OHZX6”. Keep those frame, mounting and access
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHZX6.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OHZX6.stp: 69.9 × 69.9 × 6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHZX6.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OHZX6 reference
+## What the equipment does
 
-ABB OHZX6: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OHZX6.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OHZX6.stp revision A for the supplied solid assembly in your 3D layout. Match the OHZX6 configuration named by ABB.
+Use OHZX6.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OHZX6.stp revision A for the supplied solid assembly in your 3D layout.
+Use OHZX6.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OHZX6”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OHZX6.stp has approximate model bounds of 69.9 × 69.9 × 6 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OHZX6 reference for?
+- Match ABB 1SCA022559R5670 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OHZX6.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OHZX6”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OHZX6?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OHZX6: OHZX6.stp (STEP).
 
-ABB reference OHZX6.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OHZX6.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OHZX6.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OHZX6.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OHZX6.stp revision A for the supplied solid assembly in your 3D layout.
+Use OHZX6.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OHZX6: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ohzx6-248d39c1f2/8884dd263d0d2c82c0a1?asset=8884dd263d0d2c82c0a1eb9f6bea7cbfc8881fcef52e0cf8d59cbd6aff9bfc39&view=thumb&v=eaea02907d610623)
+![ABB OHZX6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ca/ca609f39c44cd2f7932b5b9b4c8dbd9b410e013d8186ff3afd1eaa69bfc02570.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ohzx6-248d39c1f2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ohzx6-248d39c1f2)
 
 - OHZX6.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

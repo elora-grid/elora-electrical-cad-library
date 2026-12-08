@@ -32,7 +32,7 @@ CAD Data MCB Sel. S704+Aux IGES
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 2CDX405000C0062.stp to place the original solid geometry in your 3D assembly
 
 ## Preview
 
-![ABB S700 Aux 4pole: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-s700-aux-4pole-b2aca6f19f/abb-c655cc2ae61e6f2456a9?asset=ecb228b95eda610e6dd0ee085f1ef25b16e9d7c7c23bf526812d895e7fc9be76&view=thumb&v=a847face1bcda273)
+![ABB S700 Aux 4pole: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5b/5b3638a6106969aefdc66e7236e36bf77408482608fafb7d774f9e1db1931379.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-s700-aux-4pole-b2aca6f19f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-s700-aux-4pole-b2aca6f19f)
 
 - 2CDX405000C0062.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

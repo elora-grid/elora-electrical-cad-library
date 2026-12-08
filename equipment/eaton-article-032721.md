@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use h\_b3\_pkz0.stp to place the original solid geometry in your 3D assembly. Th
 
 ## Preview
 
-![Eaton H-B3-PKZ0 — Shroud for unused terminal, Protection against direct contact., For covering unused terminals on three-phase busbar link B3...-PKZ0: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-032721/native-e426f7d1b872aaa1bc9f7735-dwg?asset=e426f7d1b872aaa1bc9f773500f5b6ba14d07081b85f6f343fb22bb0777959aa)
+![Eaton H-B3-PKZ0 — Shroud for unused terminal, Protection against direct contact., For covering unused terminals on three-phase busbar link B3...-PKZ0: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e1/e11c13476e7c1855833424c5745a25dc84f7a7c6adfe73e119f8c2ec8889a6d9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-032721). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - h\_b3\_pkz0.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessories-mcad-drawings-h-b3-pkz0.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

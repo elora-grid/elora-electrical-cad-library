@@ -32,7 +32,7 @@ Use the manufacturer configuration named TeSys F standard & latching contactors 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPP0003386\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys F standard & latching contactors - 3P (3NO) - 500 A - AC-3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376/se-2830d1afd8b10c5894ad?asset=0300bdd677d8647932015648bb51a0caa86a0f70497f37e36b643b758218a19c&view=thumb&v=9867f8c87120e7f9)
+![Schneider Electric TeSys F standard & latching contactors - 3P (3NO) - 500 A - AC-3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/84/84a0e8fe3fbcfa14071042493f079ac1ee338d31b5cfe65ff07a3b9768903c74.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-f-standard-latching-contactors-3p-3no-500-a-ac-3-4af93bc376). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0003386\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPP0003386\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

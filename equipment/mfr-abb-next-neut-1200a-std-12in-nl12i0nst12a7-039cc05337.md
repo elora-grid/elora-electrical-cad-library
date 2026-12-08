@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB neXT NEUT 1200A STD 12IN - NL12I0NST12A7: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-neut-1200a-std-12in-nl12i0nst12a7-039cc05337/abb-0ff0af81a0855e9c3772?asset=1f517a51d1f604d452dc0635ecb950315b3f7551c75ec7b286d446d15eb877e6&view=thumb&v=713bf46b799a210e)
+![ABB neXT NEUT 1200A STD 12IN - NL12I0NST12A7: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e635b6dd1f25cbcbc67d77d69fdf83efef3727ab3dae885ef28904de4e622b1f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-1200a-std-12in-nl12i0nst12a7-039cc05337). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-neut-1200a-std-12in-nl12i0nst12a7-039cc05337)
 
 - 1SQC900786D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

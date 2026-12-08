@@ -33,7 +33,7 @@ The supplied configuration is “12LYG535\_33.13”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “12LYG535\_33.13”. Keep those frame, mounting 
 - Manufacturer reference: 12LYG535\_33.13; 12LYG535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
 
-## Using the 12LYG535\_33.13 reference
+## What the equipment does
 
-ABB 12LYG535\_33.13: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 12LYG535\_33.13; 12LYG535.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 12LYG535\_33.13.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 12LYG535\_33.13.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 12LYG535\_33.13.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 12LYG535.pdf revision B to read the original manufacturer sheet and its annotations. Use 12LYG535\_33.13.step revision B for the supplied solid assembly in your 3D layout. 12LYG535\_33.13.sat is the manufacturer’s ACIS SAT solid file for “12LYG535\_33.13”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 12LYG535\_33.13.sldprt is the manufacturer’s SOLIDWORKS part file for “12LYG535\_33.13”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 12LYG535\_33.13.dxf (revision B) to insert the supplied editable drawing into your layout. Use 12LYG535.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 12LYG535\_33.13.step (revision B) to place the original solid geometry in your 3D assembly. Use 12LYG535\_33.13.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 12LYG535\_33.13.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “12LYG535\_33.13”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 324-6T VECTOR W/HS35 ENC & CVR.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “12LYG535: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 12LYG535\_33.13 reference for?
+- Match ABB 12LYG535\_33.13 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 12LYG535\_33.13.dxf — B; 12LYG535.pdf — B; 12LYG535\_33.13.step — B; 12LYG535\_33.13.sat — B; 12LYG535\_33.13.sldprt — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “12LYG535\_33.13”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 12LYG535\_33.13?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for ABB 12LYG535\_33.13: 12LYG535\_33.13.dxf (DXF); 12LYG535.pdf (PDF); 12LYG535\_33.13.step (STEP); 12LYG535\_33.13.sat (SAT); 12LYG535\_33.13.sldprt (SLDPRT).
 
-ABB reference 12LYG535\_33.13; 12LYG535. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=12LYG535\_33.13&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG535_33.13&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 12LYG535\_33.13.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 12LYG535.pdf revision B to read the original manufacturer sheet and its annotations. Use 12LYG535\_33.13.step revision B for the supplied solid assembly in your 3D layout. 12LYG535\_33.13.sat is the manufacturer’s ACIS SAT solid file for “12LYG535\_33.13”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 12LYG535\_33.13.sldprt is the manufacturer’s SOLIDWORKS part file for “12LYG535\_33.13”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 12LYG535\_33.13.dxf (revision B) to insert the supplied editable drawing into your layout. Use 12LYG535.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 12LYG535\_33.13.step (revision B) to place the original solid geometry in your 3D assembly. Use 12LYG535\_33.13.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 12LYG535\_33.13.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 12LYG535\_33.13: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e/c8737f5626723eb6b006?asset=c8737f5626723eb6b0064cb0a8e97965dcb0a046b00b3ff9fe3db5525abc03f4&view=thumb&v=8a1b0679b285370c)
+![ABB 12LYG535\_33.13: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e8/e85acee2f2d3c79607692fd416727a27efc0406cca42c503505c37d6df1abf68.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-12lyg535-33-13-dxf-2d-autocad-dxf-2000-e7a1a9c69e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -101,7 +101,7 @@ Related GA references provide equipment context; a related category does not est
 - 12LYG535\_33.13.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 12LYG535\_33.13.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 12LYG535\_33.13.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

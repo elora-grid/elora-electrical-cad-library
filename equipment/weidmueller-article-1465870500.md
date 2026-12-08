@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+Use 1465870500.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1465870500.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1465870500.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1465870500.stp. 1465870500\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1465870500\_back.DWG, 1465870500\_bottom.DWG, 1465870500\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight before placing it. 1465870500\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1465870500\_back.DXF, 1465870500\_bottom.DXF, 1465870500\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1465870500 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight?
+
+3 inspected originals for Weidmüller SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight: 1465870500.stp (STEP); 1465870500\_DWG.zip (ZIP); 1465870500\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/saip-m8bg-3-5-0v/p/1465870500/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/saip-m8bg-3-5-0v/p/1465870500/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1465870500. The files above belong to Weidmüller's SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1465870500.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1465870500.stp. 1465870500\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1465870500\_back.DWG, 1465870500\_bottom.DWG, 1465870500\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight before placing it. 1465870500\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1465870500\_back.DXF, 1465870500\_bottom.DXF, 1465870500\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight before placing it.
 
 ## Preview
 
-![Weidmüller SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1465870500/native-e9980d60c90cbde61b3c4fec-zip?asset=b627193d56ab64ec976bf2eaa534fd1bcaca765008475ffa3a0a25bc4f56d6d8)
+![Weidmüller SAIP-M8BG-3-5.0V — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M12 / M8, Number of poles: 3, Cable length: 5 m, Female socket, straight: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c8/c8283547852c2bd60f6e39c227d080f7d0aa613b07c80b250f070dbceabf15bc.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1465870500). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1465870500.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1465870500\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1465870500\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

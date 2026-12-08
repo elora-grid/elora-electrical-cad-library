@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+1269740020\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1269740020\_back.DXF, 1269740020\_bottom.DXF, 1269740020\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1269740020\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1269740020\_back.DXF, 1269740020\_bottom.DXF, 1269740020\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m before placing it. Use 1269740020.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1269740020.stp. 1269740020\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1269740020\_back.DWG, 1269740020\_bottom.DWG, 1269740020\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1269740020 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m?
+
+3 inspected originals for Weidmüller IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m: 1269740020\_DXF.zip (ZIP); 1269740020.stp (STEP); 1269740020\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ie-c5db4we0020mcsxxx-e/p/1269740020/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ie-c5db4we0020mcsxxx-e/p/1269740020/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1269740020. The files above belong to Weidmüller's IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1269740020\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1269740020\_back.DXF, 1269740020\_bottom.DXF, 1269740020\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m before placing it. Use 1269740020.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1269740020.stp. 1269740020\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1269740020\_back.DWG, 1269740020\_bottom.DWG, 1269740020\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m before placing it.
 
 ## Preview
 
-![Weidmüller IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1269740020/native-16f36447651117e192382950-zip?asset=cc58eedb212bff3142d53d196ac022a4d32471a9fd827fbd06d0cee625190d9f)
+![Weidmüller IE-C5DB4WE0020MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 2 m: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/37d7afafe260fc42ef2868a956248e1202ad77d3bc74818103e3123d045a4e28.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1269740020). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1269740020\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1269740020.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1269740020\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

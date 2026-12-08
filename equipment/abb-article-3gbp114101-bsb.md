@@ -32,7 +32,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,23 +46,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A motor turns electrical energy into movement, usually rotation of a shaft.
 
-In a switchroom ventilation system, the motor turns the fan that moves cooling air through the room.
+Use ABB M3BP 112M B5 FF215 Dimension Print to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use ABB M3BP 112M B5 FF215 Dimension Print to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match ABB 3GBP114101-BSB and the exact source filename shown above.
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 3GBP114101-BSB — ABB cast iron induction motor?
+
+1 inspected original for ABB 3GBP114101-BSB — ABB cast iron induction motor: ABB M3BP 112M B5 FF215 Dimension Print (PDF).
+
+### Where did these ABB files come from?
+
+ABB supplied the original files through https://www.abb.com/global/en/products/3gbp114101-bsb. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://www.abb.com/global/en/products/3gbp114101-bsb)
 
 ## Choosing a file
 
-Start with 3GBP114101-BSB. The files above belong to ABB's 3GBP114101-BSB — ABB cast iron induction motor resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is ABB M3BP 112M B5 FF215 Dimension Print.
+Use ABB M3BP 112M B5 FF215 Dimension Print to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB 3GBP114101-BSB — ABB cast iron induction motor: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-article-3gbp114101-bsb/native-4bbf9a41be163213ff231362-pdf?asset=4bbf9a41be163213ff23136241837131a8bd91acd075b943c50abd9747e920f1-0eb236e50de35c59)
+![ABB 3GBP114101-BSB — ABB cast iron induction motor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3a/3ae459dc23714c92be68875cf0a152c2c21064463b16621bebcbf1ac26b6ef92.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp114101-bsb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-article-3gbp114101-bsb)
 
 - ABB M3BP 112M B5 FF215 Dimension Print: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named ASR0404021316.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-ASR0404021316-2D-CAD-Block.dxf to insert the supplied editable drawing
 
 ## Preview
 
-![nVent HOFFMAN ASR0404021316: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-asr0404021316-79c1d2f827/nhp-178702?asset=9007752c9f512c96ee0644df3237cdced43ae1a9812cc334755a26024a3e2d30&view=thumb&v=50427ccd5ff11e71)
+![nVent HOFFMAN ASR0404021316: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8f/8fac30b90f8e7f22ca12a219a36ca4a2e66948c2d4bcb999ba5a0694fd2067a7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-asr0404021316-79c1d2f827). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-asr0404021316-79c1d2f827)
 
 - NVENT-ASR0404021316-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

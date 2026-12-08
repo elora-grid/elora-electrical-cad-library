@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A relay uses an electrical input or measured condition to change its contacts or output. This lets one circuit pass a command or indication to another.
 
-In a switchgear panel, an interface relay can pass a controller's command to a separate control circuit.
+1180800000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1180800000\_back.DXF, 1180800000\_bottom.DXF, 1180800000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1180800000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1180800000\_back.DXF, 1180800000\_bottom.DXF, 1180800000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A before placing it. 1180800000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1180800000\_back.DWG, 1180800000\_bottom.DWG, 1180800000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A before placing it. Use 1180900000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1180900000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1180800000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A?
+
+3 inspected originals for Weidmüller RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A: 1180800000\_DXF.zip (ZIP); 1180800000\_DWG.zip (ZIP); 1180900000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/rcm570615/p/1180800000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/rcm570615/p/1180800000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1180800000. The files above belong to Weidmüller's RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1180800000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1180800000\_back.DXF, 1180800000\_bottom.DXF, 1180800000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A before placing it. 1180800000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1180800000\_back.DWG, 1180800000\_bottom.DWG, 1180800000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A before placing it. Use 1180900000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1180900000.stp.
 
 ## Preview
 
-![Weidmüller RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1180800000/native-c7505aeadd871eac8682409b-zip?asset=f33486936275f9dc4e33270fd6ef405920a3baf928010e50088994cbfb0731a7)
+![Weidmüller RCM570615 — Miniature industrial relay / Miniature industrial relay, 115 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/700c82ad8ac994a3b0f0c3b25967bfeace764bd84d4e79a538dc00e332f2af3a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1180800000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1180800000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1180800000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1180900000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

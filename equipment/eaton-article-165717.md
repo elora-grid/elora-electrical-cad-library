@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-handle-mechanisms-mcad-3d-models-nzm3-xdvg.stp to place the original s
 
 ## Preview
 
-![Eaton NZM3-XDVGR — Rotary handle, red/yellow, lockable on handle, size 3, IEC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-165717/native-1d7a7fbac0f5707cf80fbb6b-dwg?asset=1d7a7fbac0f5707cf80fbb6b009649f490b150eada42fbc66ad17359539f511f)
+![Eaton NZM3-XDVGR — Rotary handle, red/yellow, lockable on handle, size 3, IEC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3e/3ea660cdd6532a8b73991e8c80de9507272011c6d3c8b098095e6e9f1df1a052.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-165717). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-handle-mechanisms-mcad-3d-models-nzm3-xdvg.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-handle-mechanisms-mcad-drawings-nzm3-xdvg.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

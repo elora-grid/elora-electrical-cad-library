@@ -32,7 +32,7 @@ Use the manufacturer configuration named PB SEPARATORS E4.2/3 3200A UL F 4P.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use 1SDH002812A1002.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB PB SEPARATORS E4.2/3 3200A UL F 4P: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-pb-separators-e4-2-3-3200a-ul-f-4p-e612cf7ceb/abb-a01773f171d71e1b9945?asset=8a0dabab9527c25f30ffcd7eb0027b9cdd7425468b05f88778c3cadd6ad1f312&view=thumb&v=c15443c4c11340d2)
+![ABB PB SEPARATORS E4.2/3 3200A UL F 4P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/eb/ebcf334d37fb02faae527665b1b6433b42e5b315508d35a9420590b9726428f0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-pb-separators-e4-2-3-3200a-ul-f-4p-e612cf7ceb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-pb-separators-e4-2-3-3200a-ul-f-4p-e612cf7ceb)
 
 - 1SDH002812A1002.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

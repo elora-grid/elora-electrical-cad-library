@@ -31,7 +31,7 @@ Use the manufacturer configuration named RF95RLRSW915 Wireless Limit Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-RF95RLRSW915-Wireless-Limit-Switch-STEP-3D-CAD-Block.zip is the original 
 
 ## Preview
 
-![Steute RF95RLRSW915 Wireless Limit Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-rf95rlrsw915-wireless-limit-switch-d5f3670c3a/nhp-186048?asset=cca2d467006002c2599bd0f2cfe12331a254d739aebb560e16aff59ae3c302e3&view=thumb&v=4a8a6e9d83692e63)
+![Steute RF95RLRSW915 Wireless Limit Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a0/a0ba843f39fbb98f957dd93ed671462d4991d0b7d338d067b3f88972cd0af1a7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-rf95rlrsw915-wireless-limit-switch-d5f3670c3a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-rf95rlrsw915-wireless-limit-switch-d5f3670c3a)
 
 - Steute-RF95RLRSW915-Wireless-Limit-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

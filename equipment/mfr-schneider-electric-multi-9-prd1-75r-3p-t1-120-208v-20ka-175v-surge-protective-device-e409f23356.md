@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use SB115269\_2D-front.dxf to insert the supplied editable drawing into your lay
 
 ## Preview
 
-![Schneider Electric Multi 9 PRD1 75r 3P T1 120/208V 20kA 175V Surge Protective Device: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356/native-52b3ef9bb30267279e813d35-dxf?asset=52b3ef9bb30267279e813d35adb3e26cf54f37f35caf2917a6e94b48377c229f)
+![Schneider Electric Multi 9 PRD1 75r 3P T1 120/208V 20kA 175V Surge Protective Device: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/98/982ad902f677213e365dc16a8486e47fabad220ab3ce843cfadd7156c2373918.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-multi-9-prd1-75r-3p-t1-120-208v-20ka-175v-surge-protective-device-e409f23356). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115269\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - SB115269\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

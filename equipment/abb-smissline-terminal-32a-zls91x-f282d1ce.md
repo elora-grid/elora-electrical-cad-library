@@ -30,7 +30,7 @@ Original STEP 3D geometry for SMISSLINE terminal 32A ZLS91X; ABB document SMISSL
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for SMISSLINE terminal 32A ZLS91X; ABB document SMISSL
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating SMISSLINE terminal 32A ZLS91X in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 50.5 × 36.7 × 8.6 mm along its own X, Y and Z axes.
+Use SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step (revision -) to place the original solid geometry in your 3D assembly.
 
-Use SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step for SMISSLINE terminal 32A ZLS91X. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document SMISSLINE PE TERMINAL 32A revision - when checking a replacement.
+Use SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step (revision -) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “SMISSLINE terminal 32A ZLS91X”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document SMISSLINE PE TERMINAL 32A, revision -, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 50.5 × 36.7 × 8.6 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB SMISSLINE terminal 32A ZLS91X and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies SMISSLINE terminal 32A ZLS91X?
+### Which original files are supplied for SMISSLINE terminal 32A ZLS91X?
 
-The acquired file is SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step, document SMISSLINE PE TERMINAL 32A, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB SMISSLINE terminal 32A ZLS91X: SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 50.5 × 36.7 × 8.6 mm along its own X, Y and Z axes. Use the installation requirements for SMISSLINE terminal 32A ZLS91X and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20PE%20TERMINAL%2032A&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20PE%20TERMINAL%2032A&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step for SMISSLINE terminal 32A ZLS91X. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document SMISSLINE PE TERMINAL 32A revision - when checking a replacement.
+Use SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB SMISSLINE terminal 32A ZLS91X: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-smissline-terminal-32a-zls91x-f282d1ce/original?asset=e4dd68d415c09b0e98f1e79b61b43efa5128fa29d16cbd67e36c5dcb956351c2&view=thumb&v=1cd06a31b66aeeb5)
+![ABB SMISSLINE terminal 32A ZLS91X: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ce/ce953666c1fa532ad471478059fbff6afd6cff940610e296866b9c5c2ce54bef.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-smissline-terminal-32a-zls91x-f282d1ce). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-smissline-terminal-32a-zls91x-f282d1ce)
 
 - SMISSLINE\_TP\_Terminal\_32A\_ZLS91X\_3d.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

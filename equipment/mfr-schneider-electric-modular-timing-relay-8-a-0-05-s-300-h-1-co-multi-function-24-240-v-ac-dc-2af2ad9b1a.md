@@ -32,7 +32,7 @@ Use the manufacturer configuration named Modular timing relay, 8 A, 0.05 s…300
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use RE22R1MYMR\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Modular timing relay, 8 A, 0.05 s…300 h, 1 CO, multi-function, 24...240 V AC/DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a/se-f73daa9e383a0d82a604?asset=a85a4c82c8f05e5c94cc732b534866e4e98cd67e8c39d504e5b763f49f001e65&view=thumb&v=19753767d606e04e)
+![Schneider Electric Modular timing relay, 8 A, 0.05 s…300 h, 1 CO, multi-function, 24...240 V AC/DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/362aaa7ed09bd0be4e657ff5920f15fffe0c21a437dbc23f017636591d52725e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-modular-timing-relay-8-a-0-05-s-300-h-1-co-multi-function-24-240-v-ac-dc-2af2ad9b1a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - RE22R1MYMR\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - RE22R1MYMR.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

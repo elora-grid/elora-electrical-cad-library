@@ -32,7 +32,7 @@ ESSKV-432.stp, ESKE-E32, 1SCA137433R1001, ATEX Plastic gland ESSKV-432, 1SCA1281
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use ESSKV-432.STP.stp (revision A) to place the original solid geometry in your 
 
 ## Preview
 
-![ABB ESSKV-432: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-esskv-432-435991fe06/abb-876a73452a9cce5f1322?asset=d463c448329ebee7c6b00a9e75ea1999e83da8edac7f7547456557e25bb94b82&view=thumb&v=a1699775bb74830a)
+![ABB ESSKV-432: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bca9e475d2973217e55d8c07d064da07ac2a9d1a91130e126714df6b54373651.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-esskv-432-435991fe06). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-esskv-432-435991fe06)
 
 - ESSKV-432.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

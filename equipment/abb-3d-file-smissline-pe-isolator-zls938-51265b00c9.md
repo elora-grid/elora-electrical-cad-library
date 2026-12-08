@@ -31,7 +31,7 @@ The supplied configuration is “SMISSLINE PE Isolator ZLS938”. Keep those fra
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “SMISSLINE PE Isolator ZLS938”. Keep those fra
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ISOLATOR_ZLS938&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: SMISSLINE\_TP\_ZLS938\_3D.step: 87 × 74.6 × 18 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ISOLATOR_ZLS938&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the SMISSLINE PE Isolator ZLS938 reference
+## What the equipment does
 
-ABB SMISSLINE PE Isolator ZLS938: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference SMISSLINE ISOLATOR\_ZLS938.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use SMISSLINE\_TP\_ZLS938\_3D.step revision - for the supplied solid assembly in your 3D layout. Match the 3D File SMISSLINE PE Isolator ZLS938 configuration named by ABB.
+Use SMISSLINE\_TP\_ZLS938\_3D.step (revision -) to place the original solid geometry in your 3D assembly.
 
-Use SMISSLINE\_TP\_ZLS938\_3D.step revision - for the supplied solid assembly in your 3D layout.
+Use SMISSLINE\_TP\_ZLS938\_3D.step (revision -) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “SMISSLINE PE Isolator ZLS938”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- SMISSLINE\_TP\_ZLS938\_3D.step has approximate model bounds of 87 × 74.6 × 18 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the SMISSLINE PE Isolator ZLS938 reference for?
+- Match ABB SMISSLINE PE Isolator ZLS938 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: SMISSLINE\_TP\_ZLS938\_3D.step — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “SMISSLINE PE Isolator ZLS938”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for SMISSLINE PE Isolator ZLS938?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB SMISSLINE PE Isolator ZLS938: SMISSLINE\_TP\_ZLS938\_3D.step (STEP).
 
-ABB reference SMISSLINE ISOLATOR\_ZLS938. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ISOLATOR_ZLS938&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ISOLATOR\_ZLS938&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ISOLATOR_ZLS938&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use SMISSLINE\_TP\_ZLS938\_3D.step revision - for the supplied solid assembly in your 3D layout.
+Use SMISSLINE\_TP\_ZLS938\_3D.step (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB SMISSLINE PE Isolator ZLS938: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-file-smissline-pe-isolator-zls938-51265b00c9/c3c891f1e7dcac3de97f?asset=c3c891f1e7dcac3de97ffea7983e2c34270440eb8df173040f9dc5679924d749&view=thumb&v=d6f5a8687639641e)
+![ABB SMISSLINE PE Isolator ZLS938: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/26/26d3514580254bede6f9d21d71386208a4a15c8f321d0c67cac209df9ce7db58.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-file-smissline-pe-isolator-zls938-51265b00c9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-file-smissline-pe-isolator-zls938-51265b00c9)
 
 - SMISSLINE\_TP\_ZLS938\_3D.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

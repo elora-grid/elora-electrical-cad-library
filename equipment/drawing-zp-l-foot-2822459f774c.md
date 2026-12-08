@@ -26,41 +26,35 @@ The exact supplied files are ZP L Foot.STEP. Use the listed geometry for the mat
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A mounting support attaches equipment to its base or surrounding structure and keeps it in the intended position.
 
-For a layout that specifies ZP L FOOT, use the exact named drawing above to establish its position alongside the matching enclosure or adjacent equipment.
+ZP L Foot.zip is the original Abtech archive. Open ZP L Foot.STEP inside it to place the original solid geometry in your 3D assembly.
 
-The exact supplied files are ZP L Foot.STEP. Use the listed geometry for the matching part in your layout. Keep the manufacturer model suffix when comparing it with another size in the same range.
+ZP L Foot.zip is the original Abtech archive. Open ZP L Foot.STEP inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the ZP L FOOT size and suffix to the selected Abtech enclosure or accessory.
-- Find ZP L Foot.STEP in the archive path shown above.
-- Check cable-entry locations, mounting features and cover access against the selected product documentation.
-- Confirm material and any hazardous-area approval from the selected product documentation; the CAD filename does not establish these.
+- Match Abtech Abtech ZP L FOOT mounting foot CAD files and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### Which CAD formats are available for ZP L FOOT?
+### Which original files are supplied for Abtech ZP L FOOT mounting foot CAD files?
 
-This page lists STEP geometry. The exact native filenames are ZP L Foot.STEP. Downloads retain the original manufacturer ZIPs.
+1 inspected original for Abtech Abtech ZP L FOOT mounting foot CAD files: ZP L Foot.zip (ZIP).
 
-### Does the ZP L FOOT CAD file establish an enclosure approval?
+### Where did these Abtech files come from?
 
-The geometry helps with placement and mounting coordination. Material, environmental rating and any hazardous-area certification belong to the selected product documentation and configuration.
-
-### How do I find the ZP L FOOT drawing inside the download?
-
-Use the exact archive path printed under each download. A 2D range archive can include other enclosure sizes; a 3D archive can contain the selected assembly. This page keeps the matching model filenames together.
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-The exact supplied files are ZP L Foot.STEP. Use the listed geometry for the matching part in your layout. Keep the manufacturer model suffix when comparing it with another size in the same range.
+ZP L Foot.zip is the original Abtech archive. Open ZP L Foot.STEP inside it to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -70,7 +64,7 @@ The exact supplied files are ZP L Foot.STEP. Use the listed geometry for the mat
 
 ## Preview
 
-![Abtech Abtech ZP L FOOT mounting foot CAD files: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-zp-l-foot-2822459f774c/reviewed-968ce38fee829b88c614?asset=3028f3cdb46a549c941bc0a24935db065531e0cabf165667188af06fc9b90f1e-45bf605c3b9f560c&view=thumb&v=ab49b85fe7d3c696)
+![Abtech Abtech ZP L FOOT mounting foot CAD files: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b5/b522bdf1cb1f48505ac12fa584cb3cdc32ae6b2cc7eda7999d999b7d9e950d17.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-zp-l-foot-2822459f774c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,22 +78,12 @@ The exact supplied files are ZP L Foot.STEP. Use the listed geometry for the mat
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### ZP L Foot.STEP
-
-- Format: STEP
-- Original bytes: 138244
-- Original SHA-256: e167d6d6cc6e06411b6a694e3b611d23d400f2dcd92f04c79bbde3dbb5c1f92e
-- Containing archive SHA-256: 3028f3cdb46a549c941bc0a24935db065531e0cabf165667188af06fc9b90f1e
-- [Original publisher source](https://www.abtech-inc.com/downloads/466/ZP%20L%20Foot.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-zp-l-foot-2822459f774c)
 
 - ZP L Foot.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

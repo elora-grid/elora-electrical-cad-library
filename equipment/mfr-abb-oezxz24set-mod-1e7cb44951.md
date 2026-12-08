@@ -32,7 +32,7 @@ OEZXZ24SET\_MOD.stp, OEZXZ24SET/MOD, 1SCA141695R1001
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OEZXZ24SET\_MOD.STP.stp (revision A) to place the original solid geometry in
 
 ## Preview
 
-![ABB OEZXZ24SET MOD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oezxz24set-mod-1e7cb44951/abb-6ec30b0ed26c8e96da5b?asset=769de9c952942586b64aab575ae3357d8a045111f07635d8b7d8be7b17036a45&view=thumb&v=6148a01f7ca15c30)
+![ABB OEZXZ24SET MOD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/03/0350a996034f195400db93eebae992624aee4e06f42b6e1634c6ea8bb7f1612e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oezxz24set-mod-1e7cb44951). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oezxz24set-mod-1e7cb44951)
 
 - OEZXZ24SET\_MOD.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

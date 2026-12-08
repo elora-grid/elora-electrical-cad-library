@@ -31,7 +31,7 @@ Use the manufacturer configuration named PILOT LIGHT LED.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0005475\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric PILOT LIGHT LED: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-pilot-light-led-4cdac5481e/se-a880a401c7ded6b284f8?asset=0319b4915cd8ad0a915171087e5e821ed03fbc93f088218983c0fb52c4121259&view=thumb&v=12a134ca7824fcb7)
+![Schneider Electric PILOT LIGHT LED: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bceb130493583d12ca9b338dda6e054057ae364153313f16251d2bcd4d776694.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-pilot-light-led-4cdac5481e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0005475\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005475\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named SPM2004R5.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-SPM2004R5-2D-CAD-Block.dxf to insert the supplied editable drawing int
 
 ## Preview
 
-![nVent HOFFMAN SPM2004R5: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-spm2004r5-6a34bc1a08/nhp-179144?asset=345afe56cd7a8584b6c08ca3f2fd1c4e0a247803c089ab38128d53aa5be6b859&view=thumb&v=611d2421c39f958e)
+![nVent HOFFMAN SPM2004R5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/24/2411e8e15d0286f1196690a659ddf7d0534bcd790e7506a7f0a6e89178388f13.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2004r5-6a34bc1a08). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-spm2004r5-6a34bc1a08)
 
 - NVENT-SPM2004R5-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

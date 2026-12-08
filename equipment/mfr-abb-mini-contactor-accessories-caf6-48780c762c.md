@@ -30,7 +30,7 @@ Use the manufacturer configuration named Mini Contactor Accessories CAF6.
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use GJL1200425F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB Mini Contactor Accessories CAF6: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-mini-contactor-accessories-caf6-48780c762c/abb-b68660a6a653361588c5?asset=8649df64c2d984f79e2b28325371bd3394e48b4c3ffce7b52937a498707208c0)
+![ABB Mini Contactor Accessories CAF6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/363737ca991855d561947836ece38d8e90183d612a6b7b86f34e02fa3a3b938a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mini-contactor-accessories-caf6-48780c762c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - GJL1200425F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - GJL1200446F0001.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

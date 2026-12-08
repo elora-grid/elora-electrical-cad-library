@@ -32,7 +32,7 @@ The supplied configuration is “37LYN422: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,36 +41,37 @@ The supplied configuration is “37LYN422: Dimension Sheet”. Keep those frame,
 - Motor drawing designation: HOR 213-5Z TENV 37M CROP DRYER W/PIPE ADAPTER ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN422&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Drawing views (37LYN422.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN422&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the 37LYN422 motor dimension drawing reference
+## What the equipment does
 
-ABB 37LYN422 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 37LYN422.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 37LYN422.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 37LYN422.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 37LYN422.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 37LYN422.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “37LYN422: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 37LYN422.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- The manufacturer sheet identifies motor drawing designation: HOR 213-5Z TENV 37M CROP DRYER W/PIPE ADAPTER.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 37LYN422 motor dimension drawing reference for?
+- Match ABB 37LYN422 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 37LYN422.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “37LYN422: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 37LYN422 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 37LYN422 motor dimension drawing: 37LYN422.pdf (PDF).
 
-ABB reference 37LYN422. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN422&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=37LYN422&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN422&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 37LYN422.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 37LYN422.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 37LYN422 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-37lyn422-dimension-sheet-cf0f8998fb/90db7cf710a09a475398?asset=05c085b683a0181500285244b2b023b18d07b2d892d38b73ce7bb0eb7232555c)
+![ABB 37LYN422 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/46/46b7fdd26d4329b0ae62b8fe2f5b0f27b2eb518180182445cc46546edb60c364.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-37lyn422-dimension-sheet-cf0f8998fb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-37lyn422-dimension-sheet-cf0f8998fb)
 
 - 37LYN422.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

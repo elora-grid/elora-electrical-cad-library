@@ -31,7 +31,7 @@ Use the manufacturer configuration named red complete pilot light Ø22 plain len
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002129\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric red complete pilot light Ø22 plain lens with integral LED 550...600VAC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-red-complete-pilot-light-22-plain-lens-with-integral-led-550-600vac-b09e96558d/se-718fe73a1d26940d6e77?asset=081d71b77861deb02ebd6e8d4cac8332e3f90b6bfcb3224fce221cc653157f56&view=thumb&v=95310e20857f18b0)
+![Schneider Electric red complete pilot light Ø22 plain lens with integral LED 550...600VAC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f933c3364db0a4be0a3bd90bf198891c810094cd4a04707aee0df92eff1e988f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-red-complete-pilot-light-22-plain-lens-with-integral-led-550-600vac-b09e96558d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002129\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002129\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

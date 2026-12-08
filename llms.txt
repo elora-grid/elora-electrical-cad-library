@@ -1,4 +1,4 @@
-# Elora Electrical CAD Library
+# Elora Equipment Library
 
 > Open catalogue of official manufacturer CAD/BIM sources for switchboards, switchgear, switchrooms, generators and microgrids. USA, Australia, UK and Europe have equal research priority. CAD download rights are recorded per file.
 
@@ -35,6 +35,10 @@
 - [Contributing](CONTRIBUTING.md): missing sources, revisions and rights corrections.
 - [Licence scope](LICENSE.md): CC BY 4.0 metadata, MIT code, separate manufacturer CAD rights.
 
-Family archives and manufacturer portals are not exact configured products. Global discovery tags do not establish certification. Unknown rights remain unknown. Use stable Elora downloadUrl values, not temporary signed attachment links. Contact/request data is private.
+Hosted CAD files, datasheets and manuals are delivered through eloragrid.ai for website and API clients. Manufacturer-source links and capacity fallbacks may leave Elora. Preview pictures may have public Google Cloud URLs; those are separate from document/CAD downloads. Website downloads require email registration; read live capabilities for API/MCP trials, agent keys and current allowances.
+
+The bulk gzip snapshot contains equipment descriptions and links, not CAD/PDF bytes. JSONL changesets are the internal publication format; agents normally use live JSON search or MCP.
+
+Family archives and manufacturer portals are not exact configured products. Global discovery tags do not establish certification. Unknown rights remain unknown. Use stable Elora downloadUrl values, not temporary attachment links. Contact/request data is private.
 
 Prefer each entry’s canonicalUrl for citations and the live feed for current availability. Preview images remain website links; this repository does not contain model binaries. The source audit covers an older source-register subset; the manifest counts the complete expanded catalogue.

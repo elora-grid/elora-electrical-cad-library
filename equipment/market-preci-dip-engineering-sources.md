@@ -31,7 +31,7 @@ This is a manufacturer source collection. Use the original catalogue to select a
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,32 +45,25 @@ This is a manufacturer source collection. Use the original catalogue to select a
 
 This manufacturer resource helps you find drawings or select versions of wiring and terminals equipment. Use it to locate the matching equipment outline or model for your design.
 
-For preci-dip wiring and terminals equipment, use this source to lay out terminal strips and route control wiring. Choose the exact model before transferring dimensions into the project layout.
-
-preci-dip wiring and terminals catalogue and drawing sources: check mounting footprint and terminal pitch; conductor entry and connection direction; accessory and service space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Find the preci-dip source catalogue for wiring and terminals equipment used in switchboard or switchroom design. Select the exact product at the original source to establish available drawings and model formats. The supplier-certified preci-dip catalogue provides a selection route for wiring and terminals. Confirm the exact product and regional configuration at the source.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact preci-dip family, model and revision.
-- Check mounting footprint and terminal pitch against the selected original.
-- Check conductor entry and connection direction against the selected original.
-- Check accessory and service space against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match preci-dip preci-dip wiring and terminals catalogue and drawing sources and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for preci-dip wiring and terminals catalogue and drawing sources?
 
-TraceParts supplier-certified catalogue listing is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for preci-dip preci-dip wiring and terminals catalogue and drawing sources: .
 
-### Does this cover every manufacturer model?
+### Where did these preci-dip files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+TraceParts supplier-certified catalogue listing supplied the original files through https://www.traceparts.com/en/search/precidip?CatalogPath=PRECIDIP%3AF\_PRECIDIP. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [preci-dip official source](https://www.traceparts.com/en/search/precidip?CatalogPath=PRECIDIP%3AF_PRECIDIP)
 
 ## Choosing a file
-
-preci-dip wiring and terminals catalogue and drawing sources: check mounting footprint and terminal pitch; conductor entry and connection direction; accessory and service space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -84,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-preci-dip-engineering-sources)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

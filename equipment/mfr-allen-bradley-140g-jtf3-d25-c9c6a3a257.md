@@ -31,7 +31,7 @@ Use the manufacturer configuration named 140G-JTF3 D25.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-140G-JTF3-D25-STEP-3D-CAD-Block.zip is the original NHP Electrical
 
 ## Preview
 
-![Allen-Bradley 140G-JTF3 D25: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-140g-jtf3-d25-c9c6a3a257/nhp-194804?asset=35c1a3076acfed9164ca818b68deff42568732c495e2cf6f61892ce9b3923b8d&view=thumb&v=e1b7caac063a54dd)
+![Allen-Bradley 140G-JTF3 D25: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/78/78537a5799ee2ec9ee31c24ea9f749b09527f8dc190fff9359fef63adefc8e43.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-140g-jtf3-d25-c9c6a3a257). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-140g-jtf3-d25-c9c6a3a257)
 
 - Allen-Bradley-140G-JTF3-D25-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-In a substation, a gateway can make equipment measurements available to a station control system using the supported communication protocols.
+Use eaton-programmable-displays-mcad-3d-models-xv-313-10-c00-a00-xc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-displays-mcad-3d-models-xv-313-10-c00-a00-xc.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-programmable-displays-mcad-3d-models-xv-313-10-c00-a00-xc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-displays-mcad-3d-models-xv-313-10-c00-a00-xc.stp. Use eaton-displays-mcad-drawings-xv-313-10-c00-a00-xc.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-313-10-c00-a00-xc.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton EP-401374 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XV-313-10-C00-A00-2C — Touch panel XV-313, 24 V DC, 10.1 Inch, 2 x Ethernet, 1 x RS-232, 1 x RS-485, 1 x CAN, Linux, Capacitive multi touch, PLC?
+
+2 inspected originals for Eaton XV-313-10-C00-A00-2C — Touch panel XV-313, 24 V DC, 10.1 Inch, 2 x Ethernet, 1 x RS-232, 1 x RS-485, 1 x CAN, Linux, Capacitive multi touch, PLC: eaton-programmable-displays-mcad-3d-models-xv-313-10-c00-a00-xc.stp (STEP); eaton-displays-mcad-drawings-xv-313-10-c00-a00-xc.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with EP-401374. The files above belong to Eaton's XV-313-10-C00-A00-2C — Touch panel XV-313, 24 V DC, 10.1 Inch, 2 x Ethernet, 1 x RS-232, 1 x RS-485, 1 x CAN, Linux, Capacitive multi touch, PLC resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-programmable-displays-mcad-3d-models-xv-313-10-c00-a00-xc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-displays-mcad-3d-models-xv-313-10-c00-a00-xc.stp. Use eaton-displays-mcad-drawings-xv-313-10-c00-a00-xc.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-313-10-c00-a00-xc.dwg.
 
 ## Preview
 
-![Eaton XV-313-10-C00-A00-2C — Touch panel XV-313, 24 V DC, 10.1 Inch, 2 x Ethernet, 1 x RS-232, 1 x RS-485, 1 x CAN, Linux, Capacitive multi touch, PLC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-dfdc35871b3e203625daba6d/native-48834a78f6d221dc21c96dc6-dwg?asset=48834a78f6d221dc21c96dc6246c8a0974a7c91330ea9900222edbc986a561fa)
+![Eaton XV-313-10-C00-A00-2C — Touch panel XV-313, 24 V DC, 10.1 Inch, 2 x Ethernet, 1 x RS-232, 1 x RS-485, 1 x CAN, Linux, Capacitive multi touch, PLC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ab/abe7084740e1156dde5f66253a02102efd3d64eca0acbbe126447443d9e0d849.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-dfdc35871b3e203625daba6d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-programmable-displays-mcad-3d-models-xv-313-10-c00-a00-xc.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-displays-mcad-drawings-xv-313-10-c00-a00-xc.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

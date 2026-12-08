@@ -30,40 +30,44 @@ Manufacturer reference 1TQC163300E0042 identifies this switchboard or switchgear
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1TQC163300E0042 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0042&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0042&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the ReliaHome Specification Sheet - PCC2012, PCC2012W reference
+## What the equipment does
 
-ABB ReliaHome Specification Sheet - PCC2012, PCC2012W: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1TQC163300E0042.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use 1TQC163300E0042.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0042.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC163300E0042.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0042.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ReliaHome Specification Sheet - PCC2012, PCC2012W reference for?
+- Match ABB ReliaHome Specification Sheet - PCC2012, PCC2012W and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1TQC163300E0042.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for ReliaHome Specification Sheet - PCC2012, PCC2012W?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ReliaHome Specification Sheet - PCC2012, PCC2012W: 1TQC163300E0042.pdf (PDF).
 
-ABB reference 1TQC163300E0042. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0042&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0042&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0042&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1TQC163300E0042.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0042.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ReliaHome Specification Sheet - PCC2012, PCC2012W: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-reliahome-specification-sheet-pcc2012-pcc2012w-81d0f22c8f/1dd4e1282f73ab238840?asset=48306cc8757f2cb3660d97f4c10b2569846512e891ffbeae750dd81ee9409e76)
+![ABB ReliaHome Specification Sheet - PCC2012, PCC2012W: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fe/fe9b36a8073d5ecc0b4eb4a48929cc898e98ba215a7e1876ab0afaf766a08903.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-reliahome-specification-sheet-pcc2012-pcc2012w-81d0f22c8f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-reliahome-specification-sheet-pcc2012-pcc2012w-81d0f22c8f)
 
 - 1TQC163300E0042.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

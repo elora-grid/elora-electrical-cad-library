@@ -34,7 +34,7 @@ This reference covers the connection or accessory named in “E1.2/E1.3 III W TE
 - Available previews: 2 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,40 +46,39 @@ This reference covers the connection or accessory named in “E1.2/E1.3 III W TE
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0033&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp: 316 × 104.6 × 290 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0033&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E1.2/E1.3 III W TERMINALS ES UPPER reference
+## What the equipment does
 
-ABB E1.2/E1.3 III W TERMINALS ES UPPER: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0033.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 III W TERMINALS ES UPPER configuration named by ABB.
+Use 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 III W TERMINALS ES UPPER - UL configuration named by ABB.
+Use 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E1.2/E1.3 III W TERMINALS ES UPPER”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1.2/E1.3 III W TERMINALS ES UPPER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp has approximate model bounds of 316 × 104.6 × 290 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This reference covers the connection or accessory named in “E1.2/E1.3 III W TERMINALS ES UPPER - UL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1.2/E1.3 III W TERMINALS ES UPPER - UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp has approximate model bounds of 316 × 104.6 × 290 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E1.2/E1.3 III W TERMINALS ES UPPER reference for?
+- Match ABB E1.2/E1.3 III W TERMINALS ES UPPER and the exact source filename shown above.
+- Model envelope: 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp: 316 × 104.6 × 290 mm (approximate X × Y × Z bounds of the tessellated source model)
+- Model envelope: 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp: 316 × 104.6 × 290 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp — A; 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.dxf — A; 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp — A; 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E1.2/E1.3 III W TERMINALS ES UPPER”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E1.2/E1.3 III W TERMINALS ES UPPER?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB E1.2/E1.3 III W TERMINALS ES UPPER: 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp (STEP); 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.dxf (DXF); 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp (STEP); 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.dxf (DXF).
 
-ABB reference 1SDH001252R0033. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0033&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0033&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0033&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 III W TERMINALS ES UPPER - UL configuration named by ABB.
+Use 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E1.2/E1.3 III W TERMINALS ES UPPER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e1-2-e1-3-iii-w-terminals-es-upper-3e120692f4/afc260a4468a0af97acf?asset=afc260a4468a0af97acf28aeeabfb8c8d66cca6b4c3edfaf3abd7e640b2dde40&view=thumb&v=4a90c4df82f17f52)
+![ABB E1.2/E1.3 III W TERMINALS ES UPPER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/12/122d20759bcb6fe3b3bb272f40f29589d0f45704be03632082a426f7b07a8e80.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-2-e1-3-iii-w-terminals-es-upper-3e120692f4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -99,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001336R0033\_1PA\_001\_00\_E1.2\_III\_W\_TERMINALS\_ES\_UPPER\_UL.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

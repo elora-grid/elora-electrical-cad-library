@@ -31,7 +31,7 @@ Use the manufacturer configuration named EEX14RWAV2A0IS HAE Operator.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-EEX14RWAV2A0IS-HAE-Operator-STEP-3D-CAD-Block.zip is the original NHP Ele
 
 ## Preview
 
-![Steute EEX14RWAV2A0IS HAE Operator: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-eex14rwav2a0is-hae-operator-8367b77ca2/nhp-185770?asset=fbab01ec41664ca3fe53f6ec24d29fa0ca5076fe849f849281419aeacc21c93e&view=thumb&v=e908ec0923846565)
+![Steute EEX14RWAV2A0IS HAE Operator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/43/43ab2dc2aa363e92083b9b613449ff600cc8d23334055d68dff46b10d5e8d6c3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-eex14rwav2a0is-hae-operator-8367b77ca2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-eex14rwav2a0is-hae-operator-8367b77ca2)
 
 - Steute-EEX14RWAV2A0IS-HAE-Operator-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

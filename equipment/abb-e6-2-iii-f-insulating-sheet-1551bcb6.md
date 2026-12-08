@@ -30,7 +30,7 @@ Original STEP 3D geometry for E6.2 III F INSULATING SHEET; ABB document 1SDH0012
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for E6.2 III F INSULATING SHEET; ABB document 1SDH0012
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating E6.2 III F INSULATING SHEET in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 892.0 × 2.0 × 455.0 mm along its own X, Y and Z axes.
+Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stp for E6.2 III F INSULATING SHEET. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0368 revision - when checking a replacement.
+Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.dxf (revision -) to insert the supplied editable drawing into your layout. Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.3mf (revision -) to open the manufacturer package and select its exact named drawing. Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.igs (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stl (revision -) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E6.2 III F INSULATING SHEET”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001252R0368, revision -, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 892.0 × 2.0 × 455.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB E6.2 III F INSULATING SHEET and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stp — -; 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.dxf — -; 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.3mf — -; 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.igs — -; 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stl — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E6.2 III F INSULATING SHEET?
+### Which original files are supplied for E6.2 III F INSULATING SHEET?
 
-The acquired file is 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stp, document 1SDH001252R0368, revision -. The manufacturer source and pinned original link appear below.
+5 inspected originals for ABB E6.2 III F INSULATING SHEET: 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stp (STEP); 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.dxf (DXF); 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.3mf (3MF); 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.igs (IGES); 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stl (STL).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 892.0 × 2.0 × 455.0 mm along its own X, Y and Z axes. Use the installation requirements for E6.2 III F INSULATING SHEET and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0368&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0368&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stp for E6.2 III F INSULATING SHEET. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0368 revision - when checking a replacement.
+Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.dxf (revision -) to insert the supplied editable drawing into your layout. Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.3mf (revision -) to open the manufacturer package and select its exact named drawing. Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.igs (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stl (revision -) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB E6.2 III F INSULATING SHEET: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e6-2-iii-f-insulating-sheet-1551bcb6/original?asset=b4d267bb16e8221f8bc6ef5f93529a51786b1071b3427f02231050bfeeff9732&view=thumb&v=0e40a8a1ad63ba93)
+![ABB E6.2 III F INSULATING SHEET: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/94/9496f25b360f2cd733114088cf656a29bdafbb13131a0431c8bfd9b5a6c9e3f1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-2-iii-f-insulating-sheet-1551bcb6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1SDH001252R0368\_E6.2\_III\_F\_INSULATING\_SHEET\_AllCATPart.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named 1756OV32E.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,7 +41,7 @@ An enclosure houses equipment and its connections. Its construction provides the
 
 Use Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -51,7 +51,7 @@ Use Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg to insert the supplied editable
 
 ### Which original files are supplied for 1756OV32E?
 
-1 inspected original for Allen-Bradley 1756OV32E: Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for Allen-Bradley 1756OV32E: Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -61,11 +61,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Allen-Bradley 1756OV32E: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-1756ov32e-3ab28bbc0f/nhp-198626?asset=57af33b5970c9c197354052caf65e6ee95f437346de8632c32368731e36474e8)
+![Allen-Bradley 1756OV32E: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c6/c642b299f9678403148439ff231fff0f75e0465540e5bed1c93ae7a2c6901f4a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1756ov32e-3ab28bbc0f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Allen-Bradley-1756OV32E-DWG-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

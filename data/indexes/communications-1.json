@@ -26,30 +26,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/westermo-lynx-5612-e-f4g-t8g-lv.json"
     },
     {
-      "id": "ad-comm",
-      "name": "Communications Products CAD package",
-      "manufacturer": "AutomationDirect",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/ad-comm",
-      "recordPath": "equipment/ad-comm.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ad-comm.json"
-    },
-    {
-      "id": "ad-seslvpn",
-      "name": "Stride VPN CAD package",
-      "manufacturer": "AutomationDirect",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/ad-seslvpn",
-      "recordPath": "equipment/ad-seslvpn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ad-seslvpn.json"
-    },
-    {
       "id": "hubbell-drawings",
       "name": "Hubbell communications customer drawings",
       "manufacturer": "Hubbell",
@@ -60,6 +36,118 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/hubbell-drawings",
       "recordPath": "equipment/hubbell-drawings.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hubbell-drawings.json"
+    },
+    {
+      "id": "market-belden-engineering-sources",
+      "name": "Belden industrial communications catalogue and drawing sources",
+      "manufacturer": "Belden",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-belden-engineering-sources",
+      "recordPath": "equipment/market-belden-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-belden-engineering-sources.json"
+    },
+    {
+      "id": "market-brainboxes-engineering-sources",
+      "name": "Brainboxes industrial communications catalogue and drawing sources",
+      "manufacturer": "Brainboxes",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-brainboxes-engineering-sources",
+      "recordPath": "equipment/market-brainboxes-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-brainboxes-engineering-sources.json"
+    },
+    {
+      "id": "market-deron-engineering-sources",
+      "name": "DERON industrial communications catalogue and drawing sources",
+      "manufacturer": "DERON",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-deron-engineering-sources",
+      "recordPath": "equipment/market-deron-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-deron-engineering-sources.json"
+    },
+    {
+      "id": "market-netsok-engineering-sources",
+      "name": "NETSOK industrial communications catalogue and drawing sources",
+      "manufacturer": "NETSOK",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-netsok-engineering-sources",
+      "recordPath": "equipment/market-netsok-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-netsok-engineering-sources.json"
+    },
+    {
+      "id": "mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af",
+      "name": "HMS Anybus Communicator EtherNet/IP to PROFIBUS DP",
+      "manufacturer": "Anybus",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af",
+      "recordPath": "equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af.json"
+    },
+    {
+      "id": "mfr-ewon-remote-access-cosy-plus-ethernet-d1748ee749",
+      "name": "Remote Access Cosy Plus Ethernet",
+      "manufacturer": "Ewon",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-ewon-remote-access-cosy-plus-ethernet-d1748ee749",
+      "recordPath": "equipment/mfr-ewon-remote-access-cosy-plus-ethernet-d1748ee749.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-ewon-remote-access-cosy-plus-ethernet-d1748ee749.json"
+    },
+    {
+      "id": "mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c",
+      "name": "HMS Anybus Communicator EtherNet/IP to EtherNet/IP",
+      "manufacturer": "Anybus",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c",
+      "recordPath": "equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c.json"
+    },
+    {
+      "id": "mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5",
+      "name": "Remote Access Cosy Plus WiFi",
+      "manufacturer": "Ewon",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5",
+      "recordPath": "equipment/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-category-5e-ethernet-cables-b3a4b5e9eb",
+      "name": "Category 5e Ethernet Cables",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "drawingNumber": "Category 5e Ethernet Cables",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-category-5e-ethernet-cables-b3a4b5e9eb",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-category-5e-ethernet-cables-b3a4b5e9eb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-category-5e-ethernet-cables-b3a4b5e9eb.json"
+    },
+    {
+      "id": "mfr-anybus-hms-anybus-wireless-bolt-ii-87d8f3abf4",
+      "name": "HMS Anybus Wireless Bolt II",
+      "manufacturer": "Anybus",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-anybus-hms-anybus-wireless-bolt-ii-87d8f3abf4",
+      "recordPath": "equipment/mfr-anybus-hms-anybus-wireless-bolt-ii-87d8f3abf4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-anybus-hms-anybus-wireless-bolt-ii-87d8f3abf4.json"
+    },
+    {
+      "id": "s-c-electric-communication-control-units-ca62b1a900",
+      "name": "Communication & Control Units",
+      "manufacturer": "S&C Electric",
+      "drawingNumber": "Communication & Control Units",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/s-c-electric-communication-control-units-ca62b1a900",
+      "recordPath": "equipment/s-c-electric-communication-control-units-ca62b1a900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/s-c-electric-communication-control-units-ca62b1a900.json"
     },
     {
       "id": "europe-lovato-exccon02",
@@ -73,6 +161,54 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-lovato-exccon02",
       "recordPath": "equipment/europe-lovato-exccon02.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-lovato-exccon02.json"
+    },
+    {
+      "id": "mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531",
+      "name": "10 ethernet jumper for modules LAN PowerLogic T300",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531",
+      "recordPath": "equipment/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531.json"
+    },
+    {
+      "id": "victron-energy-article-bpp900450110",
+      "name": "BPP900450110 — Cerbo GX MK2",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900450110",
+      "recordPath": "equipment/victron-energy-article-bpp900450110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900450110.json"
+    },
+    {
+      "id": "victron-energy-article-bpp900451130",
+      "name": "BPP900451130 — Cerbo GX MK3",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900451130",
+      "recordPath": "equipment/victron-energy-article-bpp900451130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900451130.json"
+    },
+    {
+      "id": "victron-energy-article-bpp900451100",
+      "name": "BPP900451100 — Cerbo GX MK2",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900451100",
+      "recordPath": "equipment/victron-energy-article-bpp900451100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900451100.json"
     },
     {
       "id": "uk-dse-dse8003-mkii",
@@ -97,6 +233,16 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/uk-dse-dse857.json"
     },
     {
+      "id": "schweitzer-engineering-laboratories-sel-2401-satellite-synchronized-clock-cc70c67314",
+      "name": "SEL-2401 Satellite-Synchronized Clock",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "drawingNumber": "SEL-2401 Satellite-Synchronized Clock",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-sel-2401-satellite-synchronized-clock-cc70c67314",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-2401-satellite-synchronized-clock-cc70c67314.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-2401-satellite-synchronized-clock-cc70c67314.json"
+    },
+    {
       "id": "uk-dse-dse890-mkii",
       "name": "DSE890 MKII wiring CAD",
       "manufacturer": "Deep Sea Electronics",
@@ -106,6 +252,16 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/uk-dse-dse890-mkii",
       "recordPath": "equipment/uk-dse-dse890-mkii.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/uk-dse-dse890-mkii.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-2407-satellite-synchronized-clock-861ad818d1",
+      "name": "SEL-2407 Satellite-Synchronized Clock",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "drawingNumber": "SEL-2407 Satellite-Synchronized Clock",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-sel-2407-satellite-synchronized-clock-861ad818d1",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-2407-satellite-synchronized-clock-861ad818d1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-2407-satellite-synchronized-clock-861ad818d1.json"
     },
     {
       "id": "uk-dse-dse892",
@@ -119,44 +275,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/uk-dse-dse892.json"
     },
     {
-      "id": "schweitzer-engineering-laboratories-category-5e-ethernet-cables-b3a4b5e9eb",
-      "name": "Category 5e Ethernet Cables",
-      "manufacturer": "Schweitzer Engineering Laboratories",
-      "drawingNumber": "Category 5e Ethernet Cables",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-category-5e-ethernet-cables-b3a4b5e9eb",
-      "recordPath": "equipment/schweitzer-engineering-laboratories-category-5e-ethernet-cables-b3a4b5e9eb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-category-5e-ethernet-cables-b3a4b5e9eb.json"
-    },
-    {
-      "id": "s-c-electric-communication-control-units-ca62b1a900",
-      "name": "Communication & Control Units",
-      "manufacturer": "S&C Electric",
-      "drawingNumber": "Communication & Control Units",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/s-c-electric-communication-control-units-ca62b1a900",
-      "recordPath": "equipment/s-c-electric-communication-control-units-ca62b1a900.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/s-c-electric-communication-control-units-ca62b1a900.json"
-    },
-    {
-      "id": "schweitzer-engineering-laboratories-sel-2401-satellite-synchronized-clock-cc70c67314",
-      "name": "SEL-2401 Satellite-Synchronized Clock",
-      "manufacturer": "Schweitzer Engineering Laboratories",
-      "drawingNumber": "SEL-2401 Satellite-Synchronized Clock",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-sel-2401-satellite-synchronized-clock-cc70c67314",
-      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-2401-satellite-synchronized-clock-cc70c67314.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-2401-satellite-synchronized-clock-cc70c67314.json"
-    },
-    {
-      "id": "schweitzer-engineering-laboratories-sel-2407-satellite-synchronized-clock-861ad818d1",
-      "name": "SEL-2407 Satellite-Synchronized Clock",
-      "manufacturer": "Schweitzer Engineering Laboratories",
-      "drawingNumber": "SEL-2407 Satellite-Synchronized Clock",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-sel-2407-satellite-synchronized-clock-861ad818d1",
-      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-2407-satellite-synchronized-clock-861ad818d1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-2407-satellite-synchronized-clock-861ad818d1.json"
+      "id": "danfoss-article-181b0492",
+      "name": "181B0492 — OPT-E9-V:2-port ethernet",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-181b0492",
+      "recordPath": "equipment/danfoss-article-181b0492.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-181b0492.json"
     },
     {
       "id": "schweitzer-engineering-laboratories-sel-2488-satellite-synchronized-network-clock-ff944e8ca4",
@@ -167,6 +294,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-sel-2488-satellite-synchronized-network-clock-ff944e8ca4",
       "recordPath": "equipment/schweitzer-engineering-laboratories-sel-2488-satellite-synchronized-network-clock-ff944e8ca4.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-2488-satellite-synchronized-network-clock-ff944e8ca4.json"
+    },
+    {
+      "id": "ad-comm",
+      "name": "Communications Products CAD package",
+      "manufacturer": "AutomationDirect",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/ad-comm",
+      "recordPath": "equipment/ad-comm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ad-comm.json"
     },
     {
       "id": "schweitzer-engineering-laboratories-sel-2725-five-port-ethernet-switch-39bc1c3453",
@@ -287,6 +426,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-sel-2820-multimode-fiber-optic-eia-485-transceivers-45b31445d9",
       "recordPath": "equipment/schweitzer-engineering-laboratories-sel-2820-multimode-fiber-optic-eia-485-transceivers-45b31445d9.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-2820-multimode-fiber-optic-eia-485-transceivers-45b31445d9.json"
+    },
+    {
+      "id": "ad-seslvpn",
+      "name": "Stride VPN CAD package",
+      "manufacturer": "AutomationDirect",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/ad-seslvpn",
+      "recordPath": "equipment/ad-seslvpn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ad-seslvpn.json"
     },
     {
       "id": "schweitzer-engineering-laboratories-sel-2824-multimode-fiber-optic-eia-485-transceivers-2cc5f9710f",
@@ -419,6 +570,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-3094-interface-converter-ce3a795f81.json"
     },
     {
+      "id": "victron-energy-article-bpp900450100",
+      "name": "BPP900450100 — Cerbo GX",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900450100",
+      "recordPath": "equipment/victron-energy-article-bpp900450100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900450100.json"
+    },
+    {
       "id": "schweitzer-engineering-laboratories-sel-3390s8-serial-adapter-card-2356604e7c",
       "name": "SEL-3390S8 Serial Adapter Card",
       "manufacturer": "Schweitzer Engineering Laboratories",
@@ -477,6 +640,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/schweitzer-engineering-laboratories-sel-3620-ethernet-security-gateway-755b0cdae4",
       "recordPath": "equipment/schweitzer-engineering-laboratories-sel-3620-ethernet-security-gateway-755b0cdae4.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-3620-ethernet-security-gateway-755b0cdae4.json"
+    },
+    {
+      "id": "victron-energy-article-ass030140030",
+      "name": "ASS030140030 — Interface MK3-USB-C (VE.Bus to USB-C)",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-ass030140030",
+      "recordPath": "equipment/victron-energy-article-ass030140030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-ass030140030.json"
     },
     {
       "id": "schweitzer-engineering-laboratories-sel-9220-fiber-optic-adapter-for-sel-300-series-relays-c4d01b5d56",
@@ -559,414 +733,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-c809-9-m-single-mode-fiber-optic-cables-1b0ec30642.json"
     },
     {
-      "id": "abb-drawing-ud-2104551-xrcg4-2103329-bd-comm1-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-7615bf042a",
-      "name": "Drawing - UD - 2104551 - XRCG4 (2103329 BD) COMM1 (RS-485) w/FCU power & UCI2 (RS-485) to Airlink Raven XT radio (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104551",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-ud-2104551-xrcg4-2103329-bd-comm1-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-7615bf042a",
-      "recordPath": "equipment/abb-drawing-ud-2104551-xrcg4-2103329-bd-comm1-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-7615bf042a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-drawing-ud-2104551-xrcg4-2103329-bd-comm1-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-7615bf042a.json"
-    },
-    {
-      "id": "abb-drawing-ud-2104552-xrcg4-2103329-bd-comm2-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-5333933c04",
-      "name": "Drawing - UD - 2104552 - XRCG4 (2103329 BD) COMM2 (RS-485) w/FCU power &UCI2 (RS-485) to Airlink Raven XT radio (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104552",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-ud-2104552-xrcg4-2103329-bd-comm2-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-5333933c04",
-      "recordPath": "equipment/abb-drawing-ud-2104552-xrcg4-2103329-bd-comm2-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-5333933c04.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-drawing-ud-2104552-xrcg4-2103329-bd-comm2-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-5333933c04.json"
-    },
-    {
-      "id": "abb-user-drawing-2101641-microflo-w-communication-terminal-board-to-freewave-radio-rs-232-0673b93ae1",
-      "name": "User drawing - 2101641- MicroFLO w/ Communication Terminal Board to Freewave Radio (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2101641",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2101641-microflo-w-communication-terminal-board-to-freewave-radio-rs-232-0673b93ae1",
-      "recordPath": "equipment/abb-user-drawing-2101641-microflo-w-communication-terminal-board-to-freewave-radio-rs-232-0673b93ae1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2101641-microflo-w-communication-terminal-board-to-freewave-radio-rs-232-0673b93ae1.json"
-    },
-    {
-      "id": "abb-user-drawing-2101642-microflo-w-o-communication-terminal-board-to-freewave-radio-rs-232-1c4de13385",
-      "name": "User drawing - 2101642 - MicroFLO w/o Communication Terminal Board to Freewave Radio (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2101642",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2101642-microflo-w-o-communication-terminal-board-to-freewave-radio-rs-232-1c4de13385",
-      "recordPath": "equipment/abb-user-drawing-2101642-microflo-w-o-communication-terminal-board-to-freewave-radio-rs-232-1c4de13385.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2101642-microflo-w-o-communication-terminal-board-to-freewave-radio-rs-232-1c4de13385.json"
-    },
-    {
-      "id": "abb-user-drawing-2101978-xrc-comm-1-2100355-bd-to-mds-transnet-900-radio-rs485-8eb5f70e1e",
-      "name": "User drawing - 2101978 - XRC Comm 1 (2100355 BD) to MDS Transnet 900 Radio (RS485)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2101978",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2101978-xrc-comm-1-2100355-bd-to-mds-transnet-900-radio-rs485-8eb5f70e1e",
-      "recordPath": "equipment/abb-user-drawing-2101978-xrc-comm-1-2100355-bd-to-mds-transnet-900-radio-rs485-8eb5f70e1e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2101978-xrc-comm-1-2100355-bd-to-mds-transnet-900-radio-rs485-8eb5f70e1e.json"
-    },
-    {
-      "id": "abb-user-drawing-2101979-xrc-comm-2-2100355-bd-to-mds-transnet-900-radio-rs485-bd5c9839cf",
-      "name": "User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2101979",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2101979-xrc-comm-2-2100355-bd-to-mds-transnet-900-radio-rs485-bd5c9839cf",
-      "recordPath": "equipment/abb-user-drawing-2101979-xrc-comm-2-2100355-bd-to-mds-transnet-900-radio-rs485-bd5c9839cf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2101979-xrc-comm-2-2100355-bd-to-mds-transnet-900-radio-rs485-bd5c9839cf.json"
-    },
-    {
-      "id": "abb-user-drawing-2102200-xrc-6490-6790-6890-comm-2-2100355-bd-to-mds-radio-2310-4310-4710-9710b-a4edb9e17e",
-      "name": "User drawing - 2102200 - XRC 6490/6790/6890 Comm 2 (2100355 BD) to MDS Radio 2310/4310/4710/9710B/9810 (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2102200",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2102200-xrc-6490-6790-6890-comm-2-2100355-bd-to-mds-radio-2310-4310-4710-9710b-a4edb9e17e",
-      "recordPath": "equipment/abb-user-drawing-2102200-xrc-6490-6790-6890-comm-2-2100355-bd-to-mds-radio-2310-4310-4710-9710b-a4edb9e17e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2102200-xrc-6490-6790-6890-comm-2-2100355-bd-to-mds-radio-2310-4310-4710-9710b-a4edb9e17e.json"
-    },
-    {
-      "id": "abb-user-drawing-2102914-uc12-w-ext-continuous-pwr-to-mds-radio-2310-4310-4710-9710b-9810-w-swi-055b2b2b95",
-      "name": "User drawing - 2102914 - UC12 w/ EXT Continuous PWR to MDS Radio 2310/4310/4710/9710B/9810 w/ Switched PWR (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2102914",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2102914-uc12-w-ext-continuous-pwr-to-mds-radio-2310-4310-4710-9710b-9810-w-swi-055b2b2b95",
-      "recordPath": "equipment/abb-user-drawing-2102914-uc12-w-ext-continuous-pwr-to-mds-radio-2310-4310-4710-9710b-9810-w-swi-055b2b2b95.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2102914-uc12-w-ext-continuous-pwr-to-mds-radio-2310-4310-4710-9710b-9810-w-swi-055b2b2b95.json"
-    },
-    {
-      "id": "abb-user-drawing-2102917-uc12-w-ext-switched-pwr-to-freewave-radio-dgr09rfs-rev-ae-ah-fgrio-m-s-df562177fa",
-      "name": "User drawing - 2102917 - UC12 w/ EXT Switched PWR to Freewave Radio DGR09RFS Rev AE/AH FGRIO-M/S (RS-232) (rev. AC)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2102917",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2102917-uc12-w-ext-switched-pwr-to-freewave-radio-dgr09rfs-rev-ae-ah-fgrio-m-s-df562177fa",
-      "recordPath": "equipment/abb-user-drawing-2102917-uc12-w-ext-switched-pwr-to-freewave-radio-dgr09rfs-rev-ae-ah-fgrio-m-s-df562177fa.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2102917-uc12-w-ext-switched-pwr-to-freewave-radio-dgr09rfs-rev-ae-ah-fgrio-m-s-df562177fa.json"
-    },
-    {
-      "id": "abb-user-drawing-2102930-xfc-comm-1-2100204-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-a22c4273d0",
-      "name": "User drawing - 2102930 - XFC Comm 1 (2100204 BD) w/ FCU PWR and UCI2 (RS-485) to MDS 2310/4310/4710/9710B/9810 Radio (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2102930",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2102930-xfc-comm-1-2100204-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-a22c4273d0",
-      "recordPath": "equipment/abb-user-drawing-2102930-xfc-comm-1-2100204-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-a22c4273d0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2102930-xfc-comm-1-2100204-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-a22c4273d0.json"
-    },
-    {
-      "id": "abb-user-drawing-2102931-xfc-comm-2-2100204-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-fcde126c78",
-      "name": "User drawing - 2102931 - XFC Comm 2 (2100204 BD) w/ FCU PWR and UCI2 (RS-485) to MDS 2310/4310/4710/9710B/9810 Radio (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2102931",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2102931-xfc-comm-2-2100204-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-fcde126c78",
-      "recordPath": "equipment/abb-user-drawing-2102931-xfc-comm-2-2100204-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-fcde126c78.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2102931-xfc-comm-2-2100204-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-fcde126c78.json"
-    },
-    {
-      "id": "abb-user-drawing-2102932-xfc-comm-1-2100355-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-62e557ceb9",
-      "name": "User drawing - 2102932 - XFC Comm 1 (2100355 BD) w/ FCU PWR and UCI2 (RS-485) to MDS 2310/4310/4710/9710B/9810 Radio (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2102932",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2102932-xfc-comm-1-2100355-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-62e557ceb9",
-      "recordPath": "equipment/abb-user-drawing-2102932-xfc-comm-1-2100355-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-62e557ceb9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2102932-xfc-comm-1-2100355-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-62e557ceb9.json"
-    },
-    {
-      "id": "abb-user-drawing-2102933-xfc-comm-2-2100355-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-478c92b512",
-      "name": "User drawing - 2102933 - XFC Comm 2 (2100355 BD) w/ FCU PWR and UCI2 (RS-485) to MDS 2310/4310/4710/9710B/9810 Radio (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2102933",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2102933-xfc-comm-2-2100355-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-478c92b512",
-      "recordPath": "equipment/abb-user-drawing-2102933-xfc-comm-2-2100355-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-478c92b512.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2102933-xfc-comm-2-2100355-bd-w-fcu-pwr-and-uci2-rs-485-to-mds-2310-4310-4710-478c92b512.json"
-    },
-    {
-      "id": "abb-user-drawing-2104141-xrc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-aa-c69414909c",
-      "name": "User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104141",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104141-xrc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-aa-c69414909c",
-      "recordPath": "equipment/abb-user-drawing-2104141-xrc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-aa-c69414909c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104141-xrc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-aa-c69414909c.json"
-    },
-    {
-      "id": "abb-user-drawing-2104142-xrc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-aa-baa9431b63",
-      "name": "User drawing - 2104142 - XRC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AA)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104142",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104142-xrc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-aa-baa9431b63",
-      "recordPath": "equipment/abb-user-drawing-2104142-xrc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-aa-baa9431b63.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104142-xrc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-aa-baa9431b63.json"
-    },
-    {
-      "id": "abb-user-drawing-2104143-microflo-com-to-airlink-raven-xt-radio-rs-232-rev-aa-5c488ab568",
-      "name": "User drawing - 2104143 - microFLO Com to Airlink Raven XT Radio RS-232 (rev. AA)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104143",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104143-microflo-com-to-airlink-raven-xt-radio-rs-232-rev-aa-5c488ab568",
-      "recordPath": "equipment/abb-user-drawing-2104143-microflo-com-to-airlink-raven-xt-radio-rs-232-rev-aa-5c488ab568.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104143-microflo-com-to-airlink-raven-xt-radio-rs-232-rev-aa-5c488ab568.json"
-    },
-    {
-      "id": "abb-user-drawing-2104222-xfc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-ab-129a1a3ca0",
-      "name": "User drawing - 2104222 - XFC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AB)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104222",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104222-xfc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-ab-129a1a3ca0",
-      "recordPath": "equipment/abb-user-drawing-2104222-xfc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-ab-129a1a3ca0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104222-xfc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-ab-129a1a3ca0.json"
-    },
-    {
-      "id": "abb-user-drawing-2104223-xfc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-ab-0bca544650",
-      "name": "User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104223",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104223-xfc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-ab-0bca544650",
-      "recordPath": "equipment/abb-user-drawing-2104223-xfc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-ab-0bca544650.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104223-xfc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-ab-0bca544650.json"
-    },
-    {
-      "id": "abb-user-drawing-2104331-uflo-w-rs-485-com-term-bd-w-fcu-pwr-uci2-rs-485-to-mds-4710-9710b-9810-e6540a804a",
-      "name": "User drawing - 2104331 - UFLO W/RS-485 COM TERM BD W\\FCU PWR & UCI2 (RS-485) TO MDS 4710/9710B/9810 RADIO (RS-232)(Rev. AA)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104331",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104331-uflo-w-rs-485-com-term-bd-w-fcu-pwr-uci2-rs-485-to-mds-4710-9710b-9810-e6540a804a",
-      "recordPath": "equipment/abb-user-drawing-2104331-uflo-w-rs-485-com-term-bd-w-fcu-pwr-uci2-rs-485-to-mds-4710-9710b-9810-e6540a804a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104331-uflo-w-rs-485-com-term-bd-w-fcu-pwr-uci2-rs-485-to-mds-4710-9710b-9810-e6540a804a.json"
-    },
-    {
-      "id": "abb-user-drawing-2104576-uflo-g4-2104356-board-comm1-to-mds-4710-9710b-9810-radio-rs-232-edbee3265a",
-      "name": "User drawing - 2104576-UFLO G4 (2104356) BOARD COMM1 TO MDS 4710/9710B/9810 RADIO (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104576",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104576-uflo-g4-2104356-board-comm1-to-mds-4710-9710b-9810-radio-rs-232-edbee3265a",
-      "recordPath": "equipment/abb-user-drawing-2104576-uflo-g4-2104356-board-comm1-to-mds-4710-9710b-9810-radio-rs-232-edbee3265a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104576-uflo-g4-2104356-board-comm1-to-mds-4710-9710b-9810-radio-rs-232-edbee3265a.json"
-    },
-    {
-      "id": "abb-user-drawing-2104580-uflo-g4-2104356-board-comm1-to-mds-transnet-900-radio-rs-232-19ca8c1dcc",
-      "name": "User drawing - 2104580-UFLO G4 (2104356) BOARD COMM1 TO MDS TRANSNET 900 RADIO (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104580",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104580-uflo-g4-2104356-board-comm1-to-mds-transnet-900-radio-rs-232-19ca8c1dcc",
-      "recordPath": "equipment/abb-user-drawing-2104580-uflo-g4-2104356-board-comm1-to-mds-transnet-900-radio-rs-232-19ca8c1dcc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104580-uflo-g4-2104356-board-comm1-to-mds-transnet-900-radio-rs-232-19ca8c1dcc.json"
-    },
-    {
-      "id": "abb-user-drawing-2104583-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-transnet-900-radio-rs-485-799098ff90",
-      "name": "User drawing - 2104583-uFLO G4 OPT1 I/O (2104395 BOARD) COMM2 TO MDS TRANSNET 900 RADIO (RS-485)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104583",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104583-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-transnet-900-radio-rs-485-799098ff90",
-      "recordPath": "equipment/abb-user-drawing-2104583-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-transnet-900-radio-rs-485-799098ff90.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2104583-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-transnet-900-radio-rs-485-799098ff90.json"
-    },
-    {
-      "id": "abb-user-drawing-2105141-xrcg4-2103329-bd-to-1410-tropos-bridge-or-router-via-ethernet-with-poe-cdc6bf39af",
-      "name": "User drawing - 2105141 - XRCG4 (2103329 BD) to 1410 Tropos bridge or router via Ethernet with POE injector (rev AA)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2105141",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2105141-xrcg4-2103329-bd-to-1410-tropos-bridge-or-router-via-ethernet-with-poe-cdc6bf39af",
-      "recordPath": "equipment/abb-user-drawing-2105141-xrcg4-2103329-bd-to-1410-tropos-bridge-or-router-via-ethernet-with-poe-cdc6bf39af.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2105141-xrcg4-2103329-bd-to-1410-tropos-bridge-or-router-via-ethernet-with-poe-cdc6bf39af.json"
-    },
-    {
-      "id": "abb-user-drawing-2105142-xrcg4-2103329-bd-to-1410-haz-tropos-bridge-or-router-via-ethernet-with-cc1f411aa2",
-      "name": "User drawing - 2105142 - XRCG4 (2103329 BD) to 1410-HAZ Tropos bridge or router via Ethernet with POE injector (rev AA)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2105142",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2105142-xrcg4-2103329-bd-to-1410-haz-tropos-bridge-or-router-via-ethernet-with-cc1f411aa2",
-      "recordPath": "equipment/abb-user-drawing-2105142-xrcg4-2103329-bd-to-1410-haz-tropos-bridge-or-router-via-ethernet-with-cc1f411aa2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2105142-xrcg4-2103329-bd-to-1410-haz-tropos-bridge-or-router-via-ethernet-with-cc1f411aa2.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-2104356-board-comm1-to-mds-transnet-900-radio-rs-485-b98c596d7b",
-      "name": "User drawing - uFLO G4 (2104356) BOARD COMM1 TO MDS TRANSNET 900 RADIO (RS-485)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104582",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-2104356-board-comm1-to-mds-transnet-900-radio-rs-485-b98c596d7b",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-2104356-board-comm1-to-mds-transnet-900-radio-rs-485-b98c596d7b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-2104356-board-comm1-to-mds-transnet-900-radio-rs-485-b98c596d7b.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-freewave-radio-rs-232-6eb8481a08",
-      "name": "User drawing - uFLO G4 OPT1 I/O (2104395 BOARD) COMM2 TO FREEWAVE RADIO (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104570",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-freewave-radio-rs-232-6eb8481a08",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-freewave-radio-rs-232-6eb8481a08.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-freewave-radio-rs-232-6eb8481a08.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-freewave-radio-rs-485-979d018e41",
-      "name": "User drawing - uFLO G4 OPT1 I/O (2104395 BOARD) COMM2 TO FREEWAVE RADIO (RS-485)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104572",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-freewave-radio-rs-485-979d018e41",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-freewave-radio-rs-485-979d018e41.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-freewave-radio-rs-485-979d018e41.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-485-a148e6e885",
-      "name": "User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104571",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-485-a148e6e885",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-485-a148e6e885.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-485-a148e6e885.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-232-4d7352a9df",
-      "name": "User drawing -uFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104569",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-232-4d7352a9df",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-232-4d7352a9df.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-232-4d7352a9df.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-comm-enclosure-to-g4-microflo-comm1-w-fcu-pwr-uci2-rs-485-to-mds-4710-8ab4a0644a",
-      "name": "User drawing -uFLO G4 COMM ENCLOSURE TO G4 MICROFLO COMM1 W\\FCU PWR & UCI2 (RS-485) TO MDS 4710/9710B/9810 RADIO (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104578",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-comm-enclosure-to-g4-microflo-comm1-w-fcu-pwr-uci2-rs-485-to-mds-4710-8ab4a0644a",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-comm-enclosure-to-g4-microflo-comm1-w-fcu-pwr-uci2-rs-485-to-mds-4710-8ab4a0644a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-comm-enclosure-to-g4-microflo-comm1-w-fcu-pwr-uci2-rs-485-to-mds-4710-8ab4a0644a.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-comm-enclosure-to-g4-microflo-comm2-w-fcu-pwr-uci2-rs-485-to-mds-4710-f17288738d",
-      "name": "User drawing -uFLO G4 COMM ENCLOSURE TO G4 MICROFLO COMM2 W\\FCU PWR & UCI2 (RS-485) TO MDS 4710/9710B/9810 RADIO (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104579",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-comm-enclosure-to-g4-microflo-comm2-w-fcu-pwr-uci2-rs-485-to-mds-4710-f17288738d",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-comm-enclosure-to-g4-microflo-comm2-w-fcu-pwr-uci2-rs-485-to-mds-4710-f17288738d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-comm-enclosure-to-g4-microflo-comm2-w-fcu-pwr-uci2-rs-485-to-mds-4710-f17288738d.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-4710-9710b-9810-radio-rs-232-68748a27a1",
-      "name": "User drawing -uFLO G4 OPT1 I/O (2104395 BOARD) COMM2 TO MDS 4710/9710B/9810 RADIO (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104577",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-4710-9710b-9810-radio-rs-232-68748a27a1",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-4710-9710b-9810-radio-rs-232-68748a27a1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-4710-9710b-9810-radio-rs-232-68748a27a1.json"
-    },
-    {
-      "id": "abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-transnet-900-radio-rs-232-2c03ee9f7d",
-      "name": "User drawing -uFLO G4 OPT1 I/O (2104395 BOARD) COMM2 TO MDS TRANSNET 900 RADIO (RS-232)",
-      "manufacturer": "ABB",
-      "drawingNumber": "UD/2104581",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-transnet-900-radio-rs-232-2c03ee9f7d",
-      "recordPath": "equipment/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-transnet-900-radio-rs-232-2c03ee9f7d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-uflo-g4-opt1-i-o-2104395-board-comm2-to-mds-transnet-900-radio-rs-232-2c03ee9f7d.json"
-    },
-    {
-      "id": "mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531",
-      "name": "10 ethernet jumper for modules LAN PowerLogic T300",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531",
-      "recordPath": "equipment/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-10-ethernet-jumper-for-modules-lan-powerlogic-t300-8948aab531.json"
-    },
-    {
       "id": "mfr-socomec-diris-a-40-rs485-ethernet-041c0c2748",
       "name": "Diris A 40 RS485 Ethernet",
       "manufacturer": "Socomec",
@@ -976,6 +742,30 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-socomec-diris-a-40-rs485-ethernet-041c0c2748",
       "recordPath": "equipment/mfr-socomec-diris-a-40-rs485-ethernet-041c0c2748.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-socomec-diris-a-40-rs485-ethernet-041c0c2748.json"
+    },
+    {
+      "id": "danfoss-article-130b1100",
+      "name": "130B1100 — VLT® Profibus DP V1 MCA 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1100",
+      "recordPath": "equipment/danfoss-article-130b1100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1100.json"
+    },
+    {
+      "id": "lovato-order-66ce117d604ed517a003c497",
+      "name": "EXM1013 — Expansion module EXM... type, interface Ethernet for DMG 300",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-66ce117d604ed517a003c497",
+      "recordPath": "equipment/lovato-order-66ce117d604ed517a003c497.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-66ce117d604ed517a003c497.json"
     },
     {
       "id": "mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462",
@@ -988,6 +778,32 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462",
       "recordPath": "equipment/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-controller-m221-24io-ethernet-compact-3da2dc4462.json"
+    },
+    {
+      "id": "lovato-order-75afbbec4d05e416c10b8833",
+      "name": "LPCD06 — RJ45 interface, Ethernet connection type",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-75afbbec4d05e416c10b8833",
+      "recordPath": "equipment/lovato-order-75afbbec4d05e416c10b8833.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-75afbbec4d05e416c10b8833.json"
+    },
+    {
+      "id": "lovato-order-f49972d3c9c19e5f5088ef4e",
+      "name": "EXP1013 — Expansion module EXP... type, interface Ethernet (for DMG 800, DMG 900... and DMG 900 T...)",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f49972d3c9c19e5f5088ef4e",
+      "recordPath": "equipment/lovato-order-f49972d3c9c19e5f5088ef4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f49972d3c9c19e5f5088ef4e.json"
     },
     {
       "id": "mfr-allen-bradley-1585-ethernet-media-accessory-592bf176b7",
@@ -1181,6 +997,28 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-electro-relay-ethernet-dc-4ec1cacee1.json"
     },
     {
+      "id": "mennekes-article-310530",
+      "name": "310530 — eMobility-Gateway Professional+ gs",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-310530",
+      "recordPath": "equipment/mennekes-article-310530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-310530.json"
+    },
+    {
+      "id": "mennekes-article-310531",
+      "name": "310531 — eMobility-Gateway Professional+ vl",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-310531",
+      "recordPath": "equipment/mennekes-article-310531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-310531.json"
+    },
+    {
       "id": "mfr-schneider-electric-enerlin-x-if-ife-ethernet-com-modbus-tcp-ip-2dfb9b61ab",
       "name": "Enerlin'X IF - IFE-Ethernet com Modbus TCP/IP",
       "manufacturer": "Schneider Electric",
@@ -1264,6 +1102,19 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f.json"
     },
     {
+      "id": "lovato-order-e4ae539600bf9ed5a31752ba",
+      "name": "LRHA10 — HMI operator panel 10.1'' TFT LCD display, 24VDC, Ports Ethernet, RS232/RS485/RS422, USB",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e4ae539600bf9ed5a31752ba",
+      "recordPath": "equipment/lovato-order-e4ae539600bf9ed5a31752ba.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e4ae539600bf9ed5a31752ba.json"
+    },
+    {
       "id": "mfr-schneider-electric-interface-modules-modicon-otb-with-integrated-i-o-ethernet-modbus-tcp-73997d2daa",
       "name": "Interface modules Modicon OTB with integrated I/O - Ethernet Modbus/TCP",
       "manufacturer": "Schneider Electric",
@@ -1286,6 +1137,39 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed",
       "recordPath": "equipment/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-masterpact-mtz-eife-embedded-ethernet-module-with-accessories-kit-for-masterpact-mtz2-65706420ed.json"
+    },
+    {
+      "id": "mennekes-article-18625",
+      "name": "18625 — MENNEKES Konfigurationskabel",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18625",
+      "recordPath": "equipment/mennekes-article-18625.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18625.json"
+    },
+    {
+      "id": "mennekes-article-30711",
+      "name": "30711 — AMTRON® RFID Karten 5x Master",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-30711",
+      "recordPath": "equipment/mennekes-article-30711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-30711.json"
+    },
+    {
+      "id": "mennekes-article-30712",
+      "name": "30712 — AMTRON® RFID Karten 10x User",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-30712",
+      "recordPath": "equipment/mennekes-article-30712.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-30712.json"
     },
     {
       "id": "mfr-schneider-electric-modicon-m172-performance-blind-28-i-os-ethernet-modbus-473cf912f5",
@@ -1579,6 +1463,19 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1783-mmx8ta-9fe52ae24c.json"
     },
     {
+      "id": "lovato-order-f81ca5b1efdcc579c3ae9fd8",
+      "name": "LRHA07 — HMI operator panel 7'' TFT LCD display, 24VDC, Ports Ethernet, RS232/RS485/RS422, USB",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f81ca5b1efdcc579c3ae9fd8",
+      "recordPath": "equipment/lovato-order-f81ca5b1efdcc579c3ae9fd8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f81ca5b1efdcc579c3ae9fd8.json"
+    },
+    {
       "id": "mfr-schneider-electric-powerlogic-hu250-empty-box-for-modem-connector-protection-40618f45fd",
       "name": "PowerLogic HU250 empty box for modem connector protection",
       "manufacturer": "Schneider Electric",
@@ -1709,203 +1606,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba",
       "recordPath": "equipment/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-powerlogic-series-p5-ethernet-tp-module-slot-m-afdb34f1ba.json"
-    },
-    {
-      "id": "mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a",
-      "name": "RJ45 interface, Ethernet connection type",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a",
-      "recordPath": "equipment/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a.json"
-    },
-    {
-      "id": "mfr-schneider-electric-tesys-t-motorsys-ethernet-by-pass-switch-28daf44588",
-      "name": "TeSys T - MotorSys Ethernet By-pass Switch",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-t-motorsys-ethernet-by-pass-switch-28daf44588",
-      "recordPath": "equipment/mfr-schneider-electric-tesys-t-motorsys-ethernet-by-pass-switch-28daf44588.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-tesys-t-motorsys-ethernet-by-pass-switch-28daf44588.json"
-    },
-    {
-      "id": "mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95",
-      "name": "TeSys island Bus Coupler Ethernet Switch",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95",
-      "recordPath": "equipment/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95.json"
-    },
-    {
-      "id": "mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8",
-      "name": "Variable speed drive - 11kW- 400V 3 phases - ATV340 Ethernet",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8",
-      "recordPath": "equipment/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8.json"
-    },
-    {
-      "id": "mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a",
-      "name": "Wireless access point Ethernet TCP cloud connected enabler to monitor data",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a",
-      "recordPath": "equipment/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a.json"
-    },
-    {
-      "id": "mfr-abb-user-2102372-03d26bb4b9",
-      "name": "User - 2102372",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-2102372-03d26bb4b9",
-      "recordPath": "equipment/mfr-abb-user-2102372-03d26bb4b9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-user-2102372-03d26bb4b9.json"
-    },
-    {
-      "id": "mfr-abb-user-2102913-303f397fbb",
-      "name": "User - 2102913",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-2102913-303f397fbb",
-      "recordPath": "equipment/mfr-abb-user-2102913-303f397fbb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-user-2102913-303f397fbb.json"
-    },
-    {
-      "id": "mfr-abb-user-2103152-62793ce1e5",
-      "name": "User - 2103152",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-2103152-62793ce1e5",
-      "recordPath": "equipment/mfr-abb-user-2103152-62793ce1e5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-user-2103152-62793ce1e5.json"
-    },
-    {
-      "id": "market-belden-engineering-sources",
-      "name": "Belden industrial communications catalogue and drawing sources",
-      "manufacturer": "Belden",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-belden-engineering-sources",
-      "recordPath": "equipment/market-belden-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-belden-engineering-sources.json"
-    },
-    {
-      "id": "market-brainboxes-engineering-sources",
-      "name": "Brainboxes industrial communications catalogue and drawing sources",
-      "manufacturer": "Brainboxes",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-brainboxes-engineering-sources",
-      "recordPath": "equipment/market-brainboxes-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-brainboxes-engineering-sources.json"
-    },
-    {
-      "id": "market-deron-engineering-sources",
-      "name": "DERON industrial communications catalogue and drawing sources",
-      "manufacturer": "DERON",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-deron-engineering-sources",
-      "recordPath": "equipment/market-deron-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-deron-engineering-sources.json"
-    },
-    {
-      "id": "market-netsok-engineering-sources",
-      "name": "NETSOK industrial communications catalogue and drawing sources",
-      "manufacturer": "NETSOK",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-netsok-engineering-sources",
-      "recordPath": "equipment/market-netsok-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-netsok-engineering-sources.json"
-    },
-    {
-      "id": "mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af",
-      "name": "HMS Anybus Communicator EtherNet/IP to PROFIBUS DP",
-      "manufacturer": "Anybus",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af",
-      "recordPath": "equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af.json"
-    },
-    {
-      "id": "mfr-ewon-remote-access-cosy-plus-ethernet-d1748ee749",
-      "name": "Remote Access Cosy Plus Ethernet",
-      "manufacturer": "Ewon",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-ewon-remote-access-cosy-plus-ethernet-d1748ee749",
-      "recordPath": "equipment/mfr-ewon-remote-access-cosy-plus-ethernet-d1748ee749.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-ewon-remote-access-cosy-plus-ethernet-d1748ee749.json"
-    },
-    {
-      "id": "mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c",
-      "name": "HMS Anybus Communicator EtherNet/IP to EtherNet/IP",
-      "manufacturer": "Anybus",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c",
-      "recordPath": "equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-ethernet-ip-3acb94bd4c.json"
-    },
-    {
-      "id": "mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5",
-      "name": "Remote Access Cosy Plus WiFi",
-      "manufacturer": "Ewon",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5",
-      "recordPath": "equipment/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-ewon-remote-access-cosy-plus-wifi-ffe90d60b5.json"
-    },
-    {
-      "id": "mfr-anybus-hms-anybus-wireless-bolt-ii-87d8f3abf4",
-      "name": "HMS Anybus Wireless Bolt II",
-      "manufacturer": "Anybus",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-anybus-hms-anybus-wireless-bolt-ii-87d8f3abf4",
-      "recordPath": "equipment/mfr-anybus-hms-anybus-wireless-bolt-ii-87d8f3abf4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-anybus-hms-anybus-wireless-bolt-ii-87d8f3abf4.json"
-    },
-    {
-      "id": "mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd",
-      "name": "Harmony STO, STU - Touch panel screen, 4.3inch wide, Ethernet",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd",
-      "recordPath": "equipment/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd.json"
     },
     {
       "id": "mfr-allen-bradley-1783-cms10b-3b6f44e881",
@@ -2108,6 +1808,102 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-4300-5-port-wired-router-5690e77c47.json"
     },
     {
+      "id": "mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a",
+      "name": "RJ45 interface, Ethernet connection type",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a",
+      "recordPath": "equipment/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a.json"
+    },
+    {
+      "id": "lovato-order-9010895c6f27a0c334c92e7d",
+      "name": "LRHA04 — HMI operator panel 4.3'' TFT LCD display, 24VDC, Ports Ethernet, RS232/RS485/RS422, USB",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9010895c6f27a0c334c92e7d",
+      "recordPath": "equipment/lovato-order-9010895c6f27a0c334c92e7d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9010895c6f27a0c334c92e7d.json"
+    },
+    {
+      "id": "mfr-schneider-electric-tesys-t-motorsys-ethernet-by-pass-switch-28daf44588",
+      "name": "TeSys T - MotorSys Ethernet By-pass Switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-t-motorsys-ethernet-by-pass-switch-28daf44588",
+      "recordPath": "equipment/mfr-schneider-electric-tesys-t-motorsys-ethernet-by-pass-switch-28daf44588.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-tesys-t-motorsys-ethernet-by-pass-switch-28daf44588.json"
+    },
+    {
+      "id": "mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95",
+      "name": "TeSys island Bus Coupler Ethernet Switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95",
+      "recordPath": "equipment/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-tesys-island-bus-coupler-ethernet-switch-fa87466f95.json"
+    },
+    {
+      "id": "mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8",
+      "name": "Variable speed drive - 11kW- 400V 3 phases - ATV340 Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8",
+      "recordPath": "equipment/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8.json"
+    },
+    {
+      "id": "mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a",
+      "name": "Wireless access point Ethernet TCP cloud connected enabler to monitor data",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a",
+      "recordPath": "equipment/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a.json"
+    },
+    {
+      "id": "lovato-order-eb49fbae51677fc4e83a1309",
+      "name": "LPXS02 — RJ45 interface, Ethernet connection type",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-eb49fbae51677fc4e83a1309",
+      "recordPath": "equipment/lovato-order-eb49fbae51677fc4e83a1309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-eb49fbae51677fc4e83a1309.json"
+    },
+    {
+      "id": "mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd",
+      "name": "Harmony STO, STU - Touch panel screen, 4.3inch wide, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd",
+      "recordPath": "equipment/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-harmony-sto-stu-touch-panel-screen-4-3inch-wide-ethernet-36fe1883bd.json"
+    },
+    {
       "id": "mfr-schneider-electric-pm5340-meter-ethernet-up-to-31st-h-4e0a5d32db",
       "name": "PM5340 Meter, ethernet, up to 31st H",
       "manufacturer": "Schneider Electric",
@@ -2142,128 +1938,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57",
       "recordPath": "equipment/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-variable-speed-drive-5-5kw-400v-3-phases-atv340-ethernet-8633645b57.json"
-    },
-    {
-      "id": "mfr-abb-d1m-20-ethernet-354a6fbbfe",
-      "name": "D1M 20 Ethernet",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-d1m-20-ethernet-354a6fbbfe",
-      "recordPath": "equipment/mfr-abb-d1m-20-ethernet-354a6fbbfe.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-d1m-20-ethernet-354a6fbbfe.json"
-    },
-    {
-      "id": "mfr-abb-m4m-20-m-ethernet-98df130501",
-      "name": "M4M 20-M Ethernet",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m4m-20-m-ethernet-98df130501",
-      "recordPath": "equipment/mfr-abb-m4m-20-m-ethernet-98df130501.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-m4m-20-m-ethernet-98df130501.json"
-    },
-    {
-      "id": "mfr-abb-m4m-30-m-ethernet-e07b0ac433",
-      "name": "M4M 30-M Ethernet",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m4m-30-m-ethernet-e07b0ac433",
-      "recordPath": "equipment/mfr-abb-m4m-30-m-ethernet-e07b0ac433.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-m4m-30-m-ethernet-e07b0ac433.json"
-    },
-    {
-      "id": "lovato-order-66ce117d604ed517a003c497",
-      "name": "EXM1013 — Expansion module EXM... type, interface Ethernet for DMG 300",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-66ce117d604ed517a003c497",
-      "recordPath": "equipment/lovato-order-66ce117d604ed517a003c497.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-66ce117d604ed517a003c497.json"
-    },
-    {
-      "id": "lovato-order-75afbbec4d05e416c10b8833",
-      "name": "LPCD06 — RJ45 interface, Ethernet connection type",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-75afbbec4d05e416c10b8833",
-      "recordPath": "equipment/lovato-order-75afbbec4d05e416c10b8833.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-75afbbec4d05e416c10b8833.json"
-    },
-    {
-      "id": "lovato-order-f49972d3c9c19e5f5088ef4e",
-      "name": "EXP1013 — Expansion module EXP... type, interface Ethernet (for DMG 800, DMG 900... and DMG 900 T...)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f49972d3c9c19e5f5088ef4e",
-      "recordPath": "equipment/lovato-order-f49972d3c9c19e5f5088ef4e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f49972d3c9c19e5f5088ef4e.json"
-    },
-    {
-      "id": "lovato-order-e4ae539600bf9ed5a31752ba",
-      "name": "LRHA10 — HMI operator panel 10.1'' TFT LCD display, 24VDC, Ports Ethernet, RS232/RS485/RS422, USB",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e4ae539600bf9ed5a31752ba",
-      "recordPath": "equipment/lovato-order-e4ae539600bf9ed5a31752ba.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e4ae539600bf9ed5a31752ba.json"
-    },
-    {
-      "id": "lovato-order-f81ca5b1efdcc579c3ae9fd8",
-      "name": "LRHA07 — HMI operator panel 7'' TFT LCD display, 24VDC, Ports Ethernet, RS232/RS485/RS422, USB",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f81ca5b1efdcc579c3ae9fd8",
-      "recordPath": "equipment/lovato-order-f81ca5b1efdcc579c3ae9fd8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f81ca5b1efdcc579c3ae9fd8.json"
-    },
-    {
-      "id": "lovato-order-9010895c6f27a0c334c92e7d",
-      "name": "LRHA04 — HMI operator panel 4.3'' TFT LCD display, 24VDC, Ports Ethernet, RS232/RS485/RS422, USB",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9010895c6f27a0c334c92e7d",
-      "recordPath": "equipment/lovato-order-9010895c6f27a0c334c92e7d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9010895c6f27a0c334c92e7d.json"
-    },
-    {
-      "id": "lovato-order-eb49fbae51677fc4e83a1309",
-      "name": "LPXS02 — RJ45 interface, Ethernet connection type",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-eb49fbae51677fc4e83a1309",
-      "recordPath": "equipment/lovato-order-eb49fbae51677fc4e83a1309.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-eb49fbae51677fc4e83a1309.json"
     },
     {
       "id": "lovato-order-397619d69163ee81ec80180b",
@@ -2470,6 +2144,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1412070000.json"
     },
     {
+      "id": "se-article-trv00121",
+      "name": "TRV00121 — Ethernet switchboard display FDM 121, 1 connected device, screen 96mm x 96mm, IP54 on front face",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-trv00121",
+      "recordPath": "equipment/se-article-trv00121.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-trv00121.json"
+    },
+    {
       "id": "weidmueller-article-1240850000",
       "name": "IE-SW-BL05T-5TX — Unmanaged Switch (wired, industrial application) / Network switch (unmanaged) unmanaged, Fast Ethernet, Number of ports: 5x RJ45, -40 °C...75 °C, IP30",
       "manufacturer": "Weidmüller",
@@ -2613,6 +2299,30 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1504420000.json"
     },
     {
+      "id": "abb-drawing-ud-2104551-xrcg4-2103329-bd-comm1-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-7615bf042a",
+      "name": "Drawing - UD - 2104551 - XRCG4 (2103329 BD) COMM1 (RS-485) w/FCU power & UCI2 (RS-485) to Airlink Raven XT radio (RS-232)",
+      "manufacturer": "ABB",
+      "drawingNumber": "UD/2104551",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-ud-2104551-xrcg4-2103329-bd-comm1-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-7615bf042a",
+      "recordPath": "equipment/abb-drawing-ud-2104551-xrcg4-2103329-bd-comm1-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-7615bf042a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-drawing-ud-2104551-xrcg4-2103329-bd-comm1-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-7615bf042a.json"
+    },
+    {
+      "id": "abb-drawing-ud-2104552-xrcg4-2103329-bd-comm2-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-5333933c04",
+      "name": "Drawing - UD - 2104552 - XRCG4 (2103329 BD) COMM2 (RS-485) w/FCU power &UCI2 (RS-485) to Airlink Raven XT radio (RS-232)",
+      "manufacturer": "ABB",
+      "drawingNumber": "UD/2104552",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-ud-2104552-xrcg4-2103329-bd-comm2-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-5333933c04",
+      "recordPath": "equipment/abb-drawing-ud-2104552-xrcg4-2103329-bd-comm2-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-5333933c04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-drawing-ud-2104552-xrcg4-2103329-bd-comm2-rs-485-w-fcu-power-uci2-rs-485-to-airlink-raven-x-5333933c04.json"
+    },
+    {
       "id": "weidmueller-article-1412080000",
       "name": "IE-SW-BL08T-7TX-1SC — Unmanaged Switch (wired, industrial application) / Network switch (unmanaged) unmanaged, Fast Ethernet, Number of ports: 7x RJ45, 1 * SC Multi-mode, -40 °C...75 °C, IP30",
       "manufacturer": "Weidmüller",
@@ -2665,6 +2375,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1241100000.json"
     },
     {
+      "id": "se-article-lv851200",
+      "name": "LV851200 — Embedded Ethernet interface EIFE, MasterPact MTZ2/MTZ3 drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lv851200",
+      "recordPath": "equipment/se-article-lv851200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lv851200.json"
+    },
+    {
       "id": "weidmueller-article-1504310000",
       "name": "IE-SW-VL05MT-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -40 °C...75 °C, IP30",
       "manufacturer": "Weidmüller",
@@ -2678,6 +2400,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1504310000.json"
     },
     {
+      "id": "se-article-bmxp342020",
+      "name": "BMXP342020 — processor, Modicon M340, max 1024 discrete, 256 analog IO, Modbus, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxp342020",
+      "recordPath": "equipment/se-article-bmxp342020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxp342020.json"
+    },
+    {
       "id": "weidmueller-article-1241320000",
       "name": "IE-SW-PL18M-2GC-16TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast/Gigabit Ethernet, Number of ports: 16 * RJ45 10/100BaseT(X) 2 * combo-ports (10/100/1000BaseT(X) or 1000BaseSFP) 0 °C...60 °C, IP30",
       "manufacturer": "Weidmüller",
@@ -2689,6 +2423,66 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1241320000",
       "recordPath": "equipment/weidmueller-article-1241320000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1241320000.json"
+    },
+    {
+      "id": "se-article-bmenoc0302",
+      "name": "BMENOC0302 — Communication module, Modicon M580, performance, Ethernet IP/Modbus TCP",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmenoc0302",
+      "recordPath": "equipment/se-article-bmenoc0302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmenoc0302.json"
+    },
+    {
+      "id": "se-article-bmexbp0400",
+      "name": "BMEXBP0400 — rack, Modicon X80, 4 slots, Ethernet backplane",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0400",
+      "recordPath": "equipment/se-article-bmexbp0400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0400.json"
+    },
+    {
+      "id": "se-article-bmenoc0302h",
+      "name": "BMENOC0302H — Modicon X80 - Module réseau EtherNet/IP et Modbus/TCP - 10/100/1000Mbit/s-Durcie",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmenoc0302h",
+      "recordPath": "equipment/se-article-bmenoc0302h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmenoc0302h.json"
+    },
+    {
+      "id": "se-article-bmexbp0602",
+      "name": "BMEXBP0602 — backplane rack, Modicon X80, 6 slots, redundant Ethernet backplane",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0602",
+      "recordPath": "equipment/se-article-bmexbp0602.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0602.json"
+    },
+    {
+      "id": "se-article-bmexbp0400h",
+      "name": "BMEXBP0400H — rack, Modicon X80, 4 slots, Ethernet backplane, ruggedized",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0400h",
+      "recordPath": "equipment/se-article-bmexbp0400h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0400h.json"
     },
     {
       "id": "weidmueller-article-1286550000",
@@ -2717,6 +2511,30 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1286540000.json"
     },
     {
+      "id": "se-article-bmexbp0602h",
+      "name": "BMEXBP0602H — backplane rack, Modicon X80, 6 slots, redundant Ethernet backplane, severe environment",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0602h",
+      "recordPath": "equipment/se-article-bmexbp0602h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0602h.json"
+    },
+    {
+      "id": "se-article-bmexbp0800h",
+      "name": "BMEXBP0800H — rack, Modicon X80, 8 slots, Ethernet backplane, ruggedized",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0800h",
+      "recordPath": "equipment/se-article-bmexbp0800h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0800h.json"
+    },
+    {
       "id": "weidmueller-article-1241380000",
       "name": "IE-SW-BL06-2TX-4POE — Unmanaged Switch (wired, industrial application) / Network switch (unmanaged) unmanaged PoE, Fast Ethernet, Number of ports: 2 * RJ45 10/100 BaseT(X) 4 * RJ45 10/100 BaseT(X) PoE+, -10 °C...60 °C, IP30",
       "manufacturer": "Weidmüller",
@@ -2728,6 +2546,30 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1241380000",
       "recordPath": "equipment/weidmueller-article-1241380000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1241380000.json"
+    },
+    {
+      "id": "se-article-bmxp3420302",
+      "name": "BMXP3420302 — processor, Modicon M340, max 1024 discrete, 256 analog IO, CANopen, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxp3420302",
+      "recordPath": "equipment/se-article-bmxp3420302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxp3420302.json"
+    },
+    {
+      "id": "se-article-bmexbp1002",
+      "name": "BMEXBP1002 — rack, Modicon X80, 10 slots, Redundant PS, Ethernet backplane",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp1002",
+      "recordPath": "equipment/se-article-bmexbp1002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp1002.json"
     },
     {
       "id": "weidmueller-article-1240910000",
@@ -2756,6 +2598,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1240900000.json"
     },
     {
+      "id": "se-article-hmistm6200",
+      "name": "HMISTM6200 — touch panel display ,Harmony STM6, 4inch wide display, 1COM, 2Ethernet, USB host and device, 24V DC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmistm6200",
+      "recordPath": "equipment/se-article-hmistm6200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmistm6200.json"
+    },
+    {
       "id": "weidmueller-article-1344770000",
       "name": "IE-SW-VL08MT-6TX-2SC — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 6x RJ45, 2 * SC Multi-mode, -40 °C...75 °C, IP30",
       "manufacturer": "Weidmüller",
@@ -2769,6 +2623,42 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1344770000.json"
     },
     {
+      "id": "se-article-bmexbp1200",
+      "name": "BMEXBP1200 — rack, Modicon X80, 12 slots, Ethernet backplane",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp1200",
+      "recordPath": "equipment/se-article-bmexbp1200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp1200.json"
+    },
+    {
+      "id": "se-article-bmenoc0301",
+      "name": "BMENOC0301 — network module, Modicon M580, Ethernet IP/Modbus TCP",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmenoc0301",
+      "recordPath": "equipment/se-article-bmenoc0301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmenoc0301.json"
+    },
+    {
+      "id": "se-article-bmexbp1200h",
+      "name": "BMEXBP1200H — rack, Modicon X80, 12 slots, Ethernet backplane, ruggedized",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp1200h",
+      "recordPath": "equipment/se-article-bmexbp1200h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp1200h.json"
+    },
+    {
       "id": "weidmueller-article-1286820000",
       "name": "IE-SW-PL16MT-16TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 16x RJ45, -40 °C...75 °C, IP30",
       "manufacturer": "Weidmüller",
@@ -2780,6 +2670,54 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1286820000",
       "recordPath": "equipment/weidmueller-article-1286820000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1286820000.json"
+    },
+    {
+      "id": "se-article-bmxnoe0100",
+      "name": "BMXNOE0100 — network module, Modicon M340, Modbus/TCP, 1 x RJ45, flash memory card",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxnoe0100",
+      "recordPath": "equipment/se-article-bmxnoe0100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxnoe0100.json"
+    },
+    {
+      "id": "se-article-bmxnoe0100h",
+      "name": "BMXNOE0100H — network module, Modicon M340, Modbus/TCP, 1 x RJ45, flash memory card, for severe environments",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxnoe0100h",
+      "recordPath": "equipment/se-article-bmxnoe0100h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxnoe0100h.json"
+    },
+    {
+      "id": "se-article-hmistm6400",
+      "name": "HMISTM6400 — touch panel display, Harmony ST6, 7inch wide display, 1COM, 2Ethernet, USB host&device, 24V DC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmistm6400",
+      "recordPath": "equipment/se-article-hmistm6400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmistm6400.json"
+    },
+    {
+      "id": "se-article-hmistm6boxiot",
+      "name": "HMISTM6BOXIOT — Edge Box HMI, Harmony ST6, 1COM, 2Ethernet, 2 USB, 24 VDC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmistm6boxiot",
+      "recordPath": "equipment/se-article-hmistm6boxiot.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmistm6boxiot.json"
     },
     {
       "id": "weidmueller-article-1504410000",
@@ -2821,6 +2759,30 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1412120000.json"
     },
     {
+      "id": "se-article-bmxnoe0110h",
+      "name": "BMXNOE0110H — Ethernet TCP/IP network module, Modicon M340 automation platform, transparent ready class C30 server",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxnoe0110h",
+      "recordPath": "equipment/se-article-bmxnoe0110h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxnoe0110h.json"
+    },
+    {
+      "id": "se-article-bmexbp1002h",
+      "name": "BMEXBP1002H — rack, Modicon X80, 10 slots, Redundant PS, Ethernet backplane, ruggedized",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp1002h",
+      "recordPath": "equipment/se-article-bmexbp1002h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp1002h.json"
+    },
+    {
       "id": "weidmueller-article-1241000000",
       "name": "IE-SW-VL16-16TX — Unmanaged Switch (wired, industrial application) / Network switch (unmanaged) unmanaged, Fast Ethernet, Number of ports: 16x RJ45, 0 °C...60 °C, IP30",
       "manufacturer": "Weidmüller",
@@ -2832,6 +2794,42 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1241000000",
       "recordPath": "equipment/weidmueller-article-1241000000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1241000000.json"
+    },
+    {
+      "id": "se-article-bmexbp0800",
+      "name": "BMEXBP0800 — rack, Modicon X80, 8 slots, Ethernet backplane",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0800",
+      "recordPath": "equipment/se-article-bmexbp0800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0800.json"
+    },
+    {
+      "id": "se-article-bmxnoc0401",
+      "name": "BMXNOC0401 — network module, Modicon M340, EtherNet/IP and Modbus/TCP, 4 x RJ45",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxnoc0401",
+      "recordPath": "equipment/se-article-bmxnoc0401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxnoc0401.json"
+    },
+    {
+      "id": "se-article-hmistm6b",
+      "name": "HMISTM6B — touch panel screen, Harmony ST6, spare part , rear module, 1COM, 2Ethernet, USB host&device, 24VDC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmistm6b",
+      "recordPath": "equipment/se-article-hmistm6b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmistm6b.json"
     },
     {
       "id": "weidmueller-article-1286530000",
@@ -2860,6 +2858,30 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1240870000.json"
     },
     {
+      "id": "abb-user-drawing-2101641-microflo-w-communication-terminal-board-to-freewave-radio-rs-232-0673b93ae1",
+      "name": "User drawing - 2101641- MicroFLO w/ Communication Terminal Board to Freewave Radio (RS-232)",
+      "manufacturer": "ABB",
+      "drawingNumber": "UD/2101641",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2101641-microflo-w-communication-terminal-board-to-freewave-radio-rs-232-0673b93ae1",
+      "recordPath": "equipment/abb-user-drawing-2101641-microflo-w-communication-terminal-board-to-freewave-radio-rs-232-0673b93ae1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2101641-microflo-w-communication-terminal-board-to-freewave-radio-rs-232-0673b93ae1.json"
+    },
+    {
+      "id": "abb-user-drawing-2101642-microflo-w-o-communication-terminal-board-to-freewave-radio-rs-232-1c4de13385",
+      "name": "User drawing - 2101642 - MicroFLO w/o Communication Terminal Board to Freewave Radio (RS-232)",
+      "manufacturer": "ABB",
+      "drawingNumber": "UD/2101642",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2101642-microflo-w-o-communication-terminal-board-to-freewave-radio-rs-232-1c4de13385",
+      "recordPath": "equipment/abb-user-drawing-2101642-microflo-w-o-communication-terminal-board-to-freewave-radio-rs-232-1c4de13385.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-user-drawing-2101642-microflo-w-o-communication-terminal-board-to-freewave-radio-rs-232-1c4de13385.json"
+    },
+    {
       "id": "weidmueller-article-2465440000",
       "name": "IE-PS-VAPM-5P-2.5 — Connector (unspecified) / Power plug-in connector (industrial ethernet) Power connector, Plug, Colour: Silver grey, IP65, IP67, Number of poles: 5",
       "manufacturer": "Weidmüller",
@@ -2871,32 +2893,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2465440000",
       "recordPath": "equipment/weidmueller-article-2465440000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2465440000.json"
-    },
-    {
-      "id": "weidmueller-article-1241280000",
-      "name": "IE-SW-VL08-6GT-2GS — Unmanaged Switch (wired, industrial application) / Network switch (unmanaged) unmanaged, Gigabit Ethernet, Number of ports: 6 * RJ45 10/100/1000BaseT(X) 2 * combo-ports (10/100/1000BaseT(X) or 100/1000BaseSFP) -10 °C...60 °C, IP30",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1241280000",
-      "recordPath": "equipment/weidmueller-article-1241280000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1241280000.json"
-    },
-    {
-      "id": "weidmueller-article-1241290000",
-      "name": "IE-SW-PL10M-3GT-7TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast/Gigabit Ethernet, Number of ports: 3 * RJ45 10/100/1000BaseT(X) 7 * RJ45 10/100BaseT(X) -10 °C...60 °C, IP30",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1241290000",
-      "recordPath": "equipment/weidmueller-article-1241290000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1241290000.json"
     }
   ]
 }

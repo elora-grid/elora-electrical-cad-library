@@ -38,7 +38,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -58,23 +58,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+STEP model – 143 is the original MENNEKES archive. Open 143.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+STEP model – 143 is the original MENNEKES archive. Open 143.stp inside it to place the original solid geometry in your 3D assembly. 3D DWG model – 143 is the original MENNEKES archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Wandsteckdose 143 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 143 and the exact source filename shown above.
+- Poles: 5 p
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Wandsteckdose 143?
+
+2 inspected originals for MENNEKES Wandsteckdose 143: STEP model – 143 (ZIP); 3D DWG model – 143 (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.de/industry/produkt-details/143/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.de/industry/produkt-details/143/)
 
 ## Choosing a file
 
-Start with 143. The files above belong to MENNEKES's Wandsteckdose 143 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+STEP model – 143 is the original MENNEKES archive. Open 143.stp inside it to place the original solid geometry in your 3D assembly. 3D DWG model – 143 is the original MENNEKES archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Wandsteckdose 143 before placing it.
 
 ## Preview
 
-![MENNEKES Wandsteckdose 143: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-143/native-9cf79fd5330fdaca79166788-zip?asset=990efb1f074501d6547cb98e36b4167e33358daab68cbf6d00bbd6ade5961801&view=thumb&v=077f3de8caebf6b8)
+![MENNEKES Wandsteckdose 143: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/65/6571637f277f2d801efbb2b0579ac170b731f472da99c54361af320a4e621d0a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-143). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 
 - STEP model – 143: public (public\_original); delivered format ZIP, contained formats STEP.
 - 3D DWG model – 143: public (public\_original); delivered format ZIP, contained formats not recorded.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

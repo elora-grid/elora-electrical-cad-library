@@ -31,7 +31,7 @@ Use the manufacturer configuration named Push-button, Harmony 9001K, metal, proj
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use 9001KR3BH13\_2D-front.dwg.DXF (revision 1.0) to insert the supplied editable
 
 ## Preview
 
-![Schneider Electric Push-button, Harmony 9001K, metal, projecting, black, 30mm, spring return, 1 C/O: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a/se-6de8ba856be11c0934cb?asset=0efc0cfa4780f0322c06ea911d99da77b1a7cb00b3115b474509babd7963c833&view=thumb&v=cf0ddc5cd3ce96a4)
+![Schneider Electric Push-button, Harmony 9001K, metal, projecting, black, 30mm, spring return, 1 C/O: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/46/46c2a9c2109aa58852b5ec97f31abd2ba4aef6660fb6c3b8bdbad3d2c005dff3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-push-button-harmony-9001k-metal-projecting-black-30mm-spring-return-1-c-o-699ae6b09a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9001KR3BH13\_2D-front.dwg.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - 9001KR3BH13.STEP: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

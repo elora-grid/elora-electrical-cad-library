@@ -31,7 +31,7 @@ Use the manufacturer configuration named FLUSH MOUNTED FLUSH CAPS PUSHBUTTON HEA
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002776\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric FLUSH MOUNTED FLUSH CAPS PUSHBUTTON HEAD CP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-cp-62cb7a6601/se-81b2d566c1a51e8d5ace?asset=a0073605a64c622e4b1c364dc7d84b1832204ade68e1de0844cce8bcba4075ff&view=thumb&v=1c6959ffb75ca164)
+![Schneider Electric FLUSH MOUNTED FLUSH CAPS PUSHBUTTON HEAD CP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4a/4aa54e04a16dd201fec6c8684409667c91997b2c1b955a000a4d985d14f57138.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-flush-mounted-flush-caps-pushbutton-head-cp-62cb7a6601). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002776\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002776\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

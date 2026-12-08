@@ -33,7 +33,7 @@ The supplied configuration is “12LYG537\_33.14”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,37 +48,37 @@ The supplied configuration is “12LYG537\_33.14”. Keep those frame, mounting 
 - Manufacturer reference: 12LYG537\_33.14; 12LYG537 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
 
-## Using the 12LYG537\_33.14 reference
+## What the equipment does
 
-ABB 12LYG537\_33.14: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 12LYG537\_33.14; 12LYG537.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 12LYG537\_33.14.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 12LYG537\_33.14.dwg (revision D) to insert the supplied editable drawing into your layout.
 
-Use 12LYG537\_33.14.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 12LYG537.pdf revision D to read the original manufacturer sheet and its annotations. Use 12LYG537\_33.14.step revision D for the supplied solid assembly in your 3D layout. 12LYG537\_33.14.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 12LYG537\_33.14.sldprt is the manufacturer’s SOLIDWORKS part file for “12LYG537\_33.14”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 12LYG537\_33.14.dwg (revision D) to insert the supplied editable drawing into your layout. Use 12LYG537\_33.14.dxf (revision D) to insert the supplied editable drawing into your layout. Use 12LYG537.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 12LYG537\_33.14.step (revision D) to place the original solid geometry in your 3D assembly. Use 12LYG537\_33.14.igs (revision D) to place the original solid geometry in your 3D assembly. Use 12LYG537\_33.14.sldprt (revision D) to open the manufacturer package and select its exact named drawing. Use 12LYG537\_33.14.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “12LYG537\_33.14”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 324-6T CP INV/VECTOR W/312 BRGS,THRU SH ENC.&COVER.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “12LYG537: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 12LYG537\_33.14 reference for?
+- Match ABB 12LYG537\_33.14 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 12LYG537\_33.14.dwg — D; 12LYG537\_33.14.dxf — D; 12LYG537.pdf — D; 12LYG537\_33.14.step — D; 12LYG537\_33.14.igs — D; 12LYG537\_33.14.sldprt — D; 12LYG537\_33.14.dxf — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “12LYG537\_33.14”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 12LYG537\_33.14?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 12LYG537\_33.14: 12LYG537\_33.14.dwg (DWG); 12LYG537\_33.14.dxf (DXF); 12LYG537.pdf (PDF); 12LYG537\_33.14.step (STEP); 12LYG537\_33.14.igs (IGS); 12LYG537\_33.14.sldprt (SLDPRT); 12LYG537\_33.14.dxf (DXF).
 
-ABB reference 12LYG537\_33.14; 12LYG537. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=12LYG537\_33.14&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG537_33.14&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 12LYG537\_33.14.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 12LYG537.pdf revision D to read the original manufacturer sheet and its annotations. Use 12LYG537\_33.14.step revision D for the supplied solid assembly in your 3D layout. 12LYG537\_33.14.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 12LYG537\_33.14.sldprt is the manufacturer’s SOLIDWORKS part file for “12LYG537\_33.14”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 12LYG537\_33.14.dwg (revision D) to insert the supplied editable drawing into your layout. Use 12LYG537\_33.14.dxf (revision D) to insert the supplied editable drawing into your layout. Use 12LYG537.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 12LYG537\_33.14.step (revision D) to place the original solid geometry in your 3D assembly. Use 12LYG537\_33.14.igs (revision D) to place the original solid geometry in your 3D assembly. Use 12LYG537\_33.14.sldprt (revision D) to open the manufacturer package and select its exact named drawing. Use 12LYG537\_33.14.dxf (revision D) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 12LYG537\_33.14: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76/c388820089d912a1a777?asset=c388820089d912a1a77790099f9a9810f58b88e01ceb5b943d07946ce1769fca&view=thumb&v=aa1a4b576a6e3acc)
+![ABB 12LYG537\_33.14: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e4/e403c2d2ab17222df37d9aaf7da576e4971b5eb5c39718033e197b04173429e8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-12lyg537-33-14-dwg-2d-autocad-dwg-2000-8d038d3b76). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -101,7 +101,7 @@ Related GA references provide equipment context; a related category does not est
 - 12LYG537\_33.14.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 12LYG537\_33.14.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 12LYG537\_33.14.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

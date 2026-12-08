@@ -35,7 +35,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,23 +52,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An inverter-charger can turn battery electricity into AC power for loads and use an AC supply to recharge the battery.
 
-In a microgrid, it can supply AC loads from stored energy, then recharge the battery when the generator is running.
+Use Quattro-II 48V 5kVA 230V enclosure model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Quattro-II 48V 5kVA 230V enclosure model to place the original solid geometry in your 3D assembly. Use Quattro-II 48V 5kVA 230V dimension drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy QUA482504010 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for QUA482504010 — Quattro-II 48/5000/70-50/50 230V?
+
+2 inspected originals for Victron Energy QUA482504010 — Quattro-II 48/5000/70-50/50 230V: Quattro-II 48V 5kVA 230V enclosure model (STEP); Quattro-II 48V 5kVA 230V dimension drawing (PDF).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/inverters-chargers/quattro-ii. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/inverters-chargers/quattro-ii)
 
 ## Choosing a file
 
-Start with QUA482504010. The files above belong to Victron Energy's QUA482504010 — Quattro-II 48/5000/70-50/50 230V resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, PDF. The individual filenames above distinguish the supplied variants.
+Use Quattro-II 48V 5kVA 230V enclosure model to place the original solid geometry in your 3D assembly. Use Quattro-II 48V 5kVA 230V dimension drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Victron Energy QUA482504010 — Quattro-II 48/5000/70-50/50 230V: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-article-qua482504010/native-246dee1b1a6e0a272761a2e7-step?asset=246dee1b1a6e0a272761a2e7cc269214e917d7402056a8dc32192bfed78b2e3d&view=thumb&v=f1f3335cab99763f)
+![Victron Energy QUA482504010 — Quattro-II 48/5000/70-50/50 230V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4d/4db835576c09fbcaeb4a7057d4f44cc8bbd6ac5d5dc505689bd4a2e8c70823c2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/victron-energy-article-qua482504010). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Quattro-II 48V 5kVA 230V enclosure model: public (public\_original); delivered format STEP, contained formats STEP.
 - Quattro-II 48V 5kVA 230V dimension drawing: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

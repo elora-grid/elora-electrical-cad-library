@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1734VHSC24.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1734-VHSC24-STEP-3D-CAD-Block.zip is the original NHP Electrical E
 
 ## Preview
 
-![Allen-Bradley 1734VHSC24: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1734vhsc24-1926f9e0b7/nhp-205259?asset=f3c2f055d013fdf76ec414a00e8022819fceceae84fe2edb62bb9a7a7b7510a9&view=thumb&v=886816c7cf6b6c3f)
+![Allen-Bradley 1734VHSC24: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/25/259432de26217c88d4a4d0627af3a74b22283b65f88a2e1828873178d8dad3f4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1734vhsc24-1926f9e0b7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1734vhsc24-1926f9e0b7)
 
 - Allen-Bradley-1734-VHSC24-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

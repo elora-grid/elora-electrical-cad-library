@@ -34,7 +34,7 @@ The supplied configuration is “12LYG931\_30.34”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,38 +52,37 @@ The supplied configuration is “12LYG931\_30.34”. Keep those frame, mounting 
 - Manufacturer reference: 12LYG931\_30.34; 12LYG931 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
 
-## Using the 12LYG931\_30.34 reference
+## What the equipment does
 
-ABB 12LYG931\_30.34: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 12LYG931\_30.34; 12LYG931.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 12LYG931\_30.34.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 12LYG931\_30.34.dwg (revision F) to insert the supplied editable drawing into your layout.
 
-Use 12LYG931\_30.34.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 12LYG931.pdf revision F to read the original manufacturer sheet and its annotations. Use 12LYG931\_30.34.step revision F for the supplied solid assembly in your 3D layout. 12LYG931\_30.34.sat is the manufacturer’s ACIS SAT solid file for “12LYG931\_30.34”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 12LYG931\_30.34.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 12LYG931\_30.34.dwg (revision F) to insert the supplied editable drawing into your layout. Use 12LYG931\_30.34.dxf (revision F) to insert the supplied editable drawing into your layout. Use 12LYG931.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 12LYG931\_30.34.step (revision F) to place the original solid geometry in your 3D assembly. Use 12LYG931\_30.34.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 12LYG931\_30.34.sldprt (revision F) to open the manufacturer package and select its exact named drawing. Use 12LYG931\_30.34.dxf (revision F) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “12LYG931\_30.34”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 12LYG931.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 324-6T W/ABB INT SH GND.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “12LYG931: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 12LYG931\_30.34 reference for?
+- Match ABB 12LYG931\_30.34 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 12LYG931\_30.34.dwg — F; 12LYG931\_30.34.dxf — F; 12LYG931.pdf — F; 12LYG931\_30.34.step — F; 12LYG931\_30.34.sat — F; 12LYG931\_30.34.sldprt — F; 12LYG931\_30.34.dxf — F. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “12LYG931\_30.34”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 12LYG931\_30.34?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 12LYG931\_30.34: 12LYG931\_30.34.dwg (DWG); 12LYG931\_30.34.dxf (DXF); 12LYG931.pdf (PDF); 12LYG931\_30.34.step (STEP); 12LYG931\_30.34.sat (SAT); 12LYG931\_30.34.sldprt (SLDPRT); 12LYG931\_30.34.dxf (DXF).
 
-ABB reference 12LYG931\_30.34; 12LYG931. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=12LYG931\_30.34&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=12LYG931_30.34&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
 
 ## Choosing a file
 
-Use 12LYG931\_30.34.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 12LYG931.pdf revision F to read the original manufacturer sheet and its annotations. Use 12LYG931\_30.34.step revision F for the supplied solid assembly in your 3D layout. 12LYG931\_30.34.sat is the manufacturer’s ACIS SAT solid file for “12LYG931\_30.34”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 12LYG931\_30.34.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 12LYG931\_30.34.dwg (revision F) to insert the supplied editable drawing into your layout. Use 12LYG931\_30.34.dxf (revision F) to insert the supplied editable drawing into your layout. Use 12LYG931.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 12LYG931\_30.34.step (revision F) to place the original solid geometry in your 3D assembly. Use 12LYG931\_30.34.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 12LYG931\_30.34.sldprt (revision F) to open the manufacturer package and select its exact named drawing. Use 12LYG931\_30.34.dxf (revision F) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 12LYG931\_30.34: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4/179c8c00fbfbe6a609e7?asset=179c8c00fbfbe6a609e7ec0c004e4db8ac55e65642c46f2a5ce091b805e40028&view=thumb&v=17d59d6e4eb289d1)
+![ABB 12LYG931\_30.34: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/17/17ce20252917a1d8948da8d8624be2f708e1fd5fe28c2395d09d709f0cc6e8d7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-12lyg931-30-34-dwg-2d-autocad-dwg-2000-3c358bc7d4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -106,7 +105,7 @@ Related GA references provide equipment context; a related category does not est
 - 12LYG931\_30.34.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 12LYG931\_30.34.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 12LYG931\_30.34.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

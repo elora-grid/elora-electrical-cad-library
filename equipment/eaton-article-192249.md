@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp. Use eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 192249 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for NZMS2-PX300 — Molded case circuit breaker, NZMS2-PX300, 300 A, 690 V - 690 V, Three-pole, Screw connection?
+
+2 inspected originals for Eaton NZMS2-PX300 — Molded case circuit breaker, NZMS2-PX300, 300 A, 690 V - 690 V, Three-pole, Screw connection: eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp (STEP); eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/bb09fe85-adb9-4d54-a491-2a9e4e95d482/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/bb09fe85-adb9-4d54-a491-2a9e4e95d482/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 192249. The files above belong to Eaton's NZMS2-PX300 — Molded case circuit breaker, NZMS2-PX300, 300 A, 690 V - 690 V, Three-pole, Screw connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp. Use eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg.
 
 ## Preview
 
-![Eaton NZMS2-PX300 — Molded case circuit breaker, NZMS2-PX300, 300 A, 690 V - 690 V, Three-pole, Screw connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-192249/native-8246ef88eb7214247f436f2d-dwg?asset=8246ef88eb7214247f436f2dee4b2e5e71289456dee18752a55ee324fe9a0fff)
+![Eaton NZMS2-PX300 — Molded case circuit breaker, NZMS2-PX300, 300 A, 690 V - 690 V, Three-pole, Screw connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/94/94091470240053ce275996b1679ed7ad94a4332bcdf8ce7fb35fe6e656ca3c95.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-192249). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

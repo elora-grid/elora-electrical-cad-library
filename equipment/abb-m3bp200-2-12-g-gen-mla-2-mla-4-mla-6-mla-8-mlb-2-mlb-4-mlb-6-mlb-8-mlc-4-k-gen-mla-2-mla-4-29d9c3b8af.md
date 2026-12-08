@@ -32,7 +32,7 @@ Drawing 3GZF500020-617 covers the full manufacturer configuration listed in the 
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,37 @@ Drawing 3GZF500020-617 covers the full manufacturer configuration listed in the 
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-617&LanguageCode=en&DocumentPartId=M3BP%202D&Action=Launch&DocumentRevisionId=C))
 - Manufacturer configuration: M3BP200 2-12 (G-gen) MLA 2,MLA 4,MLA 6,MLA 8,MLB 2,MLB 4,MLB 6,MLB 8,MLC 4;(K-gen) MLA 2,MLA 4,MLA 6,MLA 8,MLB 2,MLB 4,MLB 6,MLC 2;(L-gen) MLA 2,MLA 4,MLA 6,MLB 2,MLB 4,MLB 6,MLC 2,MLC 4;(M-gen) MLA 2,MLB 2,MLA 4,MLA 6,MLB 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal b... ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-617&LanguageCode=en&DocumentPartId=M3BP%202D&Action=Launch&DocumentRevisionId=C))
 
-## Using the M3BP200 motor outline, drawing 3GZF500020-617 reference
+## What the equipment does
 
-ABB M3BP200 motor outline, drawing 3GZF500020-617: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 3GZF500020-617.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 3GZF500020-617.pdf revision C to read the original manufacturer sheet and its annotations.
+Use 3GZF500020-617.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500020-617.pdf revision C to read the original manufacturer sheet and its annotations.
+Use 3GZF500020-617.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- Drawing 3GZF500020-617 covers the full manufacturer configuration listed in the equipment facts. Mounting codes: IMB35, IM2001, IMV15, IM2011, IMV35, IM2031.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3BP200 motor outline, drawing 3GZF500020-617 reference for?
+- Match the recorded manufacturer configuration: M3BP200 2-12 (G-gen) MLA 2,MLA 4,MLA 6,MLA 8,MLB 2,MLB 4,MLB 6,MLB 8,MLC 4;(K-gen) MLA 2,MLA 4,MLA 6,MLA 8,MLB 2,MLB 4,MLB 6,MLC 2;(L-gen) MLA 2,MLA 4,MLA 6,MLB 2,MLB 4,MLB 6,MLC 2,MLC 4;(M-gen) MLA 2,MLB 2,MLA 4,MLA 6,MLB 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal b...
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500020-617.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. Drawing 3GZF500020-617 covers the full manufacturer configuration listed in the equipment facts. Mounting codes: IMB35, IM2001, IMV15, IM2011, IMV35, IM2031.
+### Which original files are supplied for M3BP200 motor outline, drawing 3GZF500020-617?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3BP200 motor outline, drawing 3GZF500020-617: 3GZF500020-617.pdf (PDF). The manufacturer describes this configuration as M3BP200 2-12 (G-gen) MLA 2,MLA 4,MLA 6,MLA 8,MLB 2,MLB 4,MLB 6,MLB 8,MLC 4;(K-gen) MLA 2,MLA 4,MLA 6,MLA 8,MLB 2,MLB 4,MLB 6,MLC 2;(L-gen) MLA 2,MLA 4,MLA 6,MLB 2,MLB 4,MLB 6,MLC 2,MLC 4;(M-gen) MLA 2,MLB 2,MLA 4,MLA 6,MLB 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal b....
 
-ABB reference 3GZF500020-617. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-617&LanguageCode=en&DocumentPartId=M3BP%202D&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-617&LanguageCode=en&DocumentPartId=M3BP%202D&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-617&LanguageCode=en&DocumentPartId=M3BP%202D&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 3GZF500020-617.pdf revision C to read the original manufacturer sheet and its annotations.
+Use 3GZF500020-617.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M3BP200 motor outline, drawing 3GZF500020-617: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-29d9c3b8af/e058f6504e669ad28517?asset=9bf7d4981b60d0dd46983d2ff3412eeed937ff8334d6bddbbb4fae8a6b3bc959)
+![ABB M3BP200 motor outline, drawing 3GZF500020-617: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/afcbc23f33f90458f59a56f9707ae5ac080101a8f2d46a38381399a01150cd63.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-29d9c3b8af). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-29d9c3b8af)
 
 - 3GZF500020-617.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

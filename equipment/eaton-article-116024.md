@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use eaton-programmable-logic-controls-accessories-mcad-3d-models-kupplung-swd.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-logic-controls-accessories-mcad-3d-models-kupplung-swd.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-programmable-logic-controls-accessories-mcad-3d-models-kupplung-swd.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-logic-controls-accessories-mcad-3d-models-kupplung-swd.stp. Use eaton-programmable-logic-controls-accessories-mcad-drawings-kupplung-swd.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-programmable-logic-controls-accessories-mcad-drawings-kupplung-swd.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 116024 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SWD4-8SFF2-5 — Coupling, SmartWire-DT, for connecting ribbon cables via blade terminal SWD4-8MF 2?
+
+2 inspected originals for Eaton SWD4-8SFF2-5 — Coupling, SmartWire-DT, for connecting ribbon cables via blade terminal SWD4-8MF 2: eaton-programmable-logic-controls-accessories-mcad-3d-models-kupplung-swd.stp (STEP); eaton-programmable-logic-controls-accessories-mcad-drawings-kupplung-swd.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/2fe8902c-a4a5-4172-9f02-0e03dc9ade19/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/2fe8902c-a4a5-4172-9f02-0e03dc9ade19/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 116024. The files above belong to Eaton's SWD4-8SFF2-5 — Coupling, SmartWire-DT, for connecting ribbon cables via blade terminal SWD4-8MF 2 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-programmable-logic-controls-accessories-mcad-3d-models-kupplung-swd.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-logic-controls-accessories-mcad-3d-models-kupplung-swd.stp. Use eaton-programmable-logic-controls-accessories-mcad-drawings-kupplung-swd.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-programmable-logic-controls-accessories-mcad-drawings-kupplung-swd.dwg.
 
 ## Preview
 
-![Eaton SWD4-8SFF2-5 — Coupling, SmartWire-DT, for connecting ribbon cables via blade terminal SWD4-8MF 2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-116024/native-72fed47fc9298d703165dd5a-dwg?asset=72fed47fc9298d703165dd5a121992e5af70a460a2e44b1262703c98facd9cad)
+![Eaton SWD4-8SFF2-5 — Coupling, SmartWire-DT, for connecting ribbon cables via blade terminal SWD4-8MF 2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b1/b120fcdc5759ff58d78295d0750420d7f50e74a725b9099e1bc5ce898aa6b4bb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116024). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-programmable-logic-controls-accessories-mcad-3d-models-kupplung-swd.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-programmable-logic-controls-accessories-mcad-drawings-kupplung-swd.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

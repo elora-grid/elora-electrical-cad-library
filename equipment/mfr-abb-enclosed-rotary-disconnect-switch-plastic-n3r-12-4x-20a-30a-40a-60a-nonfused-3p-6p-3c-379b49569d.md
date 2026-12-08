@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 1SQC920112D0201.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB Enclosed Rotary Disconnect Switch , Plastic, N3R/12/4X, 20A/30A/40A/60A NonFused 3P/6P/3C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-60a-nonfused-3p-6p-3c-379b49569d/native-2e933a9018b58d14034b3039-dxf?asset=2e933a9018b58d14034b303982f322e72cfd6f87e6871ff94d98228de11af0ef)
+![ABB Enclosed Rotary Disconnect Switch , Plastic, N3R/12/4X, 20A/30A/40A/60A NonFused 3P/6P/3C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b8/b8f65532bbcbe5a9b88cd07f90a54ed7d5b2330fca51ae30d432d585a1cd6ddc.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-enclosed-rotary-disconnect-switch-plastic-n3r-12-4x-20a-30a-40a-60a-nonfused-3p-6p-3c-379b49569d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SQC920112D0201.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SQC920112D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

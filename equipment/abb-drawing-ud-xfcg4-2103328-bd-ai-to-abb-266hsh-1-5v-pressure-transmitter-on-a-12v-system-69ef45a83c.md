@@ -30,40 +30,44 @@ Manufacturer reference UD/2105449 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: AA
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2105449 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105449&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA))
 - Document revision: AA ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105449&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA))
 
-## Using the Drawing - UD - XFCG4 (2103328 BD) AI to ABB 266HSH 1-5V pressure transmitter on a 12V system reference
+## What the equipment does
 
-ABB Drawing - UD - XFCG4 (2103328 BD) AI to ABB 266HSH 1-5V pressure transmitter on a 12V system: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2105449.
+A pressure sensor measures how strongly a liquid or gas is pushing. A pressure switch changes its output when a specified pressure condition is reached.
 
-Use UD/2105449.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2105449.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2105449.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2105449.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - UD - XFCG4 (2103328 BD) AI to ABB 266HSH 1-5V pressure transmitter on a 12V system reference for?
+- Match ABB Drawing - UD - XFCG4 (2103328 BD) AI to ABB 266HSH 1-5V pressure transmitter on a 12V system and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2105449.pdf — AA. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - UD - XFCG4 (2103328 BD) AI to ABB 266HSH 1-5V pressure transmitter on a 12V system?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - UD - XFCG4 (2103328 BD) AI to ABB 266HSH 1-5V pressure transmitter on a 12V system: UD/2105449.pdf (PDF).
 
-ABB reference UD/2105449. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105449&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105449&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105449&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA)
 
 ## Choosing a file
 
-Use UD/2105449.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2105449.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - UD - XFCG4 (2103328 BD) AI to ABB 266HSH 1-5V pressure transmitter on a 12V system: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-ud-xfcg4-2103328-bd-ai-to-abb-266hsh-1-5v-pressure-transmitter-on-a-12v-system-69ef45a83c/27462f9b4027f7a97338?asset=610068290272d670ccaf953bb6ac80b86eba41cb0e5a776b1e43fea7d381698c)
+![ABB Drawing - UD - XFCG4 (2103328 BD) AI to ABB 266HSH 1-5V pressure transmitter on a 12V system: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/12/12da201d3562114233e3a3d67a7b13767dad4584317b8e45d8840fabef411434.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-ud-xfcg4-2103328-bd-ai-to-abb-266hsh-1-5v-pressure-transmitter-on-a-12v-system-69ef45a83c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-ud-xfcg4-2103328-bd-ai-to-abb-266hsh-1-5v-pressure-transmitter-on-a-12v-system-69ef45a83c)
 
 - UD/2105449.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

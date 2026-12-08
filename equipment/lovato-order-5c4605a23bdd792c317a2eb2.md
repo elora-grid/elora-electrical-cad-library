@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_RF380650.dwg to insert the supplied editable drawing into your layout. T
 
 ## Preview
 
-![LOVATO Electric RF382500 — RF38: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-5c4605a23bdd792c317a2eb2/native-55b0074aeebd4331f76626c6-dxf?asset=55b0074aeebd4331f76626c6778d7b3e5050a8a2baa13bd1ada7a68d99c717e9)
+![LOVATO Electric RF382500 — RF38: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/74/7468041588b4dbde4f6c52efe7566a4d1b9e67f26488e1de9ff81c93bbe540f0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5c4605a23bdd792c317a2eb2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2d\_RF380650.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2D\_PRZT\_002.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

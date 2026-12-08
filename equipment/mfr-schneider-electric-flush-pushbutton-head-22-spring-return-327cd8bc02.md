@@ -31,7 +31,7 @@ Use the manufacturer configuration named flush pushbutton head Ø22 spring retur
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0005561\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric flush pushbutton head Ø22 spring return: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-flush-pushbutton-head-22-spring-return-327cd8bc02/se-258d95a7abf75025bfa6?asset=55d7dcd4276f13595a10f88e74b849517421a556d12c897487b00f3ca961ee94&view=thumb&v=c0674fcc55dc9d80)
+![Schneider Electric flush pushbutton head Ø22 spring return: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/796397bf82cb5608c13df1c999404222b2d5e87eb98c88cf87d3a0e47be5b614.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-flush-pushbutton-head-22-spring-return-327cd8bc02). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0005561\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005561\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference CD/2103796 identifies this control-equipment reference.
 - Available previews: 1 drawing previews
 - Recorded revisions: AA
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: CD/2103796 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2103796&LanguageCode=en&DocumentPartId=2103796&Action=Launch&DocumentRevisionId=AA))
 - Document revision: AA ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2103796&LanguageCode=en&DocumentPartId=2103796&Action=Launch&DocumentRevisionId=AA))
 
-## Using the (CSA) Control Drawing, 2103796-CD, XSeries Controllers (6895 and 6990), Div 2, C/US reference
+## What the equipment does
 
-ABB (CSA) Control Drawing, 2103796-CD, XSeries Controllers (6895 and 6990), Div 2, C/US: control-equipment reference for control-panel arrangement. Manufacturer reference CD/2103796.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use CD/2103796.pdf revision AA to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2103796.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
-Use CD/2103796.pdf revision AA to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2103796.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the (CSA) Control Drawing, 2103796-CD, XSeries Controllers (6895 and 6990), Div 2, C/US reference for?
+- Match ABB (CSA) Control Drawing, 2103796-CD, XSeries Controllers (6895 and 6990), Div 2, C/US and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: CD/2103796.pdf — AA. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for (CSA) Control Drawing, 2103796-CD, XSeries Controllers (6895 and 6990), Div 2, C/US?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB (CSA) Control Drawing, 2103796-CD, XSeries Controllers (6895 and 6990), Div 2, C/US: CD/2103796.pdf (PDF).
 
-ABB reference CD/2103796. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2103796&LanguageCode=en&DocumentPartId=2103796&Action=Launch&DocumentRevisionId=AA)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2103796&LanguageCode=en&DocumentPartId=2103796&Action=Launch&DocumentRevisionId=AA. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2103796&LanguageCode=en&DocumentPartId=2103796&Action=Launch&DocumentRevisionId=AA)
 
 ## Choosing a file
 
-Use CD/2103796.pdf revision AA to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2103796.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB (CSA) Control Drawing, 2103796-CD, XSeries Controllers (6895 and 6990), Div 2, C/US: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-csa-control-drawing-2103796-cd-xseries-controllers-6895-and-6990-div-2-c-us-269502b37e/172107639eef0c06a624?asset=bec812f3cb9829d88b61b0d374b80f2e05e33f5380af33f747dae8d0ff58ee9a)
+![ABB (CSA) Control Drawing, 2103796-CD, XSeries Controllers (6895 and 6990), Div 2, C/US: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2e/2ebbf69889263c1a48d2b02db1e700d7672cf95138c414f741cfa023e54cf49c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-csa-control-drawing-2103796-cd-xseries-controllers-6895-and-6990-div-2-c-us-269502b37e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-csa-control-drawing-2103796-cd-xseries-controllers-6895-and-6990-div-2-c-us-269502b37e)
 
 - CD/2103796.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

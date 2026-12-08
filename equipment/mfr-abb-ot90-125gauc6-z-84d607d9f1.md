@@ -33,7 +33,7 @@ OT125GAUC6AZ, OT125GAUC6TZ, OT90GAUC6AZ, OT90GAUC6TZ, igs-file
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OT90-125GAUC6\_Z\_STEP.STP.stp (revision A) to place the original solid geom
 
 ## Preview
 
-![ABB ot90..125GAUC6 Z: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot90-125gauc6-z-84d607d9f1/abb-7e1b77e1d5f8fe15d99d?asset=9075cbd397507190eb17cbbb31fbc9afd833735c43654662aadbd17a4a96b89e&view=thumb&v=76819e929635d1d2)
+![ABB ot90..125GAUC6 Z: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/17/17d470381e382ff4b436d4ab294c346779b7d52b79248d04df7c11245d79ff0e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot90-125gauc6-z-84d607d9f1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ot90-125gauc6-z-84d607d9f1)
 
 - OT90-125GAUC6\_Z\_STEP.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

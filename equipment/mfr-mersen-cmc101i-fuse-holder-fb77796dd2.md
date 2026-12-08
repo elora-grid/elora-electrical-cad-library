@@ -31,7 +31,7 @@ Use the manufacturer configuration named CMC101I Fuse Holder.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ A fuse holder supports a replaceable fuse and connects it into the circuit. The 
 
 Use Mersen-CMC101I-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMC101I-DWG-2D-CAD-Block.dwg.
 
-Use Mersen-CMC101I-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMC101I-DWG-2D-CAD-Block.dwg. Use Mersen-CMC101I-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
+Use Mersen-CMC101I-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMC101I-DWG-2D-CAD-Block.dwg. Use Mersen-CMC101I-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Mersen-CMC101I-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use Mersen-CMC101I-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing 
 
 ### Which original files are supplied for CMC101I Fuse Holder?
 
-2 inspected originals for Mersen CMC101I Fuse Holder: Mersen-CMC101I-DWG-2D-CAD-Block.dwg (DWG); Mersen-CMC101I-STP-3D-CAD-Block.stp (STEP).
+3 inspected originals for Mersen CMC101I Fuse Holder: Mersen-CMC101I-DWG-2D-CAD-Block.dwg (DWG); Mersen-CMC101I-DWG-2D-CAD-Block.dxf (DXF); Mersen-CMC101I-STP-3D-CAD-Block.stp (STEP).
 
 ### Where did these Mersen files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Mersen-CMC101I-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMC101I-DWG-2D-CAD-Block.dwg. Use Mersen-CMC101I-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
+Use Mersen-CMC101I-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMC101I-DWG-2D-CAD-Block.dwg. Use Mersen-CMC101I-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Mersen-CMC101I-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Mersen CMC101I Fuse Holder: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-mersen-cmc101i-fuse-holder-fb77796dd2/nhp-196032?asset=daa15dda8bc50442197a588f2cda9e36b7c8640545f75f3d1746752cc8dc188d&view=thumb&v=7ede0089a7d19c3a)
+![Mersen CMC101I Fuse Holder: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ef/ef2b07de4973cd5167ec751939e0fb57b130f3d40652729480b46099d2d56a4b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-mersen-cmc101i-fuse-holder-fb77796dd2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - Mersen-CMC101I-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - Mersen-CMC101I-DWG-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - Mersen-CMC101I-STP-3D-CAD-Block.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

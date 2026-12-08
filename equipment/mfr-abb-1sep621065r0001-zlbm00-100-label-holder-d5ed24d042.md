@@ -32,7 +32,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 9AKK108469A8768.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB 1SEP621065R0001 ZLBM00-100 Label Holder: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-1sep621065r0001-zlbm00-100-label-holder-d5ed24d042/abb-ee9df571839ad4fad429?asset=5871dce83367ba1cd7bc19d06156a4d1756b81831bd2e09617b12dd1fd0b4de1&view=thumb&v=b07ad7e695db19b9)
+![ABB 1SEP621065R0001 ZLBM00-100 Label Holder: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fa/fae2470f149039bab85a0a8066172d7012b56b0d99a8e1d2689b940a806de4ee.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep621065r0001-zlbm00-100-label-holder-d5ed24d042). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep621065r0001-zlbm00-100-label-holder-d5ed24d042)
 
 - 9AKK108469A8768.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

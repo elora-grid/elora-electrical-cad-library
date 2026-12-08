@@ -28,29 +28,39 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A fire-pump controller manages the starting and operation of the pump's drive under the fire system's defined conditions.
 
-In a substation with a diesel fire-water pump, it can start the engine when the fire-water system requests pumping.
+Use 2d\_FFL700DP.dwg to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2d\_FFL700DP.dwg to insert the supplied editable drawing into your layout. Use 2d\_FFL700DP.dxf to insert the supplied editable drawing into your layout. Use 3d\_FFL700DP.stp to place the original solid geometry in your 3D assembly. Use FFL700DP.3mf to open the manufacturer package and select its exact named drawing. Use FFL700DP.igs to place the original solid geometry in your 3D assembly. Use FFL700DP.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match LOVATO Electric FFL700DP and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for FFL700DP diesel fire-pump controller?
+
+6 inspected originals for LOVATO Electric FFL700DP diesel fire-pump controller: 2d\_FFL700DP.dwg (DWG); 2d\_FFL700DP.dxf (DXF); 3d\_FFL700DP.stp (STP); FFL700DP.3mf (3MF); FFL700DP.igs (IGES); FFL700DP.stl (STL).
+
+### Where did these LOVATO Electric files come from?
+
+LOVATO Electric supplied the original files through https://catalogue.lovatoelectric.com/gl\_en/FFL700DP/FFL700DP/snp. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [LOVATO Electric official source](https://catalogue.lovatoelectric.com/gl_en/FFL700DP/FFL700DP/snp)
 
 ## Choosing a file
 
-Start with FFL700DP. The files above belong to LOVATO Electric's FFL700DP diesel fire-pump controller resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, DXF, STP, 3MF, IGES, STL. The individual filenames above distinguish the supplied variants.
+Use 2d\_FFL700DP.dwg to insert the supplied editable drawing into your layout. Use 2d\_FFL700DP.dxf to insert the supplied editable drawing into your layout. Use 3d\_FFL700DP.stp to place the original solid geometry in your 3D assembly. Use FFL700DP.3mf to open the manufacturer package and select its exact named drawing. Use FFL700DP.igs to place the original solid geometry in your 3D assembly. Use FFL700DP.stl to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![LOVATO Electric FFL700DP diesel fire-pump controller: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/europe-lovato-ffl700dp/europe-lovato-ffl700dp-2372a5b3075c?asset=0631b4ccb7632d91357a911823e711c4b91375fde852af96eb3f7e2fe9c5a7c8&view=thumb&v=d2def79426bcf398)
+![LOVATO Electric FFL700DP diesel fire-pump controller: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ea/eaa31436f123737fed88a187999424b4ff3a9db8b00568be9467f27407d3906f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/europe-lovato-ffl700dp). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -73,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 - FFL700DP.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - FFL700DP.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - FFL700DP.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

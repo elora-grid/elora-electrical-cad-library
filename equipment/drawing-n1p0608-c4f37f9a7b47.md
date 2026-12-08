@@ -26,42 +26,35 @@ The acquired source archive contains N1P0608.dwg, a 221,094-byte DWG native file
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-When placing N1P0608 in a mounting panel inside an electrical enclosure, import the original file into the project model and establish the installation orientation before positioning adjacent equipment. Check the usable fixing area and all mounting offsets before arranging rails, terminals or power equipment. Compare the selected item with its complete manufacturer assembly before issuing a fabrication layout.
+encsubpanels.zip is the original AutomationDirect archive. Open N1P0608.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains N1P0608.dwg, a 221,094-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+encsubpanels.zip is the original AutomationDirect archive. Open N1P0608.dwg inside it to insert the supplied editable drawing into your layout. encsubpanels.zip is the original AutomationDirect archive. Open N1P0608G.dwg inside it to insert the supplied editable drawing into your layout. encsubpanels.zip is the original AutomationDirect archive. Open N1P0608PP.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that N1P0608 is the intended drawing identity for the selected enclosure mounting panel.
-- Check native drawing units and import scale before taking any dimensions.
-- Check the usable fixing area and all mounting offsets before arranging rails, terminals or power equipment.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect N1P0608 enclosure mounting panel drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the N1P0608 file identify?
+### Which original files are supplied for N1P0608 enclosure mounting panel drawing?
 
-It identifies the named enclosure mounting panel drawing in the official Enclosure Subpanels archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+3 inspected originals for AutomationDirect N1P0608 enclosure mounting panel drawing: encsubpanels.zip (ZIP); encsubpanels.zip (ZIP); encsubpanels.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains N1P0608.dwg, a 221,094-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+encsubpanels.zip is the original AutomationDirect archive. Open N1P0608.dwg inside it to insert the supplied editable drawing into your layout. encsubpanels.zip is the original AutomationDirect archive. Open N1P0608G.dwg inside it to insert the supplied editable drawing into your layout. encsubpanels.zip is the original AutomationDirect archive. Open N1P0608PP.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -80,32 +73,6 @@ The acquired source archive contains N1P0608.dwg, a 221,094-byte DWG native file
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### N1P0608.dwg
-
-- Format: DWG
-- Original bytes: 221094
-- Original SHA-256: f971b1903908899383d963825612c5b5b40d1d12ab3c12b0f563a750349d19d5
-- Containing archive SHA-256: a23944ca845e5c9c8277597634b4a0b7b6fbd17ba47866fb296385820901de5e
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/encsubpanels.zip)
-
-### N1P0608G.dwg
-
-- Format: DWG
-- Original bytes: 149986
-- Original SHA-256: 334551d04cc70d53e1834a2a536c5e40faf0991623790b892dd781f88df7d285
-- Containing archive SHA-256: a23944ca845e5c9c8277597634b4a0b7b6fbd17ba47866fb296385820901de5e
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/encsubpanels.zip)
-
-### N1P0608PP.dwg
-
-- Format: DWG
-- Original bytes: 163419
-- Original SHA-256: 6272b69442eeda55ea1562ca7bb2c844ba2f02c2f6190cb7fb5ac427daa3a401
-- Containing archive SHA-256: a23944ca845e5c9c8277597634b4a0b7b6fbd17ba47866fb296385820901de5e
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/encsubpanels.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-n1p0608-c4f37f9a7b47)
@@ -113,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 - encsubpanels.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - encsubpanels.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - encsubpanels.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

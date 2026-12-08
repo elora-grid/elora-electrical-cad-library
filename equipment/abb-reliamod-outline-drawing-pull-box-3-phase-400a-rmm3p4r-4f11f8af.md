@@ -29,40 +29,39 @@ Original PDF drawing for ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1TQC1333E0086.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC1333E0086.pdf for ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1TQC1333E0086 revision B when checking a replacement.
+Use 1TQC1333E0086.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1TQC1333E0086, revision B, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1TQC1333E0086.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1TQC1333E0086.pdf — B. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R?
+### Which original files are supplied for ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R?
 
-The acquired file is 1TQC1333E0086.pdf, document 1TQC1333E0086, revision B. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R: 1TQC1333E0086.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0086&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0086&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1TQC1333E0086.pdf for ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1TQC1333E0086 revision B when checking a replacement.
+Use 1TQC1333E0086.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-reliamod-outline-drawing-pull-box-3-phase-400a-rmm3p4r-4f11f8af/original?asset=4138a7796a92d23dcf95a1d0866dfb265ce85fd1bf7183d6eda001b079ce186a)
+![ABB ReliaMod Outline Drawing, Pull Box, 3-Phase, 400A, RMM3P4R: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7b/7bc6fe6a62d0a0c9a9f4fe1cf45f5c02649ecf9bc96e38a3a950c40b29f26a7c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-reliamod-outline-drawing-pull-box-3-phase-400a-rmm3p4r-4f11f8af). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-reliamod-outline-drawing-pull-box-3-phase-400a-rmm3p4r-4f11f8af)
 
 - 1TQC1333E0086.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

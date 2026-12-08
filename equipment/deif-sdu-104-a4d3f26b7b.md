@@ -32,34 +32,41 @@ Manufacturer reference sdu-104-2d-cad-drawing.dwg; sdu-104-2d-pdf.pdf; sdu-104-3
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: G
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer nominal dimensions: 156 mm length × 125 mm height × 59 mm depth; data sheet 4921240625G, page 16. ([source](https://deif-cdn-umbraco.azureedge.net/media/avqgbtql/sdu-104-data-sheet-4921240625-uk.pdf?rnd=134069040828770000&v=9))
 - Mounting and nominal weight: DIN mounting; 0.79 kg. ([source](https://deif-cdn-umbraco.azureedge.net/media/avqgbtql/sdu-104-data-sheet-4921240625-uk.pdf?rnd=134069040828770000&v=9))
 
-## What the SDU 104 does
+## What the equipment does
 
-DEIF SDU 104 marine engine shutdown unit: editable DWG outlines, dimensioned PDF views and a STEP housing model for cabinet layouts. The datasheet supplies mounting and size references.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-An engine-control cabinet can use this unit as an additional shutdown layer. Its drawing helps position the unit and its terminal sides on the mounting rail.
+Use sdu-104-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout.
 
-Choose sdu-104-2d-cad-drawing.dwg for editable housing views in your cabinet GA. Choose sdu-104-2d-pdf.pdf for the manufacturer outline: the marked spans are 156.0, 125.4 and 59.1. The matching datasheet expresses the nominal housing dimensions in millimetres. Choose sdu-104-3d-step-file.stp for the supplied housing and terminal geometry in a 3D cabinet layout. Use sdu-104-data-sheet-4921240625-uk.pdf, page 16, for nominal dimensions, DIN mounting and weight. The optional sdu-104-3d-pdf.pdf uses interactive PDF content. Choose STEP for the website model viewer, or use a compatible PDF application for that original.
+Use sdu-104-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. Use sdu-104-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use sdu-104-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use sdu-104-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use sdu-104-data-sheet-4921240625-uk.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the detailed outline dimensions separate from the rounded datasheet values: the outline marks 125.4 and 59.1, while the nominal table states 125 mm and 59 mm.
-- This is a marine engine shutdown unit. Confirm the selected engine-controller arrangement against the SDU 104 documentation before specifying it.
-- Locate the terminal sides shown on the drawing so cabinet wiring can reach them. The outline is not a terminal-function or field-wiring diagram.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### Why do the outline and datasheet dimensions differ slightly?
+- Match DEIF SDU 104 and the exact source filename shown above.
+- Mounting and nominal weight: DIN mounting; 0.79 kg.
+- The source was checked on 2026-11-04; recorded file revisions: sdu-104-data-sheet-4921240625-uk.pdf — G. Use Documentation & sources to check for a newer issue.
 
-The one-sheet outline marks 156.0, 125.4 and 59.1. Data sheet 4921240625G lists rounded nominal dimensions of 156 × 125 × 59 mm. Keep the detailed drawing with your layout instead of replacing its annotations with rounded table values.
+### Which original files are supplied for SDU 104?
 
-- [DEIF source](https://www.deif.com/documentation/sdu-104/)
+5 inspected originals for DEIF SDU 104: sdu-104-2d-cad-drawing.dwg (DWG); sdu-104-2d-pdf.pdf (PDF); sdu-104-3d-step-file.stp (STEP); sdu-104-3d-pdf.pdf (PDF); sdu-104-data-sheet-4921240625-uk.pdf (PDF).
+
+### Where did these DEIF files come from?
+
+DEIF supplied the original files through https://www.deif.com/documentation/sdu-104/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/sdu-104/)
 
 ## Choosing a file
 
-Choose sdu-104-2d-cad-drawing.dwg for editable housing views in your cabinet GA. Choose sdu-104-2d-pdf.pdf for the manufacturer outline: the marked spans are 156.0, 125.4 and 59.1. The matching datasheet expresses the nominal housing dimensions in millimetres. Choose sdu-104-3d-step-file.stp for the supplied housing and terminal geometry in a 3D cabinet layout. Use sdu-104-data-sheet-4921240625-uk.pdf, page 16, for nominal dimensions, DIN mounting and weight. The optional sdu-104-3d-pdf.pdf uses interactive PDF content. Choose STEP for the website model viewer, or use a compatible PDF application for that original.
+Use sdu-104-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. Use sdu-104-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use sdu-104-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use sdu-104-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use sdu-104-data-sheet-4921240625-uk.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - sdu-104-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - sdu-104-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - sdu-104-data-sheet-4921240625-uk.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -18,9 +18,10 @@ export async function inspectSnapshot(file){
  return {catalogue:{...metadata,equipment},decodedBytes,decodedSha256:hash.digest('hex')};
 }
 export async function readSnapshot(root){return (await inspectSnapshot(new URL('data/catalogue.json.gz',root))).catalogue;}
-export async function downloadSnapshot(file){
+export async function downloadSnapshot(file,{catalogueVersion}={}){
  const response=await new Promise((resolve,reject)=>{const req=get('https://eloragrid.ai/cad-library/catalogue.json.gz',{headers:{'Accept-Encoding':'gzip','User-Agent':'Public-CAD-Catalogue-Sync/2.1'}},resolve);req.on('error',reject);req.setTimeout(120000,()=>req.destroy(Error('Public snapshot download timed out')));});
  if(response.statusCode!==200){response.destroy();throw Error('Public snapshot: HTTP '+response.statusCode);}
+ if(catalogueVersion&&response.headers['x-cad-catalogue-version']!==catalogueVersion){response.destroy();throw Error('Published bulk export does not match the live catalogue version; retry after publication.');}
  let size=0;await pipeline(response,new Transform({transform(chunk,encoding,done){size+=chunk.length;done(size>=MAX_PACKED_BYTES?Error('Compressed snapshot exceeds GitHub file limit'):null,chunk);}}),createWriteStream(file));
  if((await stat(file)).size!==size)throw Error('Incomplete compressed snapshot');
  return size;

@@ -31,7 +31,7 @@ OS800B02, OS800B02P, OS800D02, OS800D02P, dxf-file
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use 1SCC318055F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OS800B02 OS800D02: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os800b02-os800d02-fc869a11fb/abb-b6b20651c00adbf0ff60?asset=f01b492e022d80c20078d717d62e650fc17a3fc03422171e20720b5d2e9e3510&view=thumb&v=bdf7292d98e0513e)
+![ABB OS800B02 OS800D02: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/33/3383dbc77530c8e5d4e1f70dee8876f86d246a4bc875acf203c13fe89128a5aa.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os800b02-os800d02-fc869a11fb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os800b02-os800d02-fc869a11fb)
 
 - 1SCC318055F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

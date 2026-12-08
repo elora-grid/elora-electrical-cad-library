@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Inside a switchgear lineup, the incoming breaker can feed busbars that supply the outgoing feeder breakers.
+Canalis KSA 250 A end feed box 3D CAD archive is the original Schneider Electric archive. Its 15 indexed drawing/model members include MCADPE0006245\_2D-back.dwg, MCADPE0006245\_2D-back.dxf, MCADPE0006245\_2D-bottom.dwg. Open the unmodified archive for its complete contents. Match the member to KSA 250AB4 — End feed unit, Canalis KSA250, aluminium, 160/250A, right or left mounting, without line protection, 3L+N+PE, RAL9001 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Canalis KSA 250 A end feed box 3D CAD archive is the original Schneider Electric archive. Its 15 indexed drawing/model members include MCADPE0006245\_2D-back.dwg, MCADPE0006245\_2D-back.dxf, MCADPE0006245\_2D-bottom.dwg. Open the unmodified archive for its complete contents. Match the member to KSA 250AB4 — End feed unit, Canalis KSA250, aluminium, 160/250A, right or left mounting, without line protection, 3L+N+PE, RAL9001 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric KSA 250AB4 and the exact source filename shown above.
+- Mounting: Right or left
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for KSA 250AB4 — End feed unit, Canalis KSA250, aluminium, 160/250A, right or left mounting, without line protection, 3L+N+PE, RAL9001?
+
+1 inspected original for Schneider Electric KSA 250AB4 — End feed unit, Canalis KSA250, aluminium, 160/250A, right or left mounting, without line protection, 3L+N+PE, RAL9001: Canalis KSA 250 A end feed box 3D CAD archive (ZIP).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/ae/en/product/KSA250AB4/end-feed-unit-canalis-ksa250-aluminium-160-250a-right-or-left-mounting-without-line-protection-3l%2Bn%2Bpe-ral9001/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/ae/en/product/KSA250AB4/end-feed-unit-canalis-ksa250-aluminium-160-250a-right-or-left-mounting-without-line-protection-3l%2Bn%2Bpe-ral9001/)
 
 ## Choosing a file
 
-Start with KSA 250AB4. The files above belong to Schneider Electric's KSA 250AB4 — End feed unit, Canalis KSA250, aluminium, 160/250A, right or left mounting, without line protection, 3L+N+PE, RAL9001 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is Canalis KSA 250 A end feed box 3D CAD archive.
+Canalis KSA 250 A end feed box 3D CAD archive is the original Schneider Electric archive. Its 15 indexed drawing/model members include MCADPE0006245\_2D-back.dwg, MCADPE0006245\_2D-back.dxf, MCADPE0006245\_2D-bottom.dwg. Open the unmodified archive for its complete contents. Match the member to KSA 250AB4 — End feed unit, Canalis KSA250, aluminium, 160/250A, right or left mounting, without line protection, 3L+N+PE, RAL9001 before placing it.
 
 ## Preview
 
-![Schneider Electric KSA 250AB4 — End feed unit, Canalis KSA250, aluminium, 160/250A, right or left mounting, without line protection, 3L+N+PE, RAL9001: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-ksa-250ab4/native-089bcd00744b0ee5958530e6-zip?asset=0d1c1ef1519db2adb6377953726025a580fd46d423ab3412d92b328c40d0be20&view=thumb&v=ebc4d05f103edeb8)
+![Schneider Electric KSA 250AB4 — End feed unit, Canalis KSA250, aluminium, 160/250A, right or left mounting, without line protection, 3L+N+PE, RAL9001: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/59/59822020bc28204f7002bed31d0f8776256f3d04ec9ee1c2704ba55c9dc0a0a5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa-250ab4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-ksa-250ab4)
 
 - Canalis KSA 250 A end feed box 3D CAD archive: public (public\_original); delivered format ZIP, contained formats DWG, DXF, STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

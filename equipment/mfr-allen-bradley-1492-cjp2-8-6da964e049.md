@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1492-CJP2 8.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1492-CJP2-8-STP-3D-CAD-Block.zip is the original NHP Electrical En
 
 ## Preview
 
-![Allen-Bradley 1492-CJP2 8: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1492-cjp2-8-6da964e049/nhp-194318?asset=899f958d4535174433d9ba0dfb83d1d88f0c024a01f2e2ab58509e0db94f64ea&view=thumb&v=6ed52b5e5e874569)
+![Allen-Bradley 1492-CJP2 8: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/89881e87bc4936a2001a68af73ab894021dd6e968ff6132e95839cd102afe13d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1492-cjp2-8-6da964e049). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1492-cjp2-8-6da964e049)
 
 - Allen-Bradley-1492-CJP2-8-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

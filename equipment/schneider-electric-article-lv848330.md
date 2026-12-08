@@ -32,7 +32,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,23 +46,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use SB112190 3D simplified model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use SB112190 3D simplified model to place the original solid geometry in your 3D assembly. Use SB112190 2D drawing to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric LV848330 and the exact source filename shown above.
+- Poles: 4P
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LV848330 — Masterpact MTZ2 40 HA?
+
+2 inspected originals for Schneider Electric LV848330 — Masterpact MTZ2 40 HA: SB112190 3D simplified model (STEP); SB112190 2D drawing (DWG).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/uk/en/product/LV848330/switch-disconnector-masterpact-mtz2-40-ha-4000-a-4-poles-drawout/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/uk/en/product/LV848330/switch-disconnector-masterpact-mtz2-40-ha-4000-a-4-poles-drawout/)
 
 ## Choosing a file
 
-Start with LV848330. The files above belong to Schneider Electric's LV848330 — Masterpact MTZ2 40 HA resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use SB112190 3D simplified model to place the original solid geometry in your 3D assembly. Use SB112190 2D drawing to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Schneider Electric LV848330 — Masterpact MTZ2 40 HA: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-lv848330/native-53e9a065fa16b9113e8e53a2-step?asset=53e9a065fa16b9113e8e53a24b9b032d31faa2bdcaceaf64c83f0d2cc8addee7&view=thumb&v=41ccac82169aef1c)
+![Schneider Electric LV848330 — Masterpact MTZ2 40 HA: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/52/526321d5a2518d46b4937e6e39ffbb87bfd556fc24bdbbd029a5f6c18b5763dc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848330). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB112190 3D simplified model: public (public\_original); delivered format STEP, contained formats STEP.
 - SB112190 2D drawing: public (public\_original); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

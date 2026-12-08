@@ -31,36 +31,40 @@ Manufacturer reference sgc-420-mk-ii-2d-cad-drawing.dwg; sgc-420-mk-ii-2d-pdf.pd
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: sgc-420-mk-ii-2d-cad-drawing.dwg; sgc-420-mk-ii-2d-pdf.pdf; sgc-420-mk-ii-3d-pdf.pdf ([source](https://www.deif.com/documentation/sgc-420-mk-ii/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the SGC 420 Mk II reference
+## What the equipment does
 
-DEIF SGC 420 Mk II: control-equipment reference for control-panel arrangement. Manufacturer reference sgc-420-mk-ii-2d-cad-drawing.dwg; sgc-420-mk-ii-2d-pdf.pdf; sgc-420-mk-ii-3d-pdf.pdf.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use sgc-420-mk-ii-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use sgc-420-mk-ii-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout.
 
-Use sgc-420-mk-ii-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use sgc-420-mk-ii-2d-pdf.pdf to read the original manufacturer sheet and its annotations. sgc-420-mk-ii-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+Use sgc-420-mk-ii-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. Use sgc-420-mk-ii-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use sgc-420-mk-ii-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the SGC 420 Mk II reference for?
+- Match DEIF SGC 420 Mk II and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for SGC 420 Mk II?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for DEIF SGC 420 Mk II: sgc-420-mk-ii-2d-cad-drawing.dwg (DWG); sgc-420-mk-ii-2d-pdf.pdf (PDF); sgc-420-mk-ii-3d-pdf.pdf (PDF).
 
-DEIF reference sgc-420-mk-ii-2d-cad-drawing.dwg; sgc-420-mk-ii-2d-pdf.pdf; sgc-420-mk-ii-3d-pdf.pdf. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/sgc-420-mk-ii/)
+DEIF supplied the original files through https://www.deif.com/documentation/sgc-420-mk-ii/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/sgc-420-mk-ii/)
 
 ## Choosing a file
 
-Use sgc-420-mk-ii-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use sgc-420-mk-ii-2d-pdf.pdf to read the original manufacturer sheet and its annotations. sgc-420-mk-ii-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+Use sgc-420-mk-ii-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. Use sgc-420-mk-ii-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use sgc-420-mk-ii-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -77,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 - sgc-420-mk-ii-2d-cad-drawing.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - sgc-420-mk-ii-2d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - sgc-420-mk-ii-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

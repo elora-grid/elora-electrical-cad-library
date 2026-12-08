@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC913928D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913928D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913928D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C))
 
-## Using the WIRING DIAGRAM NEMA SIZE 2, 3, & 4 W/ DECELERATING RELAY(55-537650S1) reference
+## What the equipment does
 
-ABB WIRING DIAGRAM NEMA SIZE 2, 3, & 4 W/ DECELERATING RELAY(55-537650S1): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+A relay uses an electrical input or measured condition to change its contacts or output. This lets one circuit pass a command or indication to another.
 
-Use 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SQC913928D0201.pdf revision C to read the original manufacturer sheet and its annotations.
+Use 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913928D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the WIRING DIAGRAM NEMA SIZE 2, 3, & 4 W/ DECELERATING RELAY(55-537650S1) reference for?
+- Match ABB WIRING DIAGRAM NEMA SIZE 2, 3, & 4 W/ DECELERATING RELAY(55-537650S1) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg — C; 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dxf — C; 1SQC913928D0201.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for WIRING DIAGRAM NEMA SIZE 2, 3, & 4 W/ DECELERATING RELAY(55-537650S1)?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB WIRING DIAGRAM NEMA SIZE 2, 3, & 4 W/ DECELERATING RELAY(55-537650S1): 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg (DWG); 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dxf (DXF); 1SQC913928D0201.pdf (PDF).
 
-ABB reference 1SQC913928D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913928D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC913928D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913928D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SQC913928D0201.pdf revision C to read the original manufacturer sheet and its annotations.
+Use 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913928D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB WIRING DIAGRAM NEMA SIZE 2, 3, & 4 W/ DECELERATING RELAY(55-537650S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-nema-size-2-3-4-w-decelerating-relay-55-537650s1-dwg-8be3755fde/63c71bdb43cd42fe6ff6?asset=ce8ddc55a258c91ccb585421a3c66f48ccd2c5b35b9c2c938b5feae1ad856a3d)
+![ABB WIRING DIAGRAM NEMA SIZE 2, 3, & 4 W/ DECELERATING RELAY(55-537650S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2e/2ec08d103b2a898487ce58fef4221cf695bf445b9765fa5297df8fa92a9c1154.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-nema-size-2-3-4-w-decelerating-relay-55-537650s1-dwg-8be3755fde). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SQC913928D0201\_en\_DWG\_C\_WIRING\_DIAGRAM\_NEMA\_SIZE\_2\_\_3\_\_\_\_4\_W\_\_DECELERATING\_RELAY\_55\_537650S1\_\_DWG.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SQC913928D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

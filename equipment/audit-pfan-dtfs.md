@@ -26,29 +26,39 @@ Source and family discovery do not imply complete SKU or accessory coverage. Mat
 - Available previews: 1 drawing previews; 2 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An air conditioner removes heat from a space or enclosure using a cooling system.
 
-In a switchroom, an enclosure cooling unit can remove heat produced by the electronics inside a control cabinet.
+3D-models\_STEP\_DTFS.zip is the original Pfannenberg archive. Its 2 indexed drawing/model members include 30487\_6021\_6031.STEP, 30487\_6041.STEP. Open the unmodified archive for its complete contents. Match the member to DTFS 6041 cooling geometry, cut-out and EPLAN data before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+3D-models\_STEP\_DTFS.zip is the original Pfannenberg archive. Its 2 indexed drawing/model members include 30487\_6021\_6031.STEP, 30487\_6041.STEP. Open the unmodified archive for its complete contents. Match the member to DTFS 6041 cooling geometry, cut-out and EPLAN data before placing it. ePLAN\_Macros\_DTFS.zip is the original Pfannenberg archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to DTFS 6041 cooling geometry, cut-out and EPLAN data before placing it. Cut-out\_DXF\_DTFS60x1.zip is the original Pfannenberg archive. Open Cut Out template DTFS 60x1.DXF inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Pfannenberg DTFS 6041 cooling geometry, cut-out and EPLAN data and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DTFS 6041 cooling geometry, cut-out and EPLAN data?
+
+3 inspected originals for Pfannenberg DTFS 6041 cooling geometry, cut-out and EPLAN data: 3D-models\_STEP\_DTFS.zip (ZIP); ePLAN\_Macros\_DTFS.zip (ZIP); Cut-out\_DXF\_DTFS60x1.zip (ZIP).
+
+### Where did these Pfannenberg files come from?
+
+Pfannenberg supplied the original files through https://www.pfannenberg.com/en-gb/thermal-management/cooling-units/side-mounted-series-6xxx/dtfs-6041/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Pfannenberg official source](https://www.pfannenberg.com/en-gb/thermal-management/cooling-units/side-mounted-series-6xxx/dtfs-6041/)
 
 ## Choosing a file
 
-This is Pfannenberg's DTFS 6041 cooling geometry, cut-out and EPLAN data collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+3D-models\_STEP\_DTFS.zip is the original Pfannenberg archive. Its 2 indexed drawing/model members include 30487\_6021\_6031.STEP, 30487\_6041.STEP. Open the unmodified archive for its complete contents. Match the member to DTFS 6041 cooling geometry, cut-out and EPLAN data before placing it. ePLAN\_Macros\_DTFS.zip is the original Pfannenberg archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to DTFS 6041 cooling geometry, cut-out and EPLAN data before placing it. Cut-out\_DXF\_DTFS60x1.zip is the original Pfannenberg archive. Open Cut Out template DTFS 60x1.DXF inside it to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Pfannenberg DTFS 6041 cooling geometry, cut-out and EPLAN data: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/audit-pfan-dtfs/audit-pfan-step?asset=ed3b35e1d351edfaa9e30a2ae27f8db5431b2c17d86185b54637b1d42e7080ca-f6b4c545be6b8f3a&view=thumb&v=bb92a4ffc2e0d862)
+![Pfannenberg DTFS 6041 cooling geometry, cut-out and EPLAN data: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/40/40e32fb9d9c53b46f4e96c1f2d3a22c8dbdeeca7f42818d0e9c67bf9a3114771.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/audit-pfan-dtfs). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 - 3D-models\_STEP\_DTFS.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - ePLAN\_Macros\_DTFS.zip: public (public\_original); delivered format ZIP, contained formats not recorded.
 - Cut-out\_DXF\_DTFS60x1.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

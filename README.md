@@ -1,10 +1,10 @@
-# Elora Electrical CAD Library
+# Elora Equipment Library
 
-Open catalogue of official manufacturer CAD, BIM and electrical engineering drawing sources for switchboards, switchgear, switchrooms, generators and microgrids. Free for engineers and AI agents.
+Open catalogue of official manufacturer CAD, BIM and electrical engineering drawing sources for switchboards, switchgear, switchrooms, generators and microgrids. The live Equipment Library also provides verified datasheets and manuals. Public discovery is free for engineers and AI agents; file delivery follows current registration and allowance policies.
 
 **[Search and download CAD on Elora](https://eloragrid.ai/tools/cad-library)** · [Full JSON (gzip)](data/catalogue.json.gz) · [Equipment directory](equipment/README.md) · [Agent guide](docs/agents.md)
 
-The current snapshot contains **80,910 catalogue entries**, **401 manufacturers**, **19 equipment categories**, and **115,436 public Elora download entries** representing **70,435 distinct hosted originals**. [Snapshot hashes and counts](data/manifest.json)
+The current snapshot contains **81,355 catalogue entries**, **402 manufacturers**, **19 equipment categories**, and **116,122 public Elora download entries** representing **70,828 distinct hosted originals**. [Snapshot hashes and counts](data/manifest.json)
 
 ## Find CAD
 
@@ -15,9 +15,9 @@ The current snapshot contains **80,910 catalogue entries**, **401 manufacturers*
 - [API guide](docs/api.md), [MCP connection guide](docs/mcp.md), [OpenAPI](openapi.json), and [JSON Schema](schema/catalogue.schema.json): machine access and current rollout discovery.
 - [Coverage audit](https://eloragrid.ai/tools/cad-library/coverage): collection gaps and acquisition priorities.
 
-The snapshot includes **1175 individually identified drawing entries** and **50514 entries with preview-image links**. Each equipment page links to its exact live Markdown/JSON exports, manufacturer sources and related drawing references.
+The snapshot includes **1175 individually identified drawing entries** and **50838 entries with preview-image links**. Each equipment page links to its exact live Markdown/JSON exports, manufacturer sources and related drawing references.
 
-The feed lists **133,789 files** in total. Artifact decisions are recorded separately: **129,863 public**, **3,183 requiring a CAD account** and **743 requiring review**. A public classification alone does not mean a hosted attachment is available.
+The feed lists **134,475 files** in total. Artifact decisions are recorded separately: **130,549 public**, **3,183 requiring a CAD account** and **743 requiring review**. A public classification alone does not mean a hosted attachment is available.
 
 Preview images and interactive 3D controls are served by the canonical website. This repository contains metadata, readable explanations and links; no CAD or model binaries.
 
@@ -33,7 +33,7 @@ USA, Australia, UK and Europe have equal research priority. Market tags support 
 
 Start with [Elora API & MCP](https://mcp.eloragrid.ai/docs) or [live discovery](https://eloragrid.ai/.well-known/cad-library.json). Use the HTTP API directly for catalogue queries, or connect an MCP client to `https://mcp.eloragrid.ai/mcp` for public equipment and authenticated workspace tools. The [official MCP guide](https://mcp.eloragrid.ai/docs/agents.md) owns setup, permissions, credits and the running tool inventory. [API examples](docs/api.md) · [MCP overview](docs/mcp.md).
 
-The [versioned contract](openapi-v1.json) describes workflows that find exact equipment and related files, then select prepared downloads. Read each artifact’s access policy: public originals need no account, while reviewed exclusive conversions require a free CAD account and scoped consent. Downloads do not start a conversion job.
+The [versioned contract](openapi-v1.json) describes workflows that find exact equipment, CAD files, datasheets and manuals, then select downloads. Website downloads require email registration. Standard API/MCP files have a limited anonymous trial, with agent keys for registered access; read [live capabilities](https://eloragrid.ai/api/cad/v1/capabilities) for current limits. Exclusive conversions require a verified account and scoped consent. Downloading a prepared file does not start a conversion job.
 
 ## Use with an AI agent
 
@@ -48,11 +48,13 @@ npm test
 
 [Bulk snapshot format and decompression](docs/snapshot-format.md). `data/catalogue.json.gz` replaces the previous uncompressed file because the complete feed exceeds GitHub’s per-file limit; all metadata fields are retained. The search command reads it directly.
 
-Node.js 22 or newer is required for the scripts. No dependencies or API keys are needed to search, validate or refresh the catalogue. A GitHub workflow checks contributions. Maintainers refresh the public metadata by running the Refresh public catalogue workflow manually after an equipment release; unchanged snapshots produce no commit.
+Node.js 22 or newer is required for the scripts. No dependencies or API keys are needed to search, validate or refresh the catalogue. A GitHub workflow checks contributions. The Refresh public catalogue workflow checks periodically for catalogue-version or API-contract changes and can also run manually after publication; unchanged snapshots produce no commit.
 
 ## Downloads and drawing requests
 
-CAD files are delivered by Elora or the official publisher. This repository stores metadata and links. Elora download URLs remain stable and redirect to temporary attachment URLs; do not save the temporary URL. If drawings require an account, configuration or request, follow the equipment page. Request CAD registers the request with the Elora team; engineer contact details are private and excluded from this repository.
+Hosted CAD files, datasheets and manuals are delivered through eloragrid.ai for website and API clients. Google Cloud Storage holds the files behind the service. Stable Elora download routes may issue a short-lived Elora attachment link; retain the stable route, not the temporary link. Official manufacturer-source links and capacity fallbacks can leave Elora. Preview pictures may use approved public Google Cloud image URLs. This repository stores descriptions, provenance and links, not the CAD/PDF files. Follow current registration, account and format-request steps on the equipment page; contact details are private.
+
+The bulk export is a compressed directory of catalogue information and links, not a bundle of CAD files or PDFs. Use the live search API for individual lookups. Internally, reviewed catalogue changes are published as JSONL changesets into Cloud SQL; that publishing format is separate from public JSON responses and this gzip snapshot.
 
 ## Licensing
 

@@ -32,7 +32,7 @@ TeSys Overload Relay 124-198A EN
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use LRD483C\_2D-front.dxf (revision 01) to insert the supplied editable drawing 
 
 ## Preview
 
-![Schneider Electric TeSys Overload Relay 124-198A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-overload-relay-124-198a-44723fd20d/se-e2bc1d4aecacd1cb3030?asset=1ecb168ceb7e7629f8502595921a9a5548f915905ccda4bc1b68203e250f633e&view=thumb&v=ff9c503b57104265)
+![Schneider Electric TeSys Overload Relay 124-198A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/67/67bf19e1a7dd3af755812d173e1a0d90336553b5749a0ebc8c228eb2f0680ef7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-overload-relay-124-198a-44723fd20d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LRD483C\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - LRD483C\_3d-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

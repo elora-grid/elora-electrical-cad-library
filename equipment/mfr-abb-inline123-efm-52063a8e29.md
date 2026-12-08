@@ -31,7 +31,7 @@ Use the manufacturer configuration named InLine123 EFM.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK105152A2378.igs to place the original solid geometry in your 3D assembly
 
 ## Preview
 
-![ABB InLine123 EFM: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-inline123-efm-52063a8e29/abb-350fdae000171236f48b?asset=0ebf5055c92526b0617ba54625c783ccf66c5118a56e1f8c644c673da658ae83&view=thumb&v=af0facd3144f399a)
+![ABB InLine123 EFM: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/4976ff883661165ebe7eb39ac75e47fb2a87adb31deed10a95058532f5995c87.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-inline123-efm-52063a8e29). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-inline123-efm-52063a8e29)
 
 - 9AKK105152A2378.igs: public (public\_original); delivered format IGES, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

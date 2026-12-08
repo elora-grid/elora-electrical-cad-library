@@ -29,41 +29,39 @@ Original PDF drawing for E1.3 WITHDRAWABLE WALL FIXING; ABB document 1SDH002309A
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating E1.3 WITHDRAWABLE WALL FIXING in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SDH002309A1122\_PDF.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SDH002309A1122\_PDF.pdf for E1.3 WITHDRAWABLE WALL FIXING. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH002309A1122 revision A when checking a replacement.
+Use 1SDH002309A1122\_PDF.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E1.3 WITHDRAWABLE WALL FIXING”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002309A1122, revision A, to check the mounting and connection details before placing this item in the assembly.
-- This is the withdrawable arrangement named in the source. Coordinate the cradle and the space needed to withdraw the device; the model envelope does not include that movement.
-- Read the actual dimensions and notes in 1SDH002309A1122\_PDF.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB E1.3 WITHDRAWABLE WALL FIXING and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002309A1122\_PDF.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E1.3 WITHDRAWABLE WALL FIXING?
+### Which original files are supplied for E1.3 WITHDRAWABLE WALL FIXING?
 
-The acquired file is 1SDH002309A1122\_PDF.pdf, document 1SDH002309A1122, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB E1.3 WITHDRAWABLE WALL FIXING: 1SDH002309A1122\_PDF.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for E1.3 WITHDRAWABLE WALL FIXING and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1122&LanguageCode=en&DocumentPartId=PDF&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002309A1122&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002309A1122\_PDF.pdf for E1.3 WITHDRAWABLE WALL FIXING. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH002309A1122 revision A when checking a replacement.
+Use 1SDH002309A1122\_PDF.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E1.3 WITHDRAWABLE WALL FIXING: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e1-3-withdrawable-wall-fixing-0e67e821/original?asset=60fc2dded490b61971e16ecf31b5cbea1f5943482aa311e27cae6a3212490938)
+![ABB E1.3 WITHDRAWABLE WALL FIXING: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a275e76dd75ab154bea478b91a23d052af109a0ec6a96ffa6c9f2327e317eeaf.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-3-withdrawable-wall-fixing-0e67e821). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e1-3-withdrawable-wall-fixing-0e67e821)
 
 - 1SDH002309A1122\_PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

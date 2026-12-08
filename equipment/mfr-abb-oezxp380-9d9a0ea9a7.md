@@ -32,7 +32,7 @@ OEZXP380.stp 1SCA022277R4720
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OEZXP380.STP.stp (revision A) to place the original solid geometry in your 3
 
 ## Preview
 
-![ABB OEZXP380: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oezxp380-9d9a0ea9a7/abb-f3c94971f5bf04d23590?asset=3252a9e8c97e80e4bf0831f3f8882613776eaa7f3d3fc9b5a3f3c3a8d78f1223&view=thumb&v=f3220797697a5994)
+![ABB OEZXP380: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/eb/eb237072c1990ed9a21e67418cfbc352ca6614d5ecea24063be2cde64ef8fe30.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oezxp380-9d9a0ea9a7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oezxp380-9d9a0ea9a7)
 
 - OEZXP380.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

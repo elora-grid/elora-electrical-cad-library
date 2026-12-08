@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1933400000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1933400000\_back.DWG, 1933400000\_bottom.DWG, 1933400000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1933400000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1933400000\_back.DWG, 1933400000\_bottom.DWG, 1933400000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection before placing it. Use 1933400000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1933400000.stp. 1933400000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1933400000\_back.DXF, 1933400000\_bottom.DXF, 1933400000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1933400000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection?
+
+3 inspected originals for Weidmüller BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection: 1933400000\_DWG.zip (ZIP); 1933400000.stp (STEP); 1933400000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/bvz-7-62hp05180sh180c-sn-bk-bx/p/1933400000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/bvz-7-62hp05180sh180c-sn-bk-bx/p/1933400000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1933400000. The files above belong to Weidmüller's BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1933400000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1933400000\_back.DWG, 1933400000\_bottom.DWG, 1933400000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection before placing it. Use 1933400000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1933400000.stp. 1933400000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1933400000\_back.DXF, 1933400000\_bottom.DXF, 1933400000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection before placing it.
 
 ## Preview
 
-![Weidmüller BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1933400000/native-28caddf34fc92e9b9ed6a94c-zip?asset=7670a54ab53a9d6d533c3f570a792bfc637243ac4d977e8a81a1e6ab6d36a965)
+![Weidmüller BVZ 7.62HP/05/180SH180C SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 7.62 mm, Number of poles: 5, Clamping yoke connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5c/5cdd87cacc2445c80e27ffb90e528cf5889e8b0202b57db7eec4d3a18f687068.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1933400000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1933400000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1933400000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1933400000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

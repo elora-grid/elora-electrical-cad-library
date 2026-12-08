@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A resistor limits current or creates a controlled voltage drop. Power resistors can also turn electrical energy into heat for a specific purpose.
 
-Inside a substation monitoring circuit, a resistor can help scale a measurement signal to the range an electronic input can read.
+Use eaton-micro-compact-drives-mcad-3d-models-rasp5-v20.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-micro-compact-drives-mcad-3d-models-rasp5-v20.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-micro-compact-drives-mcad-3d-models-rasp5-v20.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-micro-compact-drives-mcad-3d-models-rasp5-v20.stp. Use eaton-micro-compact-drives-mcad-drawings-ramo5-v20.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-micro-compact-drives-mcad-drawings-ramo5-v20.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 198552 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RASP5-2402A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance?
+
+2 inspected originals for Eaton RASP5-2402A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance: eaton-micro-compact-drives-mcad-3d-models-rasp5-v20.stp (STEP); eaton-micro-compact-drives-mcad-drawings-ramo5-v20.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/b9a53c17-4299-4675-8adf-02df99bd65b1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/b9a53c17-4299-4675-8adf-02df99bd65b1/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 198552. The files above belong to Eaton's RASP5-2402A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-micro-compact-drives-mcad-3d-models-rasp5-v20.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-micro-compact-drives-mcad-3d-models-rasp5-v20.stp. Use eaton-micro-compact-drives-mcad-drawings-ramo5-v20.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-micro-compact-drives-mcad-drawings-ramo5-v20.dwg.
 
 ## Preview
 
-![Eaton RASP5-2402A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-198552/native-2ce62cd4395b5ca08beaf8e8-dwg?asset=2ce62cd4395b5ca08beaf8e898c6a4365f9c440e79811fee1d69d5991c621213)
+![Eaton RASP5-2402A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/22/2267c9ce9871dd834630bdfe82cf9cfc8c0aaea1aa5df2c00ce66280fd94dfbe.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198552). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-micro-compact-drives-mcad-3d-models-rasp5-v20.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-micro-compact-drives-mcad-drawings-ramo5-v20.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

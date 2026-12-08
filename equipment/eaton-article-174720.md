@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An analogue output module turns a controller's requested value into a changing electrical signal for another device.
 
-In a switchroom cooling system, it can send an adjustable speed request to a fan drive.
+Use eaton-modular-system-analog-mcad-3d-models-eu1e-swd-1xa-2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-modular-system-analog-mcad-3d-models-eu1e-swd-1xa-2.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-modular-system-analog-mcad-3d-models-eu1e-swd-1xa-2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-modular-system-analog-mcad-3d-models-eu1e-swd-1xa-2.stp. Use eaton-modular-i-o-system-digital-mcad-drawings-eu1e-swd.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-modular-i-o-system-digital-mcad-drawings-eu1e-swd.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 174720 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EU1E-SWD-1XA-2 — SmartWire-DT IP67 T-Connector analog module, one 0 - 20 mA analog output with power supply, one M12 I/O socket?
+
+2 inspected originals for Eaton EU1E-SWD-1XA-2 — SmartWire-DT IP67 T-Connector analog module, one 0 - 20 mA analog output with power supply, one M12 I/O socket: eaton-modular-system-analog-mcad-3d-models-eu1e-swd-1xa-2.stp (STEP); eaton-modular-i-o-system-digital-mcad-drawings-eu1e-swd.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 174720. The files above belong to Eaton's EU1E-SWD-1XA-2 — SmartWire-DT IP67 T-Connector analog module, one 0 - 20 mA analog output with power supply, one M12 I/O socket resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-modular-system-analog-mcad-3d-models-eu1e-swd-1xa-2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-modular-system-analog-mcad-3d-models-eu1e-swd-1xa-2.stp. Use eaton-modular-i-o-system-digital-mcad-drawings-eu1e-swd.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-modular-i-o-system-digital-mcad-drawings-eu1e-swd.dwg.
 
 ## Preview
 
-![Eaton EU1E-SWD-1XA-2 — SmartWire-DT IP67 T-Connector analog module, one 0 - 20 mA analog output with power supply, one M12 I/O socket: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-174720/native-ff7a41c2aff7db251ee2100a-dwg?asset=ff7a41c2aff7db251ee2100a86b79209fcbad5da81134db500f6d16f4c76d0f8)
+![Eaton EU1E-SWD-1XA-2 — SmartWire-DT IP67 T-Connector analog module, one 0 - 20 mA analog output with power supply, one M12 I/O socket: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/87/8715dfae2c288fe0abd292c382c62ddf022c12d4f9fe923381364a48a09d16c2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174720). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-modular-system-analog-mcad-3d-models-eu1e-swd-1xa-2.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-modular-i-o-system-digital-mcad-drawings-eu1e-swd.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

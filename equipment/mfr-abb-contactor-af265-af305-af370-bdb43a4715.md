@@ -29,7 +29,7 @@ Use the manufacturer configuration named Contactor, AF265, AF305,AF370.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1SFB535001G1060.pdf to read the original sheet, including its annotations an
 
 ## Preview
 
-![ABB Contactor, AF265, AF305,AF370: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-contactor-af265-af305-af370-bdb43a4715/abb-1f5a7b8bcd147e51d788?asset=bfccb87d2dfbbcb8cd19a81bd916d6f55751cfada5105734f48a2eef4259b1d5)
+![ABB Contactor, AF265, AF305,AF370: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/50/50470ac304abea9a1ee1f562eec6d66f014fbc3c37ff2466122c0022546d9101.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-contactor-af265-af305-af370-bdb43a4715). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-contactor-af265-af305-af370-bdb43a4715)
 
 - 1SFB535001G1060.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use kontaktelement\_safety\_front.stp to place the original solid geometry in yo
 
 ## Preview
 
-![Eaton M22-K01SMC10 — Self-monitoring contact elements, Screw terminals, Front fixing, 1 N/O, 1 NC, 24 V 3 A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-121472/native-e5444739af43bcbe361c87e6-dwg?asset=e5444739af43bcbe361c87e69be29bc3e10bab809c4b1a25f75bb60b841c8a93)
+![Eaton M22-K01SMC10 — Self-monitoring contact elements, Screw terminals, Front fixing, 1 N/O, 1 NC, 24 V 3 A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/10/10ad7b313c0092d27819f93b56165ce7dede4917c1f82cd555490565dd91e59a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121472). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - kontaktelement\_safety\_front.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-contact-blocks-mcad-drawings-kontakt-safety-front.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

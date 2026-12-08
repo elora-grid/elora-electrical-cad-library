@@ -31,7 +31,7 @@ Use the manufacturer configuration named PUSH-IN TERMINAL.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010480\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric PUSH-IN TERMINAL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-push-in-terminal-e5cd7b1d18/se-c92c7355ef674813c6b9?asset=73c8e8fa38143836e6ee0efe0cb8259950d45de5072e80c36dac18cf01078e29&view=thumb&v=d82ae88f4cd4fd2e)
+![Schneider Electric PUSH-IN TERMINAL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/af6fc42c60f47673bffd8c776f88d5e23c54d460bf5fcc1b8f82132507f92ee1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-push-in-terminal-e5cd7b1d18). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010480\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010480\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

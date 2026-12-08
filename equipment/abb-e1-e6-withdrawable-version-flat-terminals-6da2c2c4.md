@@ -29,41 +29,39 @@ Original DXF drawing for E1-E6 Withdrawable version Flat terminals; ABB document
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating E1-E6 Withdrawable version Flat terminals in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SDH000526R0823.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000526R0823.dxf for E1-E6 Withdrawable version Flat terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH000526R0823 revision E when checking a replacement.
+Use 1SDH000526R0823.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E1-E6 Withdrawable version Flat terminals”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH000526R0823, revision E, to check the mounting and connection details before placing this item in the assembly.
-- This is the withdrawable arrangement named in the source. Coordinate the cradle and the space needed to withdraw the device; the model envelope does not include that movement.
-- Read the actual dimensions and notes in 1SDH000526R0823.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB E1-E6 Withdrawable version Flat terminals and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH000526R0823.dxf — E. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E1-E6 Withdrawable version Flat terminals?
+### Which original files are supplied for E1-E6 Withdrawable version Flat terminals?
 
-The acquired file is 1SDH000526R0823.dxf, document 1SDH000526R0823, revision E. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB E1-E6 Withdrawable version Flat terminals: 1SDH000526R0823.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for E1-E6 Withdrawable version Flat terminals and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000526R0823&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000526R0823&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SDH000526R0823.dxf for E1-E6 Withdrawable version Flat terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH000526R0823 revision E when checking a replacement.
+Use 1SDH000526R0823.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E1-E6 Withdrawable version Flat terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e1-e6-withdrawable-version-flat-terminals-6da2c2c4/original?asset=f6b15402beb8893c59064f4a7e8f3f1ccf655d8d4477b180083e009179b50b5d)
+![ABB E1-E6 Withdrawable version Flat terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/87/870e8012c37d20466c5a7b3ecd0abfc8f9f25a4bbdbc67197a549c5a948e785b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-e6-withdrawable-version-flat-terminals-6da2c2c4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e1-e6-withdrawable-version-flat-terminals-6da2c2c4)
 
 - 1SDH000526R0823.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

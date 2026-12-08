@@ -30,40 +30,44 @@ Manufacturer reference CD/653L identifies this instrumentation or control-connec
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: CD/653L ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653L&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653L&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing - 653L - Electronic temperature transmitter (PC programmable for RTD and resistance) reference
+## What the equipment does
 
-ABB Drawing - 653L - Electronic temperature transmitter (PC programmable for RTD and resistance): instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference CD/653L.
+A temperature device measures how hot something is or changes an output when a temperature condition is reached.
 
-Use CD/653L.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use CD/653L.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use CD/653L.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use CD/653L.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - 653L - Electronic temperature transmitter (PC programmable for RTD and resistance) reference for?
+- Match ABB Drawing - 653L - Electronic temperature transmitter (PC programmable for RTD and resistance) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: CD/653L.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - 653L - Electronic temperature transmitter (PC programmable for RTD and resistance)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - 653L - Electronic temperature transmitter (PC programmable for RTD and resistance): CD/653L.pdf (PDF).
 
-ABB reference CD/653L. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653L&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653L&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653L&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use CD/653L.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use CD/653L.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - 653L - Electronic temperature transmitter (PC programmable for RTD and resistance): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-653l-electronic-temperature-transmitter-pc-programmable-for-rtd-and-resistance-f233d83a30/2f6606217f638370f8f7?asset=dd329bca871128ae73e3876965ac7654b5b85acf0cd9591ab8e5063c7b0fa9f9)
+![ABB Drawing - 653L - Electronic temperature transmitter (PC programmable for RTD and resistance): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/74/74055a4ca41de095fb4b63eb338b205f063cc021dd5503af161865f69d6ed06c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-653l-electronic-temperature-transmitter-pc-programmable-for-rtd-and-resistance-f233d83a30). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-653l-electronic-temperature-transmitter-pc-programmable-for-rtd-and-resistance-f233d83a30)
 
 - CD/653L.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

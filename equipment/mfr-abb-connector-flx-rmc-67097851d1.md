@@ -29,7 +29,7 @@ Use the manufacturer configuration named Connector FLX-RMC.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,17 +42,17 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use 9AKK108471A3768.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 9AKK108471A3768.dwg (revision A) to insert the supplied editable drawing into your layout.
+Use 9AKK108471A3768.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108471A3768.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB Connector FLX-RMC and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 9AKK108471A3768.dwg — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 9AKK108471A3768.dwg — A; 9AKK108471A3768.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for Connector FLX-RMC?
 
-1 inspected original for ABB Connector FLX-RMC: 9AKK108471A3768.dwg (DWG).
+2 inspected originals for ABB Connector FLX-RMC: 9AKK108471A3768.dwg (DWG); 9AKK108471A3768.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -62,11 +62,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 9AKK108471A3768.dwg (revision A) to insert the supplied editable drawing into your layout.
+Use 9AKK108471A3768.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108471A3768.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Connector FLX-RMC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-connector-flx-rmc-67097851d1/abb-4fa7723a110b0ec6e5cd?asset=c270ab89c0ce7c8ad78caa96d7e9e1e03129e412ebf6b6d2317a528f3e4545a8)
+![ABB Connector FLX-RMC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/88/8835001f1e1de27edcb5127c1148ac8608f96c8895e924e7a09f4164d915ce5b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-connector-flx-rmc-67097851d1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK108471A3768.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 9AKK108471A3768.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

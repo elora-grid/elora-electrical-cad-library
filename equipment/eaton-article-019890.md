@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-erd-mcad-3d-models-p3-ea-svb-n.stp to place the original solid geometr
 
 ## Preview
 
-![Eaton P3-100/EA/SVB/N — Main switch, P3, 100 A, flush mounting, 3 pole + N, Emergency switching off, red rotary handle, yellow locking ring, Lockable in 0 (Off) position: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-019890/native-ca1b3a5d125cea6e32137aa7-dwg?asset=ca1b3a5d125cea6e32137aa73dc7e45fd0c93881a65ab27af34b09908318176b)
+![Eaton P3-100/EA/SVB/N — Main switch, P3, 100 A, flush mounting, 3 pole + N, Emergency switching off, red rotary handle, yellow locking ring, Lockable in 0 (Off) position: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7e/7e582af63803c010f306917dd6aefb0dd0eaaeaf9e713f43ed5a250379fe98de.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019890). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - eaton-erd-mcad-3d-models-p3-ea-svb-n.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-enclosed-rotary-disconnects-mcad-drawings-p3-zz08.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-erd-mcad-drawings-p3-ea-svb-n.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

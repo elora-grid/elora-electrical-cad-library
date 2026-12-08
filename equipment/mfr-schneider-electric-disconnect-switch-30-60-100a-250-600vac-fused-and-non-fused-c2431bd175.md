@@ -31,7 +31,7 @@ Use the manufacturer configuration named Disconnect Switch, 30/60/100A, 250/600V
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPP0003181\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Disconnect Switch, 30/60/100A, 250/600VAC Fused and Non-Fused: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175/se-e026e2d88774bcbbe256?asset=5d5e21168f366a69bf93b51a0680564a7abfa1ef05e0b216c2c40d12ee5d36db&view=thumb&v=cd06710da3c16a78)
+![Schneider Electric Disconnect Switch, 30/60/100A, 250/600VAC Fused and Non-Fused: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/43/437f851ac3aca67482cfa4f4418c8c86f4b0d8faec5680026edbb22b1b2cffbc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-disconnect-switch-30-60-100a-250-600vac-fused-and-non-fused-c2431bd175). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0003181\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADPP0003181\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

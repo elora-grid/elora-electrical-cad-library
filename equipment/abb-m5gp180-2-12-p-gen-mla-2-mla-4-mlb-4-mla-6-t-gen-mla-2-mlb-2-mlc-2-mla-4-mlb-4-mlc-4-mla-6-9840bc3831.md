@@ -30,40 +30,44 @@ Manufacturer reference 3GZF500018-1353 identifies this connection-hardware refer
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GZF500018-1353 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1353&LanguageCode=en&DocumentPartId=M5GP%203D&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1353&LanguageCode=en&DocumentPartId=M5GP%203D&Action=Launch&DocumentRevisionId=A))
 
-## Using the M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB3/IM1001;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;180 Terminal box RHS reference
+## What the equipment does
 
-ABB M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB3/IM1001;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;180 Terminal box RHS: connection-hardware reference for terminal and conductor routing. Manufacturer reference 3GZF500018-1353.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 3GZF500018-1353.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GZF500018-1353.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500018-1353.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GZF500018-1353.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB3/IM1001;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;180 Terminal box RHS reference for?
+- Match ABB M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB3/IM1001;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;180 Terminal box RHS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500018-1353.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB3/IM1001;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;180 Terminal box RHS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB3/IM1001;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;180 Terminal box RHS: 3GZF500018-1353.pdf (PDF).
 
-ABB reference 3GZF500018-1353. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1353&LanguageCode=en&DocumentPartId=M5GP%203D&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1353&LanguageCode=en&DocumentPartId=M5GP%203D&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1353&LanguageCode=en&DocumentPartId=M5GP%203D&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 3GZF500018-1353.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GZF500018-1353.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB3/IM1001;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;180 Terminal box RHS: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m5gp180-2-12-p-gen-mla-2-mla-4-mlb-4-mla-6-t-gen-mla-2-mlb-2-mlc-2-mla-4-mlb-4-mlc-4-mla-6-9840bc3831/06469fb15f5fc0f17bf9?asset=1783d80ad6d616da0a05f704d9d58d32540fee4d4b746416eb6a59a392d31e90)
+![ABB M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB3/IM1001;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;180 Terminal box RHS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/37923c4c6ad2aeeb66a7bfb05e5d6418b132013c50aa85f882afcfede2d27686.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m5gp180-2-12-p-gen-mla-2-mla-4-mlb-4-mla-6-t-gen-mla-2-mlb-2-mlc-2-mla-4-mlb-4-mlc-4-mla-6-9840bc3831). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m5gp180-2-12-p-gen-mla-2-mla-4-mlb-4-mla-6-t-gen-mla-2-mlb-2-mlc-2-mla-4-mlb-4-mlc-4-mla-6-9840bc3831)
 
 - 3GZF500018-1353.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

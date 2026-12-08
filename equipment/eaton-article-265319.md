@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A relay uses an electrical input or measured condition to change its contacts or output. This lets one circuit pass a command or indication to another.
 
-In a switchgear panel, an interface relay can pass a controller's command to a separate control circuit.
+Use eaton-impulse-relays-mcad-3d-models-z-s-relay-2w.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-impulse-relays-mcad-3d-models-z-s-relay-2w.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-impulse-relays-mcad-3d-models-z-s-relay-2w.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-impulse-relays-mcad-3d-models-z-s-relay-2w.stp. Use eaton-impulse-relays-mcad-drawings-z-s-relay-2w.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-impulse-relays-mcad-drawings-z-s-relay-2w.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 265319 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Z-S7/WW — Impulse relay, 8DC, 2W, 16A, 50Hz, 2SU?
+
+2 inspected originals for Eaton Z-S7/WW — Impulse relay, 8DC, 2W, 16A, 50Hz, 2SU: eaton-impulse-relays-mcad-3d-models-z-s-relay-2w.stp (STEP); eaton-impulse-relays-mcad-drawings-z-s-relay-2w.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/a7561f0d-1dfc-4047-83b9-91450ec05b01/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/a7561f0d-1dfc-4047-83b9-91450ec05b01/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 265319. The files above belong to Eaton's Z-S7/WW — Impulse relay, 8DC, 2W, 16A, 50Hz, 2SU resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-impulse-relays-mcad-3d-models-z-s-relay-2w.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-impulse-relays-mcad-3d-models-z-s-relay-2w.stp. Use eaton-impulse-relays-mcad-drawings-z-s-relay-2w.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-impulse-relays-mcad-drawings-z-s-relay-2w.dwg.
 
 ## Preview
 
-![Eaton Z-S7/WW — Impulse relay, 8DC, 2W, 16A, 50Hz, 2SU: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-265319/native-71122d7a4337db23cc0a36bb-dwg?asset=71122d7a4337db23cc0a36bba86f13b4209fd7a0015d04f075b76add39af5052)
+![Eaton Z-S7/WW — Impulse relay, 8DC, 2W, 16A, 50Hz, 2SU: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d2/d2afa6120088f294e8e19412e9fe55758a1f6d018f6e63d9e469b3a4370eef04.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265319). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-impulse-relays-mcad-3d-models-z-s-relay-2w.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-impulse-relays-mcad-drawings-z-s-relay-2w.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

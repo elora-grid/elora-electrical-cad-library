@@ -31,7 +31,7 @@ Use the manufacturer configuration named SMISSLINE 250A System ZLSP928 addtional
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ADDITIONAL SOCKET ZLSP928.step (revision A) to place the original solid geom
 
 ## Preview
 
-![ABB SMISSLINE 250A System ZLSP928 addtional socket: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-250a-system-zlsp928-addtional-socket-0fabd5ac0f/abb-f06acc60ea11c77292c5?asset=33f8cc93ae9416d97aca406f6752d240b0072b9fa9ea5409f86114983ea92593&view=thumb&v=219e5e0a072188d3)
+![ABB SMISSLINE 250A System ZLSP928 addtional socket: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f2/f2d3dcf706531f8f56d1d917aa81638bc28bf29ecff32e90a613e6877db65c3c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-250a-system-zlsp928-addtional-socket-0fabd5ac0f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-smissline-250a-system-zlsp928-addtional-socket-0fabd5ac0f)
 
 - ADDITIONAL SOCKET ZLSP928.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

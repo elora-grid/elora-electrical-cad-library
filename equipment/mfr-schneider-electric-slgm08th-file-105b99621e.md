@@ -31,7 +31,7 @@ SpaceLogic Modbus Glass Touch Panel, Thermostat with 8 buttons
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,17 +45,17 @@ A temperature device measures how hot something is or changes an output when a t
 
 Use SLGM08TH.dwg (revision 1.0) to insert the supplied editable drawing into your layout.
 
-Use SLGM08TH.dwg (revision 1.0) to insert the supplied editable drawing into your layout.
+Use SLGM08TH.dwg (revision 1.0) to insert the supplied editable drawing into your layout. Use SLGM08TH.dxf (revision 1.0) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match the recorded manufacturer configuration: SpaceLogic Modbus Glass Touch Panel, Thermostat with 8 buttons
-- The source was checked on 2026-11-11; recorded file revisions: SLGM08TH.dwg — 1.0. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: SLGM08TH.dwg — 1.0; SLGM08TH.dxf — 1.0. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for SLGM08TH file?
 
-1 inspected original for Schneider Electric SLGM08TH file: SLGM08TH.dwg (DWG). The manufacturer describes this configuration as SpaceLogic Modbus Glass Touch Panel, Thermostat with 8 buttons.
+2 inspected originals for Schneider Electric SLGM08TH file: SLGM08TH.dwg (DWG); SLGM08TH.dxf (DXF). The manufacturer describes this configuration as SpaceLogic Modbus Glass Touch Panel, Thermostat with 8 buttons.
 
 ### Where did these Schneider Electric files come from?
 
@@ -65,11 +65,11 @@ Schneider Electric supplied the original files through https://www.se.com/us/en/
 
 ## Choosing a file
 
-Use SLGM08TH.dwg (revision 1.0) to insert the supplied editable drawing into your layout.
+Use SLGM08TH.dwg (revision 1.0) to insert the supplied editable drawing into your layout. Use SLGM08TH.dxf (revision 1.0) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Schneider Electric SLGM08TH file: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-slgm08th-file-105b99621e/se-ebd04603bf30d4d0df2f?asset=8bafa66d172306b63bac65ec06ebeab5c150a76891ccd6ff7765d76c62c3b915)
+![Schneider Electric SLGM08TH file: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fd/fda46a3ffd7fa91bfd63a471dd3e047b9cd38ad8f21c07b0d472240360efc28e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-slgm08th-file-105b99621e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SLGM08TH.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - SLGM08TH.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

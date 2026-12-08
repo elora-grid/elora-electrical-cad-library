@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_HR702CD110.dwg to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![LOVATO Electric HR702CD110 — 8-pin industrial relay with led state indicator and mechanical actuator, 110VDC, 10A, 2 C/O contacts, fitting on socket HR7XS1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-575de1e773b7c28fda26ed9b/native-66ead0c60d6bde1b305c6794-dxf?asset=66ead0c60d6bde1b305c6794acdda0c69053a4d5a50a11e695cb519fd6127de6)
+![LOVATO Electric HR702CD110 — 8-pin industrial relay with led state indicator and mechanical actuator, 110VDC, 10A, 2 C/O contacts, fitting on socket HR7XS1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1c/1c17eec5e74ba184084a7d311f4db2cd377fc895487fcdbb232146db53e91a14.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-575de1e773b7c28fda26ed9b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_HR702CD110.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_HR702CD110.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_PPRZ\_017.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

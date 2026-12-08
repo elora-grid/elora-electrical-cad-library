@@ -35,7 +35,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 3 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,23 +52,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Inside a switchgear lineup, the incoming breaker can feed busbars that supply the outgoing feeder breakers.
+File STP is the original Legrand archive. Its 80 indexed drawing/model members include XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 2500A Al.stp, XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 2500A Al\_CRT.stp, XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 3200A Al.stp. Open the unmodified archive for its complete contents. Match the member to ZU-67390989P — Elemento rettilineo per distribuzione XCP-S. In= 6300A before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+File STP is the original Legrand archive. Its 80 indexed drawing/model members include XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 2500A Al.stp, XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 2500A Al\_CRT.stp, XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 3200A Al.stp. Open the unmodified archive for its complete contents. Match the member to ZU-67390989P — Elemento rettilineo per distribuzione XCP-S. In= 6300A before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Legrand ZU-67390989P and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ZU-67390989P — Elemento rettilineo per distribuzione XCP-S. In= 6300A?
+
+1 inspected original for Legrand ZU-67390989P — Elemento rettilineo per distribuzione XCP-S. In= 6300A: File STP (ZIP).
+
+### Where did these Legrand files come from?
+
+Legrand supplied the original files through https://catalogo.bticino.it/prodotto/condotti-sbarre-zucchini/condotti-sbarre-alta-potenza/xcp-s---condotti-sbarre-xtra-compact/elementi-rettilinei-di-distribuzione/ZUC-67390989P-IT. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Legrand official source](https://catalogo.bticino.it/prodotto/condotti-sbarre-zucchini/condotti-sbarre-alta-potenza/xcp-s---condotti-sbarre-xtra-compact/elementi-rettilinei-di-distribuzione/ZUC-67390989P-IT)
 
 ## Choosing a file
 
-Start with ZU-67390989P. The files above belong to Legrand's ZU-67390989P — Elemento rettilineo per distribuzione XCP-S. In= 6300A resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is File STP.
+File STP is the original Legrand archive. Its 80 indexed drawing/model members include XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 2500A Al.stp, XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 2500A Al\_CRT.stp, XCP-HP\_UB\_4C\_Pe\_D\_Assieme - 3200A Al.stp. Open the unmodified archive for its complete contents. Match the member to ZU-67390989P — Elemento rettilineo per distribuzione XCP-S. In= 6300A before placing it.
 
 ## Preview
 
-![Legrand ZU-67390989P — Elemento rettilineo per distribuzione XCP-S. In= 6300A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/legrand-article-zu-67390989p/native-50b0da7c53810f3f8841edc9-zip?asset=9c88007ea1ee76234c9d52a28f710e328dabe5c0d8116d7cd5f189c0ab1b0ddb&view=thumb&v=31d53c90eabf2146)
+![Legrand ZU-67390989P — Elemento rettilineo per distribuzione XCP-S. In= 6300A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/be/be997626a8b787fcd8759ccf30e8480f9809e25702cb2c9fb568ecfc7ddcc6a1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/legrand-article-zu-67390989p). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/legrand-article-zu-67390989p)
 
 - File STP: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

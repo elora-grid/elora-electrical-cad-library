@@ -27,29 +27,39 @@ The manufacturer index maps drawing group PSC\_10 to PSC-1012, PSC-1015, PSC-102
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+Use PSC\_10.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use PSC\_10.stp to place the original solid geometry in your 3D assembly. Use PSC\_10\_D.dwg to insert the supplied editable drawing into your layout. Use PSC\_10\_D.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Altech PSC-1012, PSC-1015, PSC-1024 and the exact source filename shown above.
+- The source was checked on 2026-10-29. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PSC-10 compact power supply CAD?
+
+3 inspected originals for Altech PSC-10 compact power supply CAD: PSC\_10.stp (STEP); PSC\_10\_D.dwg (DWG); PSC\_10\_D.dxf (DXF).
+
+### Where did these Altech files come from?
+
+Altech Corporation supplied the original files through https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Altech official source](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
 
 ## Choosing a file
 
-Start with PSC-1012, PSC-1015, PSC-1024. The files above belong to Altech's PSC-10 compact power supply CAD resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG, DXF. The individual filenames above distinguish the supplied variants.
+Use PSC\_10.stp to place the original solid geometry in your 3D assembly. Use PSC\_10\_D.dwg to insert the supplied editable drawing into your layout. Use PSC\_10\_D.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Altech PSC-10 compact power supply CAD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/altech-psc-10/altech-psc-10-step?asset=835d93bcee9072f3fc17b83bf313f0bac58a875886c355d38f8c53368e7fe333&view=thumb&v=195e1f2e421bd134)
+![Altech PSC-10 compact power supply CAD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/50/508793f489aeac906ad292c95b08895506181f84d5e8eb1ae4941a5005d5b159.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/altech-psc-10). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 - PSC\_10.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - PSC\_10\_D.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - PSC\_10\_D.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

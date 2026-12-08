@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An LED produces light when operated with the appropriate electrical current. It is commonly used to indicate an electronic device's state.
 
-On a switchgear control module, an LED can show that an input is active or that the module has power.
+2819050000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2819050000\_back.DXF, 2819050000\_bottom.DXF, 2819050000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2819050000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2819050000\_back.DXF, 2819050000\_bottom.DXF, 2819050000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it. 2819050000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2819050000\_back.DWG, 2819050000\_bottom.DWG, 2819050000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it. Use 2819050000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2819050000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2819050000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP?
+
+3 inspected originals for Weidmüller SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP: 2819050000\_DXF.zip (ZIP); 2819050000\_DWG.zip (ZIP); 2819050000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sai-04z-vput-4a-m08l-pnp/p/2819050000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sai-04z-vput-4a-m08l-pnp/p/2819050000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2819050000. The files above belong to Weidmüller's SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2819050000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2819050000\_back.DXF, 2819050000\_bottom.DXF, 2819050000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it. 2819050000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2819050000\_back.DWG, 2819050000\_bottom.DWG, 2819050000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it. Use 2819050000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2819050000.stp.
 
 ## Preview
 
-![Weidmüller SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2819050000/native-3fe645f29a3a7cd27e2906c7-zip?asset=76a2b564506f8215282ae57e6ded7e59a551224abb63142efbead5d4d2fc255e)
+![Weidmüller SAI-04Z-VPUT-4A-M08L-PNP — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood distributor lower part, M8, 30 V, LED: Yes, LED initiator: Yes, Wiring type: PNP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/26/2616eec5ce15d4e3492bd48cca91930103bdb51e7203f13a03ea70d533f7f5d7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2819050000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2819050000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2819050000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2819050000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

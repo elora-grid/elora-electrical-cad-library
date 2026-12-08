@@ -29,40 +29,39 @@ Original PDF drawing for MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline; AB
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A transfer arrangement changes which supply feeds a load. Its controls and interlocks determine how the change between sources is made.
 
-When coordinating MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 4NWD005739.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 4NWD005739.pdf for MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 4NWD005739 revision A when checking a replacement.
+Use 4NWD005739.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 4NWD005739, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 4NWD005739.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 4NWD005739.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline?
+### Which original files are supplied for MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline?
 
-The acquired file is 4NWD005739.pdf, document 4NWD005739, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline: 4NWD005739.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=4NWD005739&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=4NWD005739&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 4NWD005739.pdf for MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 4NWD005739 revision A when checking a replacement.
+Use 4NWD005739.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-megaflex-ul-415v-1-0-1-35-mw-mechanical-outline-b1fbbe27/original?asset=26f7a9e137dfdd29218355f0be13e0c4830f556b8de33ba9b619a4d38e85c55a)
+![ABB MegaFlex UL 415V - 1.0 - 1.35 MW Mechanical Outline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/84/847e759086cce5ace0414f2a9d62639da09f8ca073ca4affcf2449ca0eca5d64.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-megaflex-ul-415v-1-0-1-35-mw-mechanical-outline-b1fbbe27). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-megaflex-ul-415v-1-0-1-35-mw-mechanical-outline-b1fbbe27)
 
 - 4NWD005739.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

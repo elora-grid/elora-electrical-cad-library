@@ -31,41 +31,44 @@ The supplied configuration is “OT160G04KL”. Keep those frame, mounting and a
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT160G04KL\_IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160G04KL_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT160G04KL_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT160G04KL reference
+## What the equipment does
 
-ABB OT160G04KL: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT160G04KL\_IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OT160G04KL\_igs.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT160G04KL\_igs.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OT160G04KL\_igs.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT160G04KL\_igs.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT160G04KL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT160G04KL reference for?
+- Match ABB OT160G04KL and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT160G04KL\_igs.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT160G04KL”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT160G04KL?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT160G04KL: OT160G04KL\_igs.igs (IGS).
 
-ABB reference OT160G04KL\_IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT160G04KL_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT160G04KL\_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT160G04KL_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OT160G04KL\_igs.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT160G04KL\_igs.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT160G04KL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot160g04kl-igs-file-ec376d4ea6/d947080b6ac31379a3c7?asset=d947080b6ac31379a3c7a970c1a1a94c00f5f9a2df7b7e40dc23a882fbea294b&view=thumb&v=c99cb016f64de0f2)
+![ABB OT160G04KL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/62466120581bfdf0418c573f6d5f0481b9337591d5e1b8775570153f082f727e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot160g04kl-igs-file-ec376d4ea6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot160g04kl-igs-file-ec376d4ea6)
 
 - OT160G04KL\_igs.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

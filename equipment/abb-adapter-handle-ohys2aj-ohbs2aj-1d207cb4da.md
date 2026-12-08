@@ -31,7 +31,7 @@ The supplied configuration is “Adapter handle OHYS2AJ, OHBS2AJ”. Keep those 
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “Adapter handle OHYS2AJ, OHBS2AJ”. Keep those 
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHYS2AJ&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OHYS2AJ.stp: 65.5 × 65.5 × 48.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHYS2AJ&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Adapter handle OHYS2AJ, OHBS2AJ reference
+## What the equipment does
 
-ABB Adapter handle OHYS2AJ, OHBS2AJ: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OHYS2AJ.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OHYS2AJ.stp revision A for the supplied solid assembly in your 3D layout. Match the Adapter handle OHYS2AJ, OHBS2AJ configuration named by ABB.
+Use OHYS2AJ.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OHYS2AJ.stp revision A for the supplied solid assembly in your 3D layout.
+Use OHYS2AJ.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “Adapter handle OHYS2AJ, OHBS2AJ”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OHYS2AJ.stp has approximate model bounds of 65.5 × 65.5 × 48.9 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Adapter handle OHYS2AJ, OHBS2AJ reference for?
+- Match ABB Adapter handle OHYS2AJ, OHBS2AJ and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OHYS2AJ.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “Adapter handle OHYS2AJ, OHBS2AJ”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Adapter handle OHYS2AJ, OHBS2AJ?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Adapter handle OHYS2AJ, OHBS2AJ: OHYS2AJ.stp (STEP).
 
-ABB reference OHYS2AJ. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OHYS2AJ&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OHYS2AJ&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OHYS2AJ&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OHYS2AJ.stp revision A for the supplied solid assembly in your 3D layout.
+Use OHYS2AJ.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB Adapter handle OHYS2AJ, OHBS2AJ: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-adapter-handle-ohys2aj-ohbs2aj-1d207cb4da/999402e39dec410417f6?asset=999402e39dec410417f684841d44ae9677d153d43e7710fbdeb30e29774c3576&view=thumb&v=0921c13f9316ba66)
+![ABB Adapter handle OHYS2AJ, OHBS2AJ: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/78/78471aae4b460f334eee9ec07d284a2fccdb6d458e74478a217941f1e37c4dfd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-adapter-handle-ohys2aj-ohbs2aj-1d207cb4da). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-adapter-handle-ohys2aj-ohbs2aj-1d207cb4da)
 
 - OHYS2AJ.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

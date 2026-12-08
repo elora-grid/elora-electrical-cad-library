@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC913765D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913765D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913765D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C))
 
-## Using the WIRING DIAGRAM MAGNETIC REVERSING CONTROLLER NEMA SIZE 2,3 & 4 (55-536023S1) reference
+## What the equipment does
 
-ABB WIRING DIAGRAM MAGNETIC REVERSING CONTROLLER NEMA SIZE 2,3 & 4 (55-536023S1): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use 1SQC913765D0201.pdf revision C to read the original manufacturer sheet and its annotations.
+Use 1SQC913765D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC913765D0201.pdf revision C to read the original manufacturer sheet and its annotations.
+Use 1SQC913765D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the WIRING DIAGRAM MAGNETIC REVERSING CONTROLLER NEMA SIZE 2,3 & 4 (55-536023S1) reference for?
+- Match ABB WIRING DIAGRAM MAGNETIC REVERSING CONTROLLER NEMA SIZE 2,3 & 4 (55-536023S1) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC913765D0201.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for WIRING DIAGRAM MAGNETIC REVERSING CONTROLLER NEMA SIZE 2,3 & 4 (55-536023S1)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB WIRING DIAGRAM MAGNETIC REVERSING CONTROLLER NEMA SIZE 2,3 & 4 (55-536023S1): 1SQC913765D0201.pdf (PDF).
 
-ABB reference 1SQC913765D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913765D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC913765D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913765D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SQC913765D0201.pdf revision C to read the original manufacturer sheet and its annotations.
+Use 1SQC913765D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB WIRING DIAGRAM MAGNETIC REVERSING CONTROLLER NEMA SIZE 2,3 & 4 (55-536023S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-magnetic-reversing-controller-nema-size-2-3-4-55-536023s1-pdf-9a945f242f/4bd208732efbfe77d49d?asset=d3fad37cba97f13c9b86dbfceab5872798c67b50374c41a5ed07a50a170c9c7b)
+![ABB WIRING DIAGRAM MAGNETIC REVERSING CONTROLLER NEMA SIZE 2,3 & 4 (55-536023S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a9/a94f3f3ed0f5ad251e633e3d3706740199d9e1594757ccc2baaca55f80c95705.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-magnetic-reversing-controller-nema-size-2-3-4-55-536023s1-pdf-9a945f242f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-wiring-diagram-magnetic-reversing-controller-nema-size-2-3-4-55-536023s1-pdf-9a945f242f)
 
 - 1SQC913765D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

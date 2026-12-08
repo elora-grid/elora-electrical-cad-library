@@ -30,41 +30,44 @@ The supplied configuration is “XR Ventilated Frontcover H 50mm”. Keep those 
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SEC311148D0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEC311148D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEC311148D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the XR Ventilated Frontcover H 50mm reference
+## What the equipment does
 
-ABB XR Ventilated Frontcover H 50mm: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SEC311148D0001.
+A fan moves air. In an electrical installation it can supply cooler air, exhaust warm air or support another planned ventilation duty.
 
-XR\_500.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use XR\_500.igs (revision -) to place the original solid geometry in your 3D assembly.
 
-XR\_500.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use XR\_500.igs (revision -) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “XR Ventilated Frontcover H 50mm”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XR Ventilated Frontcover H 50mm reference for?
+- Match ABB XR Ventilated Frontcover H 50mm and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: XR\_500.igs — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “XR Ventilated Frontcover H 50mm”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XR Ventilated Frontcover H 50mm?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XR Ventilated Frontcover H 50mm: XR\_500.igs (IGS).
 
-ABB reference 1SEC311148D0001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SEC311148D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SEC311148D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SEC311148D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-XR\_500.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use XR\_500.igs (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB XR Ventilated Frontcover H 50mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xr-ventilated-frontcover-h-50mm-iges-1c9e407958/b695a58501e7233313e2?asset=b695a58501e7233313e212beaf9d929c162b53121fcb66631c9cb2dc10e62029&view=thumb&v=37c1811a2dcbdf4e)
+![ABB XR Ventilated Frontcover H 50mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ee/ee454a8aa9ce262d97acf61424270f7674a7435df2179fe33ed2d3ac1e31515a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xr-ventilated-frontcover-h-50mm-iges-1c9e407958). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xr-ventilated-frontcover-h-50mm-iges-1c9e407958)
 
 - XR\_500.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1788840000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1788840000\_back.DWG, 1788840000\_bottom.DWG, 1788840000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition) before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1788840000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1788840000\_back.DWG, 1788840000\_bottom.DWG, 1788840000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition) before placing it. Use 1788840000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1788840000.stp. 1788840000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1788840000\_back.DXF, 1788840000\_bottom.DXF, 1788840000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition) before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1788840000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition)?
+
+3 inspected originals for Weidmüller HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition): 1788840000\_DWG.zip (ZIP); 1788840000.stp (STEP); 1788840000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/hdc-04a-kolu-1m20g/p/1788840000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/hdc-04a-kolu-1m20g/p/1788840000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1788840000. The files above belong to Weidmüller's HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition) resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1788840000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1788840000\_back.DWG, 1788840000\_bottom.DWG, 1788840000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition) before placing it. Use 1788840000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1788840000.stp. 1788840000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1788840000\_back.DXF, 1788840000\_bottom.DXF, 1788840000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition) before placing it.
 
 ## Preview
 
-![Weidmüller HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1788840000/native-6fbf90de229a0ba655016bdc-zip?asset=92ad82a60dd175c9a2418cfd7f58a5de9016b3670b0ec8d60b09987a881a357a)
+![Weidmüller HDC 04A KOLU 1M20G — Shell for rectangular connectors / Housing (industry plug-in connectors) Coupling housing, Side-locking clamp on lower side, Size: 1, IP65 (in plugged condition): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/afde079174f8f5e22a4b03c13ca7e5112cd28d424d60573f98e59a8c7a454e81.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1788840000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1788840000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1788840000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1788840000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

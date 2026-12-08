@@ -31,7 +31,7 @@ Use the manufacturer configuration named PowerLogic; ION8650 socket meter with s
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADDE0000163\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric PowerLogic; ION8650 socket meter with switchboard case: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5/se-b808e9c148fba558b56c?asset=5a91921da64b602eab767de0e41477e1416eddda8ae919268d41c8cfc0bc2bad&view=thumb&v=b7a7761c3770e334)
+![Schneider Electric PowerLogic; ION8650 socket meter with switchboard case: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c6aef39b8460f5ecb585d3899b94a58056cf19fffaa4f0ef7237b42d1e2a442.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-powerlogic-ion8650-socket-meter-with-switchboard-case-2b7b875ed5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADDE0000163\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADDE0000163\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

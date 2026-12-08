@@ -31,7 +31,7 @@ Use the manufacturer configuration named Push-in terminal, 2Level, Feed-trgh blu
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010476\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Push-in terminal, 2Level, Feed-trgh blue, 4pts, 2,5mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-blue-4pts-2-5mm-e16f1ca707/se-f07d03a1822ab8a0ccee?asset=0f0c10ac862b9f4e2e398a93981748547eb255fd4e9d43f4f14ce0036ad6eea6&view=thumb&v=4bb50d7ebe3c2d94)
+![Schneider Electric Push-in terminal, 2Level, Feed-trgh blue, 4pts, 2,5mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ed/edf7ac1a0c22aff841509d21afaf04d50f4c96dbaa4afa4d18fc927bb32f9f9c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-push-in-terminal-2level-feed-trgh-blue-4pts-2-5mm-e16f1ca707). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010476\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010476\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

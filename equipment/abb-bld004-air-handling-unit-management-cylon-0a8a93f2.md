@@ -29,40 +29,39 @@ Original DWG drawing for BLD004\_Air Handling Unit Management (Cylon); ABB docum
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating BLD004\_Air Handling Unit Management (Cylon) in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg for BLD004\_Air Handling Unit Management (Cylon). DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108471A3654 revision A when checking a replacement.
+Use BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg (revision A) to insert the supplied editable drawing into your layout. Use BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “BLD004\_Air Handling Unit Management (Cylon)”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108471A3654, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB BLD004\_Air Handling Unit Management (Cylon) and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg — A; BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies BLD004\_Air Handling Unit Management (Cylon)?
+### Which original files are supplied for BLD004\_Air Handling Unit Management (Cylon)?
 
-The acquired file is BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg, document 9AKK108471A3654, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB BLD004\_Air Handling Unit Management (Cylon): BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg (DWG); BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for BLD004\_Air Handling Unit Management (Cylon) and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3654&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3654&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg for BLD004\_Air Handling Unit Management (Cylon). DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108471A3654 revision A when checking a replacement.
+Use BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg (revision A) to insert the supplied editable drawing into your layout. Use BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB BLD004\_Air Handling Unit Management (Cylon): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-bld004-air-handling-unit-management-cylon-0a8a93f2/original?asset=4f3e7895169d6687a5fb28274231d38f12ead8c2f7fd9704bf206a4d037f0270)
+![ABB BLD004\_Air Handling Unit Management (Cylon): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ec/ec6956a37cbcc2dcad849bbf58bf2f47a4eb75a7b7ae611173daef6a3c2be295.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-bld004-air-handling-unit-management-cylon-0a8a93f2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 
 - BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - BLD004\_Gestione\_unit\_trattamento\_aria\_\_Cylon\_.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

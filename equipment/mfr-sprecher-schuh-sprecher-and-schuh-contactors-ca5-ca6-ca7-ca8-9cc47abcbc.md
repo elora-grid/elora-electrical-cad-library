@@ -28,7 +28,7 @@ Use the manufacturer configuration named Sprecher and Schuh Contactors CA5 CA6 C
 - Available previews: 16 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -64,7 +64,7 @@ Sprecher-and-Schuh-Contactors-CA5-CA6-CA7-CA8-2D-CAD-Blocks-CAD-Block.zip is the
 
 ## Preview
 
-![Sprecher + Schuh Sprecher and Schuh Contactors CA5 CA6 CA7 CA8: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-sprecher-schuh-sprecher-and-schuh-contactors-ca5-ca6-ca7-ca8-9cc47abcbc/nhp-46817?asset=187d97c52c231d2ea50245d00f1b7fe488e9bb66c3d8d53a6d298a7d88f6c2bb)
+![Sprecher + Schuh Sprecher and Schuh Contactors CA5 CA6 CA7 CA8: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a1496b452b22b765acd9175f47fd560284a651905c7e5ba1e6f16251ea38b698.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-sprecher-and-schuh-contactors-ca5-ca6-ca7-ca8-9cc47abcbc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-sprecher-schuh-sprecher-and-schuh-contactors-ca5-ca6-ca7-ca8-9cc47abcbc)
 
 - Sprecher-and-Schuh-Contactors-CA5-CA6-CA7-CA8-2D-CAD-Blocks-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

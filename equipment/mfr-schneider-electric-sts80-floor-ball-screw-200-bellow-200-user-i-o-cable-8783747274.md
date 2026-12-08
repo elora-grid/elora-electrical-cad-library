@@ -32,7 +32,7 @@ Use the manufacturer configuration named STS80 - Floor - Ball screw 200 - Bellow
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADID0001287\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric STS80 - Floor - Ball screw 200 - Bellow 200 - User I/O cable: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274/se-43f795a6f54190a3f1d4?asset=c8d4935991c62ddc8f54bff3ef726d61b1c7536f2b7138a2f673068388ace186&view=thumb&v=559f6bb853a3a3bd)
+![Schneider Electric STS80 - Floor - Ball screw 200 - Bellow 200 - User I/O cable: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c0c3b4739275fc969cd62f03df32743cc031f9ab798b20e8f63342bd095cf64c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-sts80-floor-ball-screw-200-bellow-200-user-i-o-cable-8783747274). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001287\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0001287\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

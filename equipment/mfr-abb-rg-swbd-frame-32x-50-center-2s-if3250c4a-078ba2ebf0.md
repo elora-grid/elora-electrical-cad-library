@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB RG SWBD Frame 32X 50 Center 2S - IF3250C4A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-rg-swbd-frame-32x-50-center-2s-if3250c4a-078ba2ebf0/abb-5db8bdf5ea6985bb5759?asset=496e48cced0b2c0f9d4aee4b01b6eddc235e0e59bd0001cbba63f903427e7f0b&view=thumb&v=5571302b1053266d)
+![ABB RG SWBD Frame 32X 50 Center 2S - IF3250C4A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/cc88dfc219949baa462bd587f16617f2c56c7fc77c8cb9e9e4698998c17ff99f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-rg-swbd-frame-32x-50-center-2s-if3250c4a-078ba2ebf0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-rg-swbd-frame-32x-50-center-2s-if3250c4a-078ba2ebf0)
 
 - 1SQC900744D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

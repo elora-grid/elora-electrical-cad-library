@@ -30,40 +30,44 @@ Manufacturer reference UD/2105071 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2105071 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105071&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105071&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the User drawing - 2105071 - XFCG4 (2103328 BD) TO TZIDC-200 ELECTRO-PNEUMATIC POSITIONER(rev AB) reference
+## What the equipment does
 
-ABB User drawing - 2105071 - XFCG4 (2103328 BD) TO TZIDC-200 ELECTRO-PNEUMATIC POSITIONER(rev AB): instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2105071.
+A pressure sensor measures how strongly a liquid or gas is pushing. A pressure switch changes its output when a specified pressure condition is reached.
 
-Use UD/2105071.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2105071.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2105071.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2105071.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2105071 - XFCG4 (2103328 BD) TO TZIDC-200 ELECTRO-PNEUMATIC POSITIONER(rev AB) reference for?
+- Match ABB User drawing - 2105071 - XFCG4 (2103328 BD) TO TZIDC-200 ELECTRO-PNEUMATIC POSITIONER(rev AB) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2105071.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for User drawing - 2105071 - XFCG4 (2103328 BD) TO TZIDC-200 ELECTRO-PNEUMATIC POSITIONER(rev AB)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2105071 - XFCG4 (2103328 BD) TO TZIDC-200 ELECTRO-PNEUMATIC POSITIONER(rev AB): UD/2105071.pdf (PDF).
 
-ABB reference UD/2105071. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105071&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105071&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105071&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use UD/2105071.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2105071.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2105071 - XFCG4 (2103328 BD) TO TZIDC-200 ELECTRO-PNEUMATIC POSITIONER(rev AB): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2105071-xfcg4-2103328-bd-to-tzidc-200-electro-pneumatic-positioner-rev-ab-bd4b1e2822/31c17dff6d39bd8d68ac?asset=0bd01b1a1e346afc45a10ea4f968b5e55afc7d48e7baa2a1f181ea8eeadb9581)
+![ABB User drawing - 2105071 - XFCG4 (2103328 BD) TO TZIDC-200 ELECTRO-PNEUMATIC POSITIONER(rev AB): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/92/92a1035e88510e3003afc0485f24703433b4d97a2e34aeda0a6dcf1e8f253981.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2105071-xfcg4-2103328-bd-to-tzidc-200-electro-pneumatic-positioner-rev-ab-bd4b1e2822). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2105071-xfcg4-2103328-bd-to-tzidc-200-electro-pneumatic-positioner-rev-ab-bd4b1e2822)
 
 - UD/2105071.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

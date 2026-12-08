@@ -31,7 +31,7 @@ Use the manufacturer configuration named red Ø30 Emergency stop, switching off 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002745\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric red Ø30 Emergency stop, switching off head Ø22 trigger and latching push-pull: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-red-30-emergency-stop-switching-off-head-22-trigger-and-latching-push-pull-9875576e35/se-fefd2a2ec0c0fc531445?asset=84d1806865612f456ff6d74b1560d1575845acb0eda807eac0408411c5839ae0&view=thumb&v=c3c93d5c5cd36343)
+![Schneider Electric red Ø30 Emergency stop, switching off head Ø22 trigger and latching push-pull: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9e/9e26644ee1969e1da36e25b52ca568972ab68d6dbf74414dc1f4672173e0e08d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-red-30-emergency-stop-switching-off-head-22-trigger-and-latching-push-pull-9875576e35). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002745\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002745\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

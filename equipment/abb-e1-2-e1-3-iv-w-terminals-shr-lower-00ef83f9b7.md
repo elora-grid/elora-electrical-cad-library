@@ -31,7 +31,7 @@ This reference covers the connection or accessory named in “E1.2/E1.3 IV W TER
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,36 +39,38 @@ This reference covers the connection or accessory named in “E1.2/E1.3 IV W TER
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0079&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp: 332 × 109.5 × 53.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0079&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E1.2/E1.3 IV W TERMINALS SHR LOWER reference
+## What the equipment does
 
-ABB E1.2/E1.3 IV W TERMINALS SHR LOWER: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0079.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 IV W TERMINALS SHR LOWER configuration named by ABB.
+Use 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E1.2/E1.3 IV W TERMINALS SHR LOWER”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1.2/E1.3 IV W TERMINALS SHR LOWER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp has approximate model bounds of 332 × 109.5 × 53.1 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E1.2/E1.3 IV W TERMINALS SHR LOWER reference for?
+- Match ABB E1.2/E1.3 IV W TERMINALS SHR LOWER and the exact source filename shown above.
+- Model envelope: 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp: 332 × 109.5 × 53.1 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp — A; 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E1.2/E1.3 IV W TERMINALS SHR LOWER”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E1.2/E1.3 IV W TERMINALS SHR LOWER?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E1.2/E1.3 IV W TERMINALS SHR LOWER: 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp (STEP); 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.dxf (DXF).
 
-ABB reference 1SDH001252R0079. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0079&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0079&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0079&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E1.2/E1.3 IV W TERMINALS SHR LOWER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e1-2-e1-3-iv-w-terminals-shr-lower-00ef83f9b7/88cb54f4556ccbd0f809?asset=88cb54f4556ccbd0f80923a72028bdd790e1817aa57ff51b086a3aa0c1eecb0e&view=thumb&v=fe3087d81d1a2434)
+![ABB E1.2/E1.3 IV W TERMINALS SHR LOWER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/51/512474844dbb5b869e796ea55fbdca30256494836a3eca28b032635f4ec40388.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-2-e1-3-iv-w-terminals-shr-lower-00ef83f9b7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0079\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_SHR\_LOWER.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

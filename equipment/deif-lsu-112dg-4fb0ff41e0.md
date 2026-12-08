@@ -31,36 +31,40 @@ Manufacturer reference lsu-112dg-data-sheet-4921240118-uk.pdf; lsu-112dg-fiche-t
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: lsu-112dg-data-sheet-4921240118-uk.pdf; lsu-112dg-fiche-technique-4921240345-fr.pdf; fas-has-lsu-3d-step-file.zip; lsu-112dg-选型手册-4921240118-中文.pdf ([source](https://www.deif.com/documentation/lsu-112dg/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the LSU-112DG reference
+## What the equipment does
 
-DEIF LSU-112DG: control-equipment reference for control-panel arrangement. Manufacturer reference lsu-112dg-data-sheet-4921240118-uk.pdf; lsu-112dg-fiche-technique-4921240345-fr.pdf; fas-has-lsu-3d-step-file.zip.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use lsu-112dg-data-sheet-4921240118-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 8 for the dimension or mounting references identified in the document.
+Use lsu-112dg-data-sheet-4921240118-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use lsu-112dg-data-sheet-4921240118-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 8 for the dimension or mounting references identified in the document. Use lsu-112dg-fiche-technique-4921240345-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 8 for the dimension or mounting references identified in the document. fas-has-lsu-3d-step-file.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use lsu-112dg-选型手册-4921240118-中文.pdf to read the original manufacturer sheet and its annotations.
+Use lsu-112dg-data-sheet-4921240118-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use lsu-112dg-fiche-technique-4921240345-fr.pdf to read the original sheet, including its annotations and any marked dimensions. fas-has-lsu-3d-step-file.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to LSU-112DG before placing it. Use lsu-112dg-选型手册-4921240118-中文.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the LSU-112DG reference for?
+- Match DEIF LSU-112DG and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for LSU-112DG?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF LSU-112DG: lsu-112dg-data-sheet-4921240118-uk.pdf (PDF); lsu-112dg-fiche-technique-4921240345-fr.pdf (PDF); fas-has-lsu-3d-step-file.zip (ZIP); lsu-112dg-选型手册-4921240118-中文.pdf (PDF).
 
-DEIF reference lsu-112dg-data-sheet-4921240118-uk.pdf; lsu-112dg-fiche-technique-4921240345-fr.pdf; fas-has-lsu-3d-step-file.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/lsu-112dg/)
+DEIF supplied the original files through https://www.deif.com/documentation/lsu-112dg/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/lsu-112dg/)
 
 ## Choosing a file
 
-Use lsu-112dg-data-sheet-4921240118-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 8 for the dimension or mounting references identified in the document. Use lsu-112dg-fiche-technique-4921240345-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 8 for the dimension or mounting references identified in the document. fas-has-lsu-3d-step-file.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use lsu-112dg-选型手册-4921240118-中文.pdf to read the original manufacturer sheet and its annotations.
+Use lsu-112dg-data-sheet-4921240118-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use lsu-112dg-fiche-technique-4921240345-fr.pdf to read the original sheet, including its annotations and any marked dimensions. fas-has-lsu-3d-step-file.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to LSU-112DG before placing it. Use lsu-112dg-选型手册-4921240118-中文.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - lsu-112dg-fiche-technique-4921240345-fr.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - fas-has-lsu-3d-step-file.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - lsu-112dg-选型手册-4921240118-中文.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named EMERGENCY STOP WITH STATUS INDICATION.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ZB5AT8643M\_3DCAD.stp (revision 1.0) to place the original solid geometry in
 
 ## Preview
 
-![Schneider Electric EMERGENCY STOP WITH STATUS INDICATION: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-emergency-stop-with-status-indication-a9d6f3f3e4/se-695f4afefd2447824015?asset=7ca56a5e492c316854b3f5197077524bad6e9353c515d29b60bc15eed7349e07&view=thumb&v=22f07be67bfefea3)
+![Schneider Electric EMERGENCY STOP WITH STATUS INDICATION: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3d/3d47488db69837c7376265f53dd031b64cf8220d1983fe96e515fe95eb51dbf6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-emergency-stop-with-status-indication-a9d6f3f3e4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-emergency-stop-with-status-indication-a9d6f3f3e4)
 
 - ZB5AT8643M\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

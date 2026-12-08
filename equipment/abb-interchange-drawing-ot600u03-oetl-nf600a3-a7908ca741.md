@@ -30,41 +30,44 @@ The supplied configuration is “Interchange drawing, OT600U03 / OETL-NF600A3”
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: S04003.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04003.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=S04003.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Interchange drawing, OT600U03 / OETL-NF600A3 reference
+## What the equipment does
 
-ABB Interchange drawing, OT600U03 / OETL-NF600A3: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference S04003.PDF.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use S04003.PDF.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use S04003.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use S04003.PDF.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use S04003.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Interchange drawing, OT600U03 / OETL-NF600A3”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Interchange drawing, OT600U03 / OETL-NF600A3 reference for?
+- Match ABB Interchange drawing, OT600U03 / OETL-NF600A3 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: S04003.PDF — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “Interchange drawing, OT600U03 / OETL-NF600A3”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Interchange drawing, OT600U03 / OETL-NF600A3?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Interchange drawing, OT600U03 / OETL-NF600A3: S04003.PDF (PDF).
 
-ABB reference S04003.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=S04003.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=S04003.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=S04003.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use S04003.PDF.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use S04003.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Interchange drawing, OT600U03 / OETL-NF600A3: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-interchange-drawing-ot600u03-oetl-nf600a3-a7908ca741/8b230a602688339d5d6e?asset=eada0d776605e6945979d46b64a0254d20a9fc4e61e032b8acef0c1898aae50d)
+![ABB Interchange drawing, OT600U03 / OETL-NF600A3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b0/b0f0eb3aaeaa17d2a9e1d594939cbbc6252eb3e03e2617e225342de3b5ff3596.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-interchange-drawing-ot600u03-oetl-nf600a3-a7908ca741). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-interchange-drawing-ot600u03-oetl-nf600a3-a7908ca741)
 
 - S04003.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

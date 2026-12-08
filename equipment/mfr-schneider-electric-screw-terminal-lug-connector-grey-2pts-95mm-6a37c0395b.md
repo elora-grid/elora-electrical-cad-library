@@ -31,7 +31,7 @@ Use the manufacturer configuration named Screw terminal, lug - connector, grey, 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010629\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Screw terminal, lug - connector, grey, 2pts, 95mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b/se-d5eec58f0d910c68f309?asset=4c192f62561c3798e128c9c1ced2ac357978ec3f060f9b51e236a3bc45b1c58f&view=thumb&v=ed9dcd003b4ccdb9)
+![Schneider Electric Screw terminal, lug - connector, grey, 2pts, 95mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9f/9f81ef4085516170d9900e6f2c3f79e51a5a88ba3866635490932abf8487af09.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-screw-terminal-lug-connector-grey-2pts-95mm-6a37c0395b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010629\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010629\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

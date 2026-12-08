@@ -31,7 +31,7 @@ Use the manufacturer configuration named Single contact block for head Ø22 1NO 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002816\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Single contact block for head Ø22 1NO silver alloy spring clamp terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa/se-5bad9dfa1bbacba91f03?asset=11b6a4ede7c1200e0c133c05c96c1ba5546637b88a569193068348ea825e7b48&view=thumb&v=712137de0e5b8c6d)
+![Schneider Electric Single contact block for head Ø22 1NO silver alloy spring clamp terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/58/58ed229a8813915028849bdc299209faebb20818c963d8284982257694169850.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-single-contact-block-for-head-22-1no-silver-alloy-spring-clamp-terminals-2541e4d4fa). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002816\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002816\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

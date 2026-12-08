@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,7 +42,7 @@ Switchgear groups the devices that connect, disconnect and protect power circuit
 
 Use 2d\_LPXAU108.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_LPXAU108.dwg.
 
-Use 2d\_LPXAU108.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_LPXAU108.dwg. Use 3d\_LPXAU108.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_LPXAU108.stp. Use 2D\_APST\_063B.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_APST\_063B.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
+Use 2d\_LPXAU108.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_LPXAU108.dwg. Use 3d\_LPXAU108.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_LPXAU108.stp. Use 2D\_APST\_063B.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_APST\_063B.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers. Use 3d\_LPXAU108.3mf to open the manufacturer package and select its exact named drawing. Use 3d\_LPXAU108.igs to place the original solid geometry in your 3D assembly. Use 3d\_LPXAU108.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -52,7 +52,7 @@ Use 2d\_LPXAU108.dwg to insert the supplied editable drawing into your layout. T
 
 ### Which original files are supplied for LPXAU108 — Engravable silver plastic label to use with LPX AU105 holder?
 
-3 inspected originals for LOVATO Electric LPXAU108 — Engravable silver plastic label to use with LPX AU105 holder: 2d\_LPXAU108.dwg (DWG); 3d\_LPXAU108.stp (STEP); 2D\_APST\_063B.dxf (DXF).
+6 inspected originals for LOVATO Electric LPXAU108 — Engravable silver plastic label to use with LPX AU105 holder: 2d\_LPXAU108.dwg (DWG); 3d\_LPXAU108.stp (STEP); 2D\_APST\_063B.dxf (DXF); 3d\_LPXAU108.3mf (3MF); 3d\_LPXAU108.igs (IGES); 3d\_LPXAU108.stl (STL).
 
 ### Where did these LOVATO Electric files come from?
 
@@ -62,11 +62,11 @@ LOVATO Electric supplied the original files through https://catalogue.lovatoelec
 
 ## Choosing a file
 
-Use 2d\_LPXAU108.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_LPXAU108.dwg. Use 3d\_LPXAU108.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_LPXAU108.stp. Use 2D\_APST\_063B.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_APST\_063B.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
+Use 2d\_LPXAU108.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2d\_LPXAU108.dwg. Use 3d\_LPXAU108.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_LPXAU108.stp. Use 2D\_APST\_063B.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_APST\_063B.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers. Use 3d\_LPXAU108.3mf to open the manufacturer package and select its exact named drawing. Use 3d\_LPXAU108.igs to place the original solid geometry in your 3D assembly. Use 3d\_LPXAU108.stl to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![LOVATO Electric LPXAU108 — Engravable silver plastic label to use with LPX AU105 holder: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-ac38b942e27d32c0a67d67e6/native-b749eff81ef071d8a965c362-dxf?asset=b749eff81ef071d8a965c362df617e83a0730c5ebbac3c5694892bf2afe9f331)
+![LOVATO Electric LPXAU108 — Engravable silver plastic label to use with LPX AU105 holder: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/be/be3154206ebe95f41832c7ebd058bbe5298d377b6e611f8675956f770d69776b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ac38b942e27d32c0a67d67e6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 - 3d\_LPXAU108.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 3d\_LPXAU108.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 3d\_LPXAU108.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

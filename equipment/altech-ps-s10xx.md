@@ -27,29 +27,39 @@ The manufacturer index maps drawing group PS\_S10xx to PS-S1005, PS-S1012, PS-S1
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+Use PS\_S10xx.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use PS\_S10xx.stp to place the original solid geometry in your 3D assembly. Use PS\_S10xx\_D.dwg to insert the supplied editable drawing into your layout. Use PS\_S10xx\_D.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Altech PS-S1005, PS-S1012, PS-S1015, PS-S1024 and the exact source filename shown above.
+- The source was checked on 2026-10-29. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PS-S10xx slimline power supply CAD?
+
+3 inspected originals for Altech PS-S10xx slimline power supply CAD: PS\_S10xx.stp (STEP); PS\_S10xx\_D.dwg (DWG); PS\_S10xx\_D.dxf (DXF).
+
+### Where did these Altech files come from?
+
+Altech Corporation supplied the original files through https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Altech official source](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
 
 ## Choosing a file
 
-Start with PS-S1005, PS-S1012, PS-S1015, PS-S1024. The files above belong to Altech's PS-S10xx slimline power supply CAD resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG, DXF. The individual filenames above distinguish the supplied variants.
+Use PS\_S10xx.stp to place the original solid geometry in your 3D assembly. Use PS\_S10xx\_D.dwg to insert the supplied editable drawing into your layout. Use PS\_S10xx\_D.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Altech PS-S10xx slimline power supply CAD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/altech-ps-s10xx/altech-ps-s10xx-step?asset=1ce86899d190b7a83483e1583b5b8922b5c03e78a2e255687ef67df2fba65481&view=thumb&v=02080f2c42100222)
+![Altech PS-S10xx slimline power supply CAD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4c/4c6e514d1a9d88c8d2b5b1487707d7ebdd4d72f9d278a29c3e48f6d9da2444c0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/altech-ps-s10xx). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 - PS\_S10xx.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - PS\_S10xx\_D.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - PS\_S10xx\_D.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

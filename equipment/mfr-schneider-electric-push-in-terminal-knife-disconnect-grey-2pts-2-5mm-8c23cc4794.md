@@ -31,7 +31,7 @@ Use the manufacturer configuration named Push-in terminal, Knife Disconnect, gre
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010466\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Push-in terminal, Knife Disconnect, grey, 2pts, 2,5mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-2pts-2-5mm-8c23cc4794/se-b83f6b5b4494e66021a0?asset=4c495b0d7d550a6cbf1ca8c7c0aac9c204d9dddab42bcad26c05dc801826ebfd&view=thumb&v=ddbdd16b8f1c8b71)
+![Schneider Electric Push-in terminal, Knife Disconnect, grey, 2pts, 2,5mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/22/2210a4104314792380b99b81928bf0e56ea82fd0b3a79de18a36fbfc68335f0a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-push-in-terminal-knife-disconnect-grey-2pts-2-5mm-8c23cc4794). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010466\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010466\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

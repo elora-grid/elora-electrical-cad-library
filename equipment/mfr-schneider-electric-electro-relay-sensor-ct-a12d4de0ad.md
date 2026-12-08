@@ -31,7 +31,7 @@ Use the manufacturer configuration named Electro relay sensor CT.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use SB115304\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Electro relay sensor CT: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad/se-4f71092b9feff278de9a?asset=c69508a843dad139d98e3a716b328e3c13b0a8d589ffa644db5d1cdfef7116a5&view=thumb&v=6d4184d01dc33e83)
+![Schneider Electric Electro relay sensor CT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/be/beb2154254711569bd3c6b33473b98ce4d25f60902ef8a0e519477e09bb0d464.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-electro-relay-sensor-ct-a12d4de0ad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115304\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115304\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

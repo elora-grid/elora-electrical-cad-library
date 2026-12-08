@@ -29,7 +29,7 @@ Use the manufacturer configuration named WIRING CR160MC LIGHTING CONTACTOR(55-18
 - Available previews: 2 drawing previews
 - Recorded revisions: G
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,17 +43,17 @@ A luminaire is a complete light fitting. Emergency versions provide the lighting
 
 Use 1SQC911101D0201.dwg (revision G) to insert the supplied editable drawing into your layout.
 
-Use 1SQC911101D0201.dwg (revision G) to insert the supplied editable drawing into your layout. Use 1SQC911101D0201.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC911101D0201.dwg (revision G) to insert the supplied editable drawing into your layout. Use 1SQC911101D0201.dxf (revision G) to insert the supplied editable drawing into your layout. Use 1SQC911101D0201.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB WIRING CR160MC LIGHTING CONTACTOR(55-188051S1) and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 1SQC911101D0201.dwg — G; 1SQC911101D0201.pdf — G. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SQC911101D0201.dwg — G; 1SQC911101D0201.dxf — G; 1SQC911101D0201.pdf — G. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for WIRING CR160MC LIGHTING CONTACTOR(55-188051S1)?
 
-2 inspected originals for ABB WIRING CR160MC LIGHTING CONTACTOR(55-188051S1): 1SQC911101D0201.dwg (DWG); 1SQC911101D0201.pdf (PDF).
+3 inspected originals for ABB WIRING CR160MC LIGHTING CONTACTOR(55-188051S1): 1SQC911101D0201.dwg (DWG); 1SQC911101D0201.dxf (DXF); 1SQC911101D0201.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -63,11 +63,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SQC911101D0201.dwg (revision G) to insert the supplied editable drawing into your layout. Use 1SQC911101D0201.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC911101D0201.dwg (revision G) to insert the supplied editable drawing into your layout. Use 1SQC911101D0201.dxf (revision G) to insert the supplied editable drawing into your layout. Use 1SQC911101D0201.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB WIRING CR160MC LIGHTING CONTACTOR(55-188051S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-wiring-cr160mc-lighting-contactor-55-188051s1-5a746e430a/abb-abeaa62e317cbbe2f3e9?asset=d38e512e5e92b76e52154f7b6e4c2bfd42a01b56bdc2574180639cfbd47eb177)
+![ABB WIRING CR160MC LIGHTING CONTACTOR(55-188051S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/38/385b93e5aa58097f313e9cc5aca7190d889f1f0cb77167f40bade1ae79b5b530.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-cr160mc-lighting-contactor-55-188051s1-5a746e430a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SQC911101D0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SQC911101D0201.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SQC911101D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

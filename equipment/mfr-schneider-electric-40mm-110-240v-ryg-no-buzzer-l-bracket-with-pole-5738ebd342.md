@@ -31,7 +31,7 @@ Use the manufacturer configuration named 40mm,110 – 240V,RYG,No Buzzer,L brack
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use XV4KM3\_front.dxf (revision 1.0) to insert the supplied editable drawing int
 
 ## Preview
 
-![Schneider Electric 40mm,110 – 240V,RYG,No Buzzer,L bracket with Pole: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-40mm-110-240v-ryg-no-buzzer-l-bracket-with-pole-5738ebd342/se-e7f8642b8ee1ad4dfcc7?asset=64c1fa3517063c8b5c7aae117371494016ed3b4885c9ea09231aa3208be0f02c&view=thumb&v=0ea25fe9f49b46f4)
+![Schneider Electric 40mm,110 – 240V,RYG,No Buzzer,L bracket with Pole: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8dae39774457a48e745818c7ebfad7bed75e8d9bfb60d424073dfcf84ed061be.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-40mm-110-240v-ryg-no-buzzer-l-bracket-with-pole-5738ebd342). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - XV4KM3\_front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - XV4\_C9\_3\_LENS\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

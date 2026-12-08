@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 9AKK108466A5378.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB SMISSLINE 250A System direct feed left ZLSP960: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec/native-e0d1638b1dce76dd37398698-dxf?asset=e0d1638b1dce76dd373986981bafd33a368d4be38f322cbdfc2af14626096c4e)
+![ABB SMISSLINE 250A System direct feed left ZLSP960: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d7/d74c0556cc741209b926368be66837a51cd6c276d1ad29c5a06c5f6288b08177.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-250a-system-direct-feed-left-zlsp960-3bce926fec). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK108466A5378.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 9AKK107992A5818.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

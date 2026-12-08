@@ -32,7 +32,7 @@ Use the manufacturer configuration named PanelSeT CRN - 1200x800x300 one plain d
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use NSYCRN128300\_2D-front.dxf (revision 1.0) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric PanelSeT CRN - 1200x800x300 one plain door: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-crn-1200x800x300-one-plain-door-a695a8ab60/se-3350a644c74b304ec296?asset=735750f13805da06dbf149739086174b645f0aeb110195c17a8c16163ff75a7b&view=thumb&v=81f061f9c9f3a616)
+![Schneider Electric PanelSeT CRN - 1200x800x300 one plain door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7a/7aa0358c9a2dda66f445cf68123da051c53dba222b1fb5e4a26a3ed27706adbd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-crn-1200x800x300-one-plain-door-a695a8ab60). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYCRN128300\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYCRN128300\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_BFX1002.dwg to insert the supplied editable drawing into your layout. Th
 
 ## Preview
 
-![LOVATO Electric BFX1002 — Auxiliary contacts 2NC, front centre mounting: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-506220998bdb30d1c5f0847f/native-dfba69795249933bda19b45f-dxf?asset=dfba69795249933bda19b45f7e73eacf02a8a7c317afa1badd8ddab9504d6ea6)
+![LOVATO Electric BFX1002 — Auxiliary contacts 2NC, front centre mounting: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e8/e8ab36f44962747f51ca310bbfc0e9997a76ea32cfa1f6c2ef0ca729daabef7e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-506220998bdb30d1c5f0847f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2d\_BFX1002.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2D\_STY\_029.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

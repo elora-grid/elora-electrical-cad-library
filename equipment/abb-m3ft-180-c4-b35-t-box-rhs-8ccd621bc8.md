@@ -30,41 +30,44 @@ The supplied configuration is “M3FT 180 C4 B35, t. box RHS”. Keep those fram
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GZF500618-24 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the M3FT 180 C4 B35, t. box RHS reference
+## What the equipment does
 
-ABB M3FT 180 C4 B35, t. box RHS: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 3GZF500618-24.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 3GZF500618-24.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500618-24.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500618-24.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500618-24.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “M3FT 180 C4 B35, t. box RHS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3FT 180 C4 B35, t. box RHS reference for?
+- Match ABB M3FT 180 C4 B35, t. box RHS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500618-24.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “M3FT 180 C4 B35, t. box RHS”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for M3FT 180 C4 B35, t. box RHS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3FT 180 C4 B35, t. box RHS: 3GZF500618-24.pdf (PDF).
 
-ABB reference 3GZF500618-24. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 3GZF500618-24.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500618-24.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M3FT 180 C4 B35, t. box RHS: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m3ft-180-c4-b35-t-box-rhs-8ccd621bc8/f8eea13fbcfb63ca8f02?asset=29a15a8a5ec01a8bcbbbc3d6fa976d2532c7831406dd1ea02f41d55b00615a41)
+![ABB M3FT 180 C4 B35, t. box RHS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d0/d088788ba9fb5bb841001ffac1deda2f1a789c1f3ed20ac1d5d0e6a01700f4c1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m3ft-180-c4-b35-t-box-rhs-8ccd621bc8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3ft-180-c4-b35-t-box-rhs-8ccd621bc8)
 
 - 3GZF500618-24.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

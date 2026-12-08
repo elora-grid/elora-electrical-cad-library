@@ -34,7 +34,7 @@ The supplied configuration is “10LYH279\_27.76”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,38 +48,37 @@ The supplied configuration is “10LYH279\_27.76”. Keep those frame, mounting 
 - Manufacturer reference: 10LYH279 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
 
-## Using the 10LYH279\_27.76 reference
+## What the equipment does
 
-ABB 10LYH279\_27.76: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 10LYH279\_27.76; 10LYH279.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 10LYH279\_27.76.dxf revision F for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 10LYH279\_27.76.dxf (revision F) to insert the supplied editable drawing into your layout.
 
-Use 10LYH279\_27.76.dxf revision F for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYH279.pdf revision F to read the original manufacturer sheet and its annotations. Use 10LYH279\_27.76.step revision F for the supplied solid assembly in your 3D layout.
+Use 10LYH279\_27.76.dxf (revision F) to insert the supplied editable drawing into your layout. Use 10LYH279.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 10LYH279\_27.76.step (revision F) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “10LYH279\_27.76”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 284-6T W/INT SH GND.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 10LYH279\_27.76.step has approximate model bounds of 705 × 433.5 × 522.4 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “10LYH279: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 10LYH279\_27.76 reference for?
+- Match ABB 10LYH279\_27.76 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 10LYH279\_27.76.dxf — F; 10LYH279.pdf — F; 10LYH279\_27.76.step — F. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “10LYH279\_27.76”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 10LYH279\_27.76?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB 10LYH279\_27.76: 10LYH279\_27.76.dxf (DXF); 10LYH279.pdf (PDF); 10LYH279\_27.76.step (STEP).
 
-ABB reference 10LYH279\_27.76; 10LYH279. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=10LYH279\_27.76&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYH279_27.76&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
 
 ## Choosing a file
 
-Use 10LYH279\_27.76.dxf revision F for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYH279.pdf revision F to read the original manufacturer sheet and its annotations. Use 10LYH279\_27.76.step revision F for the supplied solid assembly in your 3D layout.
+Use 10LYH279\_27.76.dxf (revision F) to insert the supplied editable drawing into your layout. Use 10LYH279.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 10LYH279\_27.76.step (revision F) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 10LYH279\_27.76: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761/87140f4fe063260bb9a4?asset=87140f4fe063260bb9a4fb3f888df4c9d4118c7f20077460a6965abe963c22cc&view=thumb&v=966bcdc89a144af7)
+![ABB 10LYH279\_27.76: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0a/0a22b3b721a164f700a81772c39ebffb7a69dcdab0d3d0cad6826d95041415c6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-10lyh279-27-76-dxf-2d-autocad-dxf-2000-bfc05e3761). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +97,7 @@ Related GA references provide equipment context; a related category does not est
 - 10LYH279\_27.76.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 10LYH279.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 10LYH279\_27.76.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

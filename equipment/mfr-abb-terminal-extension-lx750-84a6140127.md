@@ -29,7 +29,7 @@ Use the manufacturer configuration named Terminal Extension, LX750.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 53540919-52.PDF.pdf to read the original sheet, including its annotations an
 
 ## Preview
 
-![ABB Terminal Extension, LX750: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-terminal-extension-lx750-84a6140127/abb-8e27ccd2a997169752ca?asset=0348e168cd32a67dbfed003efce809a705f957bfe2730c8dc3c05ce9715de2d2)
+![ABB Terminal Extension, LX750: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3b6b5b51091d43b44238a38f1b929d0474c87ada35d695190d51a1bfcfc57ce3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-terminal-extension-lx750-84a6140127). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-terminal-extension-lx750-84a6140127)
 
 - 53540919-52.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

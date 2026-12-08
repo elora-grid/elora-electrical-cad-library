@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use easy800\_x.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified easy800\_x.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use easy800\_x.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified easy800\_x.stp. Use eaton-compact-plc-mcad-drawings-easy800-x.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-compact-plc-mcad-drawings-easy800-x.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 106402 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EC4P-222-MRXX1 — Compact PLC, 24 V DC, 12DI(of 4AI), 6DO(R), ethernet, CAN?
+
+2 inspected originals for Eaton EC4P-222-MRXX1 — Compact PLC, 24 V DC, 12DI(of 4AI), 6DO(R), ethernet, CAN: easy800\_x.stp (STEP); eaton-compact-plc-mcad-drawings-easy800-x.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/7e3daeb8-5cd2-4fc6-b025-c5974f62b50b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/7e3daeb8-5cd2-4fc6-b025-c5974f62b50b/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 106402. The files above belong to Eaton's EC4P-222-MRXX1 — Compact PLC, 24 V DC, 12DI(of 4AI), 6DO(R), ethernet, CAN resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use easy800\_x.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified easy800\_x.stp. Use eaton-compact-plc-mcad-drawings-easy800-x.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-compact-plc-mcad-drawings-easy800-x.dwg.
 
 ## Preview
 
-![Eaton EC4P-222-MRXX1 — Compact PLC, 24 V DC, 12DI(of 4AI), 6DO(R), ethernet, CAN: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-106402/native-ed972dbf9f9ac0eaf880167a-dwg?asset=ed972dbf9f9ac0eaf880167a3c98eefa66f76c9d1f313c25a76be4609428f2a6)
+![Eaton EC4P-222-MRXX1 — Compact PLC, 24 V DC, 12DI(of 4AI), 6DO(R), ethernet, CAN: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/49f8f7cc93a7bc7578bdf97a3b9d9ed0fa09dfa7d02355ab9d3f1fc1f8567d81.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-106402). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - easy800\_x.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-compact-plc-mcad-drawings-easy800-x.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

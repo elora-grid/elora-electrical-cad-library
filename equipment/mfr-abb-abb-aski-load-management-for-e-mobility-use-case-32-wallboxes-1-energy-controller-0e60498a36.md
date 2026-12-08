@@ -29,7 +29,7 @@ Use the manufacturer configuration named ABB ASKI load management for E-mobility
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 9AKK108472A2757.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB ABB ASKI load management for E-mobility (Use case \< 32 wallboxes) 1 Energy Controller: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-abb-aski-load-management-for-e-mobility-use-case-32-wallboxes-1-energy-controller-0e60498a36/abb-499297014272316ed7bd?asset=356e71deaf69cb6aa08db5c93bc42c75fcae31dd7255b5d066653355b1bb1ed8)
+![ABB ABB ASKI load management for E-mobility (Use case \< 32 wallboxes) 1 Energy Controller: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b343aa47fb03f70a6e1a14cb41d8632b599e135b5e2acad6a216c240c6980a08.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-abb-aski-load-management-for-e-mobility-use-case-32-wallboxes-1-energy-controller-0e60498a36). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-abb-aski-load-management-for-e-mobility-use-case-32-wallboxes-1-energy-controller-0e60498a36)
 
 - 9AKK108472A2757.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

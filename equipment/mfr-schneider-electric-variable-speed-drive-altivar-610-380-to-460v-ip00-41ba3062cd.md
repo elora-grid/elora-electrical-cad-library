@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use ATV610\_S7\_2D-front.DXF to insert the supplied editable drawing into your l
 
 ## Preview
 
-![Schneider Electric variable speed drive, Altivar 610, 380 to 460V, IP00: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd/native-ba482105da90192df212c95b-dwg?asset=ba482105da90192df212c95b33109bcb7c09e057aeb6e81891ee4b9b94717c09)
+![Schneider Electric variable speed drive, Altivar 610, 380 to 460V, IP00: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2c/2c39d822f3c63b1ebe7369c8ba55e37d092419e6fa51a8a208b87426c93e1934.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-variable-speed-drive-altivar-610-380-to-460v-ip00-41ba3062cd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ATV610\_S7\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DWG.
 - ATV610\_S7\_3D-simpl.STEP: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

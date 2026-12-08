@@ -33,7 +33,7 @@ EasyPact DC Switch Disconnector 250 2P UL EN
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -78,7 +78,7 @@ Use EDS25B1N\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric EasyPact DC Switch Disconnector 250 2P UL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386/se-c1462be08393cf557dee?asset=c0ca86a4feeca9ca38a2f5219d169327c396eef2288ee6276f17aa7ed21a3a00&view=thumb&v=f9bc6316e157856f)
+![Schneider Electric EasyPact DC Switch Disconnector 250 2P UL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a3/a3b67abdedf1af04861633ac98f2537ac3a06374e199acf67b5202692864f094.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-easypact-dc-switch-disconnector-250-2p-ul-aea0fdc386). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - EDS25B1N\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - eds25b1n\_3d-simplified\_asm.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

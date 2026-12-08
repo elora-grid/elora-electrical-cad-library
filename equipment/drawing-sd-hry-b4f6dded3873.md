@@ -26,42 +26,35 @@ The verified native member is Power Products/Non-fused Disconnects/SD-HRY.DWG. I
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-For example, in a control-panel door with a selected handle and operating linkage, use the SD-HRY reference to coordinate shaft or handle interface, fixing access and door motion. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+nonfused\_disconnects.zip is the original AutomationDirect archive. Open Power Products/Non-fused Disconnects/SD-HRY.DWG inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Power Products/Non-fused Disconnects/SD-HRY.DWG. Its identity was checked against the acquired manufacturer archive. Place the disconnect and its operating hardware together so door alignment, travel and terminal access can be reviewed. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+nonfused\_disconnects.zip is the original AutomationDirect archive. Open Power Products/Non-fused Disconnects/SD-HRY.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for SD-HRY or an explicitly documented associated drawing identity.
-- Place the disconnect and its operating hardware together so door alignment, travel and terminal access can be reviewed.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Coordinate the mounting and connection faces with adjacent equipment, enclosure access and the cable route.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect SD-HRY switch operating accessory and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the SD-HRY reference verify?
+### Which original files are supplied for SD-HRY switch operating accessory?
 
-It verifies the acquired native drawing identity and its place in the official non-fused disconnect hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect SD-HRY switch operating accessory: nonfused\_disconnects.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Power Products/Non-fused Disconnects/SD-HRY.DWG. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Power Products/Non-fused Disconnects/SD-HRY.DWG. Its identity was checked against the acquired manufacturer archive. Place the disconnect and its operating hardware together so door alignment, travel and terminal access can be reviewed. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+nonfused\_disconnects.zip is the original AutomationDirect archive. Open Power Products/Non-fused Disconnects/SD-HRY.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -80,22 +73,12 @@ The verified native member is Power Products/Non-fused Disconnects/SD-HRY.DWG. I
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Power Products/Non-fused Disconnects/SD-HRY.DWG
-
-- Format: DWG
-- Original bytes: 276056
-- Original SHA-256: ba4ed2c9baed7abb4a0139ef6ecff7168662f3ea8430257a3aa0c302b650007f
-- Containing archive SHA-256: 264011e500bdd8f8e8cb3988f1c975a384570e7156971cab3ad21dd3e7203302
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/nonfused_disconnects.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-sd-hry-b4f6dded3873)
 
 - nonfused\_disconnects.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

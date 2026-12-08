@@ -34,7 +34,7 @@ The supplied configuration is “10LYJ646\_27.81”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,38 +48,37 @@ The supplied configuration is “10LYJ646\_27.81”. Keep those frame, mounting 
 - Manufacturer reference: 10LYJ646\_27.81; 10LYJ646 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
 
-## Using the 10LYJ646\_27.81 reference
+## What the equipment does
 
-ABB 10LYJ646\_27.81: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 10LYJ646\_27.81; 10LYJ646.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 10LYJ646\_27.81.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 10LYJ646\_27.81.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 10LYJ646\_27.81.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYJ646.pdf revision B to read the original manufacturer sheet and its annotations. 10LYJ646\_27.81.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 10LYJ646\_27.81.dxf (revision B) to insert the supplied editable drawing into your layout. Use 10LYJ646.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 10LYJ646\_27.81.igs (revision B) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “10LYJ646\_27.81”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 10LYJ646.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 284-6TC W/INT SHAFT GROUND.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “10LYJ646: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 10LYJ646\_27.81 reference for?
+- Match ABB 10LYJ646\_27.81 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 10LYJ646\_27.81.dxf — B; 10LYJ646.pdf — B; 10LYJ646\_27.81.igs — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “10LYJ646\_27.81”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 10LYJ646\_27.81?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB 10LYJ646\_27.81: 10LYJ646\_27.81.dxf (DXF); 10LYJ646.pdf (PDF); 10LYJ646\_27.81.igs (IGS).
 
-ABB reference 10LYJ646\_27.81; 10LYJ646. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646\_27.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ646_27.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 10LYJ646\_27.81.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYJ646.pdf revision B to read the original manufacturer sheet and its annotations. 10LYJ646\_27.81.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 10LYJ646\_27.81.dxf (revision B) to insert the supplied editable drawing into your layout. Use 10LYJ646.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 10LYJ646\_27.81.igs (revision B) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 10LYJ646\_27.81: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034/4c92da99e4bcd8ed1f92?asset=4c92da99e4bcd8ed1f92621d3c083296d625adbc82dfeaea39c18c736e01036c&view=thumb&v=b694d9fc546893af)
+![ABB 10LYJ646\_27.81: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/99/9989ae9a0cbfa8bb6f566355fe5c7b684ffb2b4ea3ee5cc4b75d490702f2004a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-10lyj646-27-81-dxf-2d-autocad-dxf-2000-a92ef97034). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +97,7 @@ Related GA references provide equipment context; a related category does not est
 - 10LYJ646\_27.81.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 10LYJ646.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 10LYJ646\_27.81.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

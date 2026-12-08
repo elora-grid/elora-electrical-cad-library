@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+1478190000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1478190000\_back.DXF, 1478190000\_bottom.DXF, 1478190000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1478190000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1478190000\_back.DXF, 1478190000\_bottom.DXF, 1478190000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C before placing it. Use 1478190000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1478190000.stp. 1478190000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1478190000\_back.DWG, 1478190000\_bottom.DWG, 1478190000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1478190000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C?
+
+3 inspected originals for Weidmüller PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C: 1478190000\_DXF.zip (ZIP); 1478190000.stp (STEP); 1478190000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/pro-max3-480w-24v-20a/p/1478190000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/pro-max3-480w-24v-20a/p/1478190000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1478190000. The files above belong to Weidmüller's PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1478190000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1478190000\_back.DXF, 1478190000\_bottom.DXF, 1478190000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C before placing it. Use 1478190000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1478190000.stp. 1478190000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1478190000\_back.DWG, 1478190000\_bottom.DWG, 1478190000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C before placing it.
 
 ## Preview
 
-![Weidmüller PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1478190000/native-a7d8208505057bda121fb625-zip?asset=371625d88390b19ce884b8f17100b06b069e131c8586edd5d8411433b73d6562)
+![Weidmüller PRO MAX3 480W 24V 20A — Continuous current supply / Power supply, 480 W, 20 A @ 60 °C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f3/f3d11391500d612a455ce45c6ef6644b395efc3e9af2a7a3a56ca2e62c7920ec.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1478190000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1478190000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1478190000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1478190000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NSYS3D6830T\_2D-front.dxf to insert the supplied editable drawing into your 
 
 ## Preview
 
-![Schneider Electric PanelSeT S3D - NSYS3D6830T - S3D glazed door.H600xW800xD300: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-panelset-s3d-nsys3d6830t-s3d-glazed-door-h600xw800xd300-7943117dcf/native-43b3be322d7fbdf5c62a0b0c-dxf?asset=43b3be322d7fbdf5c62a0b0ccfc0a4390a7de0126aa8190fa0253f7ca475fcbf)
+![Schneider Electric PanelSeT S3D - NSYS3D6830T - S3D glazed door.H600xW800xD300: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/cc53e6d77e106ab3332054ca60d16745a91b9ab30b3a3e9f82205a4712c9c0b4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d6830t-s3d-glazed-door-h600xw800xd300-7943117dcf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYS3D6830T\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYS3D6830T\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

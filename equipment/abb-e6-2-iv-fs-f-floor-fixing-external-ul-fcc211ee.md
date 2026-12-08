@@ -30,7 +30,7 @@ Original STEP 3D geometry for E6.2 IV FS F FLOOR FIXING EXTERNAL - UL; ABB docum
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for E6.2 IV FS F FLOOR FIXING EXTERNAL - UL; ABB docum
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating E6.2 IV FS F FLOOR FIXING EXTERNAL - UL in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 1110.0 × 200.0 × 10.0 mm along its own X, Y and Z axes.
+Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stp for E6.2 IV FS F FLOOR FIXING EXTERNAL - UL. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001336R0252 revision A when checking a replacement.
+Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E6.2 IV FS F FLOOR FIXING EXTERNAL - UL”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001336R0252, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 1110.0 × 200.0 × 10.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB E6.2 IV FS F FLOOR FIXING EXTERNAL - UL and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stp — A; 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.dxf — A; 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.3mf — A; 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.igs — A; 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stl — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E6.2 IV FS F FLOOR FIXING EXTERNAL - UL?
+### Which original files are supplied for E6.2 IV FS F FLOOR FIXING EXTERNAL - UL?
 
-The acquired file is 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stp, document 1SDH001336R0252, revision A. The manufacturer source and pinned original link appear below.
+5 inspected originals for ABB E6.2 IV FS F FLOOR FIXING EXTERNAL - UL: 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stp (STEP); 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.dxf (DXF); 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.3mf (3MF); 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.igs (IGES); 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stl (STL).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 1110.0 × 200.0 × 10.0 mm along its own X, Y and Z axes. Use the installation requirements for E6.2 IV FS F FLOOR FIXING EXTERNAL - UL and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0252&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0252&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stp for E6.2 IV FS F FLOOR FIXING EXTERNAL - UL. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001336R0252 revision A when checking a replacement.
+Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB E6.2 IV FS F FLOOR FIXING EXTERNAL - UL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e6-2-iv-fs-f-floor-fixing-external-ul-fcc211ee/original?asset=fa1c2678275f3d31ddd957ae82bb387392d76de13b457562a3a57ca175302719&view=thumb&v=14b8bb9114c06aca)
+![ABB E6.2 IV FS F FLOOR FIXING EXTERNAL - UL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/2068e5a4edbb58127133d76054bda132e6999fbabc390a2dd7a304c2c3147bba.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-2-iv-fs-f-floor-fixing-external-ul-fcc211ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1SDH001336R0252\_1PA\_001\_00\_E6.2\_IV\_FS\_F\_FLOOR\_FIXING\_EXTERNAL\_UL.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named RFRXSW917NG4S24VDC.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-RFRXSW917NG4S24VDC-STEP-3D-CAD-Block.zip is the original NHP Electrical E
 
 ## Preview
 
-![Steute RFRXSW917NG4S24VDC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-rfrxsw917ng4s24vdc-6a62770b20/nhp-206839?asset=65e8f0aca127b1573290864ce8ab36f934fec95408b00f6808c1ef41c8ce6448&view=thumb&v=2e3d2b6df18691d5)
+![Steute RFRXSW917NG4S24VDC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/99/99a39aa5c13594171e847b0269d54baaaf81954027e55e833751c58a39f2c346.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-rfrxsw917ng4s24vdc-6a62770b20). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-rfrxsw917ng4s24vdc-6a62770b20)
 
 - Steute-RFRXSW917NG4S24VDC-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named XALDAEQ3924H7\_CAD\_2023.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use xaldaeq3924h7\_2d-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric XALDAEQ3924H7\_CAD\_2023: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-xaldaeq3924h7-cad-2023-4abc31e1c0/se-7f8af4fc511e7d6b845d?asset=9cff3c2e1f7d2bdb35203b2c5f67cb7c40747c5530d0373b2ef5c40d0e6408e5&view=thumb&v=4d949316d1696246)
+![Schneider Electric XALDAEQ3924H7\_CAD\_2023: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/84/842f28259d80a5b295b4888cc9eec32fe34a4753b432dd63a8a69036a78a7472.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-xaldaeq3924h7-cad-2023-4abc31e1c0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - xaldaeq3924h7\_2d-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - XALDAEQ3924H7.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

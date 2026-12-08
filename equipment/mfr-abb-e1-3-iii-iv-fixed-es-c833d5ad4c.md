@@ -29,7 +29,7 @@ Use the manufacturer configuration named E1.3 III-IV Fixed ES.
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1SDH002309A1108.pdf (revision C) to read the original sheet, including its a
 
 ## Preview
 
-![ABB E1.3 III-IV Fixed ES: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-e1-3-iii-iv-fixed-es-c833d5ad4c/abb-024d67e984913acec0c4?asset=f46a4daf009833f5f3fd2df33739edf5df27c30eb668009ac82e480c6b550be0)
+![ABB E1.3 III-IV Fixed ES: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/20092c9e2a767c47361ca5f973238268d01c6d7aed46cb3f4c75fea448c6e0fe.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-e1-3-iii-iv-fixed-es-c833d5ad4c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-e1-3-iii-iv-fixed-es-c833d5ad4c)
 
 - 1SDH002309A1108.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

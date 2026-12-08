@@ -29,7 +29,7 @@ Use the manufacturer configuration named ReliaGear Merchandised SB Switchboard -
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 9AKK108471A0120.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB ReliaGear Merchandised SB Switchboard - RSBM44010CN1BD1 4000A 1 sided N1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd1-4000a-1-sided-n1-2061b4ad4b/abb-f9be3c2025402adb84ac?asset=299f7b6b53483591a2fdea9a52d2c5c2970df91befc15eafba8cf64eebc1ed08)
+![ABB ReliaGear Merchandised SB Switchboard - RSBM44010CN1BD1 4000A 1 sided N1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/43/43c7abb587b518eabf1e660c0b13d5b0cb7e6767f29eedb3e1630602afcfceff.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd1-4000a-1-sided-n1-2061b4ad4b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd1-4000a-1-sided-n1-2061b4ad4b)
 
 - 9AKK108471A0120.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

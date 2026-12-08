@@ -33,7 +33,7 @@ Use the manufacturer configuration named 1250A CONTACTOR 3P NO COIL.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use LC1F1250F7\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric 1250A CONTACTOR 3P NO COIL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019/se-150c5fcf77e61f4119ab?asset=8870f4345d5833f773e65dfb1c7462ca7323778d8b5add2789e9144950abd008&view=thumb&v=e8b4bc3050434232)
+![Schneider Electric 1250A CONTACTOR 3P NO COIL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0ff3922ef4131263d18ede58e298c109d590e3ae1084c3cd750099fef8f34ffc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-1250a-contactor-3p-no-coil-637bcc5019). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1F1250F7\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LC1F1250F7\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

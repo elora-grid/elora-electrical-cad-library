@@ -31,36 +31,40 @@ Manufacturer reference tdu-2d-cad-drawings.zip; tdu-2d-pdfs.zip; tdu-3d-pdfs.zip
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: tdu-2d-cad-drawings.zip; tdu-2d-pdfs.zip; tdu-3d-pdfs.zip; tdu-3d-step-files.zip ([source](https://www.deif.com/documentation/tdu-series/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the TDU series reference
+## What the equipment does
 
-DEIF TDU series: control-equipment reference for control-panel arrangement. Manufacturer reference tdu-2d-cad-drawings.zip; tdu-2d-pdfs.zip; tdu-3d-pdfs.zip.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-tdu-2d-cad-drawings.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+tdu-2d-cad-drawings.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it.
 
-tdu-2d-cad-drawings.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. tdu-2d-pdfs.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. tdu-3d-pdfs.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. tdu-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+tdu-2d-cad-drawings.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it. tdu-2d-pdfs.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it. tdu-3d-pdfs.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it. tdu-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the TDU series reference for?
+- Match DEIF TDU series and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for TDU series?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF TDU series: tdu-2d-cad-drawings.zip (ZIP); tdu-2d-pdfs.zip (ZIP); tdu-3d-pdfs.zip (ZIP); tdu-3d-step-files.zip (ZIP).
 
-DEIF reference tdu-2d-cad-drawings.zip; tdu-2d-pdfs.zip; tdu-3d-pdfs.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/tdu-series/)
+DEIF supplied the original files through https://www.deif.com/documentation/tdu-series/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/tdu-series/)
 
 ## Choosing a file
 
-tdu-2d-cad-drawings.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. tdu-2d-pdfs.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. tdu-3d-pdfs.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. tdu-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+tdu-2d-cad-drawings.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it. tdu-2d-pdfs.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it. tdu-3d-pdfs.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it. tdu-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to TDU series before placing it.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - tdu-2d-pdfs.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - tdu-3d-pdfs.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - tdu-3d-step-files.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

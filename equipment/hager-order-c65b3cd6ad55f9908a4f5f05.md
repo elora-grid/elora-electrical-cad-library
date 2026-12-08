@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_HGR\_1534.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![Hager FZ022B — univers Rama maskujaca IP44 650x550mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hager-order-c65b3cd6ad55f9908a4f5f05/native-3fae4f64bbb9c611c94ff9a2-dxf?asset=3fae4f64bbb9c611c94ff9a2c1617a5f58dbacedd93f7935bc7e3ca79658cba8)
+![Hager FZ022B — univers Rama maskujaca IP44 650x550mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/36cca50e15958972af9fcdd9a8cb02624498707115ee928502ded9563a16fd34.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/hager-order-c65b3cd6ad55f9908a4f5f05). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hager-order-c65b3cd6ad55f9908a4f5f05)
 
 - 2D\_HGR\_1534.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

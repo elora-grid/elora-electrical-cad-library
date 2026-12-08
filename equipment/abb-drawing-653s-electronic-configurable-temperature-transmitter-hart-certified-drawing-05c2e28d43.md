@@ -30,40 +30,44 @@ Manufacturer reference CD/653S identifies this instrumentation or control-connec
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: CD/653S ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing - 653S - Electronic configurable temperature transmitter (HART) - Certified drawing reference
+## What the equipment does
 
-ABB Drawing - 653S - Electronic configurable temperature transmitter (HART) - Certified drawing: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference CD/653S.
+A temperature device measures how hot something is or changes an output when a temperature condition is reached.
 
-Use CD/653S.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use CD/653S.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use CD/653S.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use CD/653S.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - 653S - Electronic configurable temperature transmitter (HART) - Certified drawing reference for?
+- Match ABB Drawing - 653S - Electronic configurable temperature transmitter (HART) - Certified drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: CD/653S.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - 653S - Electronic configurable temperature transmitter (HART) - Certified drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - 653S - Electronic configurable temperature transmitter (HART) - Certified drawing: CD/653S.pdf (PDF).
 
-ABB reference CD/653S. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F653S&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use CD/653S.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use CD/653S.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - 653S - Electronic configurable temperature transmitter (HART) - Certified drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-653s-electronic-configurable-temperature-transmitter-hart-certified-drawing-05c2e28d43/e213c5d2b7f902ef4915?asset=688b69100730d1d9030d5273be7ebd2bffc68185ecae73baf18123a29949766a)
+![ABB Drawing - 653S - Electronic configurable temperature transmitter (HART) - Certified drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/af7b14eb25d2fa12611fabf8c963d33747e310eb060bec86dc53a9130f98ab6e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-653s-electronic-configurable-temperature-transmitter-hart-certified-drawing-05c2e28d43). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-653s-electronic-configurable-temperature-transmitter-hart-certified-drawing-05c2e28d43)
 
 - CD/653S.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

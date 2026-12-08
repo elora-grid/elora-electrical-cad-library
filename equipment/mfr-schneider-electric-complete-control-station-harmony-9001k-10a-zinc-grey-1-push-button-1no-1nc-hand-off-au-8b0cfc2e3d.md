@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 9001KYK111\_2D-front.dwg.DXF to insert the supplied editable drawing into yo
 
 ## Preview
 
-![Schneider Electric Complete control station, Harmony 9001K, 10A, zinc, grey, 1 push button 1NO + 1NC HAND OFF AUTO, NEMA 3 4 13: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d/native-ff21fdb2ab0b053b5c446e11-dxf?asset=ff21fdb2ab0b053b5c446e11285010ffd77e4a2bde2d4f1ee958294b2df7cade)
+![Schneider Electric Complete control station, Harmony 9001K, 10A, zinc, grey, 1 push button 1NO + 1NC HAND OFF AUTO, NEMA 3 4 13: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e1479f2b04dd11e78ceccaf088719facd6ac052f60b7ac5d836cd359256eb95.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-complete-control-station-harmony-9001k-10a-zinc-grey-1-push-button-1no-1nc-hand-off-au-8b0cfc2e3d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9001KYK111\_2D-front.dwg.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - 9001KYK111.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

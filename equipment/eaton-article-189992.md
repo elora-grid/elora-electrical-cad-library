@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use dil\_mc7\_15.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_mc7\_15.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use dil\_mc7\_15.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_mc7\_15.stp. Use eaton-iec-contactors-mcad-drawings-dil-mc7-15.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-mc7-15.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 189992 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DILMC7-10-EA(24VDC) — Contactor, 3 pole, 380 V 400 V 3 kW, 1 N/O, 24 V DC, DC operation, Spring-loaded terminals?
+
+2 inspected originals for Eaton DILMC7-10-EA(24VDC) — Contactor, 3 pole, 380 V 400 V 3 kW, 1 N/O, 24 V DC, DC operation, Spring-loaded terminals: dil\_mc7\_15.stp (STEP); eaton-iec-contactors-mcad-drawings-dil-mc7-15.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/fa7f0a1e-de82-41e5-a418-2e80c17b4d38/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/fa7f0a1e-de82-41e5-a418-2e80c17b4d38/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 189992. The files above belong to Eaton's DILMC7-10-EA(24VDC) — Contactor, 3 pole, 380 V 400 V 3 kW, 1 N/O, 24 V DC, DC operation, Spring-loaded terminals resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use dil\_mc7\_15.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_mc7\_15.stp. Use eaton-iec-contactors-mcad-drawings-dil-mc7-15.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-mc7-15.dwg.
 
 ## Preview
 
-![Eaton DILMC7-10-EA(24VDC) — Contactor, 3 pole, 380 V 400 V 3 kW, 1 N/O, 24 V DC, DC operation, Spring-loaded terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-189992/native-71bc90ddaf048f726f65cf34-dwg?asset=71bc90ddaf048f726f65cf34e1cab20f905be6f31e5162ed597146f9a0af1385)
+![Eaton DILMC7-10-EA(24VDC) — Contactor, 3 pole, 380 V 400 V 3 kW, 1 N/O, 24 V DC, DC operation, Spring-loaded terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6d/6d4246dd090eda519afed2871b571e3a23aa21ac4a31c752856d889add2928c6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189992). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - dil\_mc7\_15.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-iec-contactors-mcad-drawings-dil-mc7-15.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

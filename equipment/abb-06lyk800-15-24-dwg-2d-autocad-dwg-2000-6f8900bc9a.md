@@ -33,7 +33,7 @@ The supplied configuration is “06LYK800\_15.24”. Keep those frame, mounting 
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,37 +48,37 @@ The supplied configuration is “06LYK800\_15.24”. Keep those frame, mounting 
 - Manufacturer reference: 06LYK800\_15.24; 06LYK800 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
 
-## Using the 06LYK800\_15.24 reference
+## What the equipment does
 
-ABB 06LYK800\_15.24: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 06LYK800\_15.24; 06LYK800.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 06LYK800\_15.24.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 06LYK800\_15.24.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 06LYK800\_15.24.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 06LYK800.pdf revision C to read the original manufacturer sheet and its annotations. 06LYK800\_15.24.sat is the manufacturer’s ACIS SAT solid file for “06LYK800\_15.24”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 06LYK800\_15.24.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 06LYK800\_15.24.dwg (revision C) to insert the supplied editable drawing into your layout. Use 06LYK800\_15.24.dxf (revision C) to insert the supplied editable drawing into your layout. Use 06LYK800.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 06LYK800\_15.24.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 06LYK800\_15.24.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 06LYK800\_15.24.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “06LYK800\_15.24”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 06LYK800.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “06LYK800: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 06LYK800\_15.24 reference for?
+- Match ABB 06LYK800\_15.24 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 06LYK800\_15.24.dwg — C; 06LYK800\_15.24.dxf — C; 06LYK800.pdf — C; 06LYK800\_15.24.sat — C; 06LYK800\_15.24.sldprt — C; 06LYK800\_15.24.dxf — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “06LYK800\_15.24”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 06LYK800\_15.24?
 
-### Which manufacturer reference identifies this drawing?
+6 inspected originals for ABB 06LYK800\_15.24: 06LYK800\_15.24.dwg (DWG); 06LYK800\_15.24.dxf (DXF); 06LYK800.pdf (PDF); 06LYK800\_15.24.sat (SAT); 06LYK800\_15.24.sldprt (SLDPRT); 06LYK800\_15.24.dxf (DXF).
 
-ABB reference 06LYK800\_15.24; 06LYK800. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=06LYK800\_15.24&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYK800_15.24&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 06LYK800\_15.24.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 06LYK800.pdf revision C to read the original manufacturer sheet and its annotations. 06LYK800\_15.24.sat is the manufacturer’s ACIS SAT solid file for “06LYK800\_15.24”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 06LYK800\_15.24.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 06LYK800\_15.24.dwg (revision C) to insert the supplied editable drawing into your layout. Use 06LYK800\_15.24.dxf (revision C) to insert the supplied editable drawing into your layout. Use 06LYK800.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 06LYK800\_15.24.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 06LYK800\_15.24.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 06LYK800\_15.24.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 06LYK800\_15.24: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a/1858c979eaa1c87c2759?asset=1577947cf4c6aaa70a7c4d7b1742f1370fc547548c981ea62cfc801b761f609f)
+![ABB 06LYK800\_15.24: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7a/7a655f2764f26aae39496cf948dcafca4162e2fb72d2933b7c4aa2c2af50853e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-06lyk800-15-24-dwg-2d-autocad-dwg-2000-6f8900bc9a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -100,7 +100,7 @@ Related GA references provide equipment context; a related category does not est
 - 06LYK800\_15.24.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 06LYK800\_15.24.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 06LYK800\_15.24.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,41 +31,44 @@ The supplied configuration is “OT630E03D, OT800E03D”. Keep those frame, moun
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT630-800E03D.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E03D.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E03D.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT630E03D, OT800E03D reference
+## What the equipment does
 
-ABB OT630E03D, OT800E03D: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT630-800E03D.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OT630\_800E03D.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT630\_800E03D.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OT630\_800E03D.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT630\_800E03D.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT630E03D, OT800E03D”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT630E03D, OT800E03D reference for?
+- Match ABB OT630E03D, OT800E03D and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT630\_800E03D.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT630E03D, OT800E03D”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT630E03D, OT800E03D?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT630E03D, OT800E03D: OT630\_800E03D.igs (IGS).
 
-ABB reference OT630-800E03D.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E03D.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E03D.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT630-800E03D.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OT630\_800E03D.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT630\_800E03D.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT630E03D, OT800E03D: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot630e03d-ot800e03d-igs-file-1a3859d162/8f3eb6281129059d9708?asset=8f3eb6281129059d9708f35d174cbcdfea395107139583a78810b4adc8dcf85c&view=thumb&v=1d1464704d3cf7e1)
+![ABB OT630E03D, OT800E03D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/07/07e787971268dd9a4aa552698530c5fd6082a614711dbf1b1a9ed1dfb4c949b6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot630e03d-ot800e03d-igs-file-1a3859d162). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot630e03d-ot800e03d-igs-file-1a3859d162)
 
 - OT630\_800E03D.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

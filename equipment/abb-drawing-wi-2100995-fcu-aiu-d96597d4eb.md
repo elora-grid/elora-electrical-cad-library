@@ -30,40 +30,44 @@ Manufacturer reference WI/2100995 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: WI/2100995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2100995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2100995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
 
-## Using the Drawing - WI - 2100995 - FCU/AIU reference
+## What the equipment does
 
-ABB Drawing - WI - 2100995 - FCU/AIU: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference WI/2100995.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use WI/2100995.pdf revision F to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2100995.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
-Use WI/2100995.pdf revision F to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2100995.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - WI - 2100995 - FCU/AIU reference for?
+- Match ABB Drawing - WI - 2100995 - FCU/AIU and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: WI/2100995.pdf — F. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - WI - 2100995 - FCU/AIU?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - WI - 2100995 - FCU/AIU: WI/2100995.pdf (PDF).
 
-ABB reference WI/2100995. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2100995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2100995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2100995&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
 
 ## Choosing a file
 
-Use WI/2100995.pdf revision F to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2100995.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - WI - 2100995 - FCU/AIU: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-wi-2100995-fcu-aiu-d96597d4eb/6b8947668554bf39f18e?asset=45cfe2b044127a4cdb146b246968714081119aaf0bbbd91a05ef14a34c7a40fd)
+![ABB Drawing - WI - 2100995 - FCU/AIU: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/99/99927bbe40221b4fd3bcf1d3b58056189b79f408f4de9b9404a25d2288792e54.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-wi-2100995-fcu-aiu-d96597d4eb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-wi-2100995-fcu-aiu-d96597d4eb)
 
 - WI/2100995.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

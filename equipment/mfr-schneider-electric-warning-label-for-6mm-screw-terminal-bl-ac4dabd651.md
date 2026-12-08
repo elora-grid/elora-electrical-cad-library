@@ -31,7 +31,7 @@ Use the manufacturer configuration named WARNING LABEL FOR 6MM² SCREW TERMINAL 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0011031\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric WARNING LABEL FOR 6MM² SCREW TERMINAL BL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-warning-label-for-6mm-screw-terminal-bl-ac4dabd651/se-6978aae9d222c8a32579?asset=71ff81bce0f927dad060c855819ba485d7b42f4a3317a433ed372e0129c364ab&view=thumb&v=f1b40684b1d6438b)
+![Schneider Electric WARNING LABEL FOR 6MM² SCREW TERMINAL BL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1e/1e580e16d025133ac8c1b7f2cc2c788c93c4ad1be7feea5dbfd870c8f8d18cd4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-warning-label-for-6mm-screw-terminal-bl-ac4dabd651). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0011031\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0011031\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

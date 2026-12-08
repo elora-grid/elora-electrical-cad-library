@@ -32,7 +32,7 @@ Use the manufacturer configuration named PM5760 Meter, 2 ethernet, up to 63th H,
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use METSEPM5760\_3D-Simplified.stp (revision 1.0) to place the original solid ge
 
 ## Preview
 
-![Schneider Electric PM5760 Meter, 2 ethernet, up to 63th H, 1,1M, wave+RCM, 4DI/2DO 52 alarms: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-pm5760-meter-2-ethernet-up-to-63th-h-1-1m-wave-rcm-4di-2do-52-alarms-49b3f5e4ee/se-9c699bab130a16d56f09?asset=953ff692893c085ae007f9a6e403fb731a75b6e3b9e057b3f8dc918c2427f183&view=thumb&v=1097b5a438aecd69)
+![Schneider Electric PM5760 Meter, 2 ethernet, up to 63th H, 1,1M, wave+RCM, 4DI/2DO 52 alarms: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/76/76ebec7e8f8b473c194f3a12feab19c2658ed59d5ea6c68c3188727377aa9404.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-pm5760-meter-2-ethernet-up-to-63th-h-1-1m-wave-rcm-4di-2do-52-alarms-49b3f5e4ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-pm5760-meter-2-ethernet-up-to-63th-h-1-1m-wave-rcm-4di-2do-52-alarms-49b3f5e4ee)
 
 - METSEPM5760\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

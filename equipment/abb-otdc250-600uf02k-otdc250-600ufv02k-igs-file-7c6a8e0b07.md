@@ -30,41 +30,44 @@ The supplied configuration is “OTDC250...600UF02K, OTDC250...600UFV02K”. Kee
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OTDC250-600UFV02K\_IGS; OTDC250-600UFV02K\_STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-600UFV02K_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-600UFV02K_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the OTDC250...600UF02K, OTDC250...600UFV02K reference
+## What the equipment does
 
-ABB OTDC250...600UF02K, OTDC250...600UFV02K: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTDC250-600UFV02K\_IGS; OTDC250-600UFV02K\_STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-otdc250\_600ufv02k.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use otdc250\_600ufv02k.igs (revision B) to place the original solid geometry in your 3D assembly.
 
-otdc250\_600ufv02k.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use otdc250\_600ufv02k.stp revision B for the supplied solid assembly in your 3D layout.
+Use otdc250\_600ufv02k.igs (revision B) to place the original solid geometry in your 3D assembly. Use otdc250\_600ufv02k.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTDC250...600UF02K, OTDC250...600UFV02K”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTDC250...600UF02K, OTDC250...600UFV02K reference for?
+- Match ABB OTDC250...600UF02K, OTDC250...600UFV02K and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: otdc250\_600ufv02k.igs — B; otdc250\_600ufv02k.stp — B. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTDC250...600UF02K, OTDC250...600UFV02K”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTDC250...600UF02K, OTDC250...600UFV02K?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB OTDC250...600UF02K, OTDC250...600UFV02K: otdc250\_600ufv02k.igs (IGS); otdc250\_600ufv02k.stp (STEP).
 
-ABB reference OTDC250-600UFV02K\_IGS; OTDC250-600UFV02K\_STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-600UFV02K_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-600UFV02K\_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-600UFV02K_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-otdc250\_600ufv02k.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use otdc250\_600ufv02k.stp revision B for the supplied solid assembly in your 3D layout.
+Use otdc250\_600ufv02k.igs (revision B) to place the original solid geometry in your 3D assembly. Use otdc250\_600ufv02k.stp (revision B) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTDC250...600UF02K, OTDC250...600UFV02K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otdc250-600uf02k-otdc250-600ufv02k-igs-file-7c6a8e0b07/47d68f7f9b7d14c2628a?asset=47d68f7f9b7d14c2628aec1d027838ab43c1bd6dc8a41554d9a801adc33e893e&view=thumb&v=ae49e13dd5bedd0b)
+![ABB OTDC250...600UF02K, OTDC250...600UFV02K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f0/f017e16f681d38bc240d2c51971e65e221aecba29cbe19c4a88adcc2fbf44c95.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdc250-600uf02k-otdc250-600ufv02k-igs-file-7c6a8e0b07). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - otdc250\_600ufv02k.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - otdc250\_600ufv02k.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

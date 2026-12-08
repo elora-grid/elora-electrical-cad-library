@@ -32,7 +32,7 @@ The supplied configuration is “OZXS5”. Keep those frame, mounting and access
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OZXS5”. Keep those frame, mounting and access
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXS5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OZXS5.stp: 124 × 146 × 4.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXS5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OZXS5 reference
+## What the equipment does
 
-ABB OZXS5: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OZXS5.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OZXS5.stp revision A for the supplied solid assembly in your 3D layout. Match the OZXS5.stp configuration named by ABB.
+Use OZXS5.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OZXS5.stp revision A for the supplied solid assembly in your 3D layout.
+Use OZXS5.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OZXS5”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OZXS5.stp has approximate model bounds of 124 × 146 × 4.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OZXS5 reference for?
+- Match ABB 1SCA022161R9890 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OZXS5.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OZXS5”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OZXS5?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OZXS5: OZXS5.stp (STEP).
 
-ABB reference OZXS5.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OZXS5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OZXS5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OZXS5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OZXS5.stp revision A for the supplied solid assembly in your 3D layout.
+Use OZXS5.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OZXS5: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ozxs5-stp-bbe0539b71/ed3e3f8d29dcbe2f1b49?asset=ed3e3f8d29dcbe2f1b499c230025f88163ce350e2afd7819c562515a5cfb028e&view=thumb&v=6e51358daa995809)
+![ABB OZXS5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1b/1b0f95fa5796fc6c5f02663a872aa8e997e6a7acce6909291db59aec927f43a3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ozxs5-stp-bbe0539b71). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ozxs5-stp-bbe0539b71)
 
 - OZXS5.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named 557180 Copper Braid Lug.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,7 +41,7 @@ A busbar is a common electrical connection that distributes power to several cir
 
 Use 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -51,7 +51,7 @@ Use 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg to insert the supplied editable
 
 ### Which original files are supplied for 557180 Copper Braid Lug?
 
-1 inspected original for nVent ERIFLEX 557180 Copper Braid Lug: 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for nVent ERIFLEX 557180 Copper Braid Lug: 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg (DWG); 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these nVent ERIFLEX files come from?
 
@@ -61,11 +61,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![nVent ERIFLEX 557180 Copper Braid Lug: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674/nhp-198861?asset=8542ff004b790443bed59e84e1f5c00539a1730ca3a7da220e5f3eb80f1d5198)
+![nVent ERIFLEX 557180 Copper Braid Lug: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c2786fbd629333969bf70fe1a9ed9137d8f8e65bc332832df4544301dd2fc44c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-eriflex-557180-copper-braid-lug-a7af203674). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 557180-Copper-Braid-Lug-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

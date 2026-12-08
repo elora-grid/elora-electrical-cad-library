@@ -30,41 +30,44 @@ The supplied configuration is “OT1200U02: Non-Fusible, 1200A frame, UL98”. K
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: D 2501 8002-008\_DWG; D 2501 8002-008PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208002-008_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208002-008_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the OT1200U02: Non-Fusible, 1200A frame, UL98 reference
+## What the equipment does
 
-ABB OT1200U02: Non-Fusible, 1200A frame, UL98: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference D 2501 8002-008\_DWG; D 2501 8002-008PDF.
+A fuse contains a small element that melts and breaks the circuit when excessive current meets its operating characteristic.
 
-Use D\_2501\_8002\_008.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use D\_2501\_8002\_008.dwg (revision -) to insert the supplied editable drawing into your layout.
 
-Use D\_2501\_8002\_008.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use D 2501 8002-008PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use D\_2501\_8002\_008.dwg (revision -) to insert the supplied editable drawing into your layout. Use D 2501 8002-008PDF.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “OT1200U02: Non-Fusible, 1200A frame, UL98”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT1200U02: Non-Fusible, 1200A frame, UL98 reference for?
+- Match ABB OT1200U02: Non-Fusible, 1200A frame, UL98 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: D\_2501\_8002\_008.dwg — -; D 2501 8002-008PDF.pdf — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT1200U02: Non-Fusible, 1200A frame, UL98”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT1200U02: Non-Fusible, 1200A frame, UL98?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB OT1200U02: Non-Fusible, 1200A frame, UL98: D\_2501\_8002\_008.dwg (DWG); D 2501 8002-008PDF.pdf (PDF).
 
-ABB reference D 2501 8002-008\_DWG; D 2501 8002-008PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208002-008_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208002-008\_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208002-008_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use D\_2501\_8002\_008.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use D 2501 8002-008PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use D\_2501\_8002\_008.dwg (revision -) to insert the supplied editable drawing into your layout. Use D 2501 8002-008PDF.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB OT1200U02: Non-Fusible, 1200A frame, UL98: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-ot1200u02-non-fusible-1200a-frame-ul98-dwg-50b0bfeb18/55312fd001ff3215aa11?asset=aed8a89a85e3d07c7aa1f5a009ee3bf8ecb0a03eb0fa92b2e66c92aa5ebefe65)
+![ABB OT1200U02: Non-Fusible, 1200A frame, UL98: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ca/ca73453dfcb42724205eb4ddb7333f1eab1b0c45c094bb3efe84049cd5d3a05c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot1200u02-non-fusible-1200a-frame-ul98-dwg-50b0bfeb18). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - D\_2501\_8002\_008.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - D 2501 8002-008PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

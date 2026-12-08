@@ -31,37 +31,40 @@ The supplied configuration is “IEC Vacuum Servo Motor Circuit Breaker VD4-AF -
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2RDA030843\_3D; 2RDA042149\_3D; 2RDA034677\_3D ([source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA030843_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA030843_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing reference
+## What the equipment does
 
-ABB IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 2RDA030843\_3D; 2RDA042149\_3D; 2RDA034677\_3D.
+A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-The manufacturer supplies 2RDA030843.step as STEP (222.3 MB reported by the manufacturer) for “IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing”. Open the source file in compatible CAD software, or request a smaller model or dimensioned PDF for layout work.
+Use 2RDA030843.step (revision A) to place the original solid geometry in your 3D assembly.
 
-The manufacturer supplies 2RDA030843.step as STEP (222.3 MB reported by the manufacturer) for “IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing”. Open the source file in compatible CAD software, or request a smaller model or dimensioned PDF for layout work.
+Use 2RDA030843.step (revision A) to place the original solid geometry in your 3D assembly. Use 2RDA030843.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2RDA030843.step.
 
-- The supplied configuration is “IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing reference for?
+- Match ABB IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2RDA030843.step — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing: 2RDA030843.step (STEP); 2RDA030843.step (STEP).
 
-ABB reference 2RDA030843\_3D; 2RDA042149\_3D; 2RDA034677\_3D. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA030843_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2RDA030843\_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2RDA030843_3D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-The manufacturer supplies 2RDA030843.step as STEP (222.3 MB reported by the manufacturer) for “IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing”. Open the source file in compatible CAD software, or request a smaller model or dimensioned PDF for layout work.
+Use 2RDA030843.step (revision A) to place the original solid geometry in your 3D assembly. Use 2RDA030843.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2RDA030843.step.
 
 ## Equipment references and drawing guides
 
@@ -77,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2RDA030843.step: public (official\_source); delivered format STEP, contained formats STEP.
 - 2RDA030843.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

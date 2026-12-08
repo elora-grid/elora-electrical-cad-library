@@ -26,25 +26,35 @@ Each archive may cover several variants. Match original drawing title and model 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A manual motor starter lets a person switch a motor locally and provides the protection functions included in the selected device.
 
-In a switchroom ventilation circuit, it can provide a local switching and protection point for a fan motor.
+BM3RSB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RSB.DXF inside it to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+BM3RSB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RSB.DXF inside it to insert the supplied editable drawing into your layout. BM3RHB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RHB.DXF inside it to insert the supplied editable drawing into your layout. BM3VSB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3VSB.DXF inside it to insert the supplied editable drawing into your layout. BM3VHB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3VHB.DXF inside it to insert the supplied editable drawing into your layout. BM3RSBE.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RSBE.DXF inside it to insert the supplied editable drawing into your layout. BM3RHBE.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RHBE.DXF inside it to insert the supplied editable drawing into your layout. BM3VSBE.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3VSBE.DXF inside it to insert the supplied editable drawing into your layout. BM3VHBE.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3VHBE.DXF inside it to insert the supplied editable drawing into your layout. BM3RSB.zip is the original Fuji Electric Corp. of America archive. Open BM3RSB.STEP inside it to place the original solid geometry in your 3D assembly. BM3RHB.zip is the original Fuji Electric Corp. of America archive. Open BM3RHB.STEP inside it to place the original solid geometry in your 3D assembly. BM3VSB.zip is the original Fuji Electric Corp. of America archive. Open BM3VHB.STEP inside it to place the original solid geometry in your 3D assembly. BM3VHB.zip is the original Fuji Electric Corp. of America archive. Open BM3VHB.STEP inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Fuji Electric Manual Motor Sarters CAD collection and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Manual Motor Sarters CAD collection?
+
+12 inspected originals for Fuji Electric Manual Motor Sarters CAD collection: BM3RSB.DXF.zip (ZIP); BM3RHB.DXF.zip (ZIP); BM3VSB.DXF.zip (ZIP); BM3VHB.DXF.zip (ZIP); BM3RSBE.DXF.zip (ZIP); BM3RHBE.DXF.zip (ZIP); BM3VSBE.DXF.zip (ZIP); BM3VHBE.DXF.zip (ZIP); BM3RSB.zip (ZIP); BM3RHB.zip (ZIP); BM3VSB.zip (ZIP); BM3VHB.zip (ZIP).
+
+### Where did these Fuji Electric files come from?
+
+Fuji Electric Corp. of America supplied the original files through https://americas.fujielectric.com/products/power-distribution-control/distribution-control-support/cad-data/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Fuji Electric official source](https://americas.fujielectric.com/products/power-distribution-control/distribution-control-support/cad-data/)
 
 ## Choosing a file
 
-This is Fuji Electric's Manual Motor Sarters CAD collection collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+BM3RSB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RSB.DXF inside it to insert the supplied editable drawing into your layout. BM3RHB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RHB.DXF inside it to insert the supplied editable drawing into your layout. BM3VSB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3VSB.DXF inside it to insert the supplied editable drawing into your layout. BM3VHB.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3VHB.DXF inside it to insert the supplied editable drawing into your layout. BM3RSBE.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RSBE.DXF inside it to insert the supplied editable drawing into your layout. BM3RHBE.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3RHBE.DXF inside it to insert the supplied editable drawing into your layout. BM3VSBE.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3VSBE.DXF inside it to insert the supplied editable drawing into your layout. BM3VHBE.DXF.zip is the original Fuji Electric Corp. of America archive. Open BM3VHBE.DXF inside it to insert the supplied editable drawing into your layout. BM3RSB.zip is the original Fuji Electric Corp. of America archive. Open BM3RSB.STEP inside it to place the original solid geometry in your 3D assembly. BM3RHB.zip is the original Fuji Electric Corp. of America archive. Open BM3RHB.STEP inside it to place the original solid geometry in your 3D assembly. BM3VSB.zip is the original Fuji Electric Corp. of America archive. Open BM3VHB.STEP inside it to place the original solid geometry in your 3D assembly. BM3VHB.zip is the original Fuji Electric Corp. of America archive. Open BM3VHB.STEP inside it to place the original solid geometry in your 3D assembly.
 
 ## Equipment references and drawing guides
 
@@ -71,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 - BM3RHB.zip: public (official\_source); delivered format ZIP, contained formats STEP.
 - BM3VSB.zip: public (official\_source); delivered format ZIP, contained formats STEP.
 - BM3VHB.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT3 3p FIXED FLANGE; ABB document 1SDH001295R0425
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT3 3p FIXED FLANGE; ABB document 1SDH001295R0425
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating XT3 3p FIXED FLANGE in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 116.0 × 4.5 × 82.0 mm along its own X, Y and Z axes.
+Use 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp for XT3 3p FIXED FLANGE. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0425 revision A when checking a replacement.
+Use 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT3 3p FIXED FLANGE”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001295R0425, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 116.0 × 4.5 × 82.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT3 3p FIXED FLANGE and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp — A; 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT3 3p FIXED FLANGE?
+### Which original files are supplied for XT3 3p FIXED FLANGE?
 
-The acquired file is 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp, document 1SDH001295R0425, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT3 3p FIXED FLANGE: 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp (STEP); 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 116.0 × 4.5 × 82.0 mm along its own X, Y and Z axes. Use the installation requirements for XT3 3p FIXED FLANGE and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0425&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0425&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp for XT3 3p FIXED FLANGE. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0425 revision A when checking a replacement.
+Use 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT3 3p FIXED FLANGE: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt3-3p-fixed-flange-b70e44a2/original?asset=37f10e974fb3d219c8c024c550d92b4b867cab3d4ba07e32bab6690c2cc1322c&view=thumb&v=b85170157038c46c)
+![ABB XT3 3p FIXED FLANGE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/202b15b62fbba5cb40bec042b0283dc3842cdc0fe8190d81f376915c13c948fb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt3-3p-fixed-flange-b70e44a2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0425\_1PA\_001\_00\_XT3\_3P\_FIXED\_MOSTRINA.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

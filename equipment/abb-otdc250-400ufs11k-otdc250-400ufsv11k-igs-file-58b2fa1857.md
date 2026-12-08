@@ -30,41 +30,44 @@ The supplied configuration is “OTDC250...400UFS11K, OTDC250...400UFSV11K”. K
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OTDC250-400UFSV11K\_IGS; OTDC250-400UFSV11K.STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV11K_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV11K_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the OTDC250...400UFS11K, OTDC250...400UFSV11K reference
+## What the equipment does
 
-ABB OTDC250...400UFS11K, OTDC250...400UFSV11K: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTDC250-400UFSV11K\_IGS; OTDC250-400UFSV11K.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-otdc250\_400ufsv11k.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use otdc250\_400ufsv11k.igs (revision B) to place the original solid geometry in your 3D assembly.
 
-otdc250\_400ufsv11k.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use otdc250\_400ufsv11k.stp revision B for the supplied solid assembly in your 3D layout.
+Use otdc250\_400ufsv11k.igs (revision B) to place the original solid geometry in your 3D assembly. Use otdc250\_400ufsv11k.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTDC250...400UFS11K, OTDC250...400UFSV11K”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTDC250...400UFS11K, OTDC250...400UFSV11K reference for?
+- Match ABB OTDC250...400UFS11K, OTDC250...400UFSV11K and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: otdc250\_400ufsv11k.igs — B; otdc250\_400ufsv11k.stp — B. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTDC250...400UFS11K, OTDC250...400UFSV11K”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTDC250...400UFS11K, OTDC250...400UFSV11K?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB OTDC250...400UFS11K, OTDC250...400UFSV11K: otdc250\_400ufsv11k.igs (IGS); otdc250\_400ufsv11k.stp (STEP).
 
-ABB reference OTDC250-400UFSV11K\_IGS; OTDC250-400UFSV11K.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV11K_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV11K\_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC250-400UFSV11K_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-otdc250\_400ufsv11k.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use otdc250\_400ufsv11k.stp revision B for the supplied solid assembly in your 3D layout.
+Use otdc250\_400ufsv11k.igs (revision B) to place the original solid geometry in your 3D assembly. Use otdc250\_400ufsv11k.stp (revision B) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTDC250...400UFS11K, OTDC250...400UFSV11K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otdc250-400ufs11k-otdc250-400ufsv11k-igs-file-58b2fa1857/04a474dbc1655782848c?asset=04a474dbc1655782848c9b8dcf5ce8be7dd363dd3395cb9a82f666bc862bec88&view=thumb&v=43ab41bbdf34ece7)
+![ABB OTDC250...400UFS11K, OTDC250...400UFSV11K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/45/458a543a759b490aabc5158005a21ded13d89244e47bbdd256ecfe3cd3cf3bf5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdc250-400ufs11k-otdc250-400ufsv11k-igs-file-58b2fa1857). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - otdc250\_400ufsv11k.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - otdc250\_400ufsv11k.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

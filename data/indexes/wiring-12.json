@@ -4,191 +4,6 @@
   "page": 12,
   "entries": [
     {
-      "id": "weidmueller-article-1351000000",
-      "name": "WP 2.5/1AN/1 ZA O.RA — Plug (terminal) / Plug (terminal), Screw connection, 2.5 mm², 500 V, 24 A, Number of poles: 1, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1351000000",
-      "recordPath": "equipment/weidmueller-article-1351000000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1351000000.json"
-    },
-    {
-      "id": "weidmueller-article-0388800000",
-      "name": "STB 35 IH/RT — Socket (terminal) / Socket (terminal), Plug-in depth: 8 mm, Depth: 37.5 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0388800000",
-      "recordPath": "equipment/weidmueller-article-0388800000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0388800000.json"
-    },
-    {
-      "id": "weidmueller-article-1720620000",
-      "name": "DEK 5/7.5 MC NE WS — Labeling for terminal block / Terminal marking, Pitch in mm: 7.50, Printed characters: neutral, horizontal and vertical, white",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP",
-        "3MF",
-        "IGES",
-        "STL"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1720620000",
-      "recordPath": "equipment/weidmueller-article-1720620000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1720620000.json"
-    },
-    {
-      "id": "weidmueller-article-1538260000",
-      "name": "AKZ 4/ATA — Feed-through terminal block / Feed-through terminal block, Screw connection, 4 mm², 400 V, 32 A, Number of connections: 2",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1538260000",
-      "recordPath": "equipment/weidmueller-article-1538260000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1538260000.json"
-    },
-    {
-      "id": "weidmueller-article-1609801693",
-      "name": "DEK 5/5 MC NE BL — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: neutral, horizontal and vertical, blue",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1609801693",
-      "recordPath": "equipment/weidmueller-article-1609801693.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1609801693.json"
-    },
-    {
-      "id": "weidmueller-article-0468160001",
-      "name": "DEK 6,5 FW 1-50 — Terminal marking / Terminal marking, Pitch, in mm: 6.50, Printed characters: Numbers, horizontal, white",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0468160001",
-      "recordPath": "equipment/weidmueller-article-0468160001.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0468160001.json"
-    },
-    {
-      "id": "weidmueller-article-1826050000",
-      "name": "ZSI 2.5-2/2X2AN/G20 — Fuse terminal block / Fuse terminal, Tension-clamp connection, Fuse cartridge, Without LED, for plug-in cross-connector, One end without connector, Tension-clamp connection, 2.5 mm², 500 V, 10 A, G-Si. 5 x 20, black",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1826050000",
-      "recordPath": "equipment/weidmueller-article-1826050000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1826050000.json"
-    },
-    {
-      "id": "weidmueller-article-1031200000",
-      "name": "WDL 2.5/S/L/L — Multi level installation terminal block / Multi level installation terminal block, Screw connection, 2.5 mm², 400 V, 24 A, Number of connections: 4, Number of levels: 2, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1031200000",
-      "recordPath": "equipment/weidmueller-article-1031200000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1031200000.json"
-    },
-    {
-      "id": "weidmueller-article-1770400000",
-      "name": "ZAP ZDU4-2 — End and partition plate for terminal block / End plate (terminals) 61.5 mm x 2 mm, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1770400000",
-      "recordPath": "equipment/weidmueller-article-1770400000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1770400000.json"
-    },
-    {
-      "id": "weidmueller-article-1807020000",
-      "name": "ZAP ZDU4-2/4AN BL — End and partition plate for terminal block / End plate (terminals) blue, Height: 75.1 mm, Width: 2 mm, V-0, Wemid",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1807020000",
-      "recordPath": "equipment/weidmueller-article-1807020000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1807020000.json"
-    },
-    {
-      "id": "weidmueller-article-1119820000",
-      "name": "WSI 6/2/LD 60-150V LLC — Fuse terminal block / Fuse terminal, Screw connection, Fuse isolator, with LED, for screwable cross-connection, One end without connector, Screw connection, 6 mm², 150 V, 6.3 A, G-Si. 1 x 1/4, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1119820000",
-      "recordPath": "equipment/weidmueller-article-1119820000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1119820000.json"
-    },
-    {
-      "id": "weidmueller-article-1349140000",
-      "name": "WAP WTL6/1 EN VGR — End and partition plate for terminal block / End plate (terminals) 65 mm x 1.5 mm, Traffic grey (RAL)",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1349140000",
-      "recordPath": "equipment/weidmueller-article-1349140000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1349140000.json"
-    },
-    {
-      "id": "weidmueller-article-1052290000",
-      "name": "PAP 2.5/4/4AN BL — End plate (terminals) / End plate (terminals), 78.1 mm x 2.5 mm, blue",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1052290000",
-      "recordPath": "equipment/weidmueller-article-1052290000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1052290000.json"
-    },
-    {
-      "id": "weidmueller-article-1119830000",
-      "name": "WSI 6/LD 30-70V LLC — Fuse terminal block / Fuse terminal, Screw connection, Fuse isolator, with LED, for screwable cross-connection, One end without connector, Screw connection, 6 mm², 70 V, 6.3 A, G-Si. 5 x 20, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1119830000",
-      "recordPath": "equipment/weidmueller-article-1119830000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1119830000.json"
-    },
-    {
       "id": "weidmueller-article-1677120000",
       "name": "ZQB 2.5-2 — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 2, Pitch in mm: 5.00, Insulated: Yes, 24 A, yellow",
       "manufacturer": "Weidmüller",
@@ -364,6 +179,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1806990000.json"
     },
     {
+      "id": "abb-s1-4p-fixed-version-front-terminals-low-terminal-covers-512f01a6",
+      "name": "S1 4p Fixed version Front terminals - low terminal covers",
+      "manufacturer": "ABB",
+      "drawingNumber": "ITSCE-601855181",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-s1-4p-fixed-version-front-terminals-low-terminal-covers-512f01a6",
+      "recordPath": "equipment/abb-s1-4p-fixed-version-front-terminals-low-terminal-covers-512f01a6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-s1-4p-fixed-version-front-terminals-low-terminal-covers-512f01a6.json"
+    },
+    {
       "id": "weidmueller-article-1889190000",
       "name": "MF-SI 10/5 MC NE WS — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: neutral, white",
       "manufacturer": "Weidmüller",
@@ -416,6 +243,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1064200000.json"
     },
     {
+      "id": "eaton-article-306506",
+      "name": "NZMN2-VX100-T-NA — NZMN2 PXR20 circuit breaker, 100 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306506",
+      "recordPath": "equipment/eaton-article-306506.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306506.json"
+    },
+    {
       "id": "weidmueller-article-0522660004",
       "name": "DEK 5 GW 4 — Terminal marking / Terminal marking, Pitch, in mm: 5.00, Printed characters: Numbers, horizontal, white",
       "manufacturer": "Weidmüller",
@@ -432,6 +271,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0522660004.json"
     },
     {
+      "id": "eaton-article-306507",
+      "name": "NZMN2-VX160-T-NA — NZMN2 PXR20 circuit breaker, 160 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306507",
+      "recordPath": "equipment/eaton-article-306507.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306507.json"
+    },
+    {
       "id": "weidmueller-article-1036800000",
       "name": "WDU 2.5 WS — Feed-through terminal block / Feed-through terminal block, Screw connection, 2.5 mm², 800 V, 24 A, Number of connections: 2",
       "manufacturer": "Weidmüller",
@@ -443,6 +294,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1036800000",
       "recordPath": "equipment/weidmueller-article-1036800000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1036800000.json"
+    },
+    {
+      "id": "eaton-article-306508",
+      "name": "NZMN2-VX250-T-NA — NZMN2 PXR20 circuit breaker, 250 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306508",
+      "recordPath": "equipment/eaton-article-306508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306508.json"
     },
     {
       "id": "weidmueller-article-1019710000",
@@ -458,6 +321,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1019710000.json"
     },
     {
+      "id": "eaton-article-306518",
+      "name": "NZMH2-VX100-T-NA — NZMH2 PXR20 circuit breaker, 100 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306518",
+      "recordPath": "equipment/eaton-article-306518.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306518.json"
+    },
+    {
       "id": "weidmueller-article-1905970000",
       "name": "WS 10/12 MC NE WS — Labeling for terminal block / Terminal marking, Pitch in mm: 12.00, Printed characters: neutral, white",
       "manufacturer": "Weidmüller",
@@ -469,6 +344,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1905970000",
       "recordPath": "equipment/weidmueller-article-1905970000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1905970000.json"
+    },
+    {
+      "id": "eaton-article-306528",
+      "name": "NZMH2-VX160-T-NA — NZMH2 PXR20 circuit breaker, 160 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306528",
+      "recordPath": "equipment/eaton-article-306528.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306528.json"
     },
     {
       "id": "weidmueller-article-1422430000",
@@ -484,6 +371,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1422430000.json"
     },
     {
+      "id": "eaton-article-306529",
+      "name": "NZMH2-VX250-T-NA — NZMH2 PXR20 circuit breaker, 250 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306529",
+      "recordPath": "equipment/eaton-article-306529.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306529.json"
+    },
+    {
       "id": "weidmueller-article-1924910000",
       "name": "ZAP/TW ZDK 2.5/3AN — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 92.6 mm x 41.5 mm, dark beige",
       "manufacturer": "Weidmüller",
@@ -495,6 +394,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1924910000",
       "recordPath": "equipment/weidmueller-article-1924910000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1924910000.json"
+    },
+    {
+      "id": "eaton-article-306530",
+      "name": "NZMN3-VX250-T-NA — NZMN3 PXR20 circuit breaker, 250 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306530",
+      "recordPath": "equipment/eaton-article-306530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306530.json"
     },
     {
       "id": "weidmueller-article-1019700000",
@@ -510,6 +421,31 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1019700000.json"
     },
     {
+      "id": "eaton-article-306556",
+      "name": "NZMN3-VX600-T-NA — NZMN3 PXR20 circuit breaker, 600 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306556",
+      "recordPath": "equipment/eaton-article-306556.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306556.json"
+    },
+    {
+      "id": "lovato-order-b82d27ea72ca6581b7df81f5",
+      "name": "GE0630 — Three pole switch disconnector, to complete with extension shaft and handle, 630A (Ith/AC21A)",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b82d27ea72ca6581b7df81f5",
+      "recordPath": "equipment/lovato-order-b82d27ea72ca6581b7df81f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b82d27ea72ca6581b7df81f5.json"
+    },
+    {
       "id": "weidmueller-article-1059180000",
       "name": "WAP WDK2.5 BL — End and partition plate for terminal block / End plate (terminals) 69 mm x 1.5 mm, blue",
       "manufacturer": "Weidmüller",
@@ -523,6 +459,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1059180000.json"
     },
     {
+      "id": "eaton-article-306557",
+      "name": "NZMH3-VX250-T-NA — NZMH3 PXR20 circuit breaker, 250 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306557",
+      "recordPath": "equipment/eaton-article-306557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306557.json"
+    },
+    {
       "id": "weidmueller-article-1527770000",
       "name": "ZQV 2.5N/3 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 3, Pitch in mm: 5.10, Insulated: Yes, 24 A, blue",
       "manufacturer": "Weidmüller",
@@ -534,6 +482,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1527770000",
       "recordPath": "equipment/weidmueller-article-1527770000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1527770000.json"
+    },
+    {
+      "id": "eaton-article-306558",
+      "name": "NZMH3-VX400-T-NA — NZMH3 PXR20 circuit breaker, 400 A, 3-pole, Screw terminal, earth-fault protection, UL/CSA",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-306558",
+      "recordPath": "equipment/eaton-article-306558.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-306558.json"
     },
     {
       "id": "weidmueller-article-1552790000",
@@ -630,6 +590,32 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1826970000.json"
     },
     {
+      "id": "abb-e2-2-e2-3-iii-f-terminals-hr-lower-2000a-fb0b38e0",
+      "name": "E2.2/E2.3 III F TERMINALS HR LOWER 2000A",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SDH001252R0088",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-e2-2-e2-3-iii-f-terminals-hr-lower-2000a-fb0b38e0",
+      "recordPath": "equipment/abb-e2-2-e2-3-iii-f-terminals-hr-lower-2000a-fb0b38e0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-e2-2-e2-3-iii-f-terminals-hr-lower-2000a-fb0b38e0.json"
+    },
+    {
+      "id": "lovato-order-69bb4e97b4d440b0a525dcf9",
+      "name": "GA016A — Three pole switch disconnector, direct actuator, black handle included, to complete with shaft and handle for door coupling version, 16A (Ith/AC21A)",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-69bb4e97b4d440b0a525dcf9",
+      "recordPath": "equipment/lovato-order-69bb4e97b4d440b0a525dcf9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-69bb4e97b4d440b0a525dcf9.json"
+    },
+    {
       "id": "weidmueller-article-0273820000",
       "name": "MK 3/2 — Single- and multi-pole terminal strip / Single- and multi-pole terminal strip, Screw connection, 2.5 mm², 400 V, 24 A, Number of poles: 2, 17.4 mm, medium yellow",
       "manufacturer": "Weidmüller",
@@ -641,6 +627,19 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0273820000",
       "recordPath": "equipment/weidmueller-article-0273820000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0273820000.json"
+    },
+    {
+      "id": "abb-e4-2-e4-3-iii-f-terminals-hr-lower-3200a-9bd637fc",
+      "name": "E4.2/E4.3 III F TERMINALS HR LOWER 3200A",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SDH001252R0177",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-e4-3-iii-f-terminals-hr-lower-3200a-9bd637fc",
+      "recordPath": "equipment/abb-e4-2-e4-3-iii-f-terminals-hr-lower-3200a-9bd637fc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-e4-2-e4-3-iii-f-terminals-hr-lower-3200a-9bd637fc.json"
     },
     {
       "id": "weidmueller-article-1896480000",
@@ -667,6 +666,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1815580000",
       "recordPath": "equipment/weidmueller-article-1815580000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815580000.json"
+    },
+    {
+      "id": "abb-s1-4p-fixed-version-front-terminals-top-terminal-covers-d89fa674",
+      "name": "S1 4p Fixed version Front terminals - top terminal covers",
+      "manufacturer": "ABB",
+      "drawingNumber": "ITSCE-601855211",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-s1-4p-fixed-version-front-terminals-top-terminal-covers-d89fa674",
+      "recordPath": "equipment/abb-s1-4p-fixed-version-front-terminals-top-terminal-covers-d89fa674.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-s1-4p-fixed-version-front-terminals-top-terminal-covers-d89fa674.json"
     },
     {
       "id": "weidmueller-article-0107260000",
@@ -734,6 +745,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1399770000.json"
     },
     {
+      "id": "eaton-article-189666",
+      "name": "NZMH4-4-PX630/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189666",
+      "recordPath": "equipment/eaton-article-189666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189666.json"
+    },
+    {
       "id": "weidmueller-article-1897090000",
       "name": "QL 10 WTL 6/4 FF — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 10, Pitch in mm: 11.00, Insulated: No, 41 A, Silver grey",
       "manufacturer": "Weidmüller",
@@ -745,6 +768,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1897090000",
       "recordPath": "equipment/weidmueller-article-1897090000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1897090000.json"
+    },
+    {
+      "id": "eaton-article-189626",
+      "name": "NZMH4-PX630-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189626",
+      "recordPath": "equipment/eaton-article-189626.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189626.json"
     },
     {
       "id": "weidmueller-article-1521040000",
@@ -760,6 +795,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1521040000.json"
     },
     {
+      "id": "eaton-article-189675",
+      "name": "NZMN4-4-PX1600/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189675",
+      "recordPath": "equipment/eaton-article-189675.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189675.json"
+    },
+    {
       "id": "weidmueller-article-1062520000",
       "name": "WTL 6/1 EN STB SW — Disconnect and test disconnect rail-mount terminal block / Test-disconnect terminal, Screw connection, 6 mm², 630 V, 41 A, sliding, Cross-disconnect: without, Integral test socket: Yes, TS 32, TS 35, black",
       "manufacturer": "Weidmüller",
@@ -771,6 +818,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1062520000",
       "recordPath": "equipment/weidmueller-article-1062520000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1062520000.json"
+    },
+    {
+      "id": "eaton-article-189677",
+      "name": "NZMH4-4-PX800/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189677",
+      "recordPath": "equipment/eaton-article-189677.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189677.json"
     },
     {
       "id": "weidmueller-article-1808260000",
@@ -786,6 +845,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1808260000.json"
     },
     {
+      "id": "eaton-article-189650",
+      "name": "NZMH4-4-PX1600/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189650",
+      "recordPath": "equipment/eaton-article-189650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189650.json"
+    },
+    {
       "id": "weidmueller-article-1167670000",
       "name": "FUCR 60-150V SW — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, 6.3 A, Pivoting, pluggable",
       "manufacturer": "Weidmüller",
@@ -799,6 +870,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1167670000.json"
     },
     {
+      "id": "eaton-article-189664",
+      "name": "NZMN4-4-PX1250/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189664",
+      "recordPath": "equipment/eaton-article-189664.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189664.json"
+    },
+    {
       "id": "weidmueller-article-0185760000",
       "name": "SAKRD/35 — Test-disconnect terminal / Test-disconnect terminal, Screw connection, 4 mm², 250 V, 10 A, pluggable, Cross-disconnect: without, Integral test socket: No, TS 35, beige / yellow",
       "manufacturer": "Weidmüller",
@@ -810,6 +893,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0185760000",
       "recordPath": "equipment/weidmueller-article-0185760000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0185760000.json"
+    },
+    {
+      "id": "eaton-article-189641",
+      "name": "NZMN4-4-PX630/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189641",
+      "recordPath": "equipment/eaton-article-189641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189641.json"
     },
     {
       "id": "weidmueller-article-0522660012",
@@ -828,6 +923,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0522660012.json"
     },
     {
+      "id": "eaton-article-189665",
+      "name": "NZMN4-4-PX1600/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189665",
+      "recordPath": "equipment/eaton-article-189665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189665.json"
+    },
+    {
       "id": "weidmueller-article-1312390000",
       "name": "TW PRV4 D-A SE — End and partition plate for terminal block / Partition plate (terminal) printed,  D-A, vertical, 70 mm x 41.1 mm, grey",
       "manufacturer": "Weidmüller",
@@ -839,6 +946,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1312390000",
       "recordPath": "equipment/weidmueller-article-1312390000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1312390000.json"
+    },
+    {
+      "id": "eaton-article-189632",
+      "name": "NZMN4-PX800-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189632",
+      "recordPath": "equipment/eaton-article-189632.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189632.json"
     },
     {
       "id": "weidmueller-article-1866240000",
@@ -854,6 +973,31 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1866240000.json"
     },
     {
+      "id": "eaton-article-189638",
+      "name": "NZMH4-PX1000-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189638",
+      "recordPath": "equipment/eaton-article-189638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189638.json"
+    },
+    {
+      "id": "lovato-order-f8267f015c4d906b2d83e576",
+      "name": "GE0630T4 — Four pole switch disconnector, to complete with extension shaft and handle, 630A (Ith/AC21A)",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f8267f015c4d906b2d83e576",
+      "recordPath": "equipment/lovato-order-f8267f015c4d906b2d83e576.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f8267f015c4d906b2d83e576.json"
+    },
+    {
       "id": "weidmueller-article-1071010000",
       "name": "STB 21.6/IH/GE WTL6/3 — System components terminal block (unspecified) / Socket (terminal) Plug-in depth: 11.1 mm, Depth: 26.6 mm",
       "manufacturer": "Weidmüller",
@@ -865,6 +1009,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1071010000",
       "recordPath": "equipment/weidmueller-article-1071010000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1071010000.json"
+    },
+    {
+      "id": "eaton-article-189633",
+      "name": "NZMN4-PX1000-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1,1000A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189633",
+      "recordPath": "equipment/eaton-article-189633.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189633.json"
     },
     {
       "id": "weidmueller-article-1713000000",
@@ -880,6 +1036,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1713000000.json"
     },
     {
+      "id": "eaton-article-189647",
+      "name": "NZMH4-4-PX800/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189647",
+      "recordPath": "equipment/eaton-article-189647.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189647.json"
+    },
+    {
       "id": "weidmueller-article-1050060000",
       "name": "WAP 2.5-10 OR — End and partition plate for terminal block / End plate (terminals) 56 mm x 1.5 mm, orange",
       "manufacturer": "Weidmüller",
@@ -891,6 +1059,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1050060000",
       "recordPath": "equipment/weidmueller-article-1050060000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1050060000.json"
+    },
+    {
+      "id": "eaton-article-189628",
+      "name": "NZMH4-PX1000-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189628",
+      "recordPath": "equipment/eaton-article-189628.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189628.json"
     },
     {
       "id": "weidmueller-article-1815830000",
@@ -906,6 +1086,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815830000.json"
     },
     {
+      "id": "eaton-article-189672",
+      "name": "NZMN4-4-PX800/VAR-TAZ-AVE — NZM3 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189672",
+      "recordPath": "equipment/eaton-article-189672.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189672.json"
+    },
+    {
       "id": "weidmueller-article-1050070000",
       "name": "WAP 2.5-10 BR — End and partition plate for terminal block / End plate (terminals) 56 mm x 1.5 mm, brown",
       "manufacturer": "Weidmüller",
@@ -917,6 +1109,31 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1050070000",
       "recordPath": "equipment/weidmueller-article-1050070000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1050070000.json"
+    },
+    {
+      "id": "abb-e2-2-e2-3-iii-f-terminals-shr-lower-2000a-1e2c2a4c",
+      "name": "E2.2/E2.3 III F TERMINALS SHR LOWER 2000A",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SDH001252R0092",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-e2-2-e2-3-iii-f-terminals-shr-lower-2000a-1e2c2a4c",
+      "recordPath": "equipment/abb-e2-2-e2-3-iii-f-terminals-shr-lower-2000a-1e2c2a4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-e2-2-e2-3-iii-f-terminals-shr-lower-2000a-1e2c2a4c.json"
+    },
+    {
+      "id": "eaton-article-189652",
+      "name": "NZMN4-4-PX800/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189652",
+      "recordPath": "equipment/eaton-article-189652.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189652.json"
     },
     {
       "id": "weidmueller-article-1815820000",
@@ -932,6 +1149,31 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815820000.json"
     },
     {
+      "id": "abb-e4-2-e4-3-iii-f-terminals-vr-lower-3200a-a615d01c",
+      "name": "E4.2/E4.3 III F TERMINALS VR LOWER 3200A",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SDH001252R0181",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-e4-3-iii-f-terminals-vr-lower-3200a-a615d01c",
+      "recordPath": "equipment/abb-e4-2-e4-3-iii-f-terminals-vr-lower-3200a-a615d01c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-e4-2-e4-3-iii-f-terminals-vr-lower-3200a-a615d01c.json"
+    },
+    {
+      "id": "eaton-article-189621",
+      "name": "NZMN4-PX630-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189621",
+      "recordPath": "equipment/eaton-article-189621.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189621.json"
+    },
+    {
       "id": "weidmueller-article-1071000000",
       "name": "STB 21.6/IH/DB WTL6/3 — Terminal (not overhead line, accessories) / Socket (terminal) Plug-in depth: 11.1 mm, Depth: 26.6 mm",
       "manufacturer": "Weidmüller",
@@ -945,6 +1187,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1071000000.json"
     },
     {
+      "id": "eaton-article-189624",
+      "name": "NZMN4-PX1250-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189624",
+      "recordPath": "equipment/eaton-article-189624.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189624.json"
+    },
+    {
       "id": "weidmueller-article-1866250000",
       "name": "ZVLA1 ZPS2.5 — Plug (terminal) / Plug (terminal), Plug-in connection, yellow",
       "manufacturer": "Weidmüller",
@@ -956,6 +1210,30 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1866250000",
       "recordPath": "equipment/weidmueller-article-1866250000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1866250000.json"
+    },
+    {
+      "id": "abb-s1-residual-current-release-rc-211-212-1-front-mounting-fixed-version-with-terminal-c-4dfcef45",
+      "name": "S1 Residual current release RC 211-212/1 front mounting Fixed version with terminal covers",
+      "manufacturer": "ABB",
+      "drawingNumber": "ITSCE-601855361",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-s1-residual-current-release-rc-211-212-1-front-mounting-fixed-version-with-terminal-c-4dfcef45",
+      "recordPath": "equipment/abb-s1-residual-current-release-rc-211-212-1-front-mounting-fixed-version-with-terminal-c-4dfcef45.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-s1-residual-current-release-rc-211-212-1-front-mounting-fixed-version-with-terminal-c-4dfcef45.json"
+    },
+    {
+      "id": "eaton-article-189604",
+      "name": "NZMN4-PX1250 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189604",
+      "recordPath": "equipment/eaton-article-189604.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189604.json"
     },
     {
       "id": "weidmueller-article-0468660801",
@@ -974,6 +1252,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0468660801.json"
     },
     {
+      "id": "eaton-article-189627",
+      "name": "NZMH4-PX800-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189627",
+      "recordPath": "equipment/eaton-article-189627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189627.json"
+    },
+    {
       "id": "weidmueller-article-0258660000",
       "name": "EW 35/SCHA/M3 — End bracket for terminal block / End bracket, Wemid, beige, Rail: TS 35, when screwed in",
       "manufacturer": "Weidmüller",
@@ -985,6 +1275,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0258660000",
       "recordPath": "equipment/weidmueller-article-0258660000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0258660000.json"
+    },
+    {
+      "id": "eaton-article-189602",
+      "name": "NZMN4-PX800 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189602",
+      "recordPath": "equipment/eaton-article-189602.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189602.json"
     },
     {
       "id": "weidmueller-article-1065600000",
@@ -1000,6 +1302,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1065600000.json"
     },
     {
+      "id": "eaton-article-189642",
+      "name": "NZMN4-4-PX800/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189642",
+      "recordPath": "equipment/eaton-article-189642.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189642.json"
+    },
+    {
       "id": "weidmueller-article-0225360000",
       "name": "ASK 1/EN LD 1D 48VAC — Fuse terminal / Fuse terminal, Screw connection, Fuse cartridge, with LED, One end without connector, Screw connection, 4 mm², 48 V, 6.3 A, G-Si. 5 x 20, beige / yellow",
       "manufacturer": "Weidmüller",
@@ -1011,6 +1325,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0225360000",
       "recordPath": "equipment/weidmueller-article-0225360000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0225360000.json"
+    },
+    {
+      "id": "eaton-article-189670",
+      "name": "NZMH4-4-PX1600/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189670",
+      "recordPath": "equipment/eaton-article-189670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189670.json"
     },
     {
       "id": "weidmueller-article-0338600000",
@@ -1026,6 +1352,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0338600000.json"
     },
     {
+      "id": "eaton-article-189625",
+      "name": "NZMN4-PX1600-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189625",
+      "recordPath": "equipment/eaton-article-189625.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189625.json"
+    },
+    {
       "id": "weidmueller-article-1815110000",
       "name": "ZT 2.5/4AN/2 — Pluggable terminal block / Pluggable terminal, Tension-clamp connection, dark beige, 2.5 mm², 24 A, 500 V, Number of connections: 4, Number of levels: 1, TS 35",
       "manufacturer": "Weidmüller",
@@ -1037,6 +1375,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1815110000",
       "recordPath": "equipment/weidmueller-article-1815110000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815110000.json"
+    },
+    {
+      "id": "eaton-article-189658",
+      "name": "NZMH4-4-PX1000/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189658",
+      "recordPath": "equipment/eaton-article-189658.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189658.json"
     },
     {
       "id": "weidmueller-article-1186770000",
@@ -1052,6 +1402,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1186770000.json"
     },
     {
+      "id": "eaton-article-189646",
+      "name": "NZMH4-4-PX630/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189646",
+      "recordPath": "equipment/eaton-article-189646.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189646.json"
+    },
+    {
       "id": "weidmueller-article-1560650000",
       "name": "WPD 101 2X25/2X16 GN — Potential distribution terminal / Potential distributor terminal, Screw connection, green, 25 mm², 152 A, 1000 V, Number of connections: 4, Number of levels: 1",
       "manufacturer": "Weidmüller",
@@ -1063,6 +1425,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1560650000",
       "recordPath": "equipment/weidmueller-article-1560650000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1560650000.json"
+    },
+    {
+      "id": "eaton-article-189657",
+      "name": "NZMH4-4-PX800/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189657",
+      "recordPath": "equipment/eaton-article-189657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189657.json"
     },
     {
       "id": "weidmueller-article-1815100000",
@@ -1078,6 +1452,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815100000.json"
     },
     {
+      "id": "eaton-article-189648",
+      "name": "NZMH4-4-PX1000/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189648",
+      "recordPath": "equipment/eaton-article-189648.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189648.json"
+    },
+    {
       "id": "weidmueller-article-1319080000",
       "name": "WF 12/32 — Feed-through terminal block / Stud terminal, Threaded stud connection, dark beige, 120 mm², 269 A, 1000 V, Number of connections: 1, Number of levels: 1, TS 32, V-0, Wemid",
       "manufacturer": "Weidmüller",
@@ -1089,6 +1475,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1319080000",
       "recordPath": "equipment/weidmueller-article-1319080000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1319080000.json"
+    },
+    {
+      "id": "eaton-article-189605",
+      "name": "NZMN4-PX1600 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189605",
+      "recordPath": "equipment/eaton-article-189605.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189605.json"
     },
     {
       "id": "weidmueller-article-0345300000",
@@ -1107,6 +1505,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0345300000.json"
     },
     {
+      "id": "eaton-article-189608",
+      "name": "NZMH4-PX1000 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189608",
+      "recordPath": "equipment/eaton-article-189608.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189608.json"
+    },
+    {
       "id": "weidmueller-article-0460660031",
       "name": "DEK 5 FSZ 31-40 — Terminal marking / Terminal marking, Pitch, in mm: 5.00, Printed characters: Numbers, vertical, white",
       "manufacturer": "Weidmüller",
@@ -1123,6 +1533,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0460660031.json"
     },
     {
+      "id": "eaton-article-189640",
+      "name": "NZMH4-PX1600-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189640",
+      "recordPath": "equipment/eaton-article-189640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189640.json"
+    },
+    {
       "id": "weidmueller-article-1578950000",
       "name": "WQB A/2 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 5.10, Insulated: Yes, black",
       "manufacturer": "Weidmüller",
@@ -1136,6 +1558,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1578950000.json"
     },
     {
+      "id": "eaton-article-189710",
+      "name": "NZMH2-PX160-S1 — NZM2 PXR25 circuit breaker - integrated energy measurement class 1, 160A, 3p, Screw terminal, 1000VAC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189710",
+      "recordPath": "equipment/eaton-article-189710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189710.json"
+    },
+    {
       "id": "weidmueller-article-1067950000",
       "name": "WDK 2.5 ZQV BR — Feed-through terminal block / Multi-tier modular terminal, Screw connection, 2.5 mm², 400 V, 24 A, Number of levels: 2, brown",
       "manufacturer": "Weidmüller",
@@ -1147,6 +1581,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1067950000",
       "recordPath": "equipment/weidmueller-article-1067950000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1067950000.json"
+    },
+    {
+      "id": "eaton-article-189679",
+      "name": "NZMH4-4-PX1250/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189679",
+      "recordPath": "equipment/eaton-article-189679.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189679.json"
     },
     {
       "id": "weidmueller-article-1906220000",
@@ -1175,6 +1621,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1652010000.json"
     },
     {
+      "id": "eaton-article-189606",
+      "name": "NZMH4-PX630 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189606",
+      "recordPath": "equipment/eaton-article-189606.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189606.json"
+    },
+    {
       "id": "weidmueller-article-0382860000",
       "name": "EW 15 — End bracket for terminal block / End bracket, Polyamide 66, beige, Rail: TS 15, Direct mounting",
       "manufacturer": "Weidmüller",
@@ -1186,6 +1644,31 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0382860000",
       "recordPath": "equipment/weidmueller-article-0382860000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0382860000.json"
+    },
+    {
+      "id": "abb-e2-2-e2-3-iii-f-terminals-vr-lower-2000a-d87bbb33",
+      "name": "E2.2/E2.3 III F TERMINALS VR LOWER 2000A",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SDH001252R0100",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-e2-2-e2-3-iii-f-terminals-vr-lower-2000a-d87bbb33",
+      "recordPath": "equipment/abb-e2-2-e2-3-iii-f-terminals-vr-lower-2000a-d87bbb33.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-e2-2-e2-3-iii-f-terminals-vr-lower-2000a-d87bbb33.json"
+    },
+    {
+      "id": "eaton-article-189634",
+      "name": "NZMN4-PX1250-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189634",
+      "recordPath": "equipment/eaton-article-189634.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189634.json"
     },
     {
       "id": "weidmueller-article-1906230000",
@@ -1201,6 +1684,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1906230000.json"
     },
     {
+      "id": "eaton-article-189654",
+      "name": "NZMN4-4-PX1250/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189654",
+      "recordPath": "equipment/eaton-article-189654.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189654.json"
+    },
+    {
       "id": "weidmueller-article-1652000000",
       "name": "ZIA 1.5/3L-PE — Initiator/actuator terminal / Initiator/actuator terminal, Tension-clamp connection, 1.5 mm², 250 V, 17.5 A, Number of connections: 2, dark beige",
       "manufacturer": "Weidmüller",
@@ -1212,6 +1707,30 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1652000000",
       "recordPath": "equipment/weidmueller-article-1652000000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1652000000.json"
+    },
+    {
+      "id": "abb-s2-residual-current-release-rc-211-212-2-bottom-mounting-fixed-version-terminal-cover-ae8b3440",
+      "name": "S2 Residual current release RC 211-212/2 Bottom mounting Fixed version Terminal covers",
+      "manufacturer": "ABB",
+      "drawingNumber": "ITSCE-601855371",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-s2-residual-current-release-rc-211-212-2-bottom-mounting-fixed-version-terminal-cover-ae8b3440",
+      "recordPath": "equipment/abb-s2-residual-current-release-rc-211-212-2-bottom-mounting-fixed-version-terminal-cover-ae8b3440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-s2-residual-current-release-rc-211-212-2-bottom-mounting-fixed-version-terminal-cover-ae8b3440.json"
+    },
+    {
+      "id": "eaton-article-189662",
+      "name": "NZMN4-4-PX800/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189662",
+      "recordPath": "equipment/eaton-article-189662.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189662.json"
     },
     {
       "id": "weidmueller-article-1067940000",
@@ -1227,6 +1746,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1067940000.json"
     },
     {
+      "id": "eaton-article-189615",
+      "name": "NZMN4-PX1600-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189615",
+      "recordPath": "equipment/eaton-article-189615.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189615.json"
+    },
+    {
       "id": "weidmueller-article-1521970000",
       "name": "A2C 2.5 WT — Feed-through terminal block / Feed-through terminal block, PUSH IN, 2.5 mm², 800 V, 24 A, Number of connections: 2",
       "manufacturer": "Weidmüller",
@@ -1238,6 +1769,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1521970000",
       "recordPath": "equipment/weidmueller-article-1521970000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1521970000.json"
+    },
+    {
+      "id": "eaton-article-189607",
+      "name": "NZMH4-PX800 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189607",
+      "recordPath": "equipment/eaton-article-189607.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189607.json"
     },
     {
       "id": "weidmueller-article-1791190000",
@@ -1253,6 +1796,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1791190000.json"
     },
     {
+      "id": "eaton-article-189667",
+      "name": "NZMH4-4-PX800/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189667",
+      "recordPath": "equipment/eaton-article-189667.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189667.json"
+    },
+    {
       "id": "weidmueller-article-1030600000",
       "name": "WDL 2.5/S/NT/L/PE — Multi level installation terminal block / Multi level installation terminal block, Screw connection, Busbar connection, 2.5 mm², 400 V, 24 A, Number of connections: 5, Number of levels: 3, dark beige",
       "manufacturer": "Weidmüller",
@@ -1264,6 +1819,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1030600000",
       "recordPath": "equipment/weidmueller-article-1030600000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1030600000.json"
+    },
+    {
+      "id": "eaton-article-189612",
+      "name": "NZMN4-PX800-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189612",
+      "recordPath": "equipment/eaton-article-189612.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189612.json"
     },
     {
       "id": "weidmueller-article-1879750000",
@@ -1279,6 +1846,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1879750000.json"
     },
     {
+      "id": "eaton-article-189622",
+      "name": "NZMN4-PX800-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189622",
+      "recordPath": "equipment/eaton-article-189622.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189622.json"
+    },
+    {
       "id": "weidmueller-article-1028900000",
       "name": "WDU 16/ZA — Feed-through terminal block / Feed-through terminal block, Screw connection, 16 mm², 1000 V, 76 A, Number of connections: 2",
       "manufacturer": "Weidmüller",
@@ -1290,6 +1869,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1028900000",
       "recordPath": "equipment/weidmueller-article-1028900000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1028900000.json"
+    },
+    {
+      "id": "eaton-article-189636",
+      "name": "NZMH4-PX630-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189636",
+      "recordPath": "equipment/eaton-article-189636.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189636.json"
     },
     {
       "id": "weidmueller-article-1064680000",
@@ -1305,6 +1896,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1064680000.json"
     },
     {
+      "id": "eaton-article-189630",
+      "name": "NZMH4-PX1600-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189630",
+      "recordPath": "equipment/eaton-article-189630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189630.json"
+    },
+    {
       "id": "weidmueller-article-1799470000",
       "name": "ZSI 2.5/QV — Fuse terminal block / Fuse terminal, Tension-clamp connection, Fuse cartridge, with LED, for plug-in cross-connector, One end without connector, Tension-clamp connection, 2.5 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige",
       "manufacturer": "Weidmüller",
@@ -1316,6 +1919,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1799470000",
       "recordPath": "equipment/weidmueller-article-1799470000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1799470000.json"
+    },
+    {
+      "id": "eaton-article-189660",
+      "name": "NZMH4-4-PX1600/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189660",
+      "recordPath": "equipment/eaton-article-189660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189660.json"
     },
     {
       "id": "weidmueller-article-0170320000",
@@ -1331,6 +1946,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0170320000.json"
     },
     {
+      "id": "eaton-article-189676",
+      "name": "NZMH4-4-PX630/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189676",
+      "recordPath": "equipment/eaton-article-189676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189676.json"
+    },
+    {
       "id": "weidmueller-article-1749580000",
       "name": "ZAP/TW 10/16 — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 99.08 mm x 43.45 mm, dark beige",
       "manufacturer": "Weidmüller",
@@ -1342,6 +1969,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1749580000",
       "recordPath": "equipment/weidmueller-article-1749580000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1749580000.json"
+    },
+    {
+      "id": "eaton-article-189639",
+      "name": "NZMH4-PX1250-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189639",
+      "recordPath": "equipment/eaton-article-189639.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189639.json"
     },
     {
       "id": "weidmueller-article-1269070000",
@@ -1357,6 +1996,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1269070000.json"
     },
     {
+      "id": "eaton-article-189601",
+      "name": "NZMN4-PX630 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189601",
+      "recordPath": "equipment/eaton-article-189601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189601.json"
+    },
+    {
       "id": "weidmueller-article-1162940000",
       "name": "WMF 2.5 FU 30-70V SW — Fuse terminal block / Fuse terminal, Screw connection, Fuse isolator, for plug-in cross-connector, One end without connector, Screw connection, 2.5 mm², 70 V, 6.3 A, G-Si. 5 x 20, black",
       "manufacturer": "Weidmüller",
@@ -1370,6 +2021,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1162940000.json"
     },
     {
+      "id": "eaton-article-189669",
+      "name": "NZMH4-4-PX1250/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189669",
+      "recordPath": "equipment/eaton-article-189669.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189669.json"
+    },
+    {
       "id": "weidmueller-article-1776070000",
       "name": "ZAP/TW ZDU1.5/3AN BL — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 63.5 mm x 28.9 mm, blue",
       "manufacturer": "Weidmüller",
@@ -1381,6 +2044,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1776070000",
       "recordPath": "equipment/weidmueller-article-1776070000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1776070000.json"
+    },
+    {
+      "id": "eaton-article-189611",
+      "name": "NZMN4-PX630-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189611",
+      "recordPath": "equipment/eaton-article-189611.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189611.json"
     },
     {
       "id": "weidmueller-article-0515300000",
@@ -1399,6 +2074,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0515300000.json"
     },
     {
+      "id": "eaton-article-189656",
+      "name": "NZMH4-4-PX630/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189656",
+      "recordPath": "equipment/eaton-article-189656.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189656.json"
+    },
+    {
       "id": "weidmueller-article-1683840000",
       "name": "ZAP/TW 3 GN — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 79.4 mm x 30.5 mm, green",
       "manufacturer": "Weidmüller",
@@ -1410,6 +2097,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1683840000",
       "recordPath": "equipment/weidmueller-article-1683840000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1683840000.json"
+    },
+    {
+      "id": "eaton-article-189629",
+      "name": "NZMH4-PX1250-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189629",
+      "recordPath": "equipment/eaton-article-189629.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189629.json"
     },
     {
       "id": "weidmueller-article-1749590000",
@@ -1425,6 +2124,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1749590000.json"
     },
     {
+      "id": "eaton-article-189619",
+      "name": "NZMH4-PX1250-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189619",
+      "recordPath": "equipment/eaton-article-189619.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189619.json"
+    },
+    {
       "id": "weidmueller-article-1039900000",
       "name": "WTR 2.5/ZZ — Disconnect and test disconnect rail-mount terminal block / Test-disconnect terminal, Screw connection, dark beige, 2.5 mm², 16 A, 400 V, Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid",
       "manufacturer": "Weidmüller",
@@ -1436,6 +2147,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1039900000",
       "recordPath": "equipment/weidmueller-article-1039900000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1039900000.json"
+    },
+    {
+      "id": "eaton-article-189678",
+      "name": "NZMH4-4-PX1000/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189678",
+      "recordPath": "equipment/eaton-article-189678.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189678.json"
     },
     {
       "id": "weidmueller-article-1162950000",
@@ -1451,6 +2174,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1162950000.json"
     },
     {
+      "id": "eaton-article-189709",
+      "name": "NZMH2-PX100-S1 — NZM2 PXR25 circuit breaker - integrated energy measurement class 1, 100A, 3p, Screw terminal, 1000VAC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189709",
+      "recordPath": "equipment/eaton-article-189709.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189709.json"
+    },
+    {
       "id": "weidmueller-article-1776060000",
       "name": "ZAP/TW ZDU1.5/3AN — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 63.5 mm x 28.9 mm, dark beige",
       "manufacturer": "Weidmüller",
@@ -1462,6 +2197,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1776060000",
       "recordPath": "equipment/weidmueller-article-1776060000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1776060000.json"
+    },
+    {
+      "id": "eaton-article-189663",
+      "name": "NZMN4-4-PX1000/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189663",
+      "recordPath": "equipment/eaton-article-189663.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189663.json"
     },
     {
       "id": "weidmueller-article-1815250000",
@@ -1477,6 +2224,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815250000.json"
     },
     {
+      "id": "eaton-article-189618",
+      "name": "NZMH4-PX1000-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189618",
+      "recordPath": "equipment/eaton-article-189618.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189618.json"
+    },
+    {
       "id": "weidmueller-article-1933710000",
       "name": "ZDU 2.5N BL — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, blue, 2.5 mm², 24 A, 800 V, Number of connections: 2, Number of levels: 1, TS 35, V-0, Wemid",
       "manufacturer": "Weidmüller",
@@ -1488,6 +2247,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1933710000",
       "recordPath": "equipment/weidmueller-article-1933710000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1933710000.json"
+    },
+    {
+      "id": "eaton-article-189671",
+      "name": "NZMN4-4-PX630/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189671",
+      "recordPath": "equipment/eaton-article-189671.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189671.json"
     },
     {
       "id": "weidmueller-article-0625320000",
@@ -1503,6 +2274,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0625320000.json"
     },
     {
+      "id": "eaton-article-189655",
+      "name": "NZMN4-4-PX1600/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189655",
+      "recordPath": "equipment/eaton-article-189655.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189655.json"
+    },
+    {
       "id": "weidmueller-article-1042680000",
       "name": "WDU 4N BL — Feed-through terminal block / Feed-through terminal block, Screw connection, blue, 4 mm², 32 A, 500 V, Number of connections: 2, Number of levels: 1, TS 35, V-0, Wemid, 130 °C",
       "manufacturer": "Weidmüller",
@@ -1514,6 +2297,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1042680000",
       "recordPath": "equipment/weidmueller-article-1042680000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1042680000.json"
+    },
+    {
+      "id": "eaton-article-189610",
+      "name": "NZMH4-PX1600 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189610",
+      "recordPath": "equipment/eaton-article-189610.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189610.json"
     },
     {
       "id": "weidmueller-article-1021600000",
@@ -1529,6 +2324,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1021600000.json"
     },
     {
+      "id": "eaton-article-189643",
+      "name": "NZMN4-4-PX1000/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189643",
+      "recordPath": "equipment/eaton-article-189643.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189643.json"
+    },
+    {
       "id": "weidmueller-article-1933700000",
       "name": "ZDU 2.5N — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 2.5 mm², 24 A, 800 V, Number of connections: 2, Number of levels: 1, TS 35, V-0",
       "manufacturer": "Weidmüller",
@@ -1540,6 +2347,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1933700000",
       "recordPath": "equipment/weidmueller-article-1933700000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1933700000.json"
+    },
+    {
+      "id": "eaton-article-189668",
+      "name": "NZMH4-4-PX1000/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189668",
+      "recordPath": "equipment/eaton-article-189668.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189668.json"
     },
     {
       "id": "weidmueller-article-1815240000",
@@ -1555,6 +2374,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815240000.json"
     },
     {
+      "id": "eaton-article-189674",
+      "name": "NZMN4-4-PX1250/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189674",
+      "recordPath": "equipment/eaton-article-189674.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189674.json"
+    },
+    {
       "id": "weidmueller-article-1592810000",
       "name": "KLBUE 4-13.5 — Shield connection terminal / Shield connection terminal, Pitch, in mm: 20.00, Cable diameter, max.: 13.5 mm, Steel",
       "manufacturer": "Weidmüller",
@@ -1566,6 +2397,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1592810000",
       "recordPath": "equipment/weidmueller-article-1592810000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1592810000.json"
+    },
+    {
+      "id": "eaton-article-189620",
+      "name": "NZMH4-PX1600-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189620",
+      "recordPath": "equipment/eaton-article-189620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189620.json"
     },
     {
       "id": "weidmueller-article-1833100000",
@@ -1581,6 +2424,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1833100000.json"
     },
     {
+      "id": "eaton-article-189649",
+      "name": "NZMH4-4-PX1250/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189649",
+      "recordPath": "equipment/eaton-article-189649.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189649.json"
+    },
+    {
       "id": "weidmueller-article-1936250000",
       "name": "STB 21.6/45 GN — Socket (terminal) / Socket (terminal), Plug-in depth: 11.1 mm, 0.00 M3.0, Depth: 45 mm",
       "manufacturer": "Weidmüller",
@@ -1592,6 +2447,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1936250000",
       "recordPath": "equipment/weidmueller-article-1936250000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1936250000.json"
+    },
+    {
+      "id": "eaton-article-189609",
+      "name": "NZMH4-PX1250 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189609",
+      "recordPath": "equipment/eaton-article-189609.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189609.json"
     },
     {
       "id": "weidmueller-article-1718040000",
@@ -1607,6 +2474,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1718040000.json"
     },
     {
+      "id": "eaton-article-189661",
+      "name": "NZMN4-4-PX630/VAR-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 4p, variable, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189661",
+      "recordPath": "equipment/eaton-article-189661.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189661.json"
+    },
+    {
       "id": "weidmueller-article-1718050000",
       "name": "ZQV 2.5N/8 BL — Cross-connector (terminal) / Cross-connector (terminal), Plugged, Number of poles: 8, Pitch, in mm: 5.10, Insulated: Yes, 24 A, blue",
       "manufacturer": "Weidmüller",
@@ -1618,6 +2497,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1718050000",
       "recordPath": "equipment/weidmueller-article-1718050000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1718050000.json"
+    },
+    {
+      "id": "eaton-article-189673",
+      "name": "NZMN4-4-PX1000/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189673",
+      "recordPath": "equipment/eaton-article-189673.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189673.json"
     },
     {
       "id": "weidmueller-article-1915450000",
@@ -1633,6 +2524,31 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1915450000.json"
     },
     {
+      "id": "abb-e6-2-e6-3-iii-w-terminals-hr-lower-5000a-75d471a2",
+      "name": "E6.2/E6.3 III W TERMINALS HR LOWER 5000A",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SDH001252R0241",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-e6-2-e6-3-iii-w-terminals-hr-lower-5000a-75d471a2",
+      "recordPath": "equipment/abb-e6-2-e6-3-iii-w-terminals-hr-lower-5000a-75d471a2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-e6-2-e6-3-iii-w-terminals-hr-lower-5000a-75d471a2.json"
+    },
+    {
+      "id": "eaton-article-189616",
+      "name": "NZMH4-PX630-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189616",
+      "recordPath": "equipment/eaton-article-189616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189616.json"
+    },
+    {
       "id": "weidmueller-article-1936240000",
       "name": "STB 21.6/45 GE — Socket (terminal) / Socket (terminal), Plug-in depth: 11.1 mm, 0.00 M3.0, Depth: 45 mm",
       "manufacturer": "Weidmüller",
@@ -1644,6 +2560,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1936240000",
       "recordPath": "equipment/weidmueller-article-1936240000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1936240000.json"
+    },
+    {
+      "id": "eaton-article-189645",
+      "name": "NZMN4-4-PX1600/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189645",
+      "recordPath": "equipment/eaton-article-189645.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189645.json"
     },
     {
       "id": "weidmueller-article-1161690000",
@@ -1659,6 +2587,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1161690000.json"
     },
     {
+      "id": "eaton-article-189623",
+      "name": "NZMN4-PX1000-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 3p, Screw terminal, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189623",
+      "recordPath": "equipment/eaton-article-189623.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189623.json"
+    },
+    {
       "id": "weidmueller-article-1230050000",
       "name": "TW PRV4 1-4 — End and partition plate for terminal block / Partition plate (terminal) Printed 1-4, horizontally, 70 mm x 41.1 mm, grey",
       "manufacturer": "Weidmüller",
@@ -1670,6 +2610,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1230050000",
       "recordPath": "equipment/weidmueller-article-1230050000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1230050000.json"
+    },
+    {
+      "id": "eaton-article-189617",
+      "name": "NZMH4-PX800-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189617",
+      "recordPath": "equipment/eaton-article-189617.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189617.json"
     },
     {
       "id": "weidmueller-article-1867180000",
@@ -1685,6 +2637,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1867180000.json"
     },
     {
+      "id": "eaton-article-189614",
+      "name": "NZMN4-PX1250-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189614",
+      "recordPath": "equipment/eaton-article-189614.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189614.json"
+    },
+    {
       "id": "weidmueller-article-0389100000",
       "name": "STB 35 IH/VI — Socket (terminal) / Socket (terminal), Plug-in depth: 8 mm, Depth: 37.5 mm",
       "manufacturer": "Weidmüller",
@@ -1696,6 +2660,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0389100000",
       "recordPath": "equipment/weidmueller-article-0389100000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0389100000.json"
+    },
+    {
+      "id": "eaton-article-189637",
+      "name": "NZMH4-PX800-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 800A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189637",
+      "recordPath": "equipment/eaton-article-189637.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189637.json"
     },
     {
       "id": "weidmueller-article-1867190000",
@@ -1711,6 +2687,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1867190000.json"
     },
     {
+      "id": "eaton-article-189651",
+      "name": "NZMN4-4-PX630/VAR-TAZ — NZM3 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189651",
+      "recordPath": "equipment/eaton-article-189651.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189651.json"
+    },
+    {
       "id": "weidmueller-article-1041950000",
       "name": "WDK 4N DU-PE — Feed-through terminal block / Multi-tier modular terminal, Screw connection, 4 mm², 800 V, 32 A, Number of levels: 2, dark beige",
       "manufacturer": "Weidmüller",
@@ -1722,6 +2710,31 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1041950000",
       "recordPath": "equipment/weidmueller-article-1041950000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1041950000.json"
+    },
+    {
+      "id": "eaton-article-189631",
+      "name": "NZMN4-PX630-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 630A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189631",
+      "recordPath": "equipment/eaton-article-189631.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189631.json"
+    },
+    {
+      "id": "lovato-order-74f6d445f601cf37afb255d9",
+      "name": "GLX420320 — Fourth pole add-on, simultaneous closing operation as switch disconnector poles, IEC/EN. for GL0320C1 version",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-74f6d445f601cf37afb255d9",
+      "recordPath": "equipment/lovato-order-74f6d445f601cf37afb255d9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-74f6d445f601cf37afb255d9.json"
     },
     {
       "id": "weidmueller-article-1527990000",
@@ -1737,6 +2750,31 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1527990000.json"
     },
     {
+      "id": "eaton-article-189680",
+      "name": "NZMH4-4-PX1600/VAR-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity, withdrawable unit",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189680",
+      "recordPath": "equipment/eaton-article-189680.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189680.json"
+    },
+    {
+      "id": "lovato-order-c9d671dd5cd626cb7ec461e1",
+      "name": "GE0160P — Three pole switch disconnector, to complete with extension shaft and handle, 160A (Ith/AC21A) IP20 standard",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c9d671dd5cd626cb7ec461e1",
+      "recordPath": "equipment/lovato-order-c9d671dd5cd626cb7ec461e1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c9d671dd5cd626cb7ec461e1.json"
+    },
+    {
       "id": "weidmueller-article-0525910000",
       "name": "ZBE 6K SW — Clamping yoke (bus-bar) / Accessories, Clamping yoke for busbar, Rated cross-section: Clamping yoke, PA, black, Busbar, Direct mounting",
       "manufacturer": "Weidmüller",
@@ -1748,6 +2786,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0525910000",
       "recordPath": "equipment/weidmueller-article-0525910000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0525910000.json"
+    },
+    {
+      "id": "eaton-article-189659",
+      "name": "NZMH4-4-PX1250/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189659",
+      "recordPath": "equipment/eaton-article-189659.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189659.json"
     },
     {
       "id": "weidmueller-article-0294460000",
@@ -1763,6 +2813,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0294460000.json"
     },
     {
+      "id": "eaton-article-189712",
+      "name": "NZMH3-PX400-S1 — NZM3 PXR25 circuit breaker - integrated energy measurement class 1, 400A, 3p, Screw terminal, 1000VAC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189712",
+      "recordPath": "equipment/eaton-article-189712.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189712.json"
+    },
+    {
       "id": "weidmueller-article-0191220000",
       "name": "SAKS 1/G20 — Fuse terminal / Fuse terminal, Screw connection, Fuse cartridge, One end without connector, Screw connection, 10 mm², 500 V, 10 A, G-Si. 5 x 20, medium yellow",
       "manufacturer": "Weidmüller",
@@ -1776,6 +2838,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0191220000.json"
     },
     {
+      "id": "eaton-article-189644",
+      "name": "NZMN4-4-PX1250/VAR — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1250A, 4p, variable, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189644",
+      "recordPath": "equipment/eaton-article-189644.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189644.json"
+    },
+    {
       "id": "weidmueller-article-1074600000",
       "name": "WAP WTR2.5/ZZ — End and partition plate for terminal block / End plate (terminals) 60.3 mm x 1.5 mm, dark beige",
       "manufacturer": "Weidmüller",
@@ -1787,6 +2861,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1074600000",
       "recordPath": "equipment/weidmueller-article-1074600000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1074600000.json"
+    },
+    {
+      "id": "eaton-article-189603",
+      "name": "NZMN4-PX1000 — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 3p, Screw terminal",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189603",
+      "recordPath": "equipment/eaton-article-189603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189603.json"
     },
     {
       "id": "weidmueller-article-1833830000",
@@ -1815,6 +2901,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1527980000.json"
     },
     {
+      "id": "eaton-article-189711",
+      "name": "NZMH2-PX250-S1 — NZM2 PXR25 circuit breaker - integrated energy measurement class 1, 250A, 3p, Screw terminal, 1000VAC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189711",
+      "recordPath": "equipment/eaton-article-189711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189711.json"
+    },
+    {
       "id": "weidmueller-article-0526960008",
       "name": "DEK 6 GW 8 — Terminal marking / Terminal marking, Pitch, in mm: 6.00, Printed characters: Numbers, horizontal, white",
       "manufacturer": "Weidmüller",
@@ -1831,6 +2929,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0526960008.json"
     },
     {
+      "id": "eaton-article-189653",
+      "name": "NZMN4-4-PX1000/VAR-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 4p, variable, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189653",
+      "recordPath": "equipment/eaton-article-189653.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189653.json"
+    },
+    {
       "id": "weidmueller-article-1062670000",
       "name": "WQV 6/6 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 6, Pitch in mm: 8.00, Insulated: Yes, 57 A, yellow",
       "manufacturer": "Weidmüller",
@@ -1842,6 +2952,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1062670000",
       "recordPath": "equipment/weidmueller-article-1062670000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1062670000.json"
+    },
+    {
+      "id": "eaton-article-189613",
+      "name": "NZMN4-PX1000-TAZ — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1000A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189613",
+      "recordPath": "equipment/eaton-article-189613.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189613.json"
     },
     {
       "id": "weidmueller-article-1720590002",
@@ -1858,6 +2980,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1720590002",
       "recordPath": "equipment/weidmueller-article-1720590002.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1720590002.json"
+    },
+    {
+      "id": "eaton-article-189635",
+      "name": "NZMN4-PX1600-TAZ-AVE — NZM4 PXR25 circuit breaker - integrated energy measurement class 1, 1600A, 3p, Screw terminal, earth-fault protection, ARMS and zone selectivity",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-189635",
+      "recordPath": "equipment/eaton-article-189635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-189635.json"
     },
     {
       "id": "weidmueller-article-1020680000",
@@ -1977,6 +3111,19 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1046350000.json"
     },
     {
+      "id": "lovato-order-6c1e1654af5a71fc4528a05b",
+      "name": "LPMLB7 — Monoblock plastic pilot light, screw terminals with protection and LED lamp, transparent, 24VAC/DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6c1e1654af5a71fc4528a05b",
+      "recordPath": "equipment/lovato-order-6c1e1654af5a71fc4528a05b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6c1e1654af5a71fc4528a05b.json"
+    },
+    {
       "id": "weidmueller-article-0303560000",
       "name": "SAK 35 — Feed-through terminal block / Feed-through terminal block, Screw connection, 35 mm², 800 V, 125 A, Number of connections: 2",
       "manufacturer": "Weidmüller",
@@ -2040,1275 +3187,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1513640000",
       "recordPath": "equipment/weidmueller-article-1513640000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1513640000.json"
-    },
-    {
-      "id": "weidmueller-article-1250620000",
-      "name": "DP WGK 95 BK BX — End and partition plate for terminals / End and partition plate for terminals, 74 mm x 15 mm, black",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1250620000",
-      "recordPath": "equipment/weidmueller-article-1250620000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1250620000.json"
-    },
-    {
-      "id": "weidmueller-article-0460660011",
-      "name": "DEK 5 FSZ 11-20 — Terminal marking / Terminal marking, Pitch, in mm: 5.00, Printed characters: Numbers, vertical, white",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP",
-        "3MF",
-        "IGES",
-        "STL"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0460660011",
-      "recordPath": "equipment/weidmueller-article-0460660011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0460660011.json"
-    },
-    {
-      "id": "weidmueller-article-0608360000",
-      "name": "SAK 35N/35/IK — Feed-through terminal block / Feed-through terminal block, Screw connection, 35 mm², 800 V, 125 A, Number of connections: 2",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0608360000",
-      "recordPath": "equipment/weidmueller-article-0608360000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0608360000.json"
-    },
-    {
-      "id": "weidmueller-article-0697180000",
-      "name": "AKZ 2.5 BL — Feed-through terminal block / Feed-through terminal block, Screw connection, 2.5 mm², 250 V, 24 A, Number of connections: 2",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0697180000",
-      "recordPath": "equipment/weidmueller-article-0697180000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0697180000.json"
-    },
-    {
-      "id": "weidmueller-article-1250630000",
-      "name": "DP VWGK 6 BK BX — End and partition plate for terminals / End and partition plate for terminals, 31.5 mm x 4 mm, black",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1250630000",
-      "recordPath": "equipment/weidmueller-article-1250630000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1250630000.json"
-    },
-    {
-      "id": "weidmueller-article-1513650000",
-      "name": "APG 2.5/3 — System components terminal block (unspecified) / Plug (terminal) PUSH IN, 2.5 mm², 24 A, 800 V, Number of connections: 3, Number of poles: 3, Width: 15.3 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1513650000",
-      "recordPath": "equipment/weidmueller-article-1513650000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1513650000.json"
-    },
-    {
-      "id": "weidmueller-article-1530040000",
-      "name": "ZEI 6 BL — Feed-through terminal block / Supply terminal, Tension-clamp connection, blue, 6 mm², 41 A, 500 V, Number of connections: 2, Number of levels: 1, TS 35, V-0, Wemid",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1530040000",
-      "recordPath": "equipment/weidmueller-article-1530040000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1530040000.json"
-    },
-    {
-      "id": "weidmueller-article-1608580000",
-      "name": "ZDU 2.5/4AN BL — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, blue, 2.5 mm², 24 A, 800 V, Number of connections: 4",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1608580000",
-      "recordPath": "equipment/weidmueller-article-1608580000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1608580000.json"
-    },
-    {
-      "id": "weidmueller-article-1561820000",
-      "name": "WPD 103 2X70/2X50 BN — Potential distribution terminal / Potential distributor terminal, Screw connection, brown, 70 mm², 300 A, 1000 V, Number of connections: 4, Number of levels: 1",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1561820000",
-      "recordPath": "equipment/weidmueller-article-1561820000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1561820000.json"
-    },
-    {
-      "id": "weidmueller-article-1712750000",
-      "name": "ZDUB 2.5-2/2AN/15 — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 2.5 mm², 24 A, 800 V, Number of connections: 2, Number of levels: 1, TS 15, V-0",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1712750000",
-      "recordPath": "equipment/weidmueller-article-1712750000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1712750000.json"
-    },
-    {
-      "id": "weidmueller-article-1561830000",
-      "name": "WPD 103 2X70/2X50 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 70 mm², 300 A, 1000 V, Number of connections: 4, Number of levels: 1",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1561830000",
-      "recordPath": "equipment/weidmueller-article-1561830000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1561830000.json"
-    },
-    {
-      "id": "weidmueller-article-1867500000",
-      "name": "ZSI 6-2 2X2.5/G20/LD1 — Fuse terminal / Fuse terminal, Tension-clamp connection, Fuse cartridge, with LED, for plug-in cross-connector, One end without connector, Tension-clamp connection, 6 mm², 36 V, 10 A, G-Si. 5 x 20, black",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1867500000",
-      "recordPath": "equipment/weidmueller-article-1867500000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1867500000.json"
-    },
-    {
-      "id": "weidmueller-article-1615270000",
-      "name": "MAK 2.5 — Feed-through terminal block / Motor-connection terminal, Screw connection, 2.5, 500, 24 A, beige / yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1615270000",
-      "recordPath": "equipment/weidmueller-article-1615270000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1615270000.json"
-    },
-    {
-      "id": "weidmueller-article-0443760000",
-      "name": "SAK 10/35 — Feed-through terminal block / Feed-through terminal block, Screw connection, 10 mm², 800 V, 57 A, Number of connections: 2",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0443760000",
-      "recordPath": "equipment/weidmueller-article-0443760000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0443760000.json"
-    },
-    {
-      "id": "weidmueller-article-1758250000",
-      "name": "ZQV 4N/2 GE — Cross-connector (terminal) / Cross-connector (terminal), Plugged, Number of poles: 2, Pitch, in mm: 6.10, Insulated: Yes, 32 A, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1758250000",
-      "recordPath": "equipment/weidmueller-article-1758250000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1758250000.json"
-    },
-    {
-      "id": "weidmueller-article-1704720000",
-      "name": "ZDUB 2.5-2/4AN/DB GE — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, yellow, 2.5 mm², 24 A, 800 V, Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1704720000",
-      "recordPath": "equipment/weidmueller-article-1704720000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1704720000.json"
-    },
-    {
-      "id": "weidmueller-article-0323100000",
-      "name": "EK 2 — PE terminal / PE terminal, Screw connection, 10 mm², Number of connections: 2, Number of levels: 1, yellow, green",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0323100000",
-      "recordPath": "equipment/weidmueller-article-0323100000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0323100000.json"
-    },
-    {
-      "id": "weidmueller-article-1855040000",
-      "name": "ZP 4/1AN/7 — Complementary product terminal block (unspecified) / Plug (terminal) Tension-clamp connection, 4 mm², 32 A, 800 V, Number of connections: 7, Number of poles: 7, Width: 45.5 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1855040000",
-      "recordPath": "equipment/weidmueller-article-1855040000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1855040000.json"
-    },
-    {
-      "id": "weidmueller-article-1608820000",
-      "name": "ZAP/TW 3 OR — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 78.8 mm x 30.5 mm, orange",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1608820000",
-      "recordPath": "equipment/weidmueller-article-1608820000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1608820000.json"
-    },
-    {
-      "id": "weidmueller-article-1454840000",
-      "name": "TW PRV8 8-1 — End and partition plate for terminal block / Partition plate (terminal) printed, vertical, 120 mm x 59.7 mm, grey",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1454840000",
-      "recordPath": "equipment/weidmueller-article-1454840000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1454840000.json"
-    },
-    {
-      "id": "weidmueller-article-1608830000",
-      "name": "ZAP/TW 5 — Terminal (not overhead line, accessories) / Partition plate (terminal) End and intermediate plate, 65 mm x 37 mm, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1608830000",
-      "recordPath": "equipment/weidmueller-article-1608830000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1608830000.json"
-    },
-    {
-      "id": "weidmueller-article-1855050000",
-      "name": "ZP 4/1AN/8 — Complementary product terminal block (unspecified) / Plug (terminal) Tension-clamp connection, 4 mm², 32 A, 800 V, Number of connections: 8, Number of poles: 8, Width: 52 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1855050000",
-      "recordPath": "equipment/weidmueller-article-1855050000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1855050000.json"
-    },
-    {
-      "id": "weidmueller-article-1454850000",
-      "name": "TW PRV8 16-9 — End and partition plate for terminal block / Partition plate (terminal) printed, vertical, 120 mm x 59.7 mm, grey",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1454850000",
-      "recordPath": "equipment/weidmueller-article-1454850000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1454850000.json"
-    },
-    {
-      "id": "weidmueller-article-1782360000",
-      "name": "ZAP/TW ZDLD2.5-2N OR — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 108.42 mm x 59.03 mm, orange",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1782360000",
-      "recordPath": "equipment/weidmueller-article-1782360000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1782360000.json"
-    },
-    {
-      "id": "weidmueller-article-1027800000",
-      "name": "WDUL 4/50K — Component terminal block / Component terminal block, Screw connection, 4 mm², 120 mA, Resistor 50 kΩ, TS 35, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1027800000",
-      "recordPath": "equipment/weidmueller-article-1027800000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1027800000.json"
-    },
-    {
-      "id": "weidmueller-article-1631750000",
-      "name": "WTD 6/1 RT — Disconnect and test disconnect rail-mount terminal block / Test-disconnect terminal, Screw connection, 6 mm², 630 V, 41 A, without, Cross-disconnect: without, Integral test socket: No, TS 35, red",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1631750000",
-      "recordPath": "equipment/weidmueller-article-1631750000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1631750000.json"
-    },
-    {
-      "id": "weidmueller-article-0576700000",
-      "name": "AD 4 SAK35N — Terminal cover / Terminal cover, PVC, yellow, Height: 37 mm, Width: 63.6 mm, Depth: 1 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0576700000",
-      "recordPath": "equipment/weidmueller-article-0576700000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0576700000.json"
-    },
-    {
-      "id": "weidmueller-article-1054260000",
-      "name": "WQV 2.5/8 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 8, Pitch in mm: 5.10, Insulated: Yes, 32 A, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1054260000",
-      "recordPath": "equipment/weidmueller-article-1054260000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1054260000.json"
-    },
-    {
-      "id": "weidmueller-article-1056400000",
-      "name": "LS 2.8 WDU2.5-10 — Terminal (not overhead line, accessories) / Shield bus",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1056400000",
-      "recordPath": "equipment/weidmueller-article-1056400000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1056400000.json"
-    },
-    {
-      "id": "weidmueller-article-0448460000",
-      "name": "STL 5/EN — Stud terminal / Stud terminal, Screw connection, 16 mm², 800 V, 76 A, M 5, TS 32, TS 35, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0448460000",
-      "recordPath": "equipment/weidmueller-article-0448460000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0448460000.json"
-    },
-    {
-      "id": "weidmueller-article-0388500000",
-      "name": "STB 35 IH/SW — Socket (terminal) / Socket (terminal), Plug-in depth: 8 mm, Depth: 37.5 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0388500000",
-      "recordPath": "equipment/weidmueller-article-0388500000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0388500000.json"
-    },
-    {
-      "id": "weidmueller-article-0495660000",
-      "name": "MOFU 35 — Mounting foot (terminal) / Accessories, Mounting foot, Polyamide 66",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0495660000",
-      "recordPath": "equipment/weidmueller-article-0495660000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0495660000.json"
-    },
-    {
-      "id": "weidmueller-article-1616490000",
-      "name": "ZSI 2.5/2/LD 120AC — Fuse terminal block / Fuse terminal, Tension-clamp connection, Fuse cartridge, with LED, for plug-in cross-connector, in closed state, Tension-clamp connection, 2.5 mm², 120 V, 12 A, G-Si. 6.3 x 32, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1616490000",
-      "recordPath": "equipment/weidmueller-article-1616490000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1616490000.json"
-    },
-    {
-      "id": "weidmueller-article-1798330000",
-      "name": "ZDTR 2.5 BL — Disconnect and test disconnect rail-mount terminal block / Test-disconnect terminal, Tension-clamp connection, blue, 2.5 mm², 16 A, 400 V, Number of connections: 4, Number of levels: 2, TS 35, V-0, Wemid",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1798330000",
-      "recordPath": "equipment/weidmueller-article-1798330000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1798330000.json"
-    },
-    {
-      "id": "weidmueller-article-0341100000",
-      "name": "STB 30.5 IH/GR — Socket (terminal) / Socket (terminal), Plug-in depth: 10 mm, Depth: 31.7 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0341100000",
-      "recordPath": "equipment/weidmueller-article-0341100000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0341100000.json"
-    },
-    {
-      "id": "weidmueller-article-0322180000",
-      "name": "ZB 4G BL — Clamping yoke (bus-bar) / Accessories, Clamping yoke for busbar, Rated cross-section: Clamping yoke, PA, blue, Feed-through (bushing)",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0322180000",
-      "recordPath": "equipment/weidmueller-article-0322180000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0322180000.json"
-    },
-    {
-      "id": "weidmueller-article-0146720000",
-      "name": "AP SAKB/C/T KRG — End plate (terminals) / End plate (terminals), 65 mm x 3 mm, dark beige, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0146720000",
-      "recordPath": "equipment/weidmueller-article-0146720000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0146720000.json"
-    },
-    {
-      "id": "weidmueller-article-1561100000",
-      "name": "WPD 101 2X25/2X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 25 mm², 152 A, 1000 V, Number of connections: 4, Number of levels: 1",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1561100000",
-      "recordPath": "equipment/weidmueller-article-1561100000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1561100000.json"
-    },
-    {
-      "id": "weidmueller-article-1082370000",
-      "name": "ZSI 2.5/LD 60AC OR — Fuse terminal block / Fuse terminal, Tension-clamp connection, Fuse cartridge, with LED, for plug-in cross-connector, One end without connector, Tension-clamp connection, 2.5 mm², 60 V, 6.3 A, G-Si. 5 x 20, orange",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1082370000",
-      "recordPath": "equipment/weidmueller-article-1082370000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1082370000.json"
-    },
-    {
-      "id": "weidmueller-article-1020200000",
-      "name": "WDU 6 — Feed-through terminal block / Feed-through terminal block, Screw connection, 6 mm², 800 V, 41 A, Number of connections: 2",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1020200000",
-      "recordPath": "equipment/weidmueller-article-1020200000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1020200000.json"
-    },
-    {
-      "id": "weidmueller-article-0522761042",
-      "name": "DEK 5 GW V — Terminal marking / Terminal marking, Pitch, in mm: 5.00, Printed characters: Upper-case letters, horizontal, white",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP",
-        "3MF",
-        "IGES",
-        "STL"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0522761042",
-      "recordPath": "equipment/weidmueller-article-0522761042.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0522761042.json"
-    },
-    {
-      "id": "weidmueller-article-1521780000",
-      "name": "A3C 2.5 BL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 2.5 mm², 800 V, 24 A, Number of connections: 3",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1521780000",
-      "recordPath": "equipment/weidmueller-article-1521780000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1521780000.json"
-    },
-    {
-      "id": "weidmueller-article-0624720000",
-      "name": "BK 2 CRN — Single- and multi-pole terminal strip / Single- and multi-pole terminal strip, Screw connection, 4 mm², 400 V, 32 A, Number of poles: 2, 22 mm, medium yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0624720000",
-      "recordPath": "equipment/weidmueller-article-0624720000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0624720000.json"
-    },
-    {
-      "id": "weidmueller-article-1521790000",
-      "name": "A4C 2.5 WT — Feed-through terminal block / Feed-through terminal block, PUSH IN, 2.5 mm², 800 V, 24 A, Number of connections: 4",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1521790000",
-      "recordPath": "equipment/weidmueller-article-1521790000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1521790000.json"
-    },
-    {
-      "id": "weidmueller-article-1053860000",
-      "name": "WQV 2.5/4 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 4, Pitch in mm: 5.10, Insulated: Yes, 32 A, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1053860000",
-      "recordPath": "equipment/weidmueller-article-1053860000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1053860000.json"
-    },
-    {
-      "id": "weidmueller-article-1816030000",
-      "name": "ZAP/TW ZT2.5/2AN — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 58 mm x 27 mm, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1816030000",
-      "recordPath": "equipment/weidmueller-article-1816030000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1816030000.json"
-    },
-    {
-      "id": "weidmueller-article-1848330000",
-      "name": "ZTPE 4/4AN/2 — Ground terminal block / PE terminal, Plug-in connection, 4 mm², 800 V, Number of connections: 4, Number of levels: 1, Green/yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1848330000",
-      "recordPath": "equipment/weidmueller-article-1848330000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1848330000.json"
-    },
-    {
-      "id": "weidmueller-article-1020210000",
-      "name": "WDU 6 SW — Feed-through terminal block / Feed-through terminal block, Screw connection, 6 mm², 800 V, 41 A, Number of connections: 2",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1020210000",
-      "recordPath": "equipment/weidmueller-article-1020210000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1020210000.json"
-    },
-    {
-      "id": "weidmueller-article-1068160000",
-      "name": "WBB WDU1.5/BL... — End and partition plate for terminal block / Partition plate (terminal) End and intermediate plate, 45.4 mm x 36.7 mm, orange",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1068160000",
-      "recordPath": "equipment/weidmueller-article-1068160000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1068160000.json"
-    },
-    {
-      "id": "weidmueller-article-1034400000",
-      "name": "WDK 2.5/BLZ/5.08/ZA — Feed-through terminal block / Multi-tier modular terminal, Screw connection, 2.5 mm², 250 V, 16.5 A, Number of levels: 2, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1034400000",
-      "recordPath": "equipment/weidmueller-article-1034400000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1034400000.json"
-    },
-    {
-      "id": "weidmueller-article-1905310000",
-      "name": "ZDK 2.5-2/LD 24VUC — Component terminal block / Component terminal block, Tension-clamp connection, dark beige, 2.5 mm², 24 V, 24 V, Number of connections: 4, Number of levels: 2, TS 35",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1905310000",
-      "recordPath": "equipment/weidmueller-article-1905310000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1905310000.json"
-    },
-    {
-      "id": "weidmueller-article-1754270000",
-      "name": "ZQV 1.5N/R3.5/8 GE — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 8, Pitch in mm: 3.50, Insulated: Yes, 17.5 A, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1754270000",
-      "recordPath": "equipment/weidmueller-article-1754270000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1754270000.json"
-    },
-    {
-      "id": "weidmueller-article-1131750000",
-      "name": "ZDLD 2.5-2N/PE/L/L — Feed-through terminal block / Multi-tier modular terminal, Tension-clamp connection, 2.5 mm², 500 V, 20 A, Number of levels: 3, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1131750000",
-      "recordPath": "equipment/weidmueller-article-1131750000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1131750000.json"
-    },
-    {
-      "id": "weidmueller-article-1966380000",
-      "name": "WAP 2.5-10/0.5MM — End and partition plate for terminal block / End plate (terminals) 54.5 mm x 0.35 mm, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1966380000",
-      "recordPath": "equipment/weidmueller-article-1966380000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1966380000.json"
-    },
-    {
-      "id": "weidmueller-article-0259800000",
-      "name": "SSCH 10X3X1000 MS/BK — Busbar (terminal) / Accessories, Busbar, Brass",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP",
-        "3MF",
-        "IGES",
-        "STL"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0259800000",
-      "recordPath": "equipment/weidmueller-article-0259800000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0259800000.json"
-    },
-    {
-      "id": "weidmueller-article-1754260000",
-      "name": "ZQV 1.5N/R3.5/7 GE — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 3.50, Insulated: Yes, 17.5 A, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1754260000",
-      "recordPath": "equipment/weidmueller-article-1754260000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1754260000.json"
-    },
-    {
-      "id": "weidmueller-article-1131740000",
-      "name": "ZDLD 2.5-2N PE — Ground terminal block / PE terminal, Tension-clamp connection, 2.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1131740000",
-      "recordPath": "equipment/weidmueller-article-1131740000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1131740000.json"
-    },
-    {
-      "id": "weidmueller-article-0335600000",
-      "name": "BS 25 IH/GN SAKT1 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 28.7 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0335600000",
-      "recordPath": "equipment/weidmueller-article-0335600000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0335600000.json"
-    },
-    {
-      "id": "weidmueller-article-0135300000",
-      "name": "SB 14 — Plug (terminal) / Plug (terminal), Plug-in connection, grey",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0135300000",
-      "recordPath": "equipment/weidmueller-article-0135300000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0135300000.json"
-    },
-    {
-      "id": "weidmueller-article-1791120000",
-      "name": "ZDK 1.5DU-PE — Feed-through terminal block / Multi-tier modular terminal, Tension-clamp connection, 1.5 mm², 500 V, 17.5 A, Number of levels: 2, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1791120000",
-      "recordPath": "equipment/weidmueller-article-1791120000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1791120000.json"
-    },
-    {
-      "id": "weidmueller-article-1865410000",
-      "name": "RAHE LN WDT1.5 — Complementary products terminal blocks (unspecified) / Locking lever (terminal)",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1865410000",
-      "recordPath": "equipment/weidmueller-article-1865410000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1865410000.json"
-    },
-    {
-      "id": "weidmueller-article-0457600000",
-      "name": "Q 3 SAK16 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 3, Pitch in mm: 6.00, Insulated: No, 76 A, grey",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0457600000",
-      "recordPath": "equipment/weidmueller-article-0457600000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0457600000.json"
-    },
-    {
-      "id": "weidmueller-article-1397180000",
-      "name": "AP DK4Q BL — End plate (terminals) / End plate (terminals), 54 mm x 1.5 mm, blue",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1397180000",
-      "recordPath": "equipment/weidmueller-article-1397180000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1397180000.json"
-    },
-    {
-      "id": "weidmueller-article-1791130000",
-      "name": "ZDK 1.5V — Feed-through terminal block / Multi-tier modular terminal, Tension-clamp connection, 1.5 mm², 500 V, 17.5 A, Number of levels: 2, dark beige",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1791130000",
-      "recordPath": "equipment/weidmueller-article-1791130000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1791130000.json"
-    },
-    {
-      "id": "weidmueller-article-1579050000",
-      "name": "WQB B/10 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 10, Pitch in mm: 5.10, Insulated: Yes, black",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1579050000",
-      "recordPath": "equipment/weidmueller-article-1579050000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1579050000.json"
-    },
-    {
-      "id": "weidmueller-article-1403070000",
-      "name": "KLBUE 3-8 RC TS27 — Shield connection terminal / Shield connection terminal, Cable diameter, max.: 8 mm, PA 66 GF 30",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1403070000",
-      "recordPath": "equipment/weidmueller-article-1403070000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1403070000.json"
-    },
-    {
-      "id": "weidmueller-article-1403060000",
-      "name": "KLBUE 4-13.5 RC TS27 — Shield connection terminal / Shield connection terminal, Cable diameter, max.: 13.5 mm, PA 66 GF 30",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1403060000",
-      "recordPath": "equipment/weidmueller-article-1403060000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1403060000.json"
-    },
-    {
-      "id": "weidmueller-article-1579040000",
-      "name": "WQB B/6 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 6, Pitch in mm: 5.10, Insulated: Yes, black",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1579040000",
-      "recordPath": "equipment/weidmueller-article-1579040000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1579040000.json"
-    },
-    {
-      "id": "weidmueller-article-1720570000",
-      "name": "ETO SM 27/8 — Device marking / Device marking, 27 mm, Polyester film, Transparent",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP",
-        "3MF",
-        "IGES",
-        "STL"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1720570000",
-      "recordPath": "equipment/weidmueller-article-1720570000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1720570000.json"
-    },
-    {
-      "id": "weidmueller-article-0576261199",
-      "name": "DEK 5 GW - — Terminal marking / Terminal marking, Pitch, in mm: 5.00, Printed characters: Symbols, horizontal, white",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP",
-        "3MF",
-        "IGES",
-        "STL"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0576261199",
-      "recordPath": "equipment/weidmueller-article-0576261199.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0576261199.json"
-    },
-    {
-      "id": "weidmueller-article-1315920000",
-      "name": "ZSI 2.5/LD 120AC GR — Fuse terminal block / Fuse terminal, Tension-clamp connection, Fuse cartridge, with LED, for plug-in cross-connector, One end without connector, Tension-clamp connection, 2.5 mm², 120 V, 6.3 A, G-Si. 5 x 20, green",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1315920000",
-      "recordPath": "equipment/weidmueller-article-1315920000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1315920000.json"
-    },
-    {
-      "id": "weidmueller-article-1063500000",
-      "name": "WQV 70/95/2 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 27.00, Insulated: No, 232 A, Silver grey",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1063500000",
-      "recordPath": "equipment/weidmueller-article-1063500000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1063500000.json"
-    },
-    {
-      "id": "weidmueller-article-0248500000",
-      "name": "VH 13.5/4.9/3.3 SAK4 — Connecting sleeve (terminal) / Connecting sleeve (terminal), Height: 4.9 mm, Width: 4.9 mm, Depth: 13.5 mm, Copper",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP",
-        "3MF",
-        "IGES",
-        "STL"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0248500000",
-      "recordPath": "equipment/weidmueller-article-0248500000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0248500000.json"
-    },
-    {
-      "id": "weidmueller-article-0522761039",
-      "name": "DEK 5 GW S — Terminal marking / Terminal marking, Pitch, in mm: 5.00, Printed characters: Upper-case letters, horizontal, white",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP",
-        "3MF",
-        "IGES",
-        "STL"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0522761039",
-      "recordPath": "equipment/weidmueller-article-0522761039.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0522761039.json"
-    },
-    {
-      "id": "weidmueller-article-1773521693",
-      "name": "WS 8/5 MC NE BL — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: neutral, blue",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1773521693",
-      "recordPath": "equipment/weidmueller-article-1773521693.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1773521693.json"
-    },
-    {
-      "id": "weidmueller-article-1029000000",
-      "name": "WDU 35/IK/ZA — Feed-through terminal block / Feed-through terminal block, Screw connection, dark beige, 35 mm², 125 A, 1000 V, Number of connections: 2, Number of levels: 1, TS 35, V-0, Wemid, 130 °C",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1029000000",
-      "recordPath": "equipment/weidmueller-article-1029000000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1029000000.json"
-    },
-    {
-      "id": "weidmueller-article-1773531693",
-      "name": "WS 10/5 MC NE BL — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: neutral, blue",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1773531693",
-      "recordPath": "equipment/weidmueller-article-1773531693.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1773531693.json"
-    },
-    {
-      "id": "weidmueller-article-1231330000",
-      "name": "WTR 4/ZZ STB BL — Disconnect and test disconnect rail-mount terminal block / Test-disconnect terminal, Screw connection, blue, 4 mm², 27 A, 500 V, Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1231330000",
-      "recordPath": "equipment/weidmueller-article-1231330000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1231330000.json"
-    },
-    {
-      "id": "weidmueller-article-1608670000",
-      "name": "ZPE 6 — Ground terminal block / PE terminal, Tension-clamp connection, 6 mm², 800 V, Number of connections: 2, Number of levels: 1, Green/yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1608670000",
-      "recordPath": "equipment/weidmueller-article-1608670000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1608670000.json"
-    },
-    {
-      "id": "weidmueller-article-1815880000",
-      "name": "ZP 2.5/2AN/QV/16 — Complementary product terminal block (unspecified) / Plug (terminal) Plug-in connection, 2.5 mm², 24 A, 500 V, Number of connections: 32, Number of poles: 16, Width: 80 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1815880000",
-      "recordPath": "equipment/weidmueller-article-1815880000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815880000.json"
-    },
-    {
-      "id": "weidmueller-article-1608660000",
-      "name": "ZPE 2.5/4AN — Ground terminal block / PE terminal, Tension-clamp connection, 2.5 mm², 800 V, Number of connections: 4, Number of levels: 1, Green/yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1608660000",
-      "recordPath": "equipment/weidmueller-article-1608660000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1608660000.json"
-    },
-    {
-      "id": "weidmueller-article-1058520000",
-      "name": "ZSI 2X6/4X2.5 FC — Fuse terminal block / Fuse terminal, Tension-clamp connection, Without LED, for plug-in cross-connector, One end without connector, Tension-clamp connection, 6 mm², 250, 57 A, black",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1058520000",
-      "recordPath": "equipment/weidmueller-article-1058520000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1058520000.json"
-    },
-    {
-      "id": "weidmueller-article-1937130000",
-      "name": "WGK 95F VP GY BX — Lead-through terminal / OMNIMATE Power - series WGK, Feed-through terminal, Rated cross-section: 95 mm², Screw connection, Wemid (PA), grey, Direct mounting, Feed-through (bushing)",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1937130000",
-      "recordPath": "equipment/weidmueller-article-1937130000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1937130000.json"
-    },
-    {
-      "id": "weidmueller-article-1683290000",
-      "name": "ZDU 2.5 VI — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, violet, 2.5 mm², 24 A, 800 V, Number of connections: 2, Number of levels: 1, TS 35, V-0, Wemid",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1683290000",
-      "recordPath": "equipment/weidmueller-article-1683290000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1683290000.json"
-    },
-    {
-      "id": "weidmueller-article-1301610000",
-      "name": "PPV 4 OR 35X15 DGR — Potential distribution terminal / Potential distributor terminal, PUSH IN, orange, 1.5 mm², 17.5 A, 250 V, Number of connections: 16, Number of levels: 4",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1301610000",
-      "recordPath": "equipment/weidmueller-article-1301610000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1301610000.json"
-    },
-    {
-      "id": "weidmueller-article-1693870000",
-      "name": "ZQV 2.5N/9 GE — Cross-connector (terminal) / Cross-connector (terminal), Plugged, Number of poles: 9, Pitch, in mm: 5.10, Insulated: Yes, 24 A, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1693870000",
-      "recordPath": "equipment/weidmueller-article-1693870000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1693870000.json"
-    },
-    {
-      "id": "weidmueller-article-1916150000",
-      "name": "PAD 2.5/4/4 — Terminal cover / Terminal cover, Wemid, yellow, Height: 5.3 mm, Width: 5.1 mm, Depth: 9.72 mm",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1916150000",
-      "recordPath": "equipment/weidmueller-article-1916150000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1916150000.json"
-    },
-    {
-      "id": "weidmueller-article-1683280000",
-      "name": "ZDU 2.5 GN — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, green, 2.5 mm², 24 A, 800 V, Number of connections: 2, Number of levels: 1, TS 35, V-0, Wemid",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1683280000",
-      "recordPath": "equipment/weidmueller-article-1683280000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1683280000.json"
-    },
-    {
-      "id": "weidmueller-article-1937120000",
-      "name": "WGK 95F VP GN/YE BX — Lead-through terminal / OMNIMATE Power - series WGK, Feed-through terminal, Rated cross-section: 95 mm², Screw connection, Wemid (PA), Green/yellow, Direct mounting, Feed-through (bushing)",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1937120000",
-      "recordPath": "equipment/weidmueller-article-1937120000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1937120000.json"
-    },
-    {
-      "id": "weidmueller-article-0380780000",
-      "name": "SAK 35/35 BL — Feed-through terminal block / Feed-through terminal block, Screw connection, 35 mm², 800 V, 125 A, Number of connections: 2",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0380780000",
-      "recordPath": "equipment/weidmueller-article-0380780000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0380780000.json"
-    },
-    {
-      "id": "weidmueller-article-1693860000",
-      "name": "ZQV 2.5N/8 GE — Cross-connector (terminal) / Cross-connector (terminal), Plugged, Number of poles: 8, Pitch, in mm: 5.10, Insulated: Yes, 24 A, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1693860000",
-      "recordPath": "equipment/weidmueller-article-1693860000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1693860000.json"
-    },
-    {
-      "id": "weidmueller-article-0303680000",
-      "name": "AP SAK35/TW SAK16 BL — End and partition plate for terminal block / End plate (terminals) blue, Height: 58 mm, Width: 1.5 mm, V-2, PA 66",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0303680000",
-      "recordPath": "equipment/weidmueller-article-0303680000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0303680000.json"
-    },
-    {
-      "id": "weidmueller-article-1962810000",
-      "name": "ZDU 2.5/2X2AN BED SW RT — Feed-through terminal block / Feed-through terminal block, Tension-clamp connection, dark beige, 2.5 mm², 24 A, 800 V, Number of connections: 4, Number of levels: 1, TS 35, V-0",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1962810000",
-      "recordPath": "equipment/weidmueller-article-1962810000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1962810000.json"
-    },
-    {
-      "id": "weidmueller-article-1051960000",
-      "name": "WQV 4/2 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 6.10, Insulated: Yes, 41 A, yellow",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1051960000",
-      "recordPath": "equipment/weidmueller-article-1051960000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1051960000.json"
-    },
-    {
-      "id": "weidmueller-article-1082400000",
-      "name": "BFEH 1/WSH — Set of fixings (Terminal) / Accessories, Fixing, metal",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1082400000",
-      "recordPath": "equipment/weidmueller-article-1082400000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1082400000.json"
-    },
-    {
-      "id": "weidmueller-article-1771990000",
-      "name": "BS 35II KLBÜ2X2-6/2X2-6 — Set of fixings (Terminal) / Clamping yoke, Set of fixings",
-      "manufacturer": "Weidmüller",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1771990000",
-      "recordPath": "equipment/weidmueller-article-1771990000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1771990000.json"
     }
   ]
 }

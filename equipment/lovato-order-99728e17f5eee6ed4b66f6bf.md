@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_ROZI\_009.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric GAX81 — Set of 2 terminal covers, for fourth pole GAX42 040 A, C and D and GAX41 040 A and C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-99728e17f5eee6ed4b66f6bf/native-b76bff39923a53c194ba8bd9-dxf?asset=b76bff39923a53c194ba8bd9119ddc01f2742dacc28e6c991b3ed61cb3f1a7a1)
+![LOVATO Electric GAX81 — Set of 2 terminal covers, for fourth pole GAX42 040 A, C and D and GAX41 040 A and C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a403de509219d4bd8ceb5a93b3743c9d555325676242f49c2d2be14aea856877.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-99728e17f5eee6ed4b66f6bf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2D\_ROZI\_009.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2D\_ROZI\_011.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

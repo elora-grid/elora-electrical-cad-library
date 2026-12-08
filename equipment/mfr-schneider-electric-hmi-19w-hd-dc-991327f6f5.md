@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use HMI\_19W\_HD\_DC\_2D-front.dxf to insert the supplied editable drawing into 
 
 ## Preview
 
-![Schneider Electric HMI\_19W\_HD\_DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5/native-fc7d1d8368da789427e1f93c-dxf?asset=fc7d1d8368da789427e1f93cd63ff4023150c96862617725b51d5cf2e90155c7)
+![Schneider Electric HMI\_19W\_HD\_DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a1dc6db6e29db31a10aa5b5dfb245f3172df696b4c5ed7644d4ed4db618cb887.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-hmi-19w-hd-dc-991327f6f5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - HMI\_19W\_HD\_DC\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - HMI\_19W\_HD\_DC\_3D-simpl.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

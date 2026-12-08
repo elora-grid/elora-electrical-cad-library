@@ -31,7 +31,7 @@ The supplied configuration is “XT5 3p 4p P-W RHD”. Keep those frame, mountin
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT5 3p 4p P-W RHD”. Keep those frame, mountin
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1341&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp: 139.5 × 120 × 84.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1341&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT5 3p 4p P-W RHD reference
+## What the equipment does
 
-ABB XT5 3p 4p P-W RHD: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1341.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp revision A for the supplied solid assembly in your 3D layout. Match the XT5 3p 4p P-W RHD configuration named by ABB.
+Use 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT5 3p 4p P-W RHD”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp has approximate model bounds of 139.5 × 120 × 84.4 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT5 3p 4p P-W RHD reference for?
+- Match ABB XT5 3p 4p P-W RHD and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp — A; 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT5 3p 4p P-W RHD”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT5 3p 4p P-W RHD?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT5 3p 4p P-W RHD: 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp (STEP); 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.dxf (DXF).
 
-ABB reference 1SDH002065A1341. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1341&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1341&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1341&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT5 3p 4p P-W RHD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt5-3p-4p-p-w-rhd-649055ce65/d55b622254543c3075be?asset=d55b622254543c3075be6b6c252287f204bc5137c1a8b706253ddf9994e73a7a&view=thumb&v=5ae9641a8d0e2a60)
+![ABB XT5 3p 4p P-W RHD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/016ee97f4751edd5fb85098815a05a9a1676b8b5650d8f8d0f2ca7b4cfeecce3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-3p-4p-p-w-rhd-649055ce65). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1341\_XT5\_3p\_4p\_P\_W\_RHD.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

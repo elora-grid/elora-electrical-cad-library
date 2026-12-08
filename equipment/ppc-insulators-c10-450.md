@@ -34,7 +34,7 @@ Use the C10-450 column on PDF page 26. The download is the complete catalogue, n
 - Available previews: 2 catalogue page previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,35 +48,33 @@ Use the C10-450 column on PDF page 26. The download is the complete catalogue, n
 
 A station-post insulator supports an energised conductor while separating it electrically from its grounded support. Its end fittings, height and mechanical strength determine how it can be mounted.
 
-When positioning C10-450 on a substation support, use PDF page 26 to compare its mounting interfaces with the structure and conductor connection. The listed Height H \[mm\] is 1020 ± 1.
+Use PPC\_IEC\_Solid-Core\_A4\_LQ.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheets are pages 26, 27.
 
-Download PPC\_IEC\_Solid-Core\_A4\_LQ.pdf and open PDF page 26. Find the C10-450 column; other tables and model rows or columns describe different insulators. The following preview page contains the associated outline diagrams. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use PPC\_IEC\_Solid-Core\_A4\_LQ.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheets are pages 26, 27.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- For C10-450, the source records Height H \[mm\]: 1020 ± 1. Match that value to the conductor-support arrangement.
-- Compare the C10-450 column on PDF page 26 with the exact fixing or stud arrangement shown in the catalogue; use the dimensions for this exact reference.
-- The source also lists Max. nom. diameter of insulating part d1 \[mm\]: 225. Check the project requirement against the manufacturer’s specified units and conditions.
-- BIL or impulse withstand describes a short impulse test value. It is not the continuous operating-voltage rating.
+- Match PPC Insulators C10-450 and the exact source filename shown above.
+- The source was checked on 2026-11-03. Use Documentation & sources to check for a newer issue.
 
-### Where is the C10-450 information in this download?
+### Which original files are supplied for C10-450 IEC porcelain station-post insulator?
 
-Open PDF page 26 of PPC\_IEC\_Solid-Core\_A4\_LQ.pdf and find the C10-450 column. The page preview preserves the manufacturer table; the download contains the complete catalogue.
+1 inspected original for PPC Insulators C10-450 IEC porcelain station-post insulator: PPC\_IEC\_Solid-Core\_A4\_LQ.pdf (PDF).
 
-### Is an editable CAD model included for C10-450?
+### Where did these PPC Insulators files come from?
 
-This entry provides the manufacturer PDF reference and its model-specific values. A DWG, DXF or STEP model is not attached; request the exact model and preferred format here.
+PPC Insulators supplied the original files through https://ppcinsulators.com/download-area/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [PPC Insulators official source](https://ppcinsulators.com/wp-content/uploads/2018/05/PPC_IEC_Solid-Core_A4_LQ.pdf#page=26)
 
 ## Choosing a file
 
-Download PPC\_IEC\_Solid-Core\_A4\_LQ.pdf and open PDF page 26. Find the C10-450 column; other tables and model rows or columns describe different insulators. The following preview page contains the associated outline diagrams. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use PPC\_IEC\_Solid-Core\_A4\_LQ.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheets are pages 26, 27.
 
 ## Preview
 
-![PPC Insulators C10-450 IEC porcelain station-post insulator: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/ppc-insulators-c10-450/catalogue?asset=0c167bfaf5d299d635547395aa1e5612607caf06802c559dfe1ad2150c9887df)
+![PPC Insulators C10-450 IEC porcelain station-post insulator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d0/d0b98579192f878a58cd464e03595a0ddddf2b2f39023914e3eab3a73554b00f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/ppc-insulators-c10-450). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/ppc-insulators-c10-450)
 
 - PPC\_IEC\_Solid-Core\_A4\_LQ.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

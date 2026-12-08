@@ -30,7 +30,7 @@ Use the manufacturer configuration named 86 Series Timer Module.
 - Available previews: 4 drawing previews; 2 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Finder-86-Series-Timer-Module-DXF-2D-CAD-Block.zip is the original NHP Electrica
 
 ## Preview
 
-![Finder 86 Series Timer Module: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-finder-86-series-timer-module-d7785736c8/nhp-188142?asset=1b25f668107e22abca486e6a30b9d1f14d1b19ebfcdd71354bc9934c782e642a&view=thumb&v=e6d76fd8c67cde72)
+![Finder 86 Series Timer Module: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5b/5bb3678228549e3ed60b44b5abf6a18a16a77450eaf9b65e8192cf33e1df829c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-finder-86-series-timer-module-d7785736c8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Finder-86-Series-Timer-Module-DXF-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - Finder-86-Series-Timer-Module-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

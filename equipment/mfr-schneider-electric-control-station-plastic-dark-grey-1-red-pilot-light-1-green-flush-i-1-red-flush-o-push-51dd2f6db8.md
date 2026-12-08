@@ -31,7 +31,7 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 1 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use xald363m-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric Control station, plastic, dark grey, 1 red pilot light/1 green flush I/1 red flush O push buttons, Ø22 , spring return: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-control-station-plastic-dark-grey-1-red-pilot-light-1-green-flush-i-1-red-flush-o-push-51dd2f6db8/se-67ed8e28abea4857b69c?asset=72de6dddbedff69525baa19a8c4a69974f301cc5179e22dc0b5b9652de95af8d&view=thumb&v=488f8c3643ba524c)
+![Schneider Electric Control station, plastic, dark grey, 1 red pilot light/1 green flush I/1 red flush O push buttons, Ø22 , spring return: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/11/1137ff738fd5f844f5f90f5e0bf1c17201b219c74ca07d22a7e0bc855b55f890.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-control-station-plastic-dark-grey-1-red-pilot-light-1-green-flush-i-1-red-flush-o-push-51dd2f6db8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - xald363m-3d\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - xald363m-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

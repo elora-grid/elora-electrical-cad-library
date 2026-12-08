@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1SEP619207R0001-ZLBM/ZHBM00 Cable shrou
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK107991A5473.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB 1SEP619207R0001-ZLBM/ZHBM00 Cable shroud L177: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-1sep619207r0001-zlbm-zhbm00-cable-shroud-l177-eac6b3471d/abb-8d37e3a22dd18db7b01b?asset=f531e3472a8119986e8c85dc6c24613c1846bbb0b877761fd7455d9cc740c334&view=thumb&v=9cd01a839616d9a2)
+![ABB 1SEP619207R0001-ZLBM/ZHBM00 Cable shroud L177: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f7600ccc40b4956e1b04e11a072f69dca27ae7ffd77182cfd9b9243743680620.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep619207r0001-zlbm-zhbm00-cable-shroud-l177-eac6b3471d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep619207r0001-zlbm-zhbm00-cable-shroud-l177-eac6b3471d)
 
 - 9AKK107991A5473.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

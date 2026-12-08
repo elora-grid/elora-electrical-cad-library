@@ -32,7 +32,7 @@ Use the manufacturer configuration named STS40 - Floor - Ball screw 400 - Bellow
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADID0001269\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric STS40 - Floor - Ball screw 400 - Bellow 400 - ARMIO Board with user I/O cable: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b/se-fa7a10ae930e4f1065d3?asset=a95bfee56c473d749005348113857741ad96f895899e6b24adcf3ba90d247388&view=thumb&v=d29e1e4c720c75b6)
+![Schneider Electric STS40 - Floor - Ball screw 400 - Bellow 400 - ARMIO Board with user I/O cable: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/8147ea872ef7398655671b480bd4dff0309ebfd7b027c305cbc9efc41f8b3d1e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-sts40-floor-ball-screw-400-bellow-400-armio-board-with-user-i-o-cable-2bc3687a9b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001269\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0001269\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

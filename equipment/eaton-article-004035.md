@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use t3\_5\_ez.stp to place the original solid geometry in your 3D assembly. The 
 
 ## Preview
 
-![Eaton T3-5-15133/EZ — Step switch, 32 A, Center mounting, 5 contact unit(s), Contacts: 10, Maintained, 0-5, Design: 15133: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-004035/native-fff0a6ba14469cbc1937efe6-dwg?asset=fff0a6ba14469cbc1937efe6397670665bd38c8e0241d8bb70231ce8b71229cb)
+![Eaton T3-5-15133/EZ — Step switch, 32 A, Center mounting, 5 contact unit(s), Contacts: 10, Maintained, 0-5, Design: 15133: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/25/2583283c8c46df1e2194240333882124d4fd2a46caae90135171b649fb2c32ac.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-004035). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - t3\_5\_ez.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-cam-switches-mcad-drawings-t3-5-ez.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable support carries and organises cables along a route. Trays, ladders, baskets and wiring ducts suit different cable sizes and locations.
 
-In a switchroom, a cable ladder can carry power cables above the switchgear while smaller wiring ducts organise wires inside the panels.
+2589310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2589310000\_back.DXF, 2589310000\_bottom.DXF, 2589310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2589310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2589310000\_back.DXF, 2589310000\_bottom.DXF, 2589310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm before placing it. Use 2589310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2589310000.stp. 2589310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2589310000\_back.DWG, 2589310000\_bottom.DWG, 2589310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2589310000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm?
+
+3 inspected originals for Weidmüller CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm: 2589310000\_DXF.zip (ZIP); 2589310000.stp (STEP); 2589310000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/cd-80x60-46-gy/p/2589310000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/cd-80x60-46-gy/p/2589310000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2589310000. The files above belong to Weidmüller's CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2589310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2589310000\_back.DXF, 2589310000\_bottom.DXF, 2589310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm before placing it. Use 2589310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2589310000.stp. 2589310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2589310000\_back.DWG, 2589310000\_bottom.DWG, 2589310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm before placing it.
 
 ## Preview
 
-![Weidmüller CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2589310000/native-4e2da5dcd1f4acfa4b11dafa-zip?asset=8203c46569c0aef905942e71d00843a03e3513e3d17c21d1492d50c421fb1fcc)
+![Weidmüller CD 80X60 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 60 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fe/fe76e7e57d69c49bdbad044f6316698e59897c8ee1ca3c02ccddaab2f3dad861.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2589310000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2589310000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2589310000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2589310000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

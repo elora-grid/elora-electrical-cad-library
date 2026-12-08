@@ -34,7 +34,7 @@ The supplied configuration is “36LYT263\_18.21”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -59,38 +59,37 @@ The supplied configuration is “36LYT263\_18.21”. Keep those frame, mounting 
 - Manufacturer reference: 36LYT263\_18.21; 36LYT263 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT263_18.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT263_18.21&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=F))
 
-## Using the 36LYT263\_18.21 reference
+## What the equipment does
 
-ABB 36LYT263\_18.21: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYT263\_18.21; 36LYT263.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYT263\_18.21.dxf revision F for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 36LYT263\_18.21.dxf (revision F) to insert the supplied editable drawing into your layout.
 
-Use 36LYT263\_18.21.dxf revision F for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT263.pdf revision F to read the original manufacturer sheet and its annotations. Use 36LYT263\_18.21.step revision F for the supplied solid assembly in your 3D layout. Use 36LYT263\_16.71.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 36LYT263\_18.21.sat is the manufacturer’s ACIS SAT solid file for “36LYT263\_18.21”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYT263\_18.21.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 36LYT263\_16.71.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 36LYT263\_16.71.sat is the manufacturer’s ACIS SAT solid file for “36LYT263\_16.71”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYT263\_16.71.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 36LYT263\_18.21.dxf (revision F) to insert the supplied editable drawing into your layout. Use 36LYT263.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT263\_18.21.step (revision F) to place the original solid geometry in your 3D assembly. Use 36LYT263\_16.71.dwg (revision F) to insert the supplied editable drawing into your layout. Use 36LYT263\_18.21.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 36LYT263\_18.21.sldprt (revision F) to open the manufacturer package and select its exact named drawing. Use 36LYT263\_16.71.igs (revision F) to place the original solid geometry in your 3D assembly. Use 36LYT263\_16.71.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 36LYT263\_16.71.sldprt (revision F) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “36LYT263\_18.21”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HOR 182-4TC TEFC B TOP MOUNT DRV BALDOR INT SH GND ECS.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “36LYT263\_16.71”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “36LYT263: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 9 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYT263\_18.21 reference for?
+- Match ABB 36LYT263\_18.21 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYT263\_18.21.dxf — F; 36LYT263.pdf — F; 36LYT263\_18.21.step — F; 36LYT263\_16.71.dwg — F; 36LYT263\_18.21.sat — F; 36LYT263\_18.21.sldprt — F; 36LYT263\_16.71.igs — F; 36LYT263\_16.71.sat — F; 36LYT263\_16.71.sldprt — F. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYT263\_18.21”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYT263\_18.21?
 
-### Which manufacturer reference identifies this drawing?
+9 inspected originals for ABB 36LYT263\_18.21: 36LYT263\_18.21.dxf (DXF); 36LYT263.pdf (PDF); 36LYT263\_18.21.step (STEP); 36LYT263\_16.71.dwg (DWG); 36LYT263\_18.21.sat (SAT); 36LYT263\_18.21.sldprt (SLDPRT); 36LYT263\_16.71.igs (IGS); 36LYT263\_16.71.sat (SAT); 36LYT263\_16.71.sldprt (SLDPRT).
 
-ABB reference 36LYT263\_18.21; 36LYT263. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT263_18.21&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYT263\_18.21&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT263_18.21&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=F)
 
 ## Choosing a file
 
-Use 36LYT263\_18.21.dxf revision F for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT263.pdf revision F to read the original manufacturer sheet and its annotations. Use 36LYT263\_18.21.step revision F for the supplied solid assembly in your 3D layout. Use 36LYT263\_16.71.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 36LYT263\_18.21.sat is the manufacturer’s ACIS SAT solid file for “36LYT263\_18.21”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYT263\_18.21.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 36LYT263\_16.71.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 36LYT263\_16.71.sat is the manufacturer’s ACIS SAT solid file for “36LYT263\_16.71”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYT263\_16.71.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 36LYT263\_18.21.dxf (revision F) to insert the supplied editable drawing into your layout. Use 36LYT263.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT263\_18.21.step (revision F) to place the original solid geometry in your 3D assembly. Use 36LYT263\_16.71.dwg (revision F) to insert the supplied editable drawing into your layout. Use 36LYT263\_18.21.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 36LYT263\_18.21.sldprt (revision F) to open the manufacturer package and select its exact named drawing. Use 36LYT263\_16.71.igs (revision F) to place the original solid geometry in your 3D assembly. Use 36LYT263\_16.71.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 36LYT263\_16.71.sldprt (revision F) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 36LYT263\_18.21: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-36lyt263-18-21-dxf-2d-autocad-dxf-2000-ff982e26b7/3617eb20355e0b4be8a2?asset=3617eb20355e0b4be8a2e22405fbcc94fb28e519ff52cff293a164188c476b68&view=thumb&v=b229ac6fe5d63b76)
+![ABB 36LYT263\_18.21: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b2/b2c8b328d9302d0a9e0e3cf1daa4f49b5eed8d8e2e7c04efbe519c2e3d6b4440.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyt263-18-21-dxf-2d-autocad-dxf-2000-ff982e26b7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -115,7 +114,7 @@ Related GA references provide equipment context; a related category does not est
 - 36LYT263\_16.71.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 36LYT263\_16.71.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 36LYT263\_16.71.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

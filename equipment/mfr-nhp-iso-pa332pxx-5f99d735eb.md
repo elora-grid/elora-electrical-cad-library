@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NHP-ISO-PA332Pxx-2D-CAD-Block.dwg to insert the supplied editable drawing in
 
 ## Preview
 
-![NHP PA332Pxx: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nhp-iso-pa332pxx-5f99d735eb/native-481e4126abca94264aa94122-dwg?asset=481e4126abca94264aa941224eb27bfde802afaf773039a6d0741778576255c9)
+![NHP PA332Pxx: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e7/e707ed090e95cd36915bfa53dd772252f7d7df8f9ce70032742d3ef9061d008f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-iso-pa332pxx-5f99d735eb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NHP-ISO-PA332Pxx-2D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - NHP-ISO-PA332Pxx-3D-CAD-Block.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

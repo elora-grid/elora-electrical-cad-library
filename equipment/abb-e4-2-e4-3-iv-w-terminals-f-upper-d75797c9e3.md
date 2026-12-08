@@ -31,7 +31,7 @@ This reference covers the connection or accessory named in “E4.2/E4.3 IV W TER
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,36 +39,38 @@ This reference covers the connection or accessory named in “E4.2/E4.3 IV W TER
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0330&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp: 509 × 83.4 × 264 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0330&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the E4.2/E4.3 IV W TERMINALS F UPPER reference
+## What the equipment does
 
-ABB E4.2/E4.3 IV W TERMINALS F UPPER: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0330.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp revision - for the supplied solid assembly in your 3D layout. Match the E4.2/E4.3 IV W TERMINALS F UPPER configuration named by ABB.
+Use 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp revision - for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E4.2/E4.3 IV W TERMINALS F UPPER”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E4.2/E4.3 IV W TERMINALS F UPPER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp has approximate model bounds of 509 × 83.4 × 264 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E4.2/E4.3 IV W TERMINALS F UPPER reference for?
+- Match ABB E4.2/E4.3 IV W TERMINALS F UPPER and the exact source filename shown above.
+- Model envelope: 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp: 509 × 83.4 × 264 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp — -; 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E4.2/E4.3 IV W TERMINALS F UPPER”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E4.2/E4.3 IV W TERMINALS F UPPER?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E4.2/E4.3 IV W TERMINALS F UPPER: 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp (STEP); 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.dxf (DXF).
 
-ABB reference 1SDH001252R0330. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0330&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0330&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0330&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp revision - for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E4.2/E4.3 IV W TERMINALS F UPPER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e4-2-e4-3-iv-w-terminals-f-upper-d75797c9e3/21c16901ce4337c5c2a0?asset=21c16901ce4337c5c2a06751e2d88ffd67d2a0816241615e8fa769b0edd92205&view=thumb&v=f1b7b48a1f9b8e19)
+![ABB E4.2/E4.3 IV W TERMINALS F UPPER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/47/47dcdf8a1b0eb35f63253e3db26ed5d5d8199d254228feb1cea40dada7f6eb8d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-e4-3-iv-w-terminals-f-upper-d75797c9e3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0330\_E4.2\_IV\_W\_TERMINALS\_F\_UPPER.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

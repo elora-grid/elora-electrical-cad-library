@@ -32,7 +32,7 @@ stp-file, OXS6X250, 1SCA101660R1001, SHAFT for selector handle, OXS6X250.stp
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OXS6X250.STP.stp (revision A) to place the original solid geometry in your 3
 
 ## Preview
 
-![ABB OXS6X250: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oxs6x250-f8286a8c25/abb-ba3b39e0c45316b2ff50?asset=e950c23a99e4c514644362e1cbafdb39bc9408b44920932066fd6d3f994405f8&view=thumb&v=0f04344c5c1c57b1)
+![ABB OXS6X250: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b9/b93ccccd33a8099274b018c0b7435f5ee648e310f3355dab03f6be8559c97672.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oxs6x250-f8286a8c25). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oxs6x250-f8286a8c25)
 
 - OXS6X250.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

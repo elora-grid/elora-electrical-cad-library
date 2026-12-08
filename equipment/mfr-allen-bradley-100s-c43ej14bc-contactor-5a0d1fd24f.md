@@ -31,7 +31,7 @@ Use the manufacturer configuration named 100S-C43EJ14BC Contactor.
 - Available previews: 2 drawing previews; 2 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-100S-C43EJ14BC-Contactor-STP-3D-CAD-Block.zip is the original NHP 
 
 ## Preview
 
-![Allen-Bradley 100S-C43EJ14BC Contactor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-100s-c43ej14bc-contactor-5a0d1fd24f/nhp-197746?asset=02fc194f9c23ecadd697d9f5aab39bb90089927007970b2d541b9c20bf044df1&view=thumb&v=2facfae23c502170)
+![Allen-Bradley 100S-C43EJ14BC Contactor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3b31a8aca1d82565281586dc41458bfee4aa33395642fa244bb6554777e90f43.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-100s-c43ej14bc-contactor-5a0d1fd24f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-100s-c43ej14bc-contactor-5a0d1fd24f)
 
 - Allen-Bradley-100S-C43EJ14BC-Contactor-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

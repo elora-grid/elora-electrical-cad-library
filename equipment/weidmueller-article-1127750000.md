@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A relay socket supports a plug-in relay and provides fixed terminals for its wiring.
 
-In a substation alarm panel, it lets the selected relay be replaced while the panel wires stay on the socket.
+1127750000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127750000\_back.DWG, 1127750000\_bottom.DWG, 1127750000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1127750000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127750000\_back.DWG, 1127750000\_bottom.DWG, 1127750000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection before placing it. Use 1127750000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127750000.stp. 1127750000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127750000\_back.DXF, 1127750000\_bottom.DXF, 1127750000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1127750000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection?
+
+3 inspected originals for Weidmüller TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection: 1127750000\_DWG.zip (ZIP); 1127750000.stp (STEP); 1127750000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/toz-24-230vuc-empty/p/1127750000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/toz-24-230vuc-empty/p/1127750000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1127750000. The files above belong to Weidmüller's TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1127750000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127750000\_back.DWG, 1127750000\_bottom.DWG, 1127750000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection before placing it. Use 1127750000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127750000.stp. 1127750000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127750000\_back.DXF, 1127750000\_bottom.DXF, 1127750000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection before placing it.
 
 ## Preview
 
-![Weidmüller TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1127750000/native-7665a88be93b3978601670b9-zip?asset=c4713aec82e8acc3bdea65cc3fd0373f19359321513cef5bf51d5007519961f6)
+![Weidmüller TOZ 24-230VUC EMPTY — Relay socket / Relay socket, IP20, 24...230 V UC ±10 %, Rectifier, 1 CO contact , 16 A, Tension-clamp connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/50/50e9ac6728b0f6f6818ec513273a6fc08c841e51357aa105f2edff72c1c1e44f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127750000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1127750000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1127750000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1127750000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

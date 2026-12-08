@@ -30,41 +30,44 @@ The supplied configuration is “1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentio
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108467A1791; 9AKK108467A1790 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1791&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1791&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing reference
+## What the equipment does
 
-ABB 1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK108467A1791; 9AKK108467A1790.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 9AKK108467A1791.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 9AKK108467A1791.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 9AKK108467A1791.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 9AKK108467A1790.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK108467A1791.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108467A1790.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing reference for?
+- Match ABB 1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108467A1791.dxf — A; 9AKK108467A1790.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB 1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing: 9AKK108467A1791.dxf (DXF); 9AKK108467A1790.pdf (PDF).
 
-ABB reference 9AKK108467A1791; 9AKK108467A1790. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1791&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1791&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1791&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108467A1791.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 9AKK108467A1790.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK108467A1791.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108467A1790.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-1sep620013r1001-2d-zlbm3-1p-m12-efm-dimentional-dxf-drawing-817a249419/d823e11a2afbcededdee?asset=d823e11a2afbcededdee2395fcfe40346be3b48574e92172e8a13cbc1c9f0568)
+![ABB 1sep620013r1001\_2d\_ZLBM3-1P-M12-EFM\_Dimentional DXF drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d6/d64a6851ee15662205405e161f82b193d98ed430cfd2b5a489cfd1ccccde3f60.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep620013r1001-2d-zlbm3-1p-m12-efm-dimentional-dxf-drawing-817a249419). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK108467A1791.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 9AKK108467A1790.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

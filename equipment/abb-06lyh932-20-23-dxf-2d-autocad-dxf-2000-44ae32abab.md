@@ -33,7 +33,7 @@ The supplied configuration is “06LYH932\_20.23”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,37 +48,37 @@ The supplied configuration is “06LYH932\_20.23”. Keep those frame, mounting 
 - Manufacturer reference: 06LYH932\_20.23; 06LYH932 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
 
-## Using the 06LYH932\_20.23 reference
+## What the equipment does
 
-ABB 06LYH932\_20.23: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 06LYH932\_20.23; 06LYH932.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 06LYH932\_20.23.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 06LYH932\_20.23.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 06LYH932\_20.23.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 06LYH932.pdf revision B to read the original manufacturer sheet and its annotations. Use 06LYH932\_20.23.step revision B for the supplied solid assembly in your 3D layout. 06LYH932\_20.23.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 06LYH932\_20.23.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 06LYH932\_20.23.dxf (revision B) to insert the supplied editable drawing into your layout. Use 06LYH932.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 06LYH932\_20.23.step (revision B) to place the original solid geometry in your 3D assembly. Use 06LYH932\_20.23.igs (revision B) to place the original solid geometry in your 3D assembly. Use 06LYH932\_20.23.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “06LYH932\_20.23”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 182-4TC TEFC V\*S MASTER CP VECTOR W/ DYNAPAR HSD38.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “06LYH932: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 06LYH932\_20.23 reference for?
+- Match ABB 06LYH932\_20.23 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 06LYH932\_20.23.dxf — B; 06LYH932.pdf — B; 06LYH932\_20.23.step — B; 06LYH932\_20.23.igs — B; 06LYH932\_20.23.sldprt — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “06LYH932\_20.23”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 06LYH932\_20.23?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for ABB 06LYH932\_20.23: 06LYH932\_20.23.dxf (DXF); 06LYH932.pdf (PDF); 06LYH932\_20.23.step (STEP); 06LYH932\_20.23.igs (IGS); 06LYH932\_20.23.sldprt (SLDPRT).
 
-ABB reference 06LYH932\_20.23; 06LYH932. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=06LYH932\_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYH932_20.23&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 06LYH932\_20.23.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 06LYH932.pdf revision B to read the original manufacturer sheet and its annotations. Use 06LYH932\_20.23.step revision B for the supplied solid assembly in your 3D layout. 06LYH932\_20.23.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 06LYH932\_20.23.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 06LYH932\_20.23.dxf (revision B) to insert the supplied editable drawing into your layout. Use 06LYH932.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 06LYH932\_20.23.step (revision B) to place the original solid geometry in your 3D assembly. Use 06LYH932\_20.23.igs (revision B) to place the original solid geometry in your 3D assembly. Use 06LYH932\_20.23.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 06LYH932\_20.23: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab/51284f5eb12c3d25b3b3?asset=51284f5eb12c3d25b3b3b7e2a621531492cfe225213207d83bc58af8dd94815b&view=thumb&v=c74ff9240e2cf303)
+![ABB 06LYH932\_20.23: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/32a9f291b1c2db45b14e8eb99d0e64b156d1eccf29407f689b58c9f8188b1461.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-06lyh932-20-23-dxf-2d-autocad-dxf-2000-44ae32abab). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -99,7 +99,7 @@ Related GA references provide equipment context; a related category does not est
 - 06LYH932\_20.23.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 06LYH932\_20.23.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 06LYH932\_20.23.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

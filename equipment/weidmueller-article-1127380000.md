@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An electrical isolator passes information or energy between circuits without a direct conducting connection across its isolation barrier.
 
-Inside a substation relay, an isolation interface can pass a measurement or command between separate electronic circuits.
+1127380000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127380000\_back.DWG, 1127380000\_bottom.DWG, 1127380000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1127380000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127380000\_back.DWG, 1127380000\_bottom.DWG, 1127380000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection before placing it. Use 1127380000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127380000.stp. 1127380000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127380000\_back.DXF, 1127380000\_bottom.DXF, 1127380000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1127380000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection?
+
+3 inspected originals for Weidmüller TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection: 1127380000\_DWG.zip (ZIP); 1127380000.stp (STEP); 1127380000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/toz-24-230vuc-24vdc2a/p/1127380000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/toz-24-230vuc-24vdc2a/p/1127380000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1127380000. The files above belong to Weidmüller's TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1127380000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127380000\_back.DWG, 1127380000\_bottom.DWG, 1127380000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection before placing it. Use 1127380000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127380000.stp. 1127380000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127380000\_back.DXF, 1127380000\_bottom.DXF, 1127380000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection before placing it.
 
 ## Preview
 
-![Weidmüller TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1127380000/native-06461aa181278b3d6904a814-zip?asset=4807ede0275caa7df2c33aa9115826282a01befffefbe40fceb657a910f3f6a4)
+![Weidmüller TOZ 24-230VUC 24VDC2A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3...33 V DC, 2 A, Tension-clamp connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/02/02e31e1a77fb971af77f5de3a7bcb9b8b3ccbe769d4882117ec957a69c0ac3d1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127380000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1127380000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1127380000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1127380000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -34,7 +34,7 @@ The supplied configuration is “07LYL783\_18.45.”. Keep those frame, mounting
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,38 +52,37 @@ The supplied configuration is “07LYL783\_18.45.”. Keep those frame, mounting
 - Manufacturer reference: 07LYL783\_18.45.; 07LYL783 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
 
-## Using the 07LYL783\_18.45. reference
+## What the equipment does
 
-ABB 07LYL783\_18.45.: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 07LYL783\_18.45.; 07LYL783.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 07LYL783\_18.45..dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 07LYL783\_18.45..dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 07LYL783\_18.45..dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 07LYL783.pdf revision C to read the original manufacturer sheet and its annotations. 07LYL783\_18.45..igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 07LYL783\_18.45..sat is the manufacturer’s ACIS SAT solid file for “07LYL783\_18.45.”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 07LYL783\_18.45..sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 07LYL783\_18.45..dwg (revision C) to insert the supplied editable drawing into your layout. Use 07LYL783\_18.45..dxf (revision C) to insert the supplied editable drawing into your layout. Use 07LYL783.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 07LYL783\_18.45..igs (revision C) to place the original solid geometry in your 3D assembly. Use 07LYL783\_18.45..sat (revision C) to open the manufacturer package and select its exact named drawing. Use 07LYL783\_18.45..sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 07LYL783\_18.45..dxf (revision C) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “07LYL783\_18.45.”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 07LYL783.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- The manufacturer sheet identifies motor drawing designation: HORZ 213-5T TEFC M, LOCKED BRG, INTERNAL AEGIS SHAFT GROUND.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “07LYL783: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 07LYL783\_18.45. reference for?
+- Match ABB 07LYL783\_18.45. and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 07LYL783\_18.45..dwg — C; 07LYL783\_18.45..dxf — C; 07LYL783.pdf — C; 07LYL783\_18.45..igs — C; 07LYL783\_18.45..sat — C; 07LYL783\_18.45..sldprt — C; 07LYL783\_18.45..dxf — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “07LYL783\_18.45.”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 07LYL783\_18.45.?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 07LYL783\_18.45.: 07LYL783\_18.45..dwg (DWG); 07LYL783\_18.45..dxf (DXF); 07LYL783.pdf (PDF); 07LYL783\_18.45..igs (IGS); 07LYL783\_18.45..sat (SAT); 07LYL783\_18.45..sldprt (SLDPRT); 07LYL783\_18.45..dxf (DXF).
 
-ABB reference 07LYL783\_18.45.; 07LYL783. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=07LYL783\_18.45.&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYL783_18.45.&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 07LYL783\_18.45..dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 07LYL783.pdf revision C to read the original manufacturer sheet and its annotations. 07LYL783\_18.45..igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 07LYL783\_18.45..sat is the manufacturer’s ACIS SAT solid file for “07LYL783\_18.45.”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 07LYL783\_18.45..sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 07LYL783\_18.45..dwg (revision C) to insert the supplied editable drawing into your layout. Use 07LYL783\_18.45..dxf (revision C) to insert the supplied editable drawing into your layout. Use 07LYL783.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 07LYL783\_18.45..igs (revision C) to place the original solid geometry in your 3D assembly. Use 07LYL783\_18.45..sat (revision C) to open the manufacturer package and select its exact named drawing. Use 07LYL783\_18.45..sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 07LYL783\_18.45..dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 07LYL783\_18.45.: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74/fc7bd8219a866d8234ea?asset=fc7bd8219a866d8234eab64044d8e63531deeae18330f69bbb2d5cd672827e9f&view=thumb&v=5ad138e628bcbfaf)
+![ABB 07LYL783\_18.45.: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a4a0893a90d1d7981d139e4a8ba1ccca1fd6e52021dd639a3578b315683f4b48.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-07lyl783-18-45-dwg-2d-autocad-dwg-2000-6f648c6f74). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -106,7 +105,7 @@ Related GA references provide equipment context; a related category does not est
 - 07LYL783\_18.45..sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 07LYL783\_18.45..sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 07LYL783\_18.45..dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

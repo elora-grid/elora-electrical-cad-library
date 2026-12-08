@@ -26,25 +26,35 @@ Archive spans multiple parts; no assembly or product compatibility inferred.
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An inductor stores energy in a magnetic field and resists rapid changes in current. A reactor is an inductor selected for a power-system job.
 
-In a microgrid switchroom, a line reactor can help limit current changes at a motor-drive input.
+ac\_linereactors.zip is the original AutomationDirect archive. Its 238 indexed drawing/model members include Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P2-1PH.dwg, Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P2-1PH.pdf, Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P5-1PH.dwg. Open the unmodified archive for its complete contents. Match the member to AC Line Reactors (LR Series) CAD package before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+ac\_linereactors.zip is the original AutomationDirect archive. Its 238 indexed drawing/model members include Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P2-1PH.dwg, Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P2-1PH.pdf, Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P5-1PH.dwg. Open the unmodified archive for its complete contents. Match the member to AC Line Reactors (LR Series) CAD package before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match AutomationDirect AC Line Reactors (LR Series) CAD package and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AC Line Reactors (LR Series) CAD package?
+
+1 inspected original for AutomationDirect AC Line Reactors (LR Series) CAD package: ac\_linereactors.zip (ZIP).
+
+### Where did these AutomationDirect files come from?
+
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-This is AutomationDirect's AC Line Reactors (LR Series) CAD package collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The original filename is ac\_linereactors.zip.
+ac\_linereactors.zip is the original AutomationDirect archive. Its 238 indexed drawing/model members include Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P2-1PH.dwg, Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P2-1PH.pdf, Drives-Motors-Motion\\GS and Durapulse AC Drives\\AC Line Reactors\\LR-10P5-1PH.dwg. Open the unmodified archive for its complete contents. Match the member to AC Line Reactors (LR Series) CAD package before placing it.
 
 ## Equipment references and drawing guides
 
@@ -59,7 +69,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/ad-ac_linereactors)
 
 - ac\_linereactors.zip: public (official\_source); delivered format ZIP, contained formats DWG, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

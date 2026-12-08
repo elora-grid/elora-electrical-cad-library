@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: FPTS307896.DXF; FPTS307896.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307896.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307896.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Wiring Diagram: Reversing Starter without mechanical interlock unit, protected by Thermal Overload Relay reference
+## What the equipment does
 
-ABB Wiring Diagram: Reversing Starter without mechanical interlock unit, protected by Thermal Overload Relay: electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+An interlock prevents a specified action unless the required conditions are satisfied. Its mechanical or electrical arrangement determines what it supervises.
 
-Use FPTS307896.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use FPTS307896.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-Use FPTS307896.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use FPTS307896.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use FPTS307896.dxf (revision -) to insert the supplied editable drawing into your layout. Use FPTS307896.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Wiring Diagram: Reversing Starter without mechanical interlock unit, protected by Thermal Overload Relay reference for?
+- Match ABB Wiring Diagram: Reversing Starter without mechanical interlock unit, protected by Thermal Overload Relay and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: FPTS307896.dxf — -; FPTS307896.PDF — -. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Wiring Diagram: Reversing Starter without mechanical interlock unit, protected by Thermal Overload Relay?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Wiring Diagram: Reversing Starter without mechanical interlock unit, protected by Thermal Overload Relay: FPTS307896.dxf (DXF); FPTS307896.PDF (PDF).
 
-ABB reference FPTS307896.DXF; FPTS307896.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307896.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=FPTS307896.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTS307896.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use FPTS307896.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use FPTS307896.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use FPTS307896.dxf (revision -) to insert the supplied editable drawing into your layout. Use FPTS307896.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Wiring Diagram: Reversing Starter without mechanical interlock unit, protected by Thermal Overload Relay: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-reversing-starter-without-mechanical-interlock-unit-protected-by-thermal-ove-4eb1e61842/45c7aab7f9b87e154583?asset=8f829f9c318b81a3751863d1b7eaffbce71cc2c54a203bc59bc52b8056b7d1aa)
+![ABB Wiring Diagram: Reversing Starter without mechanical interlock unit, protected by Thermal Overload Relay: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/9604b9959b413139864df7419d08e15da4ef131e0febf26ac224c8f7da42700f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-reversing-starter-without-mechanical-interlock-unit-protected-by-thermal-ove-4eb1e61842). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - FPTS307896.dxf: public (official\_source); delivered format DXF, contained formats DXF.
 - FPTS307896.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -33,7 +33,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: B, A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC318063F0002.dxf (revision B) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OSM630-800 4M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-osm630-800-4m-4f0dafbd8e/abb-a684f32b3db77e3879f2?asset=c208bb5957159a49f926523b3e745e9ed154f96c197e4d432c0207052a214e37&view=thumb&v=6d827e977788fa2c)
+![ABB OSM630-800 4M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/80/808fdd36aa21389d2d4a5ff05d17d4e5d187a0b9dad903a3584dafedc15c6800.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-osm630-800-4m-4f0dafbd8e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC318063F0002.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OSM630-800\_4.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

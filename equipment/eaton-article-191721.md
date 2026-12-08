@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use dil\_m7\_15\_a\_xhir.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m7\_15\_a\_xhir.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use dil\_m7\_15\_a\_xhir.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m7\_15\_a\_xhir.stp. Use eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhi.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhi.dwg. Use eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhir.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhir.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 191721 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DILMS7-R23(24VDC) — Safety contactor, 380 V 400 V: 3 kW, 2 N/O, 3 NC, 24 V DC, DC operation, Screw terminals, With mirror contact, R-Type?
+
+3 inspected originals for Eaton DILMS7-R23(24VDC) — Safety contactor, 380 V 400 V: 3 kW, 2 N/O, 3 NC, 24 V DC, DC operation, Screw terminals, With mirror contact, R-Type: dil\_m7\_15\_a\_xhir.stp (STEP); eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhi.dwg (DWG); eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhir.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/7a86b27b-3684-4a27-b2f1-5d9499a38c30/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/7a86b27b-3684-4a27-b2f1-5d9499a38c30/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 191721. The files above belong to Eaton's DILMS7-R23(24VDC) — Safety contactor, 380 V 400 V: 3 kW, 2 N/O, 3 NC, 24 V DC, DC operation, Screw terminals, With mirror contact, R-Type resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use dil\_m7\_15\_a\_xhir.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m7\_15\_a\_xhir.stp. Use eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhi.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhi.dwg. Use eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhir.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhir.dwg.
 
 ## Preview
 
-![Eaton DILMS7-R23(24VDC) — Safety contactor, 380 V 400 V: 3 kW, 2 N/O, 3 NC, 24 V DC, DC operation, Screw terminals, With mirror contact, R-Type: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-191721/native-01714111bda99a7e06441cef-dwg?asset=01714111bda99a7e06441cef2b4746fd6a2a5373b08e109618e86b011db295d4)
+![Eaton DILMS7-R23(24VDC) — Safety contactor, 380 V 400 V: 3 kW, 2 N/O, 3 NC, 24 V DC, DC operation, Screw terminals, With mirror contact, R-Type: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/35/35f1bbd93fd17ac648d5de2119b79be765e04aeeef78c414f7ca2ffe067b427e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191721). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - dil\_m7\_15\_a\_xhir.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhi.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-iec-contactors-mcad-drawings-dil-m7-15-a-xhir.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

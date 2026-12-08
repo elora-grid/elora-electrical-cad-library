@@ -31,36 +31,40 @@ Manufacturer reference lmr-122d-data-sheet-4921240220-uk.pdf; lmr-122d-datenblat
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: lmr-122d-data-sheet-4921240220-uk.pdf; lmr-122d-datenblatt-4921240221-de.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip; lmr-122d-fiche-technique-4921240222-fr.pdf ([source](https://www.deif.com/documentation/lmr-122d/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the LMR-122D reference
+## What the equipment does
 
-DEIF LMR-122D: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference lmr-122d-data-sheet-4921240220-uk.pdf; lmr-122d-datenblatt-4921240221-de.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip.
+A measuring instrument turns a quantity such as current, voltage or power into a reading or signal that people and control systems can use.
 
-Use lmr-122d-data-sheet-4921240220-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5 for the dimension or mounting references identified in the document.
+Use lmr-122d-data-sheet-4921240220-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use lmr-122d-data-sheet-4921240220-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5 for the dimension or mounting references identified in the document. Use lmr-122d-datenblatt-4921240221-de.pdf to read the original manufacturer sheet and its annotations. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use lmr-122d-fiche-technique-4921240222-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 5 for the dimension or mounting references identified in the document.
+Use lmr-122d-data-sheet-4921240220-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use lmr-122d-datenblatt-4921240221-de.pdf to read the original sheet, including its annotations and any marked dimensions. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to LMR-122D before placing it. Use lmr-122d-fiche-technique-4921240222-fr.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the LMR-122D reference for?
+- Match DEIF LMR-122D and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for LMR-122D?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF LMR-122D: lmr-122d-data-sheet-4921240220-uk.pdf (PDF); lmr-122d-datenblatt-4921240221-de.pdf (PDF); epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip (ZIP); lmr-122d-fiche-technique-4921240222-fr.pdf (PDF).
 
-DEIF reference lmr-122d-data-sheet-4921240220-uk.pdf; lmr-122d-datenblatt-4921240221-de.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/lmr-122d/)
+DEIF supplied the original files through https://www.deif.com/documentation/lmr-122d/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/lmr-122d/)
 
 ## Choosing a file
 
-Use lmr-122d-data-sheet-4921240220-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5 for the dimension or mounting references identified in the document. Use lmr-122d-datenblatt-4921240221-de.pdf to read the original manufacturer sheet and its annotations. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use lmr-122d-fiche-technique-4921240222-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 5 for the dimension or mounting references identified in the document.
+Use lmr-122d-data-sheet-4921240220-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use lmr-122d-datenblatt-4921240221-de.pdf to read the original sheet, including its annotations and any marked dimensions. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to LMR-122D before placing it. Use lmr-122d-fiche-technique-4921240222-fr.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - lmr-122d-datenblatt-4921240221-de.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - lmr-122d-fiche-technique-4921240222-fr.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

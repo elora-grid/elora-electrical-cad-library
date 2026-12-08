@@ -33,7 +33,7 @@ Tesys D Contactor D115 3P With Aux EN
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -78,7 +78,7 @@ Use LC1D11500P5\_2D Right Side View.dxf (revision 01) to insert the supplied edi
 
 ## Preview
 
-![Schneider Electric Tesys D Contactor D115 3P With Aux: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db/se-a14fd27de5098f02334e?asset=53c5d1708374177a9b908d05e7ebd99d4e5cae64908dc462c072d0b2b98c6f0f&view=thumb&v=fe672251da933626)
+![Schneider Electric Tesys D Contactor D115 3P With Aux: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2e/2efc787222033e51c3dc74f42c901bb9fc74aa0f76f83588910514e3ac9696ae.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-contactor-d115-3p-with-aux-d0595df1db). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1D11500P5\_2D Right Side View.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - horus\_3p\_wo\_aux.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

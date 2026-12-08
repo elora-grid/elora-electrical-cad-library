@@ -30,7 +30,7 @@ Original STEP 3D geometry for OHBS3; ABB document OHBS3.STP
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OHBS3; ABB document OHBS3.STP
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OHBS3 in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 16.0 × 38.5 × 18.0 mm along its own X, Y and Z axes.
+Use OHBS3.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OHBS3.stp for OHBS3. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OHBS3.STP revision A when checking a replacement.
+Use OHBS3.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OHBS3”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OHBS3.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 16.0 × 38.5 × 18.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OHBS3 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OHBS3.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OHBS3?
+### Which original files are supplied for OHBS3?
 
-The acquired file is OHBS3.stp, document OHBS3.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OHBS3: OHBS3.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 16.0 × 38.5 × 18.0 mm along its own X, Y and Z axes. Use the installation requirements for OHBS3 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OHBS3.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OHBS3.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OHBS3.stp for OHBS3. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OHBS3.STP revision A when checking a replacement.
+Use OHBS3.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OHBS3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ohbs3-fb90318c/original?asset=8e7ea41501b4621791c158c002e264227c6676a98d4b5f1b0ae8eb21dc0b550a&view=thumb&v=2e9c1279663940da)
+![ABB OHBS3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d7/d78ddc8561a58a5fe5a41174cfdf21e334f886bd1962b9099e83dc4ea65b334b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ohbs3-fb90318c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ohbs3-fb90318c)
 
 - OHBS3.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

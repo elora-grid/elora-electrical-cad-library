@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1924740000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1924740000\_back.DXF, 1924740000\_bottom.DXF, 1924740000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1924740000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1924740000\_back.DXF, 1924740000\_bottom.DXF, 1924740000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection before placing it. 1924740000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1924740000\_back.DWG, 1924740000\_bottom.DWG, 1924740000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection before placing it. Use 1924740000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1924740000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1924740000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection?
+
+3 inspected originals for Weidmüller BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection: 1924740000\_DXF.zip (ZIP); 1924740000\_DWG.zip (ZIP); 1924740000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/buz-10-16hp05180sf-ag-bk-bx/p/1924740000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/buz-10-16hp05180sf-ag-bk-bx/p/1924740000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1924740000. The files above belong to Weidmüller's BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1924740000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1924740000\_back.DXF, 1924740000\_bottom.DXF, 1924740000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection before placing it. 1924740000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1924740000\_back.DWG, 1924740000\_bottom.DWG, 1924740000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection before placing it. Use 1924740000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1924740000.stp.
 
 ## Preview
 
-![Weidmüller BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1924740000/native-76757f6d83ae2455791c3d9b-zip?asset=6cbf1c0e1861c1a75cfe5a801540e609de1ac7f4fdecb2d32c8af0393c1182f7)
+![Weidmüller BUZ 10.16HP/05/180SF AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 5, Clamping yoke connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/21/211eaf87f345ee2d3d01e4ba5269e06bfeadc07058d8e7ed5b7fc9fbf5bbb6c0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1924740000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1924740000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1924740000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1924740000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

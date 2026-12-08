@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB RG SWBD Frame 40X 55 Offset 2S - IF4055F4A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-rg-swbd-frame-40x-55-offset-2s-if4055f4a-f686e3b599/abb-3b89fd6430676abe2fd7?asset=214660a4616f43119f6bee118c35978969dd35f1e1e127b4d867d41d27a66ab2&view=thumb&v=c5c24d40b2b0982d)
+![ABB RG SWBD Frame 40X 55 Offset 2S - IF4055F4A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/50/508d93e7005de755d9ebe199aa875788b174178c21112e22eb1effe949f04ef4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-rg-swbd-frame-40x-55-offset-2s-if4055f4a-f686e3b599). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-rg-swbd-frame-40x-55-offset-2s-if4055f4a-f686e3b599)
 
 - 1SQC900739D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

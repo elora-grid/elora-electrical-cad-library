@@ -31,7 +31,7 @@ Use the manufacturer configuration named 4C Series Relay Interface Module.
 - Available previews: 13 drawing previews; 5 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Finder-4C-Series-Relay-Interface-Module-DXF-2D-CAD-Block.zip is the original NHP
 
 ## Preview
 
-![Finder 4C Series Relay Interface Module: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-finder-4c-series-relay-interface-module-057422b51b/nhp-188145?asset=ce50c34ce9dec09bf1c9e674cf172f708262825ff3a78c7c793af8733fecc511&view=thumb&v=19d86605a8949542)
+![Finder 4C Series Relay Interface Module: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dc/dc18734443d2f55fd7961d8fdbda48c58348cb2bb57c75c5ce9400d6db3d58a7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-finder-4c-series-relay-interface-module-057422b51b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Finder-4C-Series-Relay-Interface-Module-DXF-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - Finder-4C-Series-Relay-Interface-Module-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

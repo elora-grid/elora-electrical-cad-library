@@ -31,7 +31,7 @@ Use the manufacturer configuration named Three-Phase Undervoltage control relay 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0001774\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Three-Phase Undervoltage control relay 200…240Vac, 2 C/O: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212/se-6196018b4864736ca302?asset=0adbf081e68da58357443fad2b9b1cbe57df88d8deee0cd30d4d2eb3d1d8054e&view=thumb&v=2a1f974797634fae)
+![Schneider Electric Three-Phase Undervoltage control relay 200…240Vac, 2 C/O: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/99/99600059c1cbcb047c01d04b6515d4aa5212b29caaab76abba86209ac3bb8d21.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-three-phase-undervoltage-control-relay-200-240vac-2-c-o-f40d5b9212). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001774\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0001774\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

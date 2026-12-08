@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use pkzm4\_xc54\_2.stp to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Eaton PKZM4-XC55/2 — Top hat rail adapter plate, insulated material, B=55mm, for motor starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-101054/native-8f52c5842621b85061b8ae51-dwg?asset=8f52c5842621b85061b8ae51c18de0f3a2b59a1c293867f3527ab351b1b8a72d)
+![Eaton PKZM4-XC55/2 — Top hat rail adapter plate, insulated material, B=55mm, for motor starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/96c7fbedb035fa092d9bc647d99d7b9679c0c8b2386e9e09baad231872b9c1d9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101054). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - pkzm4\_xc54\_2.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessories-mcad-drawings-pkzm4-xc54-2.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

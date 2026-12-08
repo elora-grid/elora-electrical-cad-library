@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT PLM Glazed door for PLM108T w/
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYDPLM108TG\_2D-front.dxf (revision 1.0) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric PanelSeT PLM Glazed door for PLM108T w/ lock. System: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-plm-glazed-door-for-plm108t-w-lock-system-dd04f35980/se-34e5de275923d65de968?asset=b356e02b224388d55a292f722615920c712f302720ac66ac6e56cb0a881a2af5&view=thumb&v=3120a4f39aae7355)
+![Schneider Electric PanelSeT PLM Glazed door for PLM108T w/ lock. System: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/47/47584600249bfd9eb94d9b1c1ead3bd107b762848a3104d406af47a4028298fd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-plm-glazed-door-for-plm108t-w-lock-system-dd04f35980). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYDPLM108TG\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYDPLM108TG\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

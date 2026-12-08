@@ -32,7 +32,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,7 +48,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use 1SDH001252R0312.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0312.stp.
 
-Use 1SDH001252R0312.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0312.stp.
+Use 1SDH001252R0312.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0312.stp. Use 1SDH001252R0312.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -56,11 +56,11 @@ Use 1SDH001252R0312.stp (revision A) to place the original solid geometry in you
 - Match the recorded manufacturer configuration: 3D Drawing Emax 2
 - The supplied model has approximate X × Y × Z bounds of 30.1 × 64.2 × 36.8 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001252R0312.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001252R0312.stp — A; 1SDH001252R0312.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for YC E1.2...E6.2?
 
-1 inspected original for ABB YC E1.2...E6.2: 1SDH001252R0312.stp (STEP). The manufacturer describes this configuration as 3D Drawing Emax 2.
+2 inspected originals for ABB YC E1.2...E6.2: 1SDH001252R0312.stp (STEP); 1SDH001252R0312.dxf (DXF). The manufacturer describes this configuration as 3D Drawing Emax 2.
 
 ### Where did these ABB files come from?
 
@@ -70,11 +70,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001252R0312.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0312.stp.
+Use 1SDH001252R0312.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0312.stp. Use 1SDH001252R0312.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB YC E1.2...E6.2: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-yc-e1-2-e6-2-405930bc3b/abb-18fc026491d016f18d32?asset=c5e6929dfa38d49539bad879d81e89e64617761a356cd24c52d3a57e1e9f20a4&view=thumb&v=ef9ea256f59b9008)
+![ABB YC E1.2...E6.2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4f/4f5d350101b4d8ec38d49f3213bfdc51b0cb9850b8f8010ff8b04e6499722e0c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-yc-e1-2-e6-2-405930bc3b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0312.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1SDH001252R0312.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

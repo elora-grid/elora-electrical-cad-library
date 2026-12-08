@@ -32,7 +32,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -47,23 +47,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A solar charge controller controls power flowing from solar panels into a battery. Maximum power point tracking, or MPPT, adjusts the operating point to collect available solar power.
 
-In a microgrid, an MPPT controller charges a DC battery from a solar array as sunlight changes during the day.
+Use BlueSolar & SmartSolar MPPT 100/20 3D model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use BlueSolar & SmartSolar MPPT 100/20 3D model to place the original solid geometry in your 3D assembly. Use BlueSolar & SmartSolar MPPT 100/20 dimension drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy SCC110020160R and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SCC110020160R — SmartSolar MPPT 100/20?
+
+2 inspected originals for Victron Energy SCC110020160R — SmartSolar MPPT 100/20: BlueSolar & SmartSolar MPPT 100/20 3D model (STEP); BlueSolar & SmartSolar MPPT 100/20 dimension drawing (PDF).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/solar-charge-controllers/smartsolar-mppt-75-10-75-15-100-15-100-20. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/solar-charge-controllers/smartsolar-mppt-75-10-75-15-100-15-100-20)
 
 ## Choosing a file
 
-Start with SCC110020160R. The files above belong to Victron Energy's SCC110020160R — SmartSolar MPPT 100/20 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, PDF. The individual filenames above distinguish the supplied variants.
+Use BlueSolar & SmartSolar MPPT 100/20 3D model to place the original solid geometry in your 3D assembly. Use BlueSolar & SmartSolar MPPT 100/20 dimension drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Victron Energy SCC110020160R — SmartSolar MPPT 100/20: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-article-scc110020160r/native-41159e8ca691008a97b834f3-step?asset=41159e8ca691008a97b834f32cf7f9203ae485dad3fa3b78532ad7894dcfd361&view=thumb&v=f72be0ab28927302)
+![Victron Energy SCC110020160R — SmartSolar MPPT 100/20: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/361df916b6345d1cf49870399291dee8c039d3c06c12349619c450073c81246f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/victron-energy-article-scc110020160r). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - BlueSolar & SmartSolar MPPT 100/20 3D model: public (public\_original); delivered format STEP, contained formats STEP.
 - BlueSolar & SmartSolar MPPT 100/20 dimension drawing: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

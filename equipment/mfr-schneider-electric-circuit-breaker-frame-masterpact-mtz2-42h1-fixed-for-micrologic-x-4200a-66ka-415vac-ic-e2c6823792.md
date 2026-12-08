@@ -32,7 +32,7 @@ Use the manufacturer configuration named Circuit breaker frame, MasterPact MTZ2 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use LV849092\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Circuit breaker frame, MasterPact MTZ2 42H1 fixed for MicroLogic X, 4200A, 66kA/415VAC; (Icu), 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-fixed-for-micrologic-x-4200a-66ka-415vac-ic-e2c6823792/se-a7337f773f88dac4f086?asset=f87ef682c6c8b392d85dd8459122c5e6c49f266aa475eb4041c0edbdeeebbdb7&view=thumb&v=a01d10303f565e5b)
+![Schneider Electric Circuit breaker frame, MasterPact MTZ2 42H1 fixed for MicroLogic X, 4200A, 66kA/415VAC; (Icu), 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0d/0d71b8e80bef74825e0b08de0f2d916fd2df59d2cc6288bd35bfe09f1dd48a43.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-circuit-breaker-frame-masterpact-mtz2-42h1-fixed-for-micrologic-x-4200a-66ka-415vac-ic-e2c6823792). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LV849092\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - LV849092\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -26,41 +26,35 @@ This set uses the exact filename stem BTS-125\_125-4P3P. Its views are stored in
 - Available previews: 3 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A transfer arrangement changes which supply feeds a load. Its controls and interlocks determine how the change between sources is made.
 
-When updating a panel drawing for BTS-125 125-4P3P, insert the front DWG for the panel elevation, then compare the bottom and top views before locating the terminal connections. Retain the original filenames in the drawing register so a later revision can be matched to this set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/BTS/BTS-125\_125-4P3P-Bottom.dwg inside it to insert the supplied editable drawing into your layout.
 
-This set uses the exact filename stem BTS-125\_125-4P3P. Its views are stored in Tembreak 1/BTS. Keep these views together when coordinating the breaker outline and its terminal orientation; a different pole or connection suffix identifies a different drawing set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/BTS/BTS-125\_125-4P3P-Bottom.dwg inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/BTS/BTS-125\_125-4P3P-Front.dwg inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/BTS/BTS-125\_125-4P3P-Top.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the BTS-125 125-4P3P filename stem and all connection suffixes to the existing equipment.
-- Use the bottom, front, top views from this set together; do not substitute a similarly numbered frame.
-- Locate the drawings under Tembreak 1/BTS after extracting the original ZIP.
-- Treat this as a legacy drawing resource; confirm replacement equipment and accessory compatibility separately with NHP.
+- Match Terasaki Terasaki BTS-125 125-4P3P legacy CAD drawing set and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Which views are provided for BTS-125 125-4P3P?
+### Which original files are supplied for Terasaki BTS-125 125-4P3P legacy CAD drawing set?
 
-The original archive lists 3 matching DWG files: BTS-125\_125-4P3P-Bottom.dwg, BTS-125\_125-4P3P-Front.dwg, BTS-125\_125-4P3P-Top.dwg. They are consolidated on this page as one drawing set.
+3 inspected originals for Terasaki Terasaki BTS-125 125-4P3P legacy CAD drawing set: Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP).
 
-### Is this a current-product selection guide?
+### Where did these Terasaki files come from?
 
-This is the archived TemBreak 1 drawing collection. Use it to identify geometry for legacy equipment. The source product page is evidence for the collection, rather than a specification covering every filename in the archive.
-
-### Where do I find these BTS-125 125-4P3P drawings after downloading?
-
-Download the original NHP ZIP and extract it. Open the Tembreak 1/BTS folder and match the full filenames shown in the file list above.
+NHP Electrical Engineering Products supplied the original files through https://www.nhp.com.au/product/tl1250ne12503fc. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Terasaki official source](https://www.nhp.com.au/product/tl1250ne12503fc)
 
 ## Choosing a file
 
-This set uses the exact filename stem BTS-125\_125-4P3P. Its views are stored in Tembreak 1/BTS. Keep these views together when coordinating the breaker outline and its terminal orientation; a different pole or connection suffix identifies a different drawing set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/BTS/BTS-125\_125-4P3P-Bottom.dwg inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/BTS/BTS-125\_125-4P3P-Front.dwg inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/BTS/BTS-125\_125-4P3P-Top.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -72,7 +66,7 @@ This set uses the exact filename stem BTS-125\_125-4P3P. Its views are stored in
 
 ## Preview
 
-![Terasaki Terasaki BTS-125 125-4P3P legacy CAD drawing set: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/drawing-bts-125-125-4p3p-bottom-fcca847575bc/cad-bts-125-125-4p3p-bottom-dwg-8b586572c8b8c8?asset=808db46540920fe08e3f8aceffe833eb36a10d19c5666501ede41fddd5573263)
+![Terasaki Terasaki BTS-125 125-4P3P legacy CAD drawing set: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/83/839c03bd5e4aac191d71aa82579a0ee426ad11c4ddc5cc40717fcd6a7f0ed399.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-bts-125-125-4p3p-bottom-fcca847575bc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,32 +79,6 @@ This set uses the exact filename stem BTS-125\_125-4P3P. Its views are stored in
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Tembreak 1/BTS/BTS-125\_125-4P3P-Bottom.dwg
-
-- Format: DWG
-- Original bytes: 35630
-- Original SHA-256: 808db46540920fe08e3f8aceffe833eb36a10d19c5666501ede41fddd5573263
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
-### Tembreak 1/BTS/BTS-125\_125-4P3P-Front.dwg
-
-- Format: DWG
-- Original bytes: 47313
-- Original SHA-256: 535a232b30d2c7fb2fd859eaad97c41a0494b557e493629b7a704dd94912f7b6
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
-### Tembreak 1/BTS/BTS-125\_125-4P3P-Top.dwg
-
-- Format: DWG
-- Original bytes: 35410
-- Original SHA-256: 0034c9e2cdefdd806cc87eefb85cdcac2832671aae681cee8644d154dcb3227f
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-bts-125-125-4p3p-bottom-fcca847575bc)
@@ -118,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

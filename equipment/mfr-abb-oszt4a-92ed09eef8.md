@@ -32,7 +32,7 @@ stp-file, OSZT4A, 1SCA106536R1001, INTERLOCK
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OSZT4A.STP.stp (revision A) to place the original solid geometry in your 3D 
 
 ## Preview
 
-![ABB OSZT4A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oszt4a-92ed09eef8/abb-4729c7ca76a3487aba06?asset=ade7c67b0f8ee90926a78dac3f9883e1992f458add2e9dff526dedc91770fc5e&view=thumb&v=3dcf8491721ab47a)
+![ABB OSZT4A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8c/8cd7e801a11c7fc48d0405cee887528f4799e25e3c6ba49279045694fe1157d6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oszt4a-92ed09eef8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oszt4a-92ed09eef8)
 
 - OSZT4A.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

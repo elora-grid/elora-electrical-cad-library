@@ -31,7 +31,7 @@ Use the manufacturer configuration named 800F 6PM ASM.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-800F-6PM-ASM-STEP-3D-CAD-Block.zip is the original NHP Electrical 
 
 ## Preview
 
-![Allen-Bradley 800F 6PM ASM: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-800f-6pm-asm-5bddd8c3a0/nhp-192054?asset=7f68efa771bcc4d55872a4729a2d9aacdb334330d1e351ca7262c080e5458291&view=thumb&v=380d7dd8f33d3562)
+![Allen-Bradley 800F 6PM ASM: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/98/98bb3941ce8448dc461ed284440d07643a0774f98534b24440f9fd82f4cdfe2b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-800f-6pm-asm-5bddd8c3a0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-800f-6pm-asm-5bddd8c3a0)
 
 - Allen-Bradley-800F-6PM-ASM-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

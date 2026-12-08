@@ -31,7 +31,7 @@ Use the manufacturer configuration named Sounder 24VDC, Voice, USB, MP3/WAV.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use XVB7C9V\_2D-front.dxf (revision 1.0) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric Sounder 24VDC, Voice, USB, MP3/WAV: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc/se-a95323ec43e4ceedd056?asset=8bd4d8cf02ca196929c243477d1ef01e9c01116537245b2a8ca65d237adc0e59&view=thumb&v=891b565e2006124b)
+![Schneider Electric Sounder 24VDC, Voice, USB, MP3/WAV: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1b/1b1040fe85d243d9a5e0466c73a801237a53c6377a869908753f07de35255da0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-sounder-24vdc-voice-usb-mp3-wav-efbc320ddc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - XVB7C9V\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - XVB7C9V\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

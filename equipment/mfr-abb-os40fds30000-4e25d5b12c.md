@@ -33,7 +33,7 @@ stp-file, OS40FDS30000, 1SCA108942R1001, OS40FDS30000-2, 1SCA108945R1001, SWITCH
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OS40FDS30000.STP.stp (revision A) to place the original solid geometry in yo
 
 ## Preview
 
-![ABB OS40FDS30000: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os40fds30000-4e25d5b12c/abb-d31897280e9dc812735a?asset=8100fddd60979c86768cc4bb385140f5556d33c5906855b388009cd8fd8ba661&view=thumb&v=0fbb5c949197014d)
+![ABB OS40FDS30000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/621e2da8b4f86a4932a629807e1a3b0e3967fab1841f235c0a29e559942ff6ce.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os40fds30000-4e25d5b12c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os40fds30000-4e25d5b12c)
 
 - OS40FDS30000.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

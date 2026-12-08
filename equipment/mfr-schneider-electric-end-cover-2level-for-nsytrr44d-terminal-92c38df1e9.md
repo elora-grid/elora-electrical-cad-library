@@ -31,7 +31,7 @@ Use the manufacturer configuration named End Cover 2Level for NSYTRR44D terminal
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010368\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric End Cover 2Level for NSYTRR44D terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9/se-bcb44c3266c235ed0d79?asset=ae17514fdb944fb190a9429ce030700c77f4e640d2cd19dc0389f4d949643a58&view=thumb&v=c51a7ded194d8994)
+![Schneider Electric End Cover 2Level for NSYTRR44D terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d4/d4efac5fe3b6077659d48fd4b9206500655b6a521709cde4ae7d3c7decebbb25.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-end-cover-2level-for-nsytrr44d-terminal-92c38df1e9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010368\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010368\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

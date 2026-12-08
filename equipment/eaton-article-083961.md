@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use t0\_2\_ea.stp to place the original solid geometry in your 3D assembly. The 
 
 ## Preview
 
-![Eaton T0-2-15679/EA/SVB-SW — Main switch, T0, 20 A, flush mounting, 2 contact unit(s), 3 pole, 1 N/O, STOP function, black rotary handle and locking ring: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-083961/native-64993e3c53b6a0f05665a6bc-dwg?asset=64993e3c53b6a0f05665a6bc1b27d94a5629896d0567d8cc60cce6951fee1654)
+![Eaton T0-2-15679/EA/SVB-SW — Main switch, T0, 20 A, flush mounting, 2 contact unit(s), 3 pole, 1 N/O, STOP function, black rotary handle and locking ring: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d3/d3dcfd649c029bdb8a3355ca8863d3c3d988321fe0f9047230c42575883b9333.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-083961). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - t0\_2\_ea.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-enclosed-rotary-disconnects-mcad-drawings-t0-2-ea.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

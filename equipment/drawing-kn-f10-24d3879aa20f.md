@@ -26,42 +26,35 @@ The acquired source archive contains Other PLC Products/Konnect-It/KN-F10.dwg, a
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A fused terminal combines a wire connection point with a fuse holder so a branch circuit can be connected and protected in one assembly.
 
-For example, in a control-power marshalling strip with individually protected circuits, use the KN-F10 reference to coordinate fuse access, conductor approach and terminal identification. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-F10.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Other PLC Products/Konnect-It/KN-F10.dwg, a 141,741-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A terminal drawing does not establish the circuit connection or the current permitted for a complete terminal strip. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-F10.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-F10-DCH.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that KN-F10 is the intended drawing identity for the selected fuse terminal.
-- Check native drawing units and import scale before taking any dimensions.
-- Check conductor approach, screwdriver access and identification space before fixing the next device.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect KN-F10 fuse terminal component and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the KN-F10 file identify?
+### Which original files are supplied for KN-F10 fuse terminal component?
 
-It identifies the named fuse terminal drawing in the official Konnect-It DIN-Rail Terminal Blocks archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+2 inspected originals for AutomationDirect KN-F10 fuse terminal component: konnect.zip (ZIP); konnect.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-A terminal drawing does not establish the circuit connection or the current permitted for a complete terminal strip. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains Other PLC Products/Konnect-It/KN-F10.dwg, a 141,741-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A terminal drawing does not establish the circuit connection or the current permitted for a complete terminal strip. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-F10.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-F10-DCH.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -80,31 +73,13 @@ The acquired source archive contains Other PLC Products/Konnect-It/KN-F10.dwg, a
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Other PLC Products/Konnect-It/KN-F10.dwg
-
-- Format: DWG
-- Original bytes: 141741
-- Original SHA-256: 365dc366363ba7c50b5480d65b3c9c1886d5b6a58f818d4892b528e457bc1f8b
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
-### Other PLC Products/Konnect-It/KN-F10-DCH.dwg
-
-- Format: DWG
-- Original bytes: 143220
-- Original SHA-256: ef65785effa6c72871fcfef576084bb15d6c03496c8cf31f359c6db0d92d2fe7
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-kn-f10-24d3879aa20f)
 
 - konnect.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - konnect.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

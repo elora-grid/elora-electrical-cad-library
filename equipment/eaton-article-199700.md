@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An operator screen lets a person see equipment status, measurements and alarms, and use the controls provided by the system.
 
-In a switchroom, the screen can show which feeders are running and identify the equipment associated with an alarm.
+Use xp\_503\_21.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified xp\_503\_21.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use xp\_503\_21.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified xp\_503\_21.stp. Use eaton-industrial-and-panel-pc-mcad-drawings-xp-503-21.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-industrial-and-panel-pc-mcad-drawings-xp-503-21.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 199700 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XP-503-21-A10-A00-2B — Panel PC, Capacitive multitouch (PCT), 21.5", 2 x Ethernet, 2 x USB 3.0, 1 x RS232, 1 x RS485, Windows 10, Galileo Runtime License?
+
+2 inspected originals for Eaton XP-503-21-A10-A00-2B — Panel PC, Capacitive multitouch (PCT), 21.5", 2 x Ethernet, 2 x USB 3.0, 1 x RS232, 1 x RS485, Windows 10, Galileo Runtime License: xp\_503\_21.stp (STEP); eaton-industrial-and-panel-pc-mcad-drawings-xp-503-21.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 199700. The files above belong to Eaton's XP-503-21-A10-A00-2B — Panel PC, Capacitive multitouch (PCT), 21.5", 2 x Ethernet, 2 x USB 3.0, 1 x RS232, 1 x RS485, Windows 10, Galileo Runtime License resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use xp\_503\_21.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified xp\_503\_21.stp. Use eaton-industrial-and-panel-pc-mcad-drawings-xp-503-21.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-industrial-and-panel-pc-mcad-drawings-xp-503-21.dwg.
 
 ## Preview
 
-![Eaton XP-503-21-A10-A00-2B — Panel PC, Capacitive multitouch (PCT), 21.5", 2 x Ethernet, 2 x USB 3.0, 1 x RS232, 1 x RS485, Windows 10, Galileo Runtime License: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-199700/native-7d0d03572835c5ffb73587fe-dwg?asset=7d0d03572835c5ffb73587feafed1247736faab6207c382ee44c88acdeb3cb9d)
+![Eaton XP-503-21-A10-A00-2B — Panel PC, Capacitive multitouch (PCT), 21.5", 2 x Ethernet, 2 x USB 3.0, 1 x RS232, 1 x RS485, Windows 10, Galileo Runtime License: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/20a82921f6678fa09a618e7dc64f97eee48d3871d1b09d30635dfdfd37b71f62.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199700). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - xp\_503\_21.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-industrial-and-panel-pc-mcad-drawings-xp-503-21.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

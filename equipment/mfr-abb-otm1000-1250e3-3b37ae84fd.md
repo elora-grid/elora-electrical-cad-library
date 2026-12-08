@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 1SCC303474F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OTM1000-1250E3: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-otm1000-1250e3-3b37ae84fd/native-e8955427bd86140a5ba1ad27-dxf?asset=e8955427bd86140a5ba1ad27a16a73e139c93b0497408ce07f512b907d04a112)
+![ABB OTM1000-1250E3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0e6c4c1a525780b889e1e7f9c8db65aa21c52296f37352c310021404b9d6715b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm1000-1250e3-3b37ae84fd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC303474F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OTM1000-1250E3.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

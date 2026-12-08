@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-At a substation cable interface, it can help limit a transient voltage reaching connected equipment.
+Use rcdile.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified rcdile.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use rcdile.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified rcdile.stp. Use rcdile.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified rcdile.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 230265 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VGDILE48-C — Varistor suppressor, 48VAC, for DILE, spring clamp connection?
+
+2 inspected originals for Eaton VGDILE48-C — Varistor suppressor, 48VAC, for DILE, spring clamp connection: rcdile.stp (STEP); rcdile.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/047c8e91-0706-4df1-8518-a34474a8b022/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/047c8e91-0706-4df1-8518-a34474a8b022/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 230265. The files above belong to Eaton's VGDILE48-C — Varistor suppressor, 48VAC, for DILE, spring clamp connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use rcdile.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified rcdile.stp. Use rcdile.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified rcdile.dwg.
 
 ## Preview
 
-![Eaton VGDILE48-C — Varistor suppressor, 48VAC, for DILE, spring clamp connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-230265/native-7495266d02398fa40ca3b622-dwg?asset=7495266d02398fa40ca3b6222176a80cb67f27bba57f929b28b3ec3f95e2f08e)
+![Eaton VGDILE48-C — Varistor suppressor, 48VAC, for DILE, spring clamp connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/81a72a083fb5c5567a3eb95d2e8a66a85742958940852441691497aad6f6a53f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-230265). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - rcdile.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - rcdile.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

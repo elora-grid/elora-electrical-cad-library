@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A conductor mark tells the reader something about the physical or electrical connection, such as a paired cable arrangement or an overhead route.
 
-On a substation communication drawing, a twisted-pair mark identifies a pair of conductors that must be treated as the specified cable pair.
+Use 2540960000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2540960000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2540960000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2540960000.stp. 2540960000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540960000\_back.DXF, 2540960000\_bottom.DXF, 2540960000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0 before placing it. 2540960000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540960000\_back.DWG, 2540960000\_bottom.DWG, 2540960000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2540960000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0?
+
+3 inspected originals for Weidmüller APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0: 2540960000.stp (STEP); 2540960000\_DXF.zip (ZIP); 2540960000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/apgpc-4/p/2540960000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/apgpc-4/p/2540960000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2540960000. The files above belong to Weidmüller's APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2540960000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2540960000.stp. 2540960000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540960000\_back.DXF, 2540960000\_bottom.DXF, 2540960000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0 before placing it. 2540960000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540960000\_back.DWG, 2540960000\_bottom.DWG, 2540960000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0 before placing it.
 
 ## Preview
 
-![Weidmüller APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2540960000/native-2ca7774c97e2001e5530aaf3-zip?asset=8d84ffadc583f89c2e02ae2416f3cdfeb154b3e8ea218986311a61adb177b42c)
+![Weidmüller APGPC 4 — Terminal (not overhead line, accessories) / Terminal cover, orange, Wemid, Height: 14.8 mm, Width: 5.8 mm, Depth: 17.9 mm, V-0: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c371c60f8db0a49c951a009dd6af2a1262cb5c73df982fd93f85725bbba8563.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2540960000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2540960000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2540960000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2540960000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

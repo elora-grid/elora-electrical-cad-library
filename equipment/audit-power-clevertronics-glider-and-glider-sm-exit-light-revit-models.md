@@ -26,29 +26,39 @@ Use exact hardware/configuration/revision. Regional voltage alone does not estab
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A lamp provides illumination or a visible indication. An indicator lamp shows a control state; an inspection light helps someone see equipment.
 
-In a switchroom, a panel lamp can show that a feeder is running while a separate panel light illuminates the wiring compartment.
+Use Clevertronics\_GLIDER\_AUA03510120001.rfa to open the manufacturer package and select its exact named drawing.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Clevertronics\_GLIDER\_AUA03510120001.rfa to open the manufacturer package and select its exact named drawing. Use Clevertronics\_GLIDER-SM\_AUA03510130001.rfa to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Clevertronics Glider and Glider-SM exit-light Revit models and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Glider and Glider-SM exit-light Revit models?
+
+2 inspected originals for Clevertronics Glider and Glider-SM exit-light Revit models: Clevertronics\_GLIDER\_AUA03510120001.rfa (RFA); Clevertronics\_GLIDER-SM\_AUA03510130001.rfa (RFA).
+
+### Where did these Clevertronics files come from?
+
+Clevertronics supplied the original files through https://clevertronics.com.au/exit-lights/glider. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Clevertronics official source](https://clevertronics.com.au/exit-lights/glider)
 
 ## Choosing a file
 
-This is Clevertronics's Glider and Glider-SM exit-light Revit models collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: RFA. The individual filenames above distinguish the supplied variants.
+Use Clevertronics\_GLIDER\_AUA03510120001.rfa to open the manufacturer package and select its exact named drawing. Use Clevertronics\_GLIDER-SM\_AUA03510130001.rfa to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Clevertronics Glider and Glider-SM exit-light Revit models: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models-clevertronics-glider-aua03510120001-rfa?asset=5617db47bc8ac295ba1d33f1eda23748df711181926ce770ba501948daa84d0f)
+![Clevertronics Glider and Glider-SM exit-light Revit models: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/07/07c9a9f99056faf07dc660a3de9511d0f16b480e37450a13060ad0954652473c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/audit-power-clevertronics-glider-and-glider-sm-exit-light-revit-models). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -66,7 +76,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Clevertronics\_GLIDER\_AUA03510120001.rfa: public (public\_original); delivered format RFA, contained formats RFA.
 - Clevertronics\_GLIDER-SM\_AUA03510130001.rfa: public (public\_original); delivered format RFA, contained formats RFA.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

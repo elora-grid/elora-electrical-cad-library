@@ -33,7 +33,7 @@ The supplied configuration is “42LYE339\_27.69”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “42LYE339\_27.69”. Keep those frame, mounting 
 - Manufacturer reference: 42LYE339\_27.69; 42LYE339 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=A))
 
-## Using the 42LYE339\_27.69 reference
+## What the equipment does
 
-ABB 42LYE339\_27.69: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 42LYE339\_27.69; 42LYE339.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 42LYE339\_27.69.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 42LYE339\_27.69.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 42LYE339\_27.69.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 42LYE339.pdf revision A to read the original manufacturer sheet and its annotations. Use 42LYE339\_27.69.step revision A for the supplied solid assembly in your 3D layout. 42LYE339\_27.69.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 42LYE339\_27.69.sat is the manufacturer’s ACIS SAT solid file for “42LYE339\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 42LYE339\_27.69.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 42LYE339\_27.69.dxf (revision A) to insert the supplied editable drawing into your layout. Use 42LYE339.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 42LYE339\_27.69.step (revision A) to place the original solid geometry in your 3D assembly. Use 42LYE339\_27.69.igs (revision A) to place the original solid geometry in your 3D assembly. Use 42LYE339\_27.69.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 42LYE339\_27.69.sldprt (revision A) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “42LYE339\_27.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 42LYE339.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “42LYE339: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 42LYE339\_27.69 reference for?
+- Match ABB 42LYE339\_27.69 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 42LYE339\_27.69.dxf — A; 42LYE339.pdf — A; 42LYE339\_27.69.step — A; 42LYE339\_27.69.igs — A; 42LYE339\_27.69.sat — A; 42LYE339\_27.69.sldprt — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “42LYE339\_27.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 42LYE339\_27.69?
 
-### Which manufacturer reference identifies this drawing?
+6 inspected originals for ABB 42LYE339\_27.69: 42LYE339\_27.69.dxf (DXF); 42LYE339.pdf (PDF); 42LYE339\_27.69.step (STEP); 42LYE339\_27.69.igs (IGS); 42LYE339\_27.69.sat (SAT); 42LYE339\_27.69.sldprt (SLDPRT).
 
-ABB reference 42LYE339\_27.69; 42LYE339. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=42LYE339\_27.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE339_27.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 42LYE339\_27.69.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 42LYE339.pdf revision A to read the original manufacturer sheet and its annotations. Use 42LYE339\_27.69.step revision A for the supplied solid assembly in your 3D layout. 42LYE339\_27.69.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 42LYE339\_27.69.sat is the manufacturer’s ACIS SAT solid file for “42LYE339\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 42LYE339\_27.69.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 42LYE339\_27.69.dxf (revision A) to insert the supplied editable drawing into your layout. Use 42LYE339.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 42LYE339\_27.69.step (revision A) to place the original solid geometry in your 3D assembly. Use 42LYE339\_27.69.igs (revision A) to place the original solid geometry in your 3D assembly. Use 42LYE339\_27.69.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 42LYE339\_27.69.sldprt (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 42LYE339\_27.69: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51/ced154aecc153a360b3f?asset=ced154aecc153a360b3fbd9d29e2d134594263eedbca183494dd445f06bc19b4&view=thumb&v=53c34beb0dc1b28e)
+![ABB 42LYE339\_27.69: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/56/56066ac8eeb1604ce7bb047f13cb5a756cb3e26ef7e03ead34e24607c332c0ea.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-42lye339-27-69-dxf-2d-autocad-dxf-2000-0aa92e1c51). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -102,7 +102,7 @@ Related GA references provide equipment context; a related category does not est
 - 42LYE339\_27.69.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 42LYE339\_27.69.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 42LYE339\_27.69.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

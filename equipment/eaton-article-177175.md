@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An auxiliary contact reports a device's state or provides a related control connection. It is separate from the main power contacts.
 
-In a switchgear panel, an auxiliary contact can report a switch position to the control system.
+Use eaton-auxiliary-switches-mcad-3d-models-mcb-hk-swd.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-auxiliary-switches-mcad-3d-models-mcb-hk-swd.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-auxiliary-switches-mcad-3d-models-mcb-hk-swd.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-auxiliary-switches-mcad-3d-models-mcb-hk-swd.stp. Use eaton-auxiliary-switches-mcad-drawings-mcb-hk-swd.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-auxiliary-switches-mcad-drawings-mcb-hk-swd.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 177175 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for MCB-HK-SWD — Auxiliary contact, SmartWire-DT?
+
+2 inspected originals for Eaton MCB-HK-SWD — Auxiliary contact, SmartWire-DT: eaton-auxiliary-switches-mcad-3d-models-mcb-hk-swd.stp (STEP); eaton-auxiliary-switches-mcad-drawings-mcb-hk-swd.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/cf045bcb-7254-4ce0-a259-6f063471b16a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/cf045bcb-7254-4ce0-a259-6f063471b16a/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 177175. The files above belong to Eaton's MCB-HK-SWD — Auxiliary contact, SmartWire-DT resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-auxiliary-switches-mcad-3d-models-mcb-hk-swd.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-auxiliary-switches-mcad-3d-models-mcb-hk-swd.stp. Use eaton-auxiliary-switches-mcad-drawings-mcb-hk-swd.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-auxiliary-switches-mcad-drawings-mcb-hk-swd.dwg.
 
 ## Preview
 
-![Eaton MCB-HK-SWD — Auxiliary contact, SmartWire-DT: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-177175/native-d62446ff6f35af8e8f4bee54-dwg?asset=d62446ff6f35af8e8f4bee54d101d1f8653440a1b33ce2e90d7e759a93574fbe)
+![Eaton MCB-HK-SWD — Auxiliary contact, SmartWire-DT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/77/77814078f02f23a590587c48ae7c34ffe01669fca58b94dc3ca8d70e8b105e5c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177175). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-auxiliary-switches-mcad-3d-models-mcb-hk-swd.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-auxiliary-switches-mcad-drawings-mcb-hk-swd.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

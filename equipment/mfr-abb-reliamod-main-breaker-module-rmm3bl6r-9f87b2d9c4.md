@@ -29,7 +29,7 @@ Use the manufacturer configuration named ReliaMod , Main Breaker Module, RMM3BL6
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1TQC1333E0019.pdf (revision C) to read the original sheet, including its ann
 
 ## Preview
 
-![ABB ReliaMod , Main Breaker Module, RMM3BL6R: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-reliamod-main-breaker-module-rmm3bl6r-9f87b2d9c4/abb-c4e5d76ba450da2e7745?asset=0568059c5f6512c2808fab59bcbf5bab60d6e12c6d2c94e6b315e0e4dc5ce8b2)
+![ABB ReliaMod , Main Breaker Module, RMM3BL6R: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9db1be1fed2198b70b054f5357bb0845d545c59600f46c6dc931a2b279826b1b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliamod-main-breaker-module-rmm3bl6r-9f87b2d9c4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-reliamod-main-breaker-module-rmm3bl6r-9f87b2d9c4)
 
 - 1TQC1333E0019.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

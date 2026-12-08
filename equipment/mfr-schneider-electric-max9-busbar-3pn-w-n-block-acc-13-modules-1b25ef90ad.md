@@ -32,7 +32,7 @@ Use the manufacturer configuration named MAX9 Busbar 3PN w N Block Acc 13 module
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MX9B313N\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric MAX9 Busbar 3PN w N Block Acc 13 modules: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad/se-a4a491461253cbc52068?asset=f253593aa6714f4da638a8bc95b9f3d26aa9cf5d70d539f0874b85e8e52e342f&view=thumb&v=8dfe11b40d3c683d)
+![Schneider Electric MAX9 Busbar 3PN w N Block Acc 13 modules: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f2/f23895683e9708a461a3f1e078e547f79b47aee2dd60ea0e0c33b571e03f1f6a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-max9-busbar-3pn-w-n-block-acc-13-modules-1b25ef90ad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MX9B313N\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MX9B313N\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

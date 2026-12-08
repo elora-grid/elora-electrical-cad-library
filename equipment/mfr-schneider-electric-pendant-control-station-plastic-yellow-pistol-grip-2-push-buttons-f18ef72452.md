@@ -33,7 +33,7 @@ Use the manufacturer configuration named Pendant control station, plastic, yello
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use XACA205-3D\_2D-front.DXF (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Pendant control station, plastic, yellow, pistol grip, 2 push buttons: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-f18ef72452/se-36b008ff3859f363b00f?asset=5329db2fb22c8adfded871b72bf37faff6b9a04db2c17a81695157124da35a45&view=thumb&v=307e61fcdb4d04a5)
+![Schneider Electric Pendant control station, plastic, yellow, pistol grip, 2 push buttons: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dc/dc790bde7ccec2bec8882d1387e31a7629fefd62718799f9757ae057486defc1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-pendant-control-station-plastic-yellow-pistol-grip-2-push-buttons-f18ef72452). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - XACA205-3D\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - XACA207-3D.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

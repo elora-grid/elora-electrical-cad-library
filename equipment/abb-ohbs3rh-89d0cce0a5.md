@@ -32,7 +32,7 @@ The supplied configuration is “OHBS3RH”. Keep those frame, mounting and acce
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OHBS3RH”. Keep those frame, mounting and acce
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHBS3RH.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OHBS3RH.stp: 47.8 × 47.9 × 35.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHBS3RH.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OHBS3RH reference
+## What the equipment does
 
-ABB OHBS3RH: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OHBS3RH.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OHBS3RH.stp revision A for the supplied solid assembly in your 3D layout. Match the OHBS3RH configuration named by ABB.
+Use OHBS3RH.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OHBS3RH.stp revision A for the supplied solid assembly in your 3D layout.
+Use OHBS3RH.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OHBS3RH”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OHBS3RH.stp has approximate model bounds of 47.8 × 47.9 × 35.6 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OHBS3RH reference for?
+- Match ABB 1SCA105237R1001, 1SCA105328R1001, 1SCA109860R1001, 1SCA109861R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OHBS3RH.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OHBS3RH”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OHBS3RH?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OHBS3RH: OHBS3RH.stp (STEP).
 
-ABB reference OHBS3RH.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OHBS3RH.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OHBS3RH.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OHBS3RH.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OHBS3RH.stp revision A for the supplied solid assembly in your 3D layout.
+Use OHBS3RH.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OHBS3RH: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ohbs3rh-89d0cce0a5/dec621baceb041a54136?asset=dec621baceb041a54136207bf39ffb0a3c4453fb3645eafd36decb597dedadae&view=thumb&v=c2ef50efd444f212)
+![ABB OHBS3RH: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2a/2a77f4326f4c4934914fffea7257b577cf584d0ece217469c4090fd22fe8c977.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ohbs3rh-89d0cce0a5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ohbs3rh-89d0cce0a5)
 
 - OHBS3RH.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

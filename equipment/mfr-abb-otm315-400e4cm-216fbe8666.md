@@ -33,7 +33,7 @@ OTM315E4CM, OTM315E4CM230C, OTM400E4CM, OTM400E4CM230C, dxf-file, transfer switc
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC303023F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OTM315-400E4CM: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otm315-400e4cm-216fbe8666/abb-d2b235d5016618940d9f?asset=a73c5470162123f45c47c23c50b88da9ad2e36935ebc4657468c5425d04a3cbf&view=thumb&v=8d63e29386be486f)
+![ABB OTM315-400E4CM: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/57/5709d3082b7fbafcd6dbebf72dd9edab0bbc709e01650b6bc27fb1b10b4fffc3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm315-400e4cm-216fbe8666). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC303023F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OTM315-400E4CM.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

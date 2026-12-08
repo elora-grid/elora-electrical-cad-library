@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-In a switchroom, a local pushbutton can send a start or stop request to a ventilation control circuit.
+Use eaton-pushbuttons-mcad-3d-models-c22-d-x.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-pushbuttons-mcad-3d-models-c22-d-x.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-pushbuttons-mcad-3d-models-c22-d-x.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-pushbuttons-mcad-3d-models-c22-d-x.stp. Use drucktaste\_ohne.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified drucktaste\_ohne.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 132465 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for C22-D-X-K01 — Pushbutton, flat, momentary, 1 N/C, Screw connection, Bezel: titanium?
+
+2 inspected originals for Eaton C22-D-X-K01 — Pushbutton, flat, momentary, 1 N/C, Screw connection, Bezel: titanium: eaton-pushbuttons-mcad-3d-models-c22-d-x.stp (STEP); drucktaste\_ohne.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/ce305b59-1c2e-459f-9bdc-2b891046ccef/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/ce305b59-1c2e-459f-9bdc-2b891046ccef/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 132465. The files above belong to Eaton's C22-D-X-K01 — Pushbutton, flat, momentary, 1 N/C, Screw connection, Bezel: titanium resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-pushbuttons-mcad-3d-models-c22-d-x.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-pushbuttons-mcad-3d-models-c22-d-x.stp. Use drucktaste\_ohne.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified drucktaste\_ohne.dwg.
 
 ## Preview
 
-![Eaton C22-D-X-K01 — Pushbutton, flat, momentary, 1 N/C, Screw connection, Bezel: titanium: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-132465/native-dc41a53e32c2b1ac67658c97-dwg?asset=dc41a53e32c2b1ac67658c973dbe7eafa269862781c11d0771be90db5abfbd4a)
+![Eaton C22-D-X-K01 — Pushbutton, flat, momentary, 1 N/C, Screw connection, Bezel: titanium: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/85/852012c6c0022793b2c9377cc6ca339a7ed7d3f0ff22ce3de49ed13a301e1767.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132465). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-pushbuttons-mcad-3d-models-c22-d-x.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - drucktaste\_ohne.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
+Use 9036260000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9036260000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 9036260000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9036260000.stp. 9036260000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9036260000\_back.DWG, 9036260000\_bottom.DWG, 9036260000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No before placing it. 9036260000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9036260000\_back.DXF, 9036260000\_bottom.DXF, 9036260000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 9036260000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No?
+
+3 inspected originals for Weidmüller H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No: 9036260000.stp (STEP); 9036260000\_DWG.zip (ZIP); 9036260000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/h185032/p/9036260000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/h185032/p/9036260000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 9036260000. The files above belong to Weidmüller's H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 9036260000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9036260000.stp. 9036260000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9036260000\_back.DWG, 9036260000\_bottom.DWG, 9036260000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No before placing it. 9036260000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9036260000\_back.DXF, 9036260000\_bottom.DXF, 9036260000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No before placing it.
 
 ## Preview
 
-![Weidmüller H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-9036260000/native-b2191894ab14a66d09d571f0-zip?asset=24001b5e1c7582d06eafb546502f97f175b55416bba01579d679ff0c72140f37)
+![Weidmüller H185,0/32 — Cable end sleeve / Wire end ferrule, Standard, 185 mm², Stripping length: 32 mm, No: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/73/73e09680473fc4e6c14bee862905f479419f3e36a579df1e2d9c26289d2cf6a2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-9036260000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 9036260000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 9036260000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 9036260000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

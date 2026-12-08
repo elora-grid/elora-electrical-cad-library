@@ -30,41 +30,44 @@ The supplied configuration is “36LYG548: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: L
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 36LYG548 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYG548&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L))
 - Document revision: L ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYG548&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L))
 
-## Using the 36LYG548 motor dimension drawing reference
+## What the equipment does
 
-ABB 36LYG548 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYG548.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYG548.pdf revision L to read the original manufacturer sheet and its annotations.
+Use 36LYG548.pdf (revision L) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 36LYG548.pdf revision L to read the original manufacturer sheet and its annotations.
+Use 36LYG548.pdf (revision L) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “36LYG548: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYG548 motor dimension drawing reference for?
+- Match ABB 36LYG548 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYG548.pdf — L. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYG548: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYG548 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 36LYG548 motor dimension drawing: 36LYG548.pdf (PDF).
 
-ABB reference 36LYG548. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYG548&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYG548&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYG548&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=L)
 
 ## Choosing a file
 
-Use 36LYG548.pdf revision L to read the original manufacturer sheet and its annotations.
+Use 36LYG548.pdf (revision L) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 36LYG548 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-36lyg548-dimension-sheet-cc5826da90/f1b285eca9dc4a9c67c6?asset=118e21f4db06afa1ea65b172d9c1da531abd24863d74cdd036735c5d13fe05e6)
+![ABB 36LYG548 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5c/5c0d506e00d23c3c62394159c2dcb0b2033918d80eca3506b6249d9a8606270c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyg548-dimension-sheet-cc5826da90). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-36lyg548-dimension-sheet-cc5826da90)
 
 - 36LYG548.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

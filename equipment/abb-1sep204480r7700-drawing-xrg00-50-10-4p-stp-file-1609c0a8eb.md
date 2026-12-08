@@ -31,7 +31,7 @@ The supplied configuration is “1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-fi
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-fi
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK108468A5353.stp: 591.5 × 99.2 × 317.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file) reference
+## What the equipment does
 
-ABB 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file): switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK108468A5353.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 9AKK108468A5353.stp revision A for the supplied solid assembly in your 3D layout. Match the 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file) configuration named by ABB.
+Use 9AKK108468A5353.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108468A5353.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108468A5353.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- 9AKK108468A5353.stp has approximate model bounds of 591.5 × 99.2 × 317.1 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file) reference for?
+- Match ABB 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108468A5353.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file)”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file): 9AKK108468A5353.stp (STEP).
 
-ABB reference 9AKK108468A5353. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A5353&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108468A5353.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108468A5353.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1sep204480r7700-drawing-xrg00-50-10-4p-stp-file-1609c0a8eb/7a0fbfbb615fda554e6d?asset=7a0fbfbb615fda554e6d8537b34fcc4992ae3388501822253a3d4c7998fe5228&view=thumb&v=32c057631a4cdae5)
+![ABB 1SEP204480R7700\_drawing\_XRG00-50/10-4P(STP-file): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c4/c43da488c1d4bc66793e4d1b7e4ed5973d2da01dd0902044425093d2ed344713.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep204480r7700-drawing-xrg00-50-10-4p-stp-file-1609c0a8eb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep204480r7700-drawing-xrg00-50-10-4p-stp-file-1609c0a8eb)
 
 - 9AKK108468A5353.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

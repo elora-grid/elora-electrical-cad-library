@@ -32,7 +32,7 @@ Use the manufacturer configuration named ES14TF1O1S5M Limit Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-ES14TF1O1S5M-Limit-Switch-STEP-3D-CAD-Block.zip is the original NHP Elect
 
 ## Preview
 
-![Steute ES14TF1O1S5M Limit Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-es14tf1o1s5m-limit-switch-6c49da634f/nhp-186137?asset=0bbfcd1389b3a6e70b8fcf93c5c721b6e0674b7426ae5be61ebf70977d804f57&view=thumb&v=339588dd9b7c82db)
+![Steute ES14TF1O1S5M Limit Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/329c1a496a95f9255c5ac05081fe76b5302aef3867d4a02d7862cd327bdf3b34.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-es14tf1o1s5m-limit-switch-6c49da634f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-es14tf1o1s5m-limit-switch-6c49da634f)
 
 - Steute-ES14TF1O1S5M-Limit-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

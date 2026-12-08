@@ -31,7 +31,7 @@ The supplied configuration is “35LYM527: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “35LYM527: Dimension Sheet”. Keep those frame,
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYM527&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Motor drawing designation: STD HORZ 182-4 TEFC 35M W/BRAKE ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYM527&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the 35LYM527 motor dimension drawing reference
+## What the equipment does
 
-ABB 35LYM527 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYM527.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYM527.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 35LYM527.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 35LYM527.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 35LYM527.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “35LYM527: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 182-4 TEFC 35M W/BRAKE.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYM527 motor dimension drawing reference for?
+- Match ABB 35LYM527 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYM527.pdf — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYM527: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYM527 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 35LYM527 motor dimension drawing: 35LYM527.pdf (PDF).
 
-ABB reference 35LYM527. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYM527&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYM527&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYM527&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 35LYM527.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 35LYM527.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 35LYM527 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-35lym527-dimension-sheet-35fbd3adb4/acab35956a5b83a5de9b?asset=ff5c503a5cf3f6112c508a746559d3a26921c7950c9c6ae1cd967fe8c02ca12e)
+![ABB 35LYM527 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9a/9a2562e6ba88387d607fc4a52989a5404b8b4874ad35be018bd370458b797afb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lym527-dimension-sheet-35fbd3adb4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-35lym527-dimension-sheet-35fbd3adb4)
 
 - 35LYM527.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

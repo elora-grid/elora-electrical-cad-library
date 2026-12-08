@@ -31,7 +31,7 @@ Use the manufacturer configuration named WIRED REVERSER CTRL TERMINALS.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use SB115112\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric WIRED REVERSER CTRL TERMINALS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-wired-reverser-ctrl-terminals-9484ac001d/se-bb338c0d6f807edb0812?asset=4568f83e9364e307aa873a09ad8a5cf6dd91aeff2101e35123bd6c096516db5e&view=thumb&v=a4ae236f0940bf77)
+![Schneider Electric WIRED REVERSER CTRL TERMINALS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/02/02c75ee3914abca872269c38803c7bae634a5a64a6776ff7689cfe24b783f18d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-wired-reverser-ctrl-terminals-9484ac001d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115112\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115112\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

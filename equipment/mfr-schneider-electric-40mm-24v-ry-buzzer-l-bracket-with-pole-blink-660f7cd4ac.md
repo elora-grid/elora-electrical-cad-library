@@ -31,7 +31,7 @@ Use the manufacturer configuration named 40mm,24V,RY,Buzzer,L bracket with Pole,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use XV4CB2SF\_front.dxf (revision 1.0) to insert the supplied editable drawing i
 
 ## Preview
 
-![Schneider Electric 40mm,24V,RY,Buzzer,L bracket with Pole,Blink: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-40mm-24v-ry-buzzer-l-bracket-with-pole-blink-660f7cd4ac/se-e9d23cbba9055c3439d5?asset=4928ee801408618195dd791ebf4bfb2c21b0b0eb32bb6e1e714cad171baa3a5f&view=thumb&v=e714eeb279020d65)
+![Schneider Electric 40mm,24V,RY,Buzzer,L bracket with Pole,Blink: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0ca04ba992a8ff8d59956b9706e360df73485947f0b0c70dca6bc0a6d8231a4e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-40mm-24v-ry-buzzer-l-bracket-with-pole-blink-660f7cd4ac). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - XV4CB2SF\_front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - XV4\_C3\_2\_LENS\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

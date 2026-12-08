@@ -26,42 +26,35 @@ The acquired source archive contains Mi\_Zwischenrahmen/Mi\_ZR\_8.stp, a 757,686
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For example, in a distribution enclosure configured with a selected extension frame, use the Mi\_ZR\_8 reference to coordinate base-to-frame and frame-to-cover interfaces. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+Mi\_gesamt.zip is the original Hensel archive. Open Mi\_Zwischenrahmen.zip!/Mi\_Zwischenrahmen/Mi\_ZR\_8.stp inside it to place the original solid geometry in your 3D assembly.
 
-The acquired source archive contains Mi\_Zwischenrahmen/Mi\_ZR\_8.stp, a 757,686-byte STP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space. Additional verified grouped archive paths: Mi\_Zwischenrahmen.zip!/Mi\_Zwischenrahmen/Mi\_ZR\_8.stp. These paths retain their own archive and native checksums in the file evidence.
+Mi\_gesamt.zip is the original Hensel archive. Open Mi\_Zwischenrahmen.zip!/Mi\_Zwischenrahmen/Mi\_ZR\_8.stp inside it to place the original solid geometry in your 3D assembly. Mi\_Zwischenrahmen.zip is the original Hensel archive. Open Mi\_Zwischenrahmen/Mi\_ZR\_8.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that Mi\_ZR\_8 is the intended drawing identity for the selected enclosure extension frame.
-- Check native drawing units and import scale before taking any dimensions.
-- Check attachment, opening and service access against surrounding panels and the intended mounting surface.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match Hensel Mi\_ZR\_8 enclosure extension frame and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### What does the Mi\_ZR\_8 file identify?
+### Which original files are supplied for Mi\_ZR\_8 enclosure extension frame?
 
-It identifies the named enclosure extension frame drawing in the official ENYMOD Mi enclosure and distribution-system STEP archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+2 inspected originals for Hensel Mi\_ZR\_8 enclosure extension frame: Mi\_gesamt.zip (ZIP); Mi\_Zwischenrahmen.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these Hensel files come from?
 
-An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+Hensel supplied the original files through https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hensel official source](https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php)
 
 ## Choosing a file
 
-The acquired source archive contains Mi\_Zwischenrahmen/Mi\_ZR\_8.stp, a 757,686-byte STP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space. Additional verified grouped archive paths: Mi\_Zwischenrahmen.zip!/Mi\_Zwischenrahmen/Mi\_ZR\_8.stp. These paths retain their own archive and native checksums in the file evidence.
+Mi\_gesamt.zip is the original Hensel archive. Open Mi\_Zwischenrahmen.zip!/Mi\_Zwischenrahmen/Mi\_ZR\_8.stp inside it to place the original solid geometry in your 3D assembly. Mi\_Zwischenrahmen.zip is the original Hensel archive. Open Mi\_Zwischenrahmen/Mi\_ZR\_8.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -80,31 +73,13 @@ The acquired source archive contains Mi\_Zwischenrahmen/Mi\_ZR\_8.stp, a 757,686
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Mi\_Zwischenrahmen/Mi\_ZR\_8.stp
-
-- Format: STP
-- Original bytes: 757686
-- Original SHA-256: 7f6322927ecf0230e095962c2780178770fc77eb64b531875ab84ab1a658faa4
-- Containing archive SHA-256: 51327eebdbd08769114979ca21dc3fbe0022f43a69e9c449c1f040928b8a4ae4
-- [Original publisher source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_Zwischenrahmen.zip)
-
-### Mi\_Zwischenrahmen.zip!/Mi\_Zwischenrahmen/Mi\_ZR\_8.stp
-
-- Format: STP
-- Original bytes: 757686
-- Original SHA-256: 7f6322927ecf0230e095962c2780178770fc77eb64b531875ab84ab1a658faa4
-- Containing archive SHA-256: a5c5b8df6bcb0127f97d6c4c0a15b1bc74c4e299f7089c1f0a53cad46b30ec4a
-- [Original publisher source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/Mi_gesamt.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-mi-zr-8-8c4f22b72d24)
 
 - Mi\_gesamt.zip: public (official\_source); delivered format ZIP, contained formats STEP.
 - Mi\_Zwischenrahmen.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

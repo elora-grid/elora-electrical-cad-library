@@ -31,7 +31,7 @@ SpaceLogic Modbus Glass Touch Panel, Door Panel with 1 button, 2 indicators and 
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,17 +45,17 @@ Switchgear groups the devices that connect, disconnect and protect power circuit
 
 Use SLGM03DP.dwg (revision 1.0) to insert the supplied editable drawing into your layout.
 
-Use SLGM03DP.dwg (revision 1.0) to insert the supplied editable drawing into your layout.
+Use SLGM03DP.dwg (revision 1.0) to insert the supplied editable drawing into your layout. Use SLGM03DP.dxf (revision 1.0) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match the recorded manufacturer configuration: SpaceLogic Modbus Glass Touch Panel, Door Panel with 1 button, 2 indicators and room number
-- The source was checked on 2026-11-11; recorded file revisions: SLGM03DP.dwg — 1.0. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: SLGM03DP.dwg — 1.0; SLGM03DP.dxf — 1.0. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for SLGM03DP file?
 
-1 inspected original for Schneider Electric SLGM03DP file: SLGM03DP.dwg (DWG). The manufacturer describes this configuration as SpaceLogic Modbus Glass Touch Panel, Door Panel with 1 button, 2 indicators and room number.
+2 inspected originals for Schneider Electric SLGM03DP file: SLGM03DP.dwg (DWG); SLGM03DP.dxf (DXF). The manufacturer describes this configuration as SpaceLogic Modbus Glass Touch Panel, Door Panel with 1 button, 2 indicators and room number.
 
 ### Where did these Schneider Electric files come from?
 
@@ -65,11 +65,11 @@ Schneider Electric supplied the original files through https://www.se.com/us/en/
 
 ## Choosing a file
 
-Use SLGM03DP.dwg (revision 1.0) to insert the supplied editable drawing into your layout.
+Use SLGM03DP.dwg (revision 1.0) to insert the supplied editable drawing into your layout. Use SLGM03DP.dxf (revision 1.0) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Schneider Electric SLGM03DP file: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-slgm03dp-file-57abb6024c/se-d7018632e1bdc89cd667?asset=e91c8f0ea0b9fc49b2e3545ebab432e68bc8831841fcf00aa43e82537e80fd88)
+![Schneider Electric SLGM03DP file: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/13/13532ffb01057a61d90baf7966059c7a39272a45cbc08addfeca1d9bd4305ebd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-slgm03dp-file-57abb6024c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SLGM03DP.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - SLGM03DP.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

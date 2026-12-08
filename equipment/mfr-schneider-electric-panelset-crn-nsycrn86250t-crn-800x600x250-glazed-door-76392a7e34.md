@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NSYCRN86250T\_2D-front.dxf to insert the supplied editable drawing into your
 
 ## Preview
 
-![Schneider Electric PanelSeT CRN - NSYCRN86250T - CRN 800x600x250 glazed door: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-panelset-crn-nsycrn86250t-crn-800x600x250-glazed-door-76392a7e34/native-64f6b775de0af1e410d7e061-dxf?asset=64f6b775de0af1e410d7e061deeae1a36058930d7fbcc333c9e65b189d32c337)
+![Schneider Electric PanelSeT CRN - NSYCRN86250T - CRN 800x600x250 glazed door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/6325c55860e68e82caadb69da8bdf8a4e8c7277292f07fde102bb55ead190ab8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-crn-nsycrn86250t-crn-800x600x250-glazed-door-76392a7e34). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYCRN86250T\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYCRN86250T\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

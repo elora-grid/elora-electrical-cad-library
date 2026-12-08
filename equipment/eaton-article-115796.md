@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use nzm3\_xkr13\_o\_u.stp to place the original solid geometry in your 3D assemb
 
 ## Preview
 
-![Eaton +NZM3-XKR13U — Connection block, for component adapter, bottom: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-115796/native-7d5a8c50dadfd51c837a40bd-dwg?asset=7d5a8c50dadfd51c837a40bd091c99c755cbad11e0d4ebe8eb3d854125148c2c)
+![Eaton +NZM3-XKR13U — Connection block, for component adapter, bottom: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/09/092437882d0f708311a80de5093f2f78e9373b3045b88c3da00a4f2e7a9c528b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115796). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - nzm3\_xkr13\_o\_u.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-mccb-terminals-mcad-drawings-nzm3-xkr13-o-u.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named Limiter block, Acti9 LMT50, 1P, 63A, 50
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use SB115983\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Limiter block, Acti9 LMT50, 1P, 63A, 50kA, for Acti9 iC60P MCB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98/se-b3b863af458859f65c00?asset=713321cc0378aaaf237eac88a8880f0b2cfab95f3f3b84c06b1857d6ed3d004a&view=thumb&v=d7c0977a8826edcd)
+![Schneider Electric Limiter block, Acti9 LMT50, 1P, 63A, 50kA, for Acti9 iC60P MCB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/90/9088ff5621f4974c143f1eb85088b43f1f765e5b4429d922af392ac1b1dbb2fe.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-limiter-block-acti9-lmt50-1p-63a-50ka-for-acti9-ic60p-mcb-d7fd4b0e98). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115983\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115983\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

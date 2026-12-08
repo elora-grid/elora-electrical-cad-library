@@ -26,25 +26,35 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A generator turns mechanical movement into electrical power. An engine-driven generating set combines the engine, alternator and supporting equipment.
 
-In a microgrid, a generator can supply loads when solar output and available battery energy are insufficient.
+Use 80-2486\_Outline\_DS80-2486\_Rev\_C.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 80-2486\_Outline\_DS80-2486\_Rev\_C.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match STAMFORD AvK P80-HV S core SAE00 coupling21 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for P80-HV S core SAE00 coupling21?
+
+1 inspected original for STAMFORD AvK P80-HV S core SAE00 coupling21: 80-2486\_Outline\_DS80-2486\_Rev\_C.pdf (PDF).
+
+### Where did these STAMFORD AvK files come from?
+
+STAMFORD AvK supplied the original files through https://www.stamford-avk.com/downloads/ga-drawings. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [STAMFORD AvK official source](https://www.stamford-avk.com/downloads/ga-drawings)
 
 ## Choosing a file
 
-This is STAMFORD AvK's P80-HV S core SAE00 coupling21 product resource. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: PDF. The original filename is 80-2486\_Outline\_DS80-2486\_Rev\_C.pdf.
+Use 80-2486\_Outline\_DS80-2486\_Rev\_C.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -59,7 +69,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/stamford-avk-p80-hv-s-core-sae00-coupling21)
 
 - 80-2486\_Outline\_DS80-2486\_Rev\_C.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

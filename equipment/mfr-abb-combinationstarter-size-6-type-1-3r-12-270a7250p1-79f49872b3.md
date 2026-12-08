@@ -29,7 +29,7 @@ Use the manufacturer configuration named COMBINATIONSTARTER SIZE 6, TYPE 1/3R/12
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -67,7 +67,7 @@ Use 1SQC912032D0201.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB COMBINATIONSTARTER SIZE 6, TYPE 1/3R/12 (270A7250P1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-combinationstarter-size-6-type-1-3r-12-270a7250p1-79f49872b3/abb-fda9c0ba9092222bac2b?asset=89d683fe2881ad3001fd58b5dbc59f78b7f60b8c530220356585c90d8a2737a6)
+![ABB COMBINATIONSTARTER SIZE 6, TYPE 1/3R/12 (270A7250P1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/df/dfeda29c1962b456935429b3db6ce33e111fda6f69edea6ec48f0454dfe6a68e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-combinationstarter-size-6-type-1-3r-12-270a7250p1-79f49872b3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SQC912032D0201.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SQC912032D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

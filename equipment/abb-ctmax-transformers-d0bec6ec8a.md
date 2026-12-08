@@ -30,40 +30,44 @@ Manufacturer reference 9AKK106930A0405 identifies this substation-equipment refe
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106930A0405 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A0405&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A0405&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the CTMAX Transformers reference
+## What the equipment does
 
-ABB CTMAX Transformers: substation-equipment reference for substation equipment arrangement. Manufacturer reference 9AKK106930A0405.
+A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-Use CTMAX\_Transformers.stp revision - for the supplied solid assembly in your 3D layout. Match the CTMAX Transformers configuration named by ABB.
+Use CTMAX\_Transformers.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use CTMAX\_Transformers.stp revision - for the supplied solid assembly in your 3D layout.
+Use CTMAX\_Transformers.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-- Check the named apparatus and its fixing interfaces. A component outline does not establish project-specific electrical clearances or the complete substation arrangement.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the CTMAX Transformers reference for?
+- Match ABB CTMAX Transformers and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: CTMAX\_Transformers.stp — -. Use Documentation & sources to check for a newer issue.
 
-Use this substation-equipment reference for substation equipment arrangement. Check the named apparatus and its fixing interfaces. A component outline does not establish project-specific electrical clearances or the complete substation arrangement.
+### Which original files are supplied for CTMAX Transformers?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB CTMAX Transformers: CTMAX\_Transformers.stp (STEP).
 
-ABB reference 9AKK106930A0405. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A0405&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A0405&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A0405&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use CTMAX\_Transformers.stp revision - for the supplied solid assembly in your 3D layout.
+Use CTMAX\_Transformers.stp (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB CTMAX Transformers: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ctmax-transformers-d0bec6ec8a/aef31d729407b5a09011?asset=aef31d729407b5a09011a6bd5a7cff6e54bf5a33375f89655e4e35e77b36ab25&view=thumb&v=1e36d753104654c8)
+![ABB CTMAX Transformers: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ef/ef6eeeb33948e52cd1fe618b34da798e9a39c918f3a12de1389587264506ae9c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ctmax-transformers-d0bec6ec8a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ctmax-transformers-d0bec6ec8a)
 
 - CTMAX\_Transformers.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

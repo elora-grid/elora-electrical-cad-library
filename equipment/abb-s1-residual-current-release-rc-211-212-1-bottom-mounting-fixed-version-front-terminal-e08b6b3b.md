@@ -29,42 +29,39 @@ Original DXF drawing for S1 residual current release RC 211-212/1 bottom mountin
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A residual-current device compares the current leaving a circuit with the current returning. A difference can indicate current flowing along an unintended path, causing the device to trip. An RCBO also provides overcurrent protection.
 
-When coordinating S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use ITSCE\_601855321.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use ITSCE\_601855321.dxf for S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document ITSCE-601855321 revision E when checking a replacement.
+Use ITSCE\_601855321.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document ITSCE-601855321, revision E, to check the mounting and connection details before placing this item in the assembly.
-- The source names front terminals. Reserve access to the front connections and check any extended-terminal option shown in the drawing.
-- The source identifies the fixed version. Match its mounting and connections to the fixed equipment arrangement in the assembly.
-- Read the actual dimensions and notes in ITSCE\_601855321.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: ITSCE\_601855321.dxf — E. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals?
+### Which original files are supplied for S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals?
 
-The acquired file is ITSCE\_601855321.dxf, document ITSCE-601855321, revision E. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals: ITSCE\_601855321.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601855321&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601855321&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use ITSCE\_601855321.dxf for S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document ITSCE-601855321 revision E when checking a replacement.
+Use ITSCE\_601855321.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-s1-residual-current-release-rc-211-212-1-bottom-mounting-fixed-version-front-terminal-e08b6b3b/original?asset=3f1687b89c2cd5c153302fc7a32d5fe65ae2c6fd37a97fc5a8d22060722ecbde)
+![ABB S1 residual current release RC 211-212/1 bottom mounting Fixed version Front terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/09/09970e0001b690752b96a8c1e682b7e51a49c94f4fd46a457c1f20a0ad5198be.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-s1-residual-current-release-rc-211-212-1-bottom-mounting-fixed-version-front-terminal-e08b6b3b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-s1-residual-current-release-rc-211-212-1-bottom-mounting-fixed-version-front-terminal-e08b6b3b)
 
 - ITSCE\_601855321.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -33,7 +33,7 @@ Keep the terminal-box side, mounting code and accessories stated in “CAD 3D Dr
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,39 +44,37 @@ Keep the terminal-box side, mounting code and accessories stated in “CAD 3D Dr
 - Manufacturer reference: 9AKK10103A3362 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3362&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3362&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.) reference
+## What the equipment does
 
-ABB CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.): motor configuration or accessory outline for motor footprint and drive-end arrangement. Manufacturer reference 9AKK10103A3359.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp revision - for the supplied solid assembly in your 3D layout. Match the CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.) configuration named by ABB.
+Use M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp revision - for the supplied solid assembly in your 3D layout. Use M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp revision - for the supplied solid assembly in your 3D layout. Match the CAD 3D Drw (STEP), M2AA 225 4-8p small terminal box, IM B35, IM2001, SE (G gener.) configuration named by ABB.
+Use M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-- Keep the terminal-box side, mounting code and accessories stated in “CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.)” with this outline. Another arrangement of the same motor frame may occupy different space.
-- The supplied configuration is “CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp has approximate model bounds of 449.5 × 557.2 × 821.1 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- Keep the terminal-box side, mounting code and accessories stated in “CAD 3D Drw (STEP), M2AA 225 4-8p small terminal box, IM B35, IM2001, SE (G gener.)” with this outline. Another arrangement of the same motor frame may occupy different space.
-- The supplied configuration is “CAD 3D Drw (STEP), M2AA 225 4-8p small terminal box, IM B35, IM2001, SE (G gener.)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.) reference for?
+- Match ABB CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.) and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp — -. Use Documentation & sources to check for a newer issue.
 
-Use this motor configuration or accessory outline for motor footprint and drive-end arrangement. Keep the terminal-box side, mounting code and accessories stated in “CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.)” with this outline. Another arrangement of the same motor frame may occupy different space.
+### Which original files are supplied for CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.): M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp (STEP).
 
-ABB reference 9AKK10103A3359. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3359&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3359&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK10103A3359&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp revision - for the supplied solid assembly in your 3D layout. Use M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp revision - for the supplied solid assembly in your 3D layout. Match the CAD 3D Drw (STEP), M2AA 225 4-8p small terminal box, IM B35, IM2001, SE (G gener.) configuration named by ABB.
+Use M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-cad-3d-drw-step-m2aa-225-2p-large-terminal-box-im-b35-im2001-se-g-gener-0747f177ba/9e130c8e7c63c81d003d?asset=9e130c8e7c63c81d003dbe3b23c6883331aa1014471e90b1f296e3d7219154a7&view=thumb&v=47d05fb5a9a6fe27)
+![ABB CAD 3D Drw (STEP), M2AA 225 2p large terminal box, IM B35, IM2001, SE (G gener.): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/11/1137883cdb11bb3437002e3be69b289823261cdcd03611b48532d94fe86b9ebc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-cad-3d-drw-step-m2aa-225-2p-large-terminal-box-im-b35-im2001-se-g-gener-0747f177ba). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-cad-3d-drw-step-m2aa-225-2p-large-terminal-box-im-b35-im2001-se-g-gener-0747f177ba)
 
 - M2AA\_IE2\_225\_2P\_LARGE\_TERM.BOX\_B35.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

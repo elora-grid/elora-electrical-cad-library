@@ -31,7 +31,7 @@ The supplied configuration is “07LYN006: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “07LYN006: Dimension Sheet”. Keep those frame,
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN006&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Motor drawing designation: HORZ 213-5TC TEFC M SEALED BEARINGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN006&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the 07LYN006 motor dimension drawing reference
+## What the equipment does
 
-ABB 07LYN006 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 07LYN006.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 07LYN006.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 07LYN006.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 07LYN006.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 07LYN006.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “07LYN006: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ 213-5TC TEFC M SEALED BEARINGS.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 07LYN006 motor dimension drawing reference for?
+- Match ABB 07LYN006 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 07LYN006.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “07LYN006: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 07LYN006 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 07LYN006 motor dimension drawing: 07LYN006.pdf (PDF).
 
-ABB reference 07LYN006. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN006&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=07LYN006&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYN006&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 07LYN006.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 07LYN006.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 07LYN006 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-07lyn006-dimension-sheet-2514661582/4a6f7250d6494d2825b6?asset=4e493a3eb0c2f08dcf51381d9fea4660e671f6a46c7efcacdc52dbce41868d95)
+![ABB 07LYN006 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3ced4b61964d9f83cb32f91b04980389b5e365606b7a95851a43a2b7d628d2a7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-07lyn006-dimension-sheet-2514661582). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-07lyn006-dimension-sheet-2514661582)
 
 - 07LYN006.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

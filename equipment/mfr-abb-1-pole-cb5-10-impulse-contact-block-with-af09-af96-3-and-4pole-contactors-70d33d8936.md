@@ -30,7 +30,7 @@ Dimension Drawing
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 1SBB505140D4001.pdf to read the original sheet, including its annotations an
 
 ## Preview
 
-![ABB 1-pole CB5-10 impulse contact block with AF09...AF96 3- and 4pole contactors: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-1-pole-cb5-10-impulse-contact-block-with-af09-af96-3-and-4pole-contactors-70d33d8936/abb-83dd62c0a7008470ee7a?asset=d48b441fd126bfc8f6e095c3481a3522155bebcfb6ca87045b220f0f71165936)
+![ABB 1-pole CB5-10 impulse contact block with AF09...AF96 3- and 4pole contactors: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/79a9f2db3f0d86c6981df5c7bb772ea29aa52289e8f23914bdfa94ea79294657.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1-pole-cb5-10-impulse-contact-block-with-af09-af96-3-and-4pole-contactors-70d33d8936). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1-pole-cb5-10-impulse-contact-block-with-af09-af96-3-and-4pole-contactors-70d33d8936)
 
 - 1SBB505140D4001.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

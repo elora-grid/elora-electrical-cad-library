@@ -32,7 +32,7 @@ Use the manufacturer configuration named SMISSLINE 250A System bolt on incoming 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 9AKK107991A2997.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB SMISSLINE 250A System bolt on incoming additional socket ZLSP935-8NPE-R: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8npe-r-504db033ad/abb-96155a6a86708d99729a?asset=55c134530c15b362799457d513b697697827b0e819f5a4bfce62b34d64d24c44&view=thumb&v=419dd14e0b17ee4f)
+![ABB SMISSLINE 250A System bolt on incoming additional socket ZLSP935-8NPE-R: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/47/475917fa7d1312dc56cb3c6d7597b1fc09e3f6ac97153839a1f9d0dc7ee73610.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-250a-system-bolt-on-incoming-additional-socket-zlsp935-8npe-r-504db033ad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK107991A2997.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 9AKK107991A2993.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

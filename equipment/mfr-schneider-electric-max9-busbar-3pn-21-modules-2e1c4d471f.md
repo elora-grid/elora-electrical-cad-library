@@ -32,7 +32,7 @@ Use the manufacturer configuration named MAX9 Busbar 3PN 21 modules.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MX9B321\_2D-front.dxf (revision 1.0) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric MAX9 Busbar 3PN 21 modules: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-max9-busbar-3pn-21-modules-2e1c4d471f/se-02825c90b5d7955ce4ac?asset=b675f820c40b76cc95b3725447c9f16f2f112cb8151c4aa1cf47aba71719811d&view=thumb&v=c8f4e4e0afe89d2b)
+![Schneider Electric MAX9 Busbar 3PN 21 modules: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3a/3ac3945491fed11700654a936678fd6a6f032aaa5621402b2783205cfead2efa.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-max9-busbar-3pn-21-modules-2e1c4d471f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MX9B321\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MX9B321\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

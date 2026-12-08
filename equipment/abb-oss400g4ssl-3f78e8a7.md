@@ -30,7 +30,7 @@ Original STEP 3D geometry for OSS400G4SSL; ABB document OSS400G4SSL.STP
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OSS400G4SSL; ABB document OSS400G4SSL.STP
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating OSS400G4SSL in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 200.0 × 108.0 × 40.9 mm along its own X, Y and Z axes.
+Use OSS400G4SSL.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OSS400G4SSL.stp for OSS400G4SSL. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OSS400G4SSL.STP revision A when checking a replacement.
+Use OSS400G4SSL.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OSS400G4SSL”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OSS400G4SSL.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 200.0 × 108.0 × 40.9 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OSS400G4SSL and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OSS400G4SSL.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OSS400G4SSL?
+### Which original files are supplied for OSS400G4SSL?
 
-The acquired file is OSS400G4SSL.stp, document OSS400G4SSL.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OSS400G4SSL: OSS400G4SSL.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 200.0 × 108.0 × 40.9 mm along its own X, Y and Z axes. Use the installation requirements for OSS400G4SSL and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OSS400G4SSL.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS400G4SSL.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OSS400G4SSL.stp for OSS400G4SSL. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OSS400G4SSL.STP revision A when checking a replacement.
+Use OSS400G4SSL.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OSS400G4SSL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oss400g4ssl-3f78e8a7/original?asset=3767a7b25a9e74bd3265c9e14e64b558b88fb3dee6b153a66f0a2f83a264c53d&view=thumb&v=6a851fbfe8017914)
+![ABB OSS400G4SSL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/dba9bddee3ec9fc5e1f74e662df1b30e97f9714a4eb847f3452f891c2a465907.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oss400g4ssl-3f78e8a7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oss400g4ssl-3f78e8a7)
 
 - OSS400G4SSL.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the manufacturer configuration named 569050 Distribution Block.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,7 +42,7 @@ A busbar is a common electrical connection that distributes power to several cir
 
 Use 569050-Distribution-Block-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use 569050-Distribution-Block-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use 569050-Distribution-Block-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 569050-Distribution-Block-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -52,7 +52,7 @@ Use 569050-Distribution-Block-DWG-2D-CAD-Block.dwg to insert the supplied editab
 
 ### Which original files are supplied for 569050 Distribution Block?
 
-1 inspected original for nVent ERIFLEX 569050 Distribution Block: 569050-Distribution-Block-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for nVent ERIFLEX 569050 Distribution Block: 569050-Distribution-Block-DWG-2D-CAD-Block.dwg (DWG); 569050-Distribution-Block-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these nVent ERIFLEX files come from?
 
@@ -62,11 +62,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use 569050-Distribution-Block-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use 569050-Distribution-Block-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 569050-Distribution-Block-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![nVent ERIFLEX 569050 Distribution Block: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-eriflex-569050-distribution-block-fde4b4d762/nhp-198920?asset=93bc82bad668df7225bb986dcf7bc257bd9b016479e106228315ebba7d614687&view=thumb&v=d45f6e6f0e348277)
+![nVent ERIFLEX 569050 Distribution Block: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/54/544a9f57a40780e873f0e55b7754fa43e65e01013084bb2adb9d173ff86c2049.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-eriflex-569050-distribution-block-fde4b4d762). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 569050-Distribution-Block-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 569050-Distribution-Block-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -28,7 +28,7 @@ Use the manufacturer configuration named CELEXTLK1 External lighting kit.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -64,7 +64,7 @@ CELEXTLK1-External-lighting-kit-CAD-DWG-3D-CAD-Block.zip is the original NHP Ele
 
 ## Preview
 
-![NHP Concept CELEXTLK1 External lighting kit: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nhp-concept-celextlk1-external-lighting-kit-8506accfba/nhp-46705?asset=7d5ab023b5a667bf4b914a445bb81820a627bcd65ceaf73d5ad39eb2f958a2e3)
+![NHP Concept CELEXTLK1 External lighting kit: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fe/feb00d1b8d38a5f20f46676e654a0cbb5e84194742ad5330da4bbfcba4fb8e42.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-concept-celextlk1-external-lighting-kit-8506accfba). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nhp-concept-celextlk1-external-lighting-kit-8506accfba)
 
 - CELEXTLK1-External-lighting-kit-CAD-DWG-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named EM3570, LVDC only, no external power su
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use METSEEM3570X\_2D-front.dxf (revision 1.0) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric EM3570, LVDC only, no external power supply: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51/se-554c06858aa2f9988ecc?asset=4274aed49cf2a1c5ca27005d71a2570fd58bf54b8d62ef6fa3ce2da0a89e35e5&view=thumb&v=1adad92c19f8230b)
+![Schneider Electric EM3570, LVDC only, no external power supply: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/de/deb99588463470df2134282cff60c4dfc53190f91fc2d12ba0a929aa9c9be4ad.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-em3570-lvdc-only-no-external-power-supply-36aee57f51). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - METSEEM3570X\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - METSEEM3570X\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

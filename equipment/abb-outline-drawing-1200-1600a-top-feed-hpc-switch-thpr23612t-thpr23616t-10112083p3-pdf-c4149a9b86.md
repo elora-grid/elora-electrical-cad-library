@@ -30,37 +30,40 @@ The supplied configuration is “Outline drawing - 1200/1600A Top Feed HPC Switc
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC930138D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930138D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930138D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Outline drawing - 1200/1600A Top Feed HPC Switch, THPR23612T, THPR23616T (10112083p3.pdf) reference
+## What the equipment does
 
-ABB Outline drawing - 1200/1600A Top Feed HPC Switch, THPR23612T, THPR23616T (10112083p3.pdf): switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SQC930138D0201.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 1SQC930138D0201.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC930138D0201.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC930138D0201.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC930138D0201.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Outline drawing - 1200/1600A Top Feed HPC Switch, THPR23612T, THPR23616T (10112083p3.pdf)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Outline drawing - 1200/1600A Top Feed HPC Switch, THPR23612T, THPR23616T (10112083p3.pdf) reference for?
+- Match ABB Outline drawing - 1200/1600A Top Feed HPC Switch, THPR23612T, THPR23616T (10112083p3.pdf) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC930138D0201.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “Outline drawing - 1200/1600A Top Feed HPC Switch, THPR23612T, THPR23616T (10112083p3.pdf)”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Outline drawing - 1200/1600A Top Feed HPC Switch, THPR23612T, THPR23616T (10112083p3.pdf)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Outline drawing - 1200/1600A Top Feed HPC Switch, THPR23612T, THPR23616T (10112083p3.pdf): 1SQC930138D0201.pdf (PDF).
 
-ABB reference 1SQC930138D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930138D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC930138D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930138D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SQC930138D0201.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC930138D0201.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -76,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-outline-drawing-1200-1600a-top-feed-hpc-switch-thpr23612t-thpr23616t-10112083p3-pdf-c4149a9b86)
 
 - 1SQC930138D0201.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

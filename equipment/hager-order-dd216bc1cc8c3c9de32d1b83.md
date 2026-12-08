@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_HGR\_1654.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![Hager KN26P — QuickConnect Blok samozaciskow neutralny, niebieski, 6x16+20x4mm2, szer.105mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hager-order-dd216bc1cc8c3c9de32d1b83/native-0c80b524fb779288c261e6cc-dxf?asset=0c80b524fb779288c261e6ccb96a2d4bb7cd0b4347e5c76a0659553131fc538b)
+![Hager KN26P — QuickConnect Blok samozaciskow neutralny, niebieski, 6x16+20x4mm2, szer.105mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b1/b1c4eba98c0eeac00acdda5f625f9c5996ff44907a4512ab29ca1b54fa91fdae.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/hager-order-dd216bc1cc8c3c9de32d1b83). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hager-order-dd216bc1cc8c3c9de32d1b83)
 
 - 2D\_HGR\_1654.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

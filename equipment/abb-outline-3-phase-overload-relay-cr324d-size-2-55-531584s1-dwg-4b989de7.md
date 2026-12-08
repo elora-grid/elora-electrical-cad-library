@@ -31,7 +31,7 @@ Original DWG drawing for OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-5315
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: D
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,30 +42,29 @@ Original DWG drawing for OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-5315
 
 Overload protection responds when a motor is carrying excessive current for too long or heating beyond its configured limit. It can request that the motor is stopped.
 
-When coordinating OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG in substations, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SQC913506D0201\_en\_DWG\_D\_OUTLINE\_\_3\_PHASE\_OVERLOAD\_RELAY\_CR324D\_\_SIZE\_2\_\_55\_531584S1\_\_DWG.dwg (revision D) to insert the supplied editable drawing into your layout.
 
-This source-only entry identifies OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG, manufacturer document 1SQC913506D0201 / DWG. Open the manufacturer link to inspect the drawing, or use Request CAD for the exact configuration and preferred file format.
+Use 1SQC913506D0201\_en\_DWG\_D\_OUTLINE\_\_3\_PHASE\_OVERLOAD\_RELAY\_CR324D\_\_SIZE\_2\_\_55\_531584S1\_\_DWG.dwg (revision D) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SQC913506D0201, revision D, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1SQC913506D0201\_en\_DWG\_D\_OUTLINE\_\_3\_PHASE\_OVERLOAD\_RELAY\_CR324D\_\_SIZE\_2\_\_55\_531584S1\_\_DWG.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SQC913506D0201\_en\_DWG\_D\_OUTLINE\_\_3\_PHASE\_OVERLOAD\_RELAY\_CR324D\_\_SIZE\_2\_\_55\_531584S1\_\_DWG.dwg — D. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG?
+### Which original files are supplied for OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG?
 
-The acquired file is 1SQC913506D0201\_en\_DWG\_D\_OUTLINE\_\_3\_PHASE\_OVERLOAD\_RELAY\_CR324D\_\_SIZE\_2\_\_55\_531584S1\_\_DWG.dwg, document 1SQC913506D0201, revision D. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG: 1SQC913506D0201\_en\_DWG\_D\_OUTLINE\_\_3\_PHASE\_OVERLOAD\_RELAY\_CR324D\_\_SIZE\_2\_\_55\_531584S1\_\_DWG.dwg (DWG).
 
-### How do I request the matching drawing?
+### Where did these ABB files come from?
 
-Request CAD keeps the selected OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG and manufacturer document 1SQC913506D0201 / DWG. Enter your email and specify the format and configuration you need; our team can follow up with the manufacturer.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC913506D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC913506D0201&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-This source-only entry identifies OUTLINE, 3 PHASE OVERLOAD RELAY CR324D (SIZE 2)(55-531584S1)-DWG, manufacturer document 1SQC913506D0201 / DWG. Open the manufacturer link to inspect the drawing, or use Request CAD for the exact configuration and preferred file format.
+Use 1SQC913506D0201\_en\_DWG\_D\_OUTLINE\_\_3\_PHASE\_OVERLOAD\_RELAY\_CR324D\_\_SIZE\_2\_\_55\_531584S1\_\_DWG.dwg (revision D) to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-outline-3-phase-overload-relay-cr324d-size-2-55-531584s1-dwg-4b989de7)
 
 - 1SQC913506D0201\_en\_DWG\_D\_OUTLINE\_\_3\_PHASE\_OVERLOAD\_RELAY\_CR324D\_\_SIZE\_2\_\_55\_531584S1\_\_DWG.dwg: public (official\_source); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

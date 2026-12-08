@@ -26,41 +26,35 @@ This set uses the exact filename stem TL1250-4p. Its views are stored in Tembrea
 - Available previews: 3 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When updating a panel drawing for TL1250-4p, insert the front DWG for the panel elevation, then compare the bottom and top views before locating the terminal connections. Retain the original filenames in the drawing register so a later revision can be matched to this set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/TL1250-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout.
 
-This set uses the exact filename stem TL1250-4p. Its views are stored in Tembreak 1/MCCB. Keep these views together when coordinating the breaker outline and its terminal orientation; a different pole or connection suffix identifies a different drawing set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/TL1250-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/TL1250-4p-front.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/TL1250-4p-top.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the TL1250-4p filename stem and all connection suffixes to the existing equipment.
-- Use the bottom, front, top views from this set together; do not substitute a similarly numbered frame.
-- Locate the drawings under Tembreak 1/MCCB after extracting the original ZIP.
-- Treat this as a legacy drawing resource; confirm replacement equipment and accessory compatibility separately with NHP.
+- Match Terasaki Terasaki TL1250-4p legacy CAD drawing set and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Which views are provided for TL1250-4p?
+### Which original files are supplied for Terasaki TL1250-4p legacy CAD drawing set?
 
-The original archive lists 3 matching DWG files: TL1250-4p-bottom.DWG, TL1250-4p-front.DWG, TL1250-4p-top.DWG. They are consolidated on this page as one drawing set.
+3 inspected originals for Terasaki Terasaki TL1250-4p legacy CAD drawing set: Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP).
 
-### Is this a current-product selection guide?
+### Where did these Terasaki files come from?
 
-This is the archived TemBreak 1 drawing collection. Use it to identify geometry for legacy equipment. The source product page is evidence for the collection, rather than a specification covering every filename in the archive.
-
-### Where do I find these TL1250-4p drawings after downloading?
-
-Download the original NHP ZIP and extract it. Open the Tembreak 1/MCCB folder and match the full filenames shown in the file list above.
+NHP Electrical Engineering Products supplied the original files through https://www.nhp.com.au/product/tl1250ne12503fc. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Terasaki official source](https://www.nhp.com.au/product/tl1250ne12503fc)
 
 ## Choosing a file
 
-This set uses the exact filename stem TL1250-4p. Its views are stored in Tembreak 1/MCCB. Keep these views together when coordinating the breaker outline and its terminal orientation; a different pole or connection suffix identifies a different drawing set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/TL1250-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/TL1250-4p-front.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/TL1250-4p-top.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -72,7 +66,7 @@ This set uses the exact filename stem TL1250-4p. Its views are stored in Tembrea
 
 ## Preview
 
-![Terasaki Terasaki TL1250-4p legacy CAD drawing set: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/drawing-tl1250-4p-bottom-c0dd4b0e8284/cad-tl1250-4p-bottom-dwg-4d83703215b485?asset=d957d12a7a230950552ea6e985e251904e5899813aad1f10cf6a75caff1290a5)
+![Terasaki Terasaki TL1250-4p legacy CAD drawing set: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d9/d9fdfc0299af1a88f588298bc5458c70ae0217c7a34b584080665dbd79c23dae.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-tl1250-4p-bottom-c0dd4b0e8284). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,32 +79,6 @@ This set uses the exact filename stem TL1250-4p. Its views are stored in Tembrea
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Tembreak 1/MCCB/TL1250-4p-bottom.DWG
-
-- Format: DWG
-- Original bytes: 31463
-- Original SHA-256: d957d12a7a230950552ea6e985e251904e5899813aad1f10cf6a75caff1290a5
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
-### Tembreak 1/MCCB/TL1250-4p-front.DWG
-
-- Format: DWG
-- Original bytes: 35391
-- Original SHA-256: db02422745753e12f82f0a2b68ee4a2d4a64412108a8eb0164289d6c03d10f48
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
-### Tembreak 1/MCCB/TL1250-4p-top.DWG
-
-- Format: DWG
-- Original bytes: 31537
-- Original SHA-256: 92cbc4f1d82319065d3c5e7d90b7ea4087d15bfecedfc86f8839ad3d3eed9c3b
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-tl1250-4p-bottom-c0dd4b0e8284)
@@ -118,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

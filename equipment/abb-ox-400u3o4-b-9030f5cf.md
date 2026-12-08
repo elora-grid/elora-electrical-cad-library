@@ -30,7 +30,7 @@ Original STEP 3D geometry for OX\_400U3O4\_B\_; ABB document OX\_400U3O4\_B\_.ST
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OX\_400U3O4\_B\_; ABB document OX\_400U3O4\_B\_.ST
 
 A transfer arrangement changes which supply feeds a load. Its controls and interlocks determine how the change between sources is made.
 
-When coordinating OX\_400U3O4\_B\_ in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 512.0 × 312.5 × 181.0 mm along its own X, Y and Z axes.
+Use OX\_400U3O4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OX\_400U3O4\_B\_LIGHT.stp for OX\_400U3O4\_B\_. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OX\_400U3O4\_B\_.STP revision A when checking a replacement.
+Use OX\_400U3O4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OX\_400U3O4\_B\_”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OX\_400U3O4\_B\_.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 512.0 × 312.5 × 181.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OX\_400U3O4\_B\_ and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OX\_400U3O4\_B\_LIGHT.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OX\_400U3O4\_B\_?
+### Which original files are supplied for OX\_400U3O4\_B\_?
 
-The acquired file is OX\_400U3O4\_B\_LIGHT.stp, document OX\_400U3O4\_B\_.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OX\_400U3O4\_B\_: OX\_400U3O4\_B\_LIGHT.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 512.0 × 312.5 × 181.0 mm along its own X, Y and Z axes. Use the installation requirements for OX\_400U3O4\_B\_ and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OX\_400U3O4\_B\_.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_400U3O4_B_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OX\_400U3O4\_B\_LIGHT.stp for OX\_400U3O4\_B\_. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OX\_400U3O4\_B\_.STP revision A when checking a replacement.
+Use OX\_400U3O4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OX\_400U3O4\_B\_: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ox-400u3o4-b-9030f5cf/original?asset=fd91ccb7535567ef0e5b9a3b22c6e0fa069a7f35b50c024ae09d48b599a5cce5&view=thumb&v=e63f7d8d73ed1f73)
+![ABB OX\_400U3O4\_B\_: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4d/4d5907f4765ea7af40365f6fe32d185f7fa596d0178ab882d771778ecf6d3a8a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ox-400u3o4-b-9030f5cf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ox-400u3o4-b-9030f5cf)
 
 - OX\_400U3O4\_B\_LIGHT.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

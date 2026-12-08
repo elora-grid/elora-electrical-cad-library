@@ -29,7 +29,7 @@ Use the manufacturer configuration named CR360L LIGHTING CONTACTOR OPEN(55-52209
 - Available previews: 2 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,17 +43,17 @@ A luminaire is a complete light fitting. Emergency versions provide the lighting
 
 Use 1SQC911097D0201.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 1SQC911097D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC911097D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC911097D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC911097D0201.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SQC911097D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB CR360L LIGHTING CONTACTOR OPEN(55-522094S1) and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 1SQC911097D0201.dwg — C; 1SQC911097D0201.pdf — C. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SQC911097D0201.dwg — C; 1SQC911097D0201.dxf — C; 1SQC911097D0201.pdf — C. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for CR360L LIGHTING CONTACTOR OPEN(55-522094S1)?
 
-2 inspected originals for ABB CR360L LIGHTING CONTACTOR OPEN(55-522094S1): 1SQC911097D0201.dwg (DWG); 1SQC911097D0201.pdf (PDF).
+3 inspected originals for ABB CR360L LIGHTING CONTACTOR OPEN(55-522094S1): 1SQC911097D0201.dwg (DWG); 1SQC911097D0201.dxf (DXF); 1SQC911097D0201.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -63,11 +63,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SQC911097D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC911097D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC911097D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC911097D0201.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SQC911097D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB CR360L LIGHTING CONTACTOR OPEN(55-522094S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-cr360l-lighting-contactor-open-55-522094s1-90369a2849/abb-037e7287adafb3e44238?asset=997b7237965cb3d25c2f5c05a509467363a3c12b206b76b302b91ebeded86ad6&view=thumb&v=ea7f3f120774e8ce)
+![ABB CR360L LIGHTING CONTACTOR OPEN(55-522094S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/53/53cd01d3bc5b936a1b586f96d42d11ce6233fa6f00f3bf8bb26e9081d71ac0fb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cr360l-lighting-contactor-open-55-522094s1-90369a2849). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SQC911097D0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SQC911097D0201.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 1SQC911097D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

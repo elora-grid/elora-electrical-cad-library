@@ -37,7 +37,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -56,19 +56,25 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A harmonic filter reduces unwanted current or voltage components at multiples of the normal supply frequency. An active filter uses controlled electronics to compensate for selected components.
 
-In a microgrid switchroom, a filter can help manage the waveform distortion associated with several electronic power converters.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Danfoss 130B1111 — AHF-DA-040-400-50-20-A. VLT® Advanced Harmonic Filter - AHF 010. Manufacturer datasheet and equipment manual for passive harmonic filter selection and layout, identified by part number 130B1111.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match Danfoss 130B1111 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 130B1111 — AHF-DA-040-400-50-20-A?
+
+0 inspected originals for Danfoss 130B1111 — AHF-DA-040-400-50-20-A: .
+
+### Where did these Danfoss files come from?
+
+Danfoss supplied the original files through https://store.danfoss.com/fr/en/Drives/Filters-and-braking-options/VLT%C2%AE-Filters-and-Braking-Options/VLT%C2%AE-Advanced-Harmonic-Filter-AHF-005-AHF-010/AHF-DA-040-400-50-20-A/p/130B1111. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [Danfoss official source](https://store.danfoss.com/fr/en/Drives/Filters-and-braking-options/VLT%C2%AE-Filters-and-Braking-Options/VLT%C2%AE-Advanced-Harmonic-Filter-AHF-005-AHF-010/AHF-DA-040-400-50-20-A/p/130B1111)
 
 ## Choosing a file
-
-Start with 130B1111. The files above belong to Danfoss's 130B1111 — AHF-DA-040-400-50-20-A resource; match any model or option suffix in the filename to your selected unit.
-No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
 
 ## Equipment references and drawing guides
 
@@ -82,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/danfoss-article-130b1111)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

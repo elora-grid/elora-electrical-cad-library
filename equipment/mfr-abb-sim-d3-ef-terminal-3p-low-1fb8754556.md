@@ -32,7 +32,7 @@ Use the manufacturer configuration named Sim D3 EF terminal 3P LOW.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use 2TFH001300A1001.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB Sim D3 EF terminal 3P LOW: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-sim-d3-ef-terminal-3p-low-1fb8754556/abb-d0f77cd3ca87ae4015f3?asset=6768bf8d459664b24cf3cd56101e032038546ece36f68ce6bd70c1e55e7b362f&view=thumb&v=c661180087a3312c)
+![ABB Sim D3 EF terminal 3P LOW: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e0/e080bc362eb05fad2482ef705ff6654c9952ad8304f8504218b43a9d6b1c3af9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sim-d3-ef-terminal-3p-low-1fb8754556). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-sim-d3-ef-terminal-3p-low-1fb8754556)
 
 - 2TFH001300A1001.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

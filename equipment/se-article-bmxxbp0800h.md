@@ -29,7 +29,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,19 +40,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Mounting hardware holds equipment in its intended position. Rails, plates, adapters and supports each provide a particular attachment or support arrangement.
 
-In a switchroom control cabinet, a mounting plate and DIN rail can support terminals, relays and power supplies in an organised layout.
+Use BMXXBP0800\_3D.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use BMXXBP0800\_3D.stp to place the original solid geometry in your 3D assembly. Use BMXXBP0800\_2D Front View.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric BMXXBP0800H and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BMXXBP0800H — Backplane, Modicon X80, 8 slots, panel, mounting plate or DIN rail mounting, ruggedized?
+
+2 inspected originals for Schneider Electric BMXXBP0800H — Backplane, Modicon X80, 8 slots, panel, mounting plate or DIN rail mounting, ruggedized: BMXXBP0800\_3D.stp (STEP); BMXXBP0800\_2D Front View.dxf (DXF).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/au/en/product/BMXXBP0800H/backplane-modicon-x80-8-slots-panel-mounting-plate-or-din-rail-mounting-ruggedized/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/au/en/product/BMXXBP0800H/backplane-modicon-x80-8-slots-panel-mounting-plate-or-din-rail-mounting-ruggedized/)
 
 ## Choosing a file
 
-Start with BMXXBP0800H. The files above belong to Schneider Electric's BMXXBP0800H — Backplane, Modicon X80, 8 slots, panel, mounting plate or DIN rail mounting, ruggedized resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DXF. The individual filenames above distinguish the supplied variants.
+Use BMXXBP0800\_3D.stp to place the original solid geometry in your 3D assembly. Use BMXXBP0800\_2D Front View.dxf to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 
 - BMXXBP0800\_3D.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - BMXXBP0800\_2D Front View.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

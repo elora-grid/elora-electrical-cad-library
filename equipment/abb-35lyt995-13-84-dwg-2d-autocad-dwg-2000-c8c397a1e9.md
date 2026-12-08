@@ -35,7 +35,7 @@ The supplied configuration is “35LYT995\_13.84”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 2 interactive model variants
 - Recorded revisions: H
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -61,39 +61,37 @@ The supplied configuration is “35LYT995\_13.84”. Keep those frame, mounting 
 - Manufacturer reference: 35LYT995\_14.84; 35LYT995 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H))
 - Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_14.84&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=H))
 
-## Using the 35LYT995\_13.84 reference
+## What the equipment does
 
-ABB 35LYT995\_13.84: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYT995\_13.84; 35LYT995.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYT995\_13.84.dwg revision H for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 35LYT995\_13.84.dwg (revision H) to insert the supplied editable drawing into your layout.
 
-Use 35LYT995\_13.84.dwg revision H for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYT995.pdf revision H to read the original manufacturer sheet and its annotations. Use 35LYT995\_13.84.step revision H for the supplied solid assembly in your 3D layout. Use 35LYT995\_14.84.dwg revision H for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYT995\_14.84.step revision H for the supplied solid assembly in your 3D layout. Match the 35LYT995\_14.84.DWG: 2D AutoCAD DWG \>=2000 configuration named by ABB. Use 35LYT995\_14.84.step revision H for the supplied solid assembly in your 3D layout. Match the 35LYT995\_14.84.STEP: 3D STEP configuration named by ABB. 35LYT995\_13.84.sat is the manufacturer’s ACIS SAT solid file for “35LYT995\_13.84”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 35LYT995\_13.84.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 35LYT995\_14.84.sat is the manufacturer’s ACIS SAT solid file for “35LYT995\_14.84”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 35LYT995\_14.84.step revision H for the supplied solid assembly in your 3D layout. Match the 35LYT995\_14.84.sat: 3D ACIS configuration named by ABB. 35LYT995\_14.84.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 35LYT995\_14.84.step revision H for the supplied solid assembly in your 3D layout. Match the 35LYT995\_14.84.sldprt: SOLIDWORKS 2016 configuration named by ABB.
+Use 35LYT995\_13.84.dwg (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995\_13.84.dxf (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995.pdf (revision H) to read the original sheet, including its annotations and any marked dimensions. Use 35LYT995\_13.84.step (revision H) to place the original solid geometry in your 3D assembly. Use 35LYT995\_14.84.dwg (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995\_14.84.dxf (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995\_14.84.step (revision H) to place the original solid geometry in your 3D assembly. Use 35LYT995\_13.84.sat (revision H) to open the manufacturer package and select its exact named drawing. Use 35LYT995\_13.84.sldprt (revision H) to open the manufacturer package and select its exact named drawing. Use 35LYT995\_14.84.sat (revision H) to open the manufacturer package and select its exact named drawing. Use 35LYT995\_14.84.sldprt (revision H) to open the manufacturer package and select its exact named drawing. Use 35LYT995\_13.84.dxf (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995\_14.84.dxf (revision H) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “35LYT995\_13.84”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 35LYT995\_13.84.step has approximate model bounds of 351.4 × 179 × 233.1 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “35LYT995\_14.84”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 35LYT995\_14.84.step has approximate model bounds of 376.8 × 179 × 233.1 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “35LYT995: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 9 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYT995\_13.84 reference for?
+- Match ABB 35LYT995\_13.84 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYT995\_13.84.dwg — H; 35LYT995\_13.84.dxf — H; 35LYT995.pdf — H; 35LYT995\_13.84.step — H; 35LYT995\_14.84.dwg — H; 35LYT995\_14.84.dxf — H; 35LYT995\_14.84.step — H; 35LYT995\_13.84.sat — H; 35LYT995\_13.84.sldprt — H; 35LYT995\_14.84.sat — H; 35LYT995\_14.84.sldprt — H; 35LYT995\_13.84.dxf — H; 35LYT995\_14.84.dxf — H. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYT995\_13.84”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYT995\_13.84?
 
-### Which manufacturer reference identifies this drawing?
+13 inspected originals for ABB 35LYT995\_13.84: 35LYT995\_13.84.dwg (DWG); 35LYT995\_13.84.dxf (DXF); 35LYT995.pdf (PDF); 35LYT995\_13.84.step (STEP); 35LYT995\_14.84.dwg (DWG); 35LYT995\_14.84.dxf (DXF); 35LYT995\_14.84.step (STEP); 35LYT995\_13.84.sat (SAT); 35LYT995\_13.84.sldprt (SLDPRT); 35LYT995\_14.84.sat (SAT); 35LYT995\_14.84.sldprt (SLDPRT); 35LYT995\_13.84.dxf (DXF); 35LYT995\_14.84.dxf (DXF).
 
-ABB reference 35LYT995\_13.84; 35LYT995. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYT995\_13.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYT995_13.84&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=H)
 
 ## Choosing a file
 
-Use 35LYT995\_13.84.dwg revision H for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYT995.pdf revision H to read the original manufacturer sheet and its annotations. Use 35LYT995\_13.84.step revision H for the supplied solid assembly in your 3D layout. Use 35LYT995\_14.84.dwg revision H for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYT995\_14.84.step revision H for the supplied solid assembly in your 3D layout. Match the 35LYT995\_14.84.DWG: 2D AutoCAD DWG \>=2000 configuration named by ABB. Use 35LYT995\_14.84.step revision H for the supplied solid assembly in your 3D layout. Match the 35LYT995\_14.84.STEP: 3D STEP configuration named by ABB. 35LYT995\_13.84.sat is the manufacturer’s ACIS SAT solid file for “35LYT995\_13.84”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 35LYT995\_13.84.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 35LYT995\_14.84.sat is the manufacturer’s ACIS SAT solid file for “35LYT995\_14.84”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 35LYT995\_14.84.step revision H for the supplied solid assembly in your 3D layout. Match the 35LYT995\_14.84.sat: 3D ACIS configuration named by ABB. 35LYT995\_14.84.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 35LYT995\_14.84.step revision H for the supplied solid assembly in your 3D layout. Match the 35LYT995\_14.84.sldprt: SOLIDWORKS 2016 configuration named by ABB.
+Use 35LYT995\_13.84.dwg (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995\_13.84.dxf (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995.pdf (revision H) to read the original sheet, including its annotations and any marked dimensions. Use 35LYT995\_13.84.step (revision H) to place the original solid geometry in your 3D assembly. Use 35LYT995\_14.84.dwg (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995\_14.84.dxf (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995\_14.84.step (revision H) to place the original solid geometry in your 3D assembly. Use 35LYT995\_13.84.sat (revision H) to open the manufacturer package and select its exact named drawing. Use 35LYT995\_13.84.sldprt (revision H) to open the manufacturer package and select its exact named drawing. Use 35LYT995\_14.84.sat (revision H) to open the manufacturer package and select its exact named drawing. Use 35LYT995\_14.84.sldprt (revision H) to open the manufacturer package and select its exact named drawing. Use 35LYT995\_13.84.dxf (revision H) to insert the supplied editable drawing into your layout. Use 35LYT995\_14.84.dxf (revision H) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 35LYT995\_13.84: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9/fa6e3e3667fc0628e57a?asset=fa6e3e3667fc0628e57a8308447f1ba368780df30afb8f691a1ce8b80490b00d&view=thumb&v=b2eb79cc080c7d36)
+![ABB 35LYT995\_13.84: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e8/e8aaa553159e4fcc09b35a98a6846d68fd7cb21d9891df96fd5c33d2e2a548dd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lyt995-13-84-dwg-2d-autocad-dwg-2000-c8c397a1e9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -122,7 +120,7 @@ Related GA references provide equipment context; a related category does not est
 - 35LYT995\_14.84.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 35LYT995\_13.84.dxf: public (official\_source); delivered format DXF, contained formats DXF.
 - 35LYT995\_14.84.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ The supplied configuration is “34LY7842: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “34LY7842: Dimension Sheet”. Keep those frame,
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=34LY7842&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Motor drawing designation: STD HORZ 34PM-56C TEFC 2 POLE W/INTERNAL TGF-2030 TACH ([source](https://search.abb.com/library/Download.aspx?DocumentID=34LY7842&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 34LY7842 motor dimension drawing reference
+## What the equipment does
 
-ABB 34LY7842 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 34LY7842.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 34LY7842.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 34LY7842.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 34LY7842.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 34LY7842.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “34LY7842: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 34PM-56C TEFC 2 POLE W/INTERNAL TGF-2030 TACH.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 34LY7842 motor dimension drawing reference for?
+- Match ABB 34LY7842 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 34LY7842.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “34LY7842: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 34LY7842 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 34LY7842 motor dimension drawing: 34LY7842.pdf (PDF).
 
-ABB reference 34LY7842. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=34LY7842&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=34LY7842&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=34LY7842&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 34LY7842.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 34LY7842.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 34LY7842 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-34ly7842-dimension-sheet-82bbf90596/21d50f88e9c5e9e2197b?asset=5d37f3687d15a9519be8e1fe7656580feeb5231030b65d196e8322faa46d1b11)
+![ABB 34LY7842 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/65/6588dcf94a036a290ffa0b13610b8fbe0fc1fe7b66872da4ca9b8a095ce9d3c7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-34ly7842-dimension-sheet-82bbf90596). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-34ly7842-dimension-sheet-82bbf90596)
 
 - 34LY7842.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

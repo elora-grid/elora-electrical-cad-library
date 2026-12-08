@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1SEP619517R0001-CT-ZLBM/ZUBM123-600/5-1
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK108469A7961.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB 1SEP619517R0001-CT-ZLBM/ZUBM123-600/5-1-TE: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-1sep619517r0001-ct-zlbm-zubm123-600-5-1-te-5c22e44ee5/abb-9e980a95ad4412585986?asset=cc16943311a5322fac1ec17e1e4aafe5b98ac33f17ad99cf7e41154ff8305ea8&view=thumb&v=cb0edab0d65c0602)
+![ABB 1SEP619517R0001-CT-ZLBM/ZUBM123-600/5-1-TE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a8c3d64b3ad717e7e031ebc7f601f59a55a7a6b6f0b0322405ef4116069037a1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep619517r0001-ct-zlbm-zubm123-600-5-1-te-5c22e44ee5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep619517r0001-ct-zlbm-zubm123-600-5-1-te-5c22e44ee5)
 
 - 9AKK108469A7961.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

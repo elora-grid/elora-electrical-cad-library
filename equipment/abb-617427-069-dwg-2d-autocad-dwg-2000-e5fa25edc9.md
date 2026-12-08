@@ -35,7 +35,7 @@ The supplied configuration is “617427-069”. Keep those frame, mounting and a
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -55,38 +55,38 @@ The supplied configuration is “617427-069”. Keep those frame, mounting and a
 - Manufacturer reference: 617427-069 ([source](https://search.abb.com/library/Download.aspx?DocumentID=617427-069&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=617427-069&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
 
-## Using the 617427-069 reference
+## What the equipment does
 
-ABB 617427-069: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 617427-069.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 617427\_069.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 617427\_069.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 617427\_069.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 617427-069.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document. Use 617427\_069.step revision A for the supplied solid assembly in your 3D layout. 617427\_069.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 617427\_069.sat is the manufacturer’s ACIS SAT solid file for “617427-069”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 617427\_069.sldprt is the manufacturer’s SOLIDWORKS part file for “617427-069”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 617427\_069.dwg (revision A) to insert the supplied editable drawing into your layout. Use 617427\_069.dxf (revision A) to insert the supplied editable drawing into your layout. Use 617427-069.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 617427\_069.step (revision A) to place the original solid geometry in your 3D assembly. Use 617427\_069.igs (revision A) to place the original solid geometry in your 3D assembly. Use 617427\_069.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 617427\_069.sldprt (revision A) to open the manufacturer package and select its exact named drawing. Use 617427-069.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “617427-069”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The unit note on 617427-069.pdf, page 1, states inches / millimetres. Use that unit setting when inserting or scaling the source.
-- The manufacturer sheet identifies enclosure: TOTALLY ENCLOSED FRAME G447T ABOVE NEMA RATINGS COOLING: FAN COOLED; mounting: FOOT INCLUDES 445T FRAME MOUNTING HOLES.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “617427-069: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 617427-069 reference for?
+- Match ABB 617427-069 and the exact source filename shown above.
+- MOUNTING (617427-069): FOOT INCLUDES 445T FRAME MOUNTING HOLES
+- The source was checked on 2026-11-04; recorded file revisions: 617427\_069.dwg — A; 617427\_069.dxf — A; 617427-069.pdf — A; 617427\_069.step — A; 617427\_069.igs — A; 617427\_069.sat — A; 617427\_069.sldprt — A; 617427-069.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “617427-069”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 617427-069?
 
-### Which manufacturer reference identifies this drawing?
+8 inspected originals for ABB 617427-069: 617427\_069.dwg (DWG); 617427\_069.dxf (DXF); 617427-069.pdf (PDF); 617427\_069.step (STEP); 617427\_069.igs (IGS); 617427\_069.sat (SAT); 617427\_069.sldprt (SLDPRT); 617427-069.dxf (DXF).
 
-ABB reference 617427-069. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=617427-069&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=617427-069&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=617427-069&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 617427\_069.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 617427-069.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document. Use 617427\_069.step revision A for the supplied solid assembly in your 3D layout. 617427\_069.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 617427\_069.sat is the manufacturer’s ACIS SAT solid file for “617427-069”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 617427\_069.sldprt is the manufacturer’s SOLIDWORKS part file for “617427-069”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 617427\_069.dwg (revision A) to insert the supplied editable drawing into your layout. Use 617427\_069.dxf (revision A) to insert the supplied editable drawing into your layout. Use 617427-069.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 617427\_069.step (revision A) to place the original solid geometry in your 3D assembly. Use 617427\_069.igs (revision A) to place the original solid geometry in your 3D assembly. Use 617427\_069.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 617427\_069.sldprt (revision A) to open the manufacturer package and select its exact named drawing. Use 617427-069.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 617427-069: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-617427-069-dwg-2d-autocad-dwg-2000-e5fa25edc9/9f3b0bdde157f11a8aa4?asset=9f3b0bdde157f11a8aa4d64c5fee245e0b3efe257c8369d7f411f843986aec79&view=thumb&v=02896bed8e1d4c95)
+![ABB 617427-069: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b0/b01702a0d516e0ccb0f11326c315d2052dc02105567c12daf3e0f5fae8b9d1c8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-617427-069-dwg-2d-autocad-dwg-2000-e5fa25edc9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -110,7 +110,7 @@ Related GA references provide equipment context; a related category does not est
 - 617427\_069.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 617427\_069.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 617427-069.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

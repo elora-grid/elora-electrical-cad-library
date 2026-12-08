@@ -29,40 +29,39 @@ Original PDF drawing for ST7 - Схемы конечной подстанции 
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating ST7 - Схемы конечной подстанции / Drawings of terminal substation in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1YMS603012.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1YMS603012.pdf for ST7 - Схемы конечной подстанции / Drawings of terminal substation. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1YMS603012 revision - when checking a replacement.
+Use 1YMS603012.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “ST7 - Схемы конечной подстанции / Drawings of terminal substation”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1YMS603012, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1YMS603012.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB ST7 - Схемы конечной подстанции / Drawings of terminal substation and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1YMS603012.pdf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies ST7 - Схемы конечной подстанции / Drawings of terminal substation?
+### Which original files are supplied for ST7 - Схемы конечной подстанции / Drawings of terminal substation?
 
-The acquired file is 1YMS603012.pdf, document 1YMS603012, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB ST7 - Схемы конечной подстанции / Drawings of terminal substation: 1YMS603012.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for ST7 - Схемы конечной подстанции / Drawings of terminal substation and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1YMS603012&LanguageCode=ru&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1YMS603012&LanguageCode=ru&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1YMS603012.pdf for ST7 - Схемы конечной подстанции / Drawings of terminal substation. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1YMS603012 revision - when checking a replacement.
+Use 1YMS603012.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ST7 - Схемы конечной подстанции / Drawings of terminal substation: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-st7-drawings-of-terminal-substation-69460b5c/original?asset=5310b371949f6a722ace734db7ef137972d7a09e256eb046bf04e650f06f2275)
+![ABB ST7 - Схемы конечной подстанции / Drawings of terminal substation: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b5/b53b4490109b333344b814aacfcc86ce9eef670416aaeab16ad08d4882e6d6d3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-st7-drawings-of-terminal-substation-69460b5c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-st7-drawings-of-terminal-substation-69460b5c)
 
 - 1YMS603012.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

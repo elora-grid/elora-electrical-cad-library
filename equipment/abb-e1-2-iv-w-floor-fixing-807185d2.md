@@ -30,7 +30,7 @@ Original STEP 3D geometry for E1.2 IV W FLOOR FIXING; ABB document 1SDH001252R00
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for E1.2 IV W FLOOR FIXING; ABB document 1SDH001252R00
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating E1.2 IV W FLOOR FIXING in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 430.0 × 200.0 × 10.0 mm along its own X, Y and Z axes.
+Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stp for E1.2 IV W FLOOR FIXING. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0067 revision A when checking a replacement.
+Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E1.2 IV W FLOOR FIXING”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001252R0067, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 430.0 × 200.0 × 10.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB E1.2 IV W FLOOR FIXING and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stp — A; 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.dxf — A; 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.3mf — A; 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.igs — A; 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stl — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E1.2 IV W FLOOR FIXING?
+### Which original files are supplied for E1.2 IV W FLOOR FIXING?
 
-The acquired file is 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stp, document 1SDH001252R0067, revision A. The manufacturer source and pinned original link appear below.
+5 inspected originals for ABB E1.2 IV W FLOOR FIXING: 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stp (STEP); 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.dxf (DXF); 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.3mf (3MF); 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.igs (IGES); 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stl (STL).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 430.0 × 200.0 × 10.0 mm along its own X, Y and Z axes. Use the installation requirements for E1.2 IV W FLOOR FIXING and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0067&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0067&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stp for E1.2 IV W FLOOR FIXING. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0067 revision A when checking a replacement.
+Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB E1.2 IV W FLOOR FIXING: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e1-2-iv-w-floor-fixing-807185d2/original?asset=0f5e56f060fbd0f36a8e5ab7ce6e3d8d8b9e36460bd38852105c77292c19a147&view=thumb&v=a769e6f0ba7d7595)
+![ABB E1.2 IV W FLOOR FIXING: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/03/033146fc8a25453fe4c354c1e70e12fb5b507fb7a0321c336ea1bb633f3576a3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-2-iv-w-floor-fixing-807185d2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1SDH001252R0067\_1PA\_001\_00\_E1.2\_IV\_W\_FLOOR\_FIXING.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

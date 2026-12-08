@@ -32,7 +32,7 @@ Use the manufacturer configuration named EM3500 series Split core CT, Small, 5A,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use METSECTSP5A2030U\_2D-front.dxf (revision 1.0) to insert the supplied editabl
 
 ## Preview
 
-![Schneider Electric EM3500 series Split core CT, Small, 5A, 300A UL2808: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-em3500-series-split-core-ct-small-5a-300a-ul2808-b9a93b8196/se-86eb60088acfaee47b84?asset=cfe91cff21ee43a59941922a4a2796824ba4c6aa0f2208f196b338a1fc600d45&view=thumb&v=83ce74f9f2a8da97)
+![Schneider Electric EM3500 series Split core CT, Small, 5A, 300A UL2808: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5b/5b2d6e1ed50f92a87c16cc9542a1d2cd9f1a5fd5835a88ae014479f7a37588ee.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-em3500-series-split-core-ct-small-5a-300a-ul2808-b9a93b8196). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - METSECTSP5A2030U\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - METSECTSP5A2030U\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

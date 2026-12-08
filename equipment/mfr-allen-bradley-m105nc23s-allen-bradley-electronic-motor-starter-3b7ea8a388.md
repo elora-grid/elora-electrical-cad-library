@@ -29,7 +29,7 @@ Use the manufacturer configuration named M105NC23S Allen Bradley Electronic Moto
 - Available previews: 4 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ M105NC23S-Allen-Bradley-Electronic-Motor-Starter-2D-CAD-Block.zip is the origina
 
 ## Preview
 
-![Allen-Bradley M105NC23S Allen Bradley Electronic Motor Starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-m105nc23s-allen-bradley-electronic-motor-starter-3b7ea8a388/nhp-181260?asset=a23438feddb04d93cb65d76a9cb01f5f596b8e973c852cb152317b1f709a56c2)
+![Allen-Bradley M105NC23S Allen Bradley Electronic Motor Starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/36a2a95368405b3940ef59fd9f9fde9a44fc459caa3f956faab3b3f8ad1d68bd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-m105nc23s-allen-bradley-electronic-motor-starter-3b7ea8a388). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - M105NC23S-Allen-Bradley-Electronic-Motor-Starter-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - M105NC23S-Allen-Bradley-Electronic-Motor-Starter-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

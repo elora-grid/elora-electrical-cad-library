@@ -27,25 +27,35 @@ Source and family discovery do not imply complete SKU or accessory coverage. Mat
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: 1.0
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A louver provides an air opening with blades that help manage weather entry or airflow according to its design. It does not move air by itself.
 
-On a switchroom exterior wall, a selected intake louver can admit ventilation air while providing the specified weather protection.
+UE\_CAD\_Customized\_NSYCAG223LPF.zip (revision 1.0) is the original Schneider Electric archive. Its 2 indexed drawing/model members include 87912\_87902-87883-87894-87969-87903-87884-87895-87974.pdf, 87912\_87902-87883-87894-87969-87903-87884-87895-87974.dxf. Open the unmodified archive for its complete contents. Match the member to NSYCAG223LPF grille CAD and mounting source before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+UE\_CAD\_Customized\_NSYCAG223LPF.zip (revision 1.0) is the original Schneider Electric archive. Its 2 indexed drawing/model members include 87912\_87902-87883-87894-87969-87903-87884-87895-87974.pdf, 87912\_87902-87883-87894-87969-87903-87884-87895-87974.dxf. Open the unmodified archive for its complete contents. Match the member to NSYCAG223LPF grille CAD and mounting source before placing it. MCADUE0000110\_3D-CAD.zip (revision 1.0) is the original Schneider Electric archive. Its 15 indexed drawing/model members include MCADUE0000110\_2D-back.dwg, MCADUE0000110\_2D-back.dxf, MCADUE0000110\_2D-bottom.dwg. Open the unmodified archive for its complete contents. Match the member to NSYCAG223LPF grille CAD and mounting source before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric NSYCAG223LPF and the exact source filename shown above.
+- The source was checked on 2026-10-13; recorded file revisions: UE\_CAD\_Customized\_NSYCAG223LPF.zip — 1.0; MCADUE0000110\_3D-CAD.zip — 1.0. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for NSYCAG223LPF grille CAD and mounting source?
+
+2 inspected originals for Schneider Electric NSYCAG223LPF grille CAD and mounting source: UE\_CAD\_Customized\_NSYCAG223LPF.zip (ZIP); MCADUE0000110\_3D-CAD.zip (ZIP).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.clipsal.com/products/industrial/climasys/outlet-grille-plast-cut-out-223x223mm-ext-dim-268x248mm-ip54-nsycag223lpf?itemno=NSYCAG223LPF. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.clipsal.com/products/industrial/climasys/outlet-grille-plast-cut-out-223x223mm-ext-dim-268x248mm-ip54-nsycag223lpf?itemno=NSYCAG223LPF)
 
 ## Choosing a file
 
-Start with NSYCAG223LPF. The files above belong to Schneider Electric's NSYCAG223LPF grille CAD and mounting source resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+UE\_CAD\_Customized\_NSYCAG223LPF.zip (revision 1.0) is the original Schneider Electric archive. Its 2 indexed drawing/model members include 87912\_87902-87883-87894-87969-87903-87884-87895-87974.pdf, 87912\_87902-87883-87894-87969-87903-87884-87895-87974.dxf. Open the unmodified archive for its complete contents. Match the member to NSYCAG223LPF grille CAD and mounting source before placing it. MCADUE0000110\_3D-CAD.zip (revision 1.0) is the original Schneider Electric archive. Its 15 indexed drawing/model members include MCADUE0000110\_2D-back.dwg, MCADUE0000110\_2D-back.dxf, MCADUE0000110\_2D-bottom.dwg. Open the unmodified archive for its complete contents. Match the member to NSYCAG223LPF grille CAD and mounting source before placing it.
 
 ## Equipment references and drawing guides
 
@@ -62,7 +72,7 @@ Related GA references provide equipment context; a related category does not est
 
 - UE\_CAD\_Customized\_NSYCAG223LPF.zip: public (official\_source); delivered format ZIP, contained formats DXF, PDF.
 - MCADUE0000110\_3D-CAD.zip: public (official\_source); delivered format ZIP, contained formats DWG, DXF, STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

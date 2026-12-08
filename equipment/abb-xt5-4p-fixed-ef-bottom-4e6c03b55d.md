@@ -30,41 +30,44 @@ The supplied configuration is “XT5 4p Fixed EF bottom”. Keep those frame, mo
 - Available previews: 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002065A1158 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1158&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1158&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the XT5 4p Fixed EF bottom reference
+## What the equipment does
 
-ABB XT5 4p Fixed EF bottom: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1158.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1158.stp revision D for the supplied solid assembly in your 3D layout. Match the XT5 4p Fixed EF bottom configuration named by ABB.
+Use 1SDH002065A1158.stp (revision D) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1158.stp revision D for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1158.stp (revision D) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1158.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT5 4p Fixed EF bottom”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT5 4p Fixed EF bottom reference for?
+- Match ABB XT5 4p Fixed EF bottom and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH002065A1158.stp — D; 1SDH002065A1158.dxf — D. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT5 4p Fixed EF bottom”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT5 4p Fixed EF bottom?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT5 4p Fixed EF bottom: 1SDH002065A1158.stp (STEP); 1SDH002065A1158.dxf (DXF).
 
-ABB reference 1SDH002065A1158. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1158&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1158&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1158&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 1SDH002065A1158.stp revision D for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1158.stp (revision D) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1158.dxf (revision D) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT5 4p Fixed EF bottom: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt5-4p-fixed-ef-bottom-4e6c03b55d/4afbd27a0195b1c9b423?asset=4afbd27a0195b1c9b4231e2b027d162110618e22830d976755a20010f71688e9&view=thumb&v=72a62a20edac7474)
+![ABB XT5 4p Fixed EF bottom: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/42/421ef3a0c3f12a7ed08394c6b14775d8f133be036cd7c5ad8f73b1df3cafbd8d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-4p-fixed-ef-bottom-4e6c03b55d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1158.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1158.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference UD/2104233 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104233 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104233&LanguageCode=en&DocumentPartId=2104233&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104233&LanguageCode=en&DocumentPartId=2104233&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing - UD - 2104233 - XRCG4 (2103329 BD) COMM1 to Micro Motion 1700/2700 Coriolis (RS-485) reference
+## What the equipment does
 
-ABB Drawing - UD - 2104233 - XRCG4 (2103329 BD) COMM1 to Micro Motion 1700/2700 Coriolis (RS-485): instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2104233.
+A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-Use UD/2104233.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104233.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104233.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104233.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - UD - 2104233 - XRCG4 (2103329 BD) COMM1 to Micro Motion 1700/2700 Coriolis (RS-485) reference for?
+- Match ABB Drawing - UD - 2104233 - XRCG4 (2103329 BD) COMM1 to Micro Motion 1700/2700 Coriolis (RS-485) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104233.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - UD - 2104233 - XRCG4 (2103329 BD) COMM1 to Micro Motion 1700/2700 Coriolis (RS-485)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - UD - 2104233 - XRCG4 (2103329 BD) COMM1 to Micro Motion 1700/2700 Coriolis (RS-485): UD/2104233.pdf (PDF).
 
-ABB reference UD/2104233. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104233&LanguageCode=en&DocumentPartId=2104233&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104233&LanguageCode=en&DocumentPartId=2104233&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104233&LanguageCode=en&DocumentPartId=2104233&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2104233.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104233.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - UD - 2104233 - XRCG4 (2103329 BD) COMM1 to Micro Motion 1700/2700 Coriolis (RS-485): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-ud-2104233-xrcg4-2103329-bd-comm1-to-micro-motion-1700-2700-coriolis-rs-485-6997038f0c/215865326c43f059e6b8?asset=0acd59626fcb449cb7d171b8bf9f658d46289a86d53db104b7b7ad2b7c091d0c)
+![ABB Drawing - UD - 2104233 - XRCG4 (2103329 BD) COMM1 to Micro Motion 1700/2700 Coriolis (RS-485): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/40/403be8b6f4157af1a1eaa69dc6f9ba5e5b19a6bea255b70e78bd21c7539a4bdc.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-ud-2104233-xrcg4-2103329-bd-comm1-to-micro-motion-1700-2700-coriolis-rs-485-6997038f0c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-ud-2104233-xrcg4-2103329-bd-comm1-to-micro-motion-1700-2700-coriolis-rs-485-6997038f0c)
 
 - UD/2104233.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

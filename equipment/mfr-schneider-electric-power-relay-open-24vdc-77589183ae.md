@@ -31,7 +31,7 @@ Use the manufacturer configuration named Power Relay Open 24VDC.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use Power\_Relay\_Open\_24VDC\_2D-front.DXF (revision 1.0) to insert the supplie
 
 ## Preview
 
-![Schneider Electric Power Relay Open 24VDC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-power-relay-open-24vdc-77589183ae/se-dd4e8eb39a6a4fadc77d?asset=dc8a179d6be4041918725ad04528efeef965763391c14005f6e66511eadee249&view=thumb&v=b86ad9c10783b13d)
+![Schneider Electric Power Relay Open 24VDC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e6c2a724202cf90bc783deada5b0235607c59b0b2c990901ed635718837ac702.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-power-relay-open-24vdc-77589183ae). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Power\_Relay\_Open\_24VDC\_2D-front.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - Power\_Relay\_Open\_24VDC.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

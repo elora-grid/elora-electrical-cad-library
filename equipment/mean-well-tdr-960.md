@@ -28,29 +28,39 @@ The STEP assembly includes TDR-960 and TDR-960-3D identifiers. Verify required i
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
-A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+TDR-960-3D.zip is the original MEAN WELL archive. Open TDR-960.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+TDR-960-3D.zip is the original MEAN WELL archive. Open TDR-960.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MEAN WELL TDR-960-24, TDR-960-48 and the exact source filename shown above.
+- The source was checked on 2026-10-29. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TDR-960 DIN rail power supply?
+
+1 inspected original for MEAN WELL TDR-960 DIN rail power supply: TDR-960-3D.zip (ZIP).
+
+### Where did these MEAN WELL files come from?
+
+MEAN WELL supplied the original files through https://www.meanwell.com.cn/webapp/product/search.aspx?prod=TDR-960. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MEAN WELL official source](https://www.meanwell.com.cn/webapp/product/search.aspx?prod=TDR-960)
 
 ## Choosing a file
 
-Start with TDR-960-24, TDR-960-48. The files above belong to MEAN WELL's TDR-960 DIN rail power supply resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is TDR-960-3D.zip.
+TDR-960-3D.zip is the original MEAN WELL archive. Open TDR-960.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MEAN WELL TDR-960 DIN rail power supply: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mean-well-tdr-960/mean-well-tdr-960-3d-zip?asset=bf111231f4b1874bf2f141d83dcda94f464d772a24d1e24ce3603092c3005756&view=thumb&v=8f5d75858802698b)
+![MEAN WELL TDR-960 DIN rail power supply: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/48/485a90d0867ba6fde106d1572160efe94b68c2c79a50ac5490a103245bebd60e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mean-well-tdr-960). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mean-well-tdr-960)
 
 - TDR-960-3D.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

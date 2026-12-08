@@ -31,7 +31,7 @@ Use the manufacturer configuration named MiCOM P11x Prot. Relay P11574611010311,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use REL10136\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric MiCOM P11x Prot. Relay P11574611010311, WALL M.: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-micom-p11x-prot-relay-p11574611010311-wall-m-73985c83a5/se-e42aac4658d0b88c0c96?asset=0fecae120e1949d3bcd4325e614eeaa7c41b6bd41601d334c54c2b6db9efedd0&view=thumb&v=5fcef564508381b4)
+![Schneider Electric MiCOM P11x Prot. Relay P11574611010311, WALL M.: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0ee985f8815d2587823fa8edffdba771594b41383a365f53d1b7bac5fb259a7d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-micom-p11x-prot-relay-p11574611010311-wall-m-73985c83a5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - REL10136\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - REL10136\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -28,7 +28,7 @@ Use the manufacturer configuration named ACS580-01, ACH580-01, ACQ580-01 R2 moun
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB ACS580-01, ACH580-01, ACQ580-01 R2 mounting template: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-acs580-01-ach580-01-acq580-01-r2-mounting-template-f43366bea2/abb-95a91700a5cecb778749?asset=668a1024f6a0a20cd3a0761b81aee6a2963635312366b938f04cad1b2a259516)
+![ABB ACS580-01, ACH580-01, ACQ580-01 R2 mounting template: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a5/a56c8204eb888d090cdb9a105bc0a29fe0b012d1247af44619f96059c5789a7a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-acs580-01-ach580-01-acq580-01-r2-mounting-template-f43366bea2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-acs580-01-ach580-01-acq580-01-r2-mounting-template-f43366bea2)
 
 - 3AXD10000253685.zip: public (public\_original); delivered format ZIP, contained formats DXF, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

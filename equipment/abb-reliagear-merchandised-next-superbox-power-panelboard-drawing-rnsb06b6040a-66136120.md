@@ -29,40 +29,39 @@ Original PDF drawing for ReliaGear Merchandised neXT SuperBox Power Panelboard D
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use RNSB06B6040A.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use RNSB06B6040A.pdf for ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document RNSB06B6040A revision A when checking a replacement.
+Use RNSB06B6040A.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document RNSB06B6040A, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in RNSB06B6040A.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: RNSB06B6040A.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A?
+### Which original files are supplied for ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A?
 
-The acquired file is RNSB06B6040A.pdf, document RNSB06B6040A, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A: RNSB06B6040A.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=RNSB06B6040A&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=RNSB06B6040A&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use RNSB06B6040A.pdf for ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document RNSB06B6040A revision A when checking a replacement.
+Use RNSB06B6040A.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-reliagear-merchandised-next-superbox-power-panelboard-drawing-rnsb06b6040a-66136120/original?asset=531a578e6fa8b148059e1752fbbac55de1dbb2df71f2bc42af5efe19b7c7e3cf)
+![ABB ReliaGear Merchandised neXT SuperBox Power Panelboard Drawing - RNSB06B6040A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7a/7a9134a2055a3969c2e13df5886a2aaf897ce0bc85e757a9fe69b517fc8f043a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-reliagear-merchandised-next-superbox-power-panelboard-drawing-rnsb06b6040a-66136120). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-reliagear-merchandised-next-superbox-power-panelboard-drawing-rnsb06b6040a-66136120)
 
 - RNSB06B6040A.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

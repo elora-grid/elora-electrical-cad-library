@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “XT5 IV withdrawabl
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2TFH001044A1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001044A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001044A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD reference
+## What the equipment does
 
-ABB XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2TFH001044A1001.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD reference for?
+- Match ABB XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD: 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf (DXF).
 
-ABB reference 2TFH001044A1001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001044A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2TFH001044A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001044A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-xt5-iv-withdrawable-version-630a-extended-front-terminals-ef-with-residual-current-release-aac17bd549/8483b4902fd7b959c73e?asset=8483b4902fd7b959c73e025df37697ee8ecad3e5fef5e437c972cf45ca12e94b)
+![ABB XT5 IV withdrawable version 630A extended front terminals EF with residual current release (RC) and FLD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/82/82891d4365d5c94e814312cbbf9721c19df5f9a04ef2ebb21084a4ac178f6707.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-iv-withdrawable-version-630a-extended-front-terminals-ef-with-residual-current-release-aac17bd549). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xt5-iv-withdrawable-version-630a-extended-front-terminals-ef-with-residual-current-release-aac17bd549)
 
 - 2tfh001044a1001\_XT5\_IV\_withdrawable\_version\_630A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_\_and\_FLD.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

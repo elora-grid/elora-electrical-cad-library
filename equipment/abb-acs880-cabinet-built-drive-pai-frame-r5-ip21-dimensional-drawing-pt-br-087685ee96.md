@@ -30,40 +30,44 @@ Manufacturer reference 9AKK108469A4673 identifies this drive or power-quality re
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108469A4673 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4673&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4673&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the ACS880 Cabinet-built drive (PAI) Frame R5 IP21 Dimensional Drawing (PT-BR) reference
+## What the equipment does
 
-ABB ACS880 Cabinet-built drive (PAI) Frame R5 IP21 Dimensional Drawing (PT-BR): drive or power-quality reference for drive and power-quality equipment arrangement. Manufacturer reference 9AKK108469A4673.
+A power-quality meter measures the electrical supply and records characteristics such as voltage, current and disturbances, according to the selected device's functions.
 
-Use 9AKK108469A4673.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK108469A4673.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108469A4673.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK108469A4673.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named frame and cooling arrangement. The equipment envelope does not include project-specific ventilation space or the dimensions of a surrounding drive panel.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ACS880 Cabinet-built drive (PAI) Frame R5 IP21 Dimensional Drawing (PT-BR) reference for?
+- Match ABB ACS880 Cabinet-built drive (PAI) Frame R5 IP21 Dimensional Drawing (PT-BR) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108469A4673.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this drive or power-quality reference for drive and power-quality equipment arrangement. Check the named frame and cooling arrangement. The equipment envelope does not include project-specific ventilation space or the dimensions of a surrounding drive panel.
+### Which original files are supplied for ACS880 Cabinet-built drive (PAI) Frame R5 IP21 Dimensional Drawing (PT-BR)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ACS880 Cabinet-built drive (PAI) Frame R5 IP21 Dimensional Drawing (PT-BR): 9AKK108469A4673.pdf (PDF).
 
-ABB reference 9AKK108469A4673. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4673&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4673&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A4673&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108469A4673.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK108469A4673.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ACS880 Cabinet-built drive (PAI) Frame R5 IP21 Dimensional Drawing (PT-BR): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-acs880-cabinet-built-drive-pai-frame-r5-ip21-dimensional-drawing-pt-br-087685ee96/59537d5013747ddd749f?asset=e74b0b804e80e8b07ef1f4cc85bfcd5b6cf5cf7c0879e1f011965f94a91bdf6f)
+![ABB ACS880 Cabinet-built drive (PAI) Frame R5 IP21 Dimensional Drawing (PT-BR): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e2/e202c7507156417b04e4be2e59fee8374a4d05335b64cad01eb5bfeef2900e94.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-acs880-cabinet-built-drive-pai-frame-r5-ip21-dimensional-drawing-pt-br-087685ee96). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-acs880-cabinet-built-drive-pai-frame-r5-ip21-dimensional-drawing-pt-br-087685ee96)
 
 - 9AKK108469A4673.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

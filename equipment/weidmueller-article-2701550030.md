@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use 2701550300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2701550300.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2701550300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2701550300.stp. 2701550030\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2701550030\_back.DWG, 2701550030\_bottom.DWG, 2701550030\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m before placing it. 2701550030\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2701550030\_back.DXF, 2701550030\_bottom.DXF, 2701550030\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2701550030 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m?
+
+3 inspected originals for Weidmüller IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m: 2701550300.stp (STEP); 2701550030\_DWG.zip (ZIP); 2701550030\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ie-c6fp8lv0030m40m40-v/p/2701550030/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ie-c6fp8lv0030m40m40-v/p/2701550030/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2701550030. The files above belong to Weidmüller's IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2701550300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2701550300.stp. 2701550030\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2701550030\_back.DWG, 2701550030\_bottom.DWG, 2701550030\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m before placing it. 2701550030\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2701550030\_back.DXF, 2701550030\_bottom.DXF, 2701550030\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m before placing it.
 
 ## Preview
 
-![Weidmüller IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2701550030/native-8bf3761abf523d58c9dc14a3-zip?asset=19e331c4c4d74e46173fae039a74f63e8408a818e7c2d020bb4c565d3b51d111)
+![Weidmüller IE-C6FP8LV0030M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/6367dcda59941ae0db1cd9a29a98b9c10d6e2b0b95ef7dbd721b5928e2ccb2e0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2701550030). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2701550300.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2701550030\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2701550030\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

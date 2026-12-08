@@ -31,7 +31,7 @@ The supplied configuration is “10LYE106: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: N
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “10LYE106: Dimension Sheet”. Keep those frame,
 - Document revision: N ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYE106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N))
 - Motor drawing designation: HORZ XPFC 284-6T CL.I GP.D,CL.II GP.F&G ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYE106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N))
 
-## Using the 10LYE106 motor dimension drawing reference
+## What the equipment does
 
-ABB 10LYE106 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 10LYE106.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 10LYE106.pdf revision N to read the original manufacturer sheet and its annotations.
+Use 10LYE106.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 10LYE106.pdf revision N to read the original manufacturer sheet and its annotations.
+Use 10LYE106.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “10LYE106: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ XPFC 284-6T CL.I GP.D,CL.II GP.F&G.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 10LYE106 motor dimension drawing reference for?
+- Match ABB 10LYE106 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 10LYE106.pdf — N. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “10LYE106: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 10LYE106 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 10LYE106 motor dimension drawing: 10LYE106.pdf (PDF).
 
-ABB reference 10LYE106. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=10LYE106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=10LYE106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYE106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N)
 
 ## Choosing a file
 
-Use 10LYE106.pdf revision N to read the original manufacturer sheet and its annotations.
+Use 10LYE106.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 10LYE106 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-10lye106-dimension-sheet-b6581054da/de04be0647c60f55c763?asset=7290647f310a9cb6776887a1fa05b0aced6d6997ae3d3d59d1bcd3a7f8b8a0a2)
+![ABB 10LYE106 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c0509e9985920efa66b2a58eb3987380b4dd28244b8b14c0d449cc9cc6e71c52.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-10lye106-dimension-sheet-b6581054da). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-10lye106-dimension-sheet-b6581054da)
 
 - 10LYE106.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

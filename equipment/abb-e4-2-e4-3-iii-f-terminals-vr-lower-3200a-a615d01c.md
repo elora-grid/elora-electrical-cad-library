@@ -30,7 +30,7 @@ Original STEP 3D geometry for E4.2/E4.3 III F TERMINALS VR LOWER 3200A; ABB docu
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for E4.2/E4.3 III F TERMINALS VR LOWER 3200A; ABB docu
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating E4.2/E4.3 III F TERMINALS VR LOWER 3200A in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 322.0 × 57.0 × 80.0 mm along its own X, Y and Z axes.
+Use 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp for E4.2/E4.3 III F TERMINALS VR LOWER 3200A. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0181 revision A when checking a replacement.
+Use 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E4.2/E4.3 III F TERMINALS VR LOWER 3200A”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001252R0181, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 322.0 × 57.0 × 80.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB E4.2/E4.3 III F TERMINALS VR LOWER 3200A and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp — A; 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E4.2/E4.3 III F TERMINALS VR LOWER 3200A?
+### Which original files are supplied for E4.2/E4.3 III F TERMINALS VR LOWER 3200A?
 
-The acquired file is 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp, document 1SDH001252R0181, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB E4.2/E4.3 III F TERMINALS VR LOWER 3200A: 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp (STEP); 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 322.0 × 57.0 × 80.0 mm along its own X, Y and Z axes. Use the installation requirements for E4.2/E4.3 III F TERMINALS VR LOWER 3200A and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0181&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0181&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp for E4.2/E4.3 III F TERMINALS VR LOWER 3200A. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0181 revision A when checking a replacement.
+Use 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E4.2/E4.3 III F TERMINALS VR LOWER 3200A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e4-2-e4-3-iii-f-terminals-vr-lower-3200a-a615d01c/original?asset=bd56e9c9978f669cb79025a48903c0ae4eb9d40e1f37d6a7a57fc97ea8b93f66&view=thumb&v=734431e4ef5b7aa7)
+![ABB E4.2/E4.3 III F TERMINALS VR LOWER 3200A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/89260eb6e4b00cd78e3b6564098edf9ecf847d74311efe07dbb3310e850eb2e7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-e4-3-iii-f-terminals-vr-lower-3200a-a615d01c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0181\_1PA\_001\_01\_E4.2\_III\_F\_TERMINALS\_VR\_LOWER\_3200A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

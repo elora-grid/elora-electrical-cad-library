@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
+1267330000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1267330000\_back.DXF, 1267330000\_bottom.DXF, 1267330000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1267330000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1267330000\_back.DXF, 1267330000\_bottom.DXF, 1267330000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes before placing it. 1267330000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1267330000\_back.DWG, 1267330000\_bottom.DWG, 1267330000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes before placing it. Use 1267330000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1267330000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1267330000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes?
+
+3 inspected originals for Weidmüller SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes: 1267330000\_DXF.zip (ZIP); 1267330000\_DWG.zip (ZIP); 1267330000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sai-4-s8-4p-m12-l/p/1267330000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sai-4-s8-4p-m12-l/p/1267330000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1267330000. The files above belong to Weidmüller's SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1267330000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1267330000\_back.DXF, 1267330000\_bottom.DXF, 1267330000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes before placing it. 1267330000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1267330000\_back.DWG, 1267330000\_bottom.DWG, 1267330000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes before placing it. Use 1267330000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1267330000.stp.
 
 ## Preview
 
-![Weidmüller SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1267330000/native-7567709c3964d5534dc42b1c-zip?asset=19549e76ddcfb8c70b2a905ba2230078b923c87cd53169ff2b2836714c32b6ca)
+![Weidmüller SAI-4-S8 4P M12 L — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) with M12 outlet, 8-pole, A-coded, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/72/728317b66b2140997deb72fd71e8f6552da2dd9315cedcd840d9dd7296dded62.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1267330000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1267330000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1267330000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1267330000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

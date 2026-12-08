@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use t5(b)\_7\_e.stp to place the original solid geometry in your 3D assembly. Th
 
 ## Preview
 
-![Eaton T5-7-8371/E — Changeover switch, 100 A, flush mounting, 7 contact units, Contacts: 14, 90 °, maintained, 1-2, Design number 8371: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-094655/native-94f031b5974dce4969fecef5-dwg?asset=94f031b5974dce4969fecef5e80ea69288da15e907a6e945656e544f0939ec67)
+![Eaton T5-7-8371/E — Changeover switch, 100 A, flush mounting, 7 contact units, Contacts: 14, 90 °, maintained, 1-2, Design number 8371: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c7/c7e9c1844b19bf36a4b1656c904ee945a7d89bfcf7395a5f41686870afaabdef.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-094655). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - t5(b)\_7\_e.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-cam-switches-mcad-drawings-t5-b-7-e.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 1SBB505057D3501.DXF.dxf to insert the supplied editable drawing into your la
 
 ## Preview
 
-![ABB BEA16-4 , VM4, BER16-4, CA4 accessories for AF09...AF16 reversing contators and MS132 manual motor starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-bea16-4-vm4-ber16-4-ca4-accessories-for-af09-af16-reversing-contators-and-ms132-manual-motor-starter-2c8250fa69/native-ae41130ee913d606626e3cdd-dxf?asset=ae41130ee913d606626e3cdd50fb5be625838b74d2c8051feaffeba644353e64)
+![ABB BEA16-4 , VM4, BER16-4, CA4 accessories for AF09...AF16 reversing contators and MS132 manual motor starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/04/04de4679818ca372f113725aa83c0f9cbefaa2700f8a32ce44da836221ff3d7a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-bea16-4-vm4-ber16-4-ca4-accessories-for-af09-af16-reversing-contators-and-ms132-manual-motor-starter-2c8250fa69). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SBB505057D3501.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SBB505057D3501.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

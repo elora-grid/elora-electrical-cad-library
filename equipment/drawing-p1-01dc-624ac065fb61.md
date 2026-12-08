@@ -26,42 +26,35 @@ The verified native member is PLC Families/P1000/P1-01DC.dwg. Its identity was c
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A programmable controller reads equipment signals, follows its program and sends commands to other devices. Input and output modules connect it to the equipment.
 
-For example, in a machine cabinet with a dedicated supply for its controller assembly, use the P1-01DC reference to coordinate supply terminals, protective-earth route and adjacent controller modules. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+p1000.zip is the original AutomationDirect archive. Open PLC Families/P1000/P1-01DC.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is PLC Families/P1000/P1-01DC.dwg. Its identity was checked against the acquired manufacturer archive. Lay out the PAC station before locating cable duct so the terminal strips and expansion joints remain accessible. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+p1000.zip is the original AutomationDirect archive. Open PLC Families/P1000/P1-01DC.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for P1-01DC or an explicitly documented associated drawing identity.
-- Lay out the PAC station before locating cable duct so the terminal strips and expansion joints remain accessible.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Map the shown hardware to the intended station position, terminal approach and control drawing; reserve access to ports and removable terminals.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect P1-01DC controller power module and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the P1-01DC reference verify?
+### Which original files are supplied for P1-01DC controller power module?
 
-It verifies the acquired native drawing identity and its place in the official Productivity1000 PAC hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect P1-01DC controller power module: p1000.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate PLC Families/P1000/P1-01DC.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is PLC Families/P1000/P1-01DC.dwg. Its identity was checked against the acquired manufacturer archive. Lay out the PAC station before locating cable duct so the terminal strips and expansion joints remain accessible. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+p1000.zip is the original AutomationDirect archive. Open PLC Families/P1000/P1-01DC.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -79,22 +72,12 @@ The verified native member is PLC Families/P1000/P1-01DC.dwg. Its identity was c
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### PLC Families/P1000/P1-01DC.dwg
-
-- Format: DWG
-- Original bytes: 884638
-- Original SHA-256: d81726109e7f1e3d80072f35a6ddd8e14c60888774a108123441cea7334d5969
-- Containing archive SHA-256: e0452210104345efa6dc873f83776bbb971cb8b0b41cdc48915bded8116a4662
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/p1000.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-p1-01dc-624ac065fb61)
 
 - p1000.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

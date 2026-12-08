@@ -32,7 +32,7 @@ Use the manufacturer configuration named ComPacT BASIC FRAME NSX250L AC 3P.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPP0000030\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric ComPacT BASIC FRAME NSX250L AC 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-compact-basic-frame-nsx250l-ac-3p-2670c18861/se-e858e91715742fad28cc?asset=9090ee3a2781419e2469077ce0aade252a9e7be7b0faf834289493f229a31ef7&view=thumb&v=ee359ee1b9a7c249)
+![Schneider Electric ComPacT BASIC FRAME NSX250L AC 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dc/dcd923a8d717e7c408feadc9c8c5eac4ce3a07f617451365a99e4c4cf3b10a17.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-compact-basic-frame-nsx250l-ac-3p-2670c18861). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0000030\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPP0000030\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

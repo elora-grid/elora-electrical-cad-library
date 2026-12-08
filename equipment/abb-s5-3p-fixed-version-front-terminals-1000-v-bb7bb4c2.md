@@ -29,42 +29,39 @@ Original DXF drawing for S5 3p Fixed version Front terminals 1000 V; ABB documen
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating S5 3p Fixed version Front terminals 1000 V in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use ITSCE\_RH0035051.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use ITSCE\_RH0035051.dxf for S5 3p Fixed version Front terminals 1000 V. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document ITSCE-RH0035051 revision E when checking a replacement.
+Use ITSCE\_RH0035051.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “S5 3p Fixed version Front terminals 1000 V”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document ITSCE-RH0035051, revision E, to check the mounting and connection details before placing this item in the assembly.
-- The source names front terminals. Reserve access to the front connections and check any extended-terminal option shown in the drawing.
-- The source identifies the fixed version. Match its mounting and connections to the fixed equipment arrangement in the assembly.
-- Read the actual dimensions and notes in ITSCE\_RH0035051.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB S5 3p Fixed version Front terminals 1000 V and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: ITSCE\_RH0035051.dxf — E. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies S5 3p Fixed version Front terminals 1000 V?
+### Which original files are supplied for S5 3p Fixed version Front terminals 1000 V?
 
-The acquired file is ITSCE\_RH0035051.dxf, document ITSCE-RH0035051, revision E. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB S5 3p Fixed version Front terminals 1000 V: ITSCE\_RH0035051.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for S5 3p Fixed version Front terminals 1000 V and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-RH0035051&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-RH0035051&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use ITSCE\_RH0035051.dxf for S5 3p Fixed version Front terminals 1000 V. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document ITSCE-RH0035051 revision E when checking a replacement.
+Use ITSCE\_RH0035051.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB S5 3p Fixed version Front terminals 1000 V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-s5-3p-fixed-version-front-terminals-1000-v-bb7bb4c2/original?asset=cdbd43804f1e4ee4f9c7d8d1b50df84c63ad029cdccdd1527906aa81825934bd)
+![ABB S5 3p Fixed version Front terminals 1000 V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/40/4028e2f29c3a6028fb5c3e09a0da83417716c52e2ae7c9613ef7c6a27d92b0a8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-s5-3p-fixed-version-front-terminals-1000-v-bb7bb4c2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-s5-3p-fixed-version-front-terminals-1000-v-bb7bb4c2)
 
 - ITSCE\_RH0035051.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

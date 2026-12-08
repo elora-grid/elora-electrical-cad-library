@@ -27,29 +27,39 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An exhaust rain cap helps keep rain out of an exhaust outlet while allowing exhaust gas to leave in its intended operating condition.
 
-At a microgrid generator's exhaust stack, the cap protects the outlet during weather exposure.
+Use RCHD-3000-3\_SD\_0.DWG to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use RCHD-3000-3\_SD\_0.DWG to insert the supplied editable drawing into your layout. Use RCHD-3000-3\_SD\_0.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MIRATECH RCHD-3000-3 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RCHD-3000-3 Stainless steel exhaust rain cap?
+
+2 inspected originals for MIRATECH RCHD-3000-3 Stainless steel exhaust rain cap: RCHD-3000-3\_SD\_0.DWG (DWG); RCHD-3000-3\_SD\_0.dxf (DXF).
+
+### Where did these MIRATECH files come from?
+
+MIRATECH supplied the original files through https://miratechcorp.com/document/rchd-3000-3\_sd\_0-dwg/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MIRATECH official source](https://miratechcorp.com/document/rchd-3000-3_sd_0-dwg/)
 
 ## Choosing a file
 
-Start with RCHD-3000-3. The files above belong to MIRATECH's RCHD-3000-3 Stainless steel exhaust rain cap resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, DXF. The individual filenames above distinguish the supplied variants.
+Use RCHD-3000-3\_SD\_0.DWG to insert the supplied editable drawing into your layout. Use RCHD-3000-3\_SD\_0.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![MIRATECH RCHD-3000-3 Stainless steel exhaust rain cap: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/miratech-rchd-3000-3-stainless-steel-exhaust-rain-cap/miratech-rchd-3000-3-sd-0-dwg?asset=70dadeb06d5f6f723a92c4f168dbbd7e58ffaabb1de9e91fea0f99b489187e6f&view=thumb&v=25a1b11c27238d26)
+![MIRATECH RCHD-3000-3 Stainless steel exhaust rain cap: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c2572cedb8feee66d4575befacfb31c3670d18397c3a119839573d44a219058f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/miratech-rchd-3000-3-stainless-steel-exhaust-rain-cap). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 
 - RCHD-3000-3\_SD\_0.DWG: public (public\_original); delivered format DWG, contained formats DWG.
 - RCHD-3000-3\_SD\_0.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named MAX9 Switchboard Metal Plate 1Row 13M.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MX9EMP113\_2D-front.dxf (revision 1.0) to insert the supplied editable drawi
 
 ## Preview
 
-![Schneider Electric MAX9 Switchboard Metal Plate 1Row 13M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-max9-switchboard-metal-plate-1row-13m-1ce0eaee86/se-f47d57b32009e1d17b69?asset=4f96d2120a543e886c0574d3f509acc1e8dd72d097fd1dbfb79d331de3b7901c&view=thumb&v=126ed144f8fa6bb1)
+![Schneider Electric MAX9 Switchboard Metal Plate 1Row 13M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9b/9b707ae7b314fcc0316763b38844613e8243fd481ae84c14e5d9f576bd3d9c12.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-max9-switchboard-metal-plate-1row-13m-1ce0eaee86). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MX9EMP113\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MX9EMP113\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

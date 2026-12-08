@@ -30,41 +30,44 @@ The supplied configuration is “Dimension drawings”. Keep those frame, mounti
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: DIMENSION\_DRAWINGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=DIMENSION_DRAWINGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=DIMENSION_DRAWINGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Dimension drawings reference
+## What the equipment does
 
-ABB Dimension drawings: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference DIMENSION\_DRAWINGS.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use DIMENSION\_DRAWINGS.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 5 for the dimension or mounting references identified in the document.
+Use DIMENSION\_DRAWINGS.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use DIMENSION\_DRAWINGS.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 5 for the dimension or mounting references identified in the document.
+Use DIMENSION\_DRAWINGS.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Dimension drawings”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension drawings reference for?
+- Match ABB Dimension drawings and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: DIMENSION\_DRAWINGS.pdf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Dimension drawings”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Dimension drawings?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimension drawings: DIMENSION\_DRAWINGS.pdf (PDF).
 
-ABB reference DIMENSION\_DRAWINGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=DIMENSION_DRAWINGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=DIMENSION\_DRAWINGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=DIMENSION_DRAWINGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use DIMENSION\_DRAWINGS.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 5 for the dimension or mounting references identified in the document.
+Use DIMENSION\_DRAWINGS.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension drawings: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawings-cdbe156aab/5338ead40787a26b98ab?asset=878efdc624ed59915bd66edc945589785773da06ed13a6afafb3211b41f87403)
+![ABB Dimension drawings: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7b/7bfcc8d4e763fc23249cd4475767397f4d8c72f7a87c5096d19e696e1c80be21.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawings-cdbe156aab). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimension-drawings-cdbe156aab)
 
 - DIMENSION\_DRAWINGS.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

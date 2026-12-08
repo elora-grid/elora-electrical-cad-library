@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use 2730360000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2730360000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2730360000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2730360000.stp. 2730360000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2730360000\_back.DXF, 2730360000\_bottom.DXF, 2730360000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it. 2730360000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2730360000\_back.DWG, 2730360000\_bottom.DWG, 2730360000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2730360000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1?
+
+3 inspected originals for Weidmüller WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1: 2730360000.stp (STEP); 2730360000\_DXF.zip (ZIP); 2730360000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/wpd-113-1x1851x1508x35-bk/p/2730360000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/wpd-113-1x1851x1508x35-bk/p/2730360000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2730360000. The files above belong to Weidmüller's WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2730360000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2730360000.stp. 2730360000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2730360000\_back.DXF, 2730360000\_bottom.DXF, 2730360000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it. 2730360000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2730360000\_back.DWG, 2730360000\_bottom.DWG, 2730360000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it.
 
 ## Preview
 
-![Weidmüller WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2730360000/native-af13a80e0bd365015c9168fe-zip?asset=8a662af55dd19601f2821f6a2e8e44d12f586ad1d2e8f3a2af788ca341a8a3e7)
+![Weidmüller WPD 113 1X185+1X150/8X35 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 185 mm², 353 A, 1000 V, Number of connections: 10, Number of levels: 1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bd/bd28aee1463ec680b20913a7ace2019881c63badc6c28f626efc2cb5b491eb46.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2730360000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2730360000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2730360000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2730360000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

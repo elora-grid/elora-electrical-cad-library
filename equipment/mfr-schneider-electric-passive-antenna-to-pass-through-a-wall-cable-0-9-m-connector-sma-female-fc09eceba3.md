@@ -31,7 +31,7 @@ Use the manufacturer configuration named Passive antenna to pass through a wall,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use zbra3-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Passive antenna to pass through a wall, cable 0.9 m, connector SMA female: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3/se-0462ea3823910c78fe60?asset=52ee53b17da4d5b137dee15c502a0bb4c342e89e271aa2ca42cce494dece6159&view=thumb&v=0e0e88213a60c43c)
+![Schneider Electric Passive antenna to pass through a wall, cable 0.9 m, connector SMA female: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/328c7a96ee8ceb862c73642f26aa09eea8c3c6e679ffaa0088cb5ca47bc5e853.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-passive-antenna-to-pass-through-a-wall-cable-0-9-m-connector-sma-female-fc09eceba3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - zbra3-3d\_2D-front.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - zbra3-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

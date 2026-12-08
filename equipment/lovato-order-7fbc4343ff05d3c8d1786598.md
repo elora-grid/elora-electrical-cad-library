@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_P2MB1PC100.dwg to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![LOVATO Electric P2MB1PC100 — Miniature circuit breaker - 1P - characteristic C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-7fbc4343ff05d3c8d1786598/native-288f02c3efbe47fa1a12246d-dxf?asset=288f02c3efbe47fa1a12246d637ecc28c192e7234258ba094e4e52d61b4e1f7d)
+![LOVATO Electric P2MB1PC100 — Miniature circuit breaker - 1P - characteristic C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e8/e825d4d5464837f44f9f09973984a0fbffbcb0703d771b3d9ad78026fa5cb38b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7fbc4343ff05d3c8d1786598). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_P2MB1PC100.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_P2MB1PC080.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_WYLN\_005.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

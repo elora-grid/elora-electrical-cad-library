@@ -28,7 +28,7 @@ Use the manufacturer configuration named NHP Din T MCB RCD.
 - Available previews: 16 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -64,7 +64,7 @@ NHP-Din-T-MCB-RCD-2D-DXF-CAD-Block.ZIP is the original NHP Electrical Engineerin
 
 ## Preview
 
-![NHP Din T MCB RCD: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nhp-din-t-nhp-din-t-mcb-rcd-edfe3b87a7/nhp-37620?asset=fa522ac15bb9b41be7cfc4471f891d4d5f4672dd6b14a17b5bbf0444588255a9)
+![NHP Din T MCB RCD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/74/741e506b8562bf871fcac111cb76c72dbfeac66cc6d2e54e0691a67c65af2dfa.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-din-t-nhp-din-t-mcb-rcd-edfe3b87a7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nhp-din-t-nhp-din-t-mcb-rcd-edfe3b87a7)
 
 - NHP-Din-T-MCB-RCD-2D-DXF-CAD-Block.ZIP: public (public\_original); delivered format ZIP, contained formats DWG, DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,25 +27,35 @@ Use only for the model/configuration stated in each original drawing.
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+Use md1\_qs20\_241.dxf to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use md1\_qs20\_241.dxf to insert the supplied editable drawing into your layout. Use md2\_qs20\_241.dwg to insert the supplied editable drawing into your layout. QS20.241\_STEP.zip is the original PULS archive. Open md3\_qs20\_241.stp inside it to place the original solid geometry in your 3D assembly. Use ep\_qs20\_241.edz to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match PULS QS20.241 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for QS20.241 24 V 20 A DIN-rail supply?
+
+4 inspected originals for PULS QS20.241 24 V 20 A DIN-rail supply: md1\_qs20\_241.dxf (DXF); md2\_qs20\_241.dwg (DWG); QS20.241\_STEP.zip (ZIP); ep\_qs20\_241.edz (EPLAN).
+
+### Where did these PULS files come from?
+
+PULS supplied the original files through https://products.pulspower.com/us/qs20-241.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [PULS official source](https://products.pulspower.com/us/qs20-241.html)
 
 ## Choosing a file
 
-Start with QS20.241. The files above belong to PULS's QS20.241 24 V 20 A DIN-rail supply resource; match any model or option suffix in the filename to your selected unit.
-Available here: DXF, DWG, ZIP, EPLAN. The individual filenames above distinguish the supplied variants.
+Use md1\_qs20\_241.dxf to insert the supplied editable drawing into your layout. Use md2\_qs20\_241.dwg to insert the supplied editable drawing into your layout. QS20.241\_STEP.zip is the original PULS archive. Open md3\_qs20\_241.stp inside it to place the original solid geometry in your 3D assembly. Use ep\_qs20\_241.edz to open the manufacturer package and select its exact named drawing.
 
 ## Equipment references and drawing guides
 
@@ -64,7 +74,7 @@ Related GA references provide equipment context; a related category does not est
 - md2\_qs20\_241.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - QS20.241\_STEP.zip: public (official\_source); delivered format ZIP, contained formats STEP.
 - ep\_qs20\_241.edz: public (official\_source); delivered format EPLAN, contained formats EPLAN.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

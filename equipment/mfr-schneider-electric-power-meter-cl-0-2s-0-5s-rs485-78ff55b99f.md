@@ -31,7 +31,7 @@ Use the manufacturer configuration named Power Meter Cl 0.2s-0.5s RS485.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use SB115216\_3D-simplified\_2D-front.dxf (revision 1.0) to insert the supplied 
 
 ## Preview
 
-![Schneider Electric Power Meter Cl 0.2s-0.5s RS485: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f/se-0929476a329c2f773b9b?asset=6f90b612d18eb431cf0ff317af2ff321cb607368eaee70edc07861d74da02e6b&view=thumb&v=4d8a8b2d7692b17e)
+![Schneider Electric Power Meter Cl 0.2s-0.5s RS485: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d6/d60c650fef854dd10a611e6f3dc65b0512f65f58f94902ac8aa4cd1a8b913a95.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-power-meter-cl-0-2s-0-5s-rs485-78ff55b99f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115216\_3D-simplified\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115216\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

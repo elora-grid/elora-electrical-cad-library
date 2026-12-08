@@ -30,40 +30,44 @@ Manufacturer reference UD/2105379 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2105379 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105379&LanguageCode=en&DocumentPartId=2105379&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105379&LanguageCode=en&DocumentPartId=2105379&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing - UD - 2105379 - XFCG4 (2103328 BD) COMM1 (RS485) to ABB 266J W/RTD reference
+## What the equipment does
 
-ABB Drawing - UD - 2105379 - XFCG4 (2103328 BD) COMM1 (RS485) to ABB 266J W/RTD: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2105379.
+A temperature device measures how hot something is or changes an output when a temperature condition is reached.
 
-Use UD/2105379.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2105379.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2105379.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2105379.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - UD - 2105379 - XFCG4 (2103328 BD) COMM1 (RS485) to ABB 266J W/RTD reference for?
+- Match ABB Drawing - UD - 2105379 - XFCG4 (2103328 BD) COMM1 (RS485) to ABB 266J W/RTD and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2105379.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - UD - 2105379 - XFCG4 (2103328 BD) COMM1 (RS485) to ABB 266J W/RTD?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - UD - 2105379 - XFCG4 (2103328 BD) COMM1 (RS485) to ABB 266J W/RTD: UD/2105379.pdf (PDF).
 
-ABB reference UD/2105379. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105379&LanguageCode=en&DocumentPartId=2105379&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105379&LanguageCode=en&DocumentPartId=2105379&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105379&LanguageCode=en&DocumentPartId=2105379&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2105379.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2105379.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - UD - 2105379 - XFCG4 (2103328 BD) COMM1 (RS485) to ABB 266J W/RTD: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-ud-2105379-xfcg4-2103328-bd-comm1-rs485-to-abb-266j-w-rtd-176c20a422/584669fad14e01e58c97?asset=cc171b837e30c1ddc999ff92e95b49679acc38733cf0efcc0d28fdd04f44646d)
+![ABB Drawing - UD - 2105379 - XFCG4 (2103328 BD) COMM1 (RS485) to ABB 266J W/RTD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a6/a6a3bcfce95c1951d6843e7ab74d02d9143e0be8d90ec73adb894de302263067.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-ud-2105379-xfcg4-2103328-bd-comm1-rs485-to-abb-266j-w-rtd-176c20a422). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-ud-2105379-xfcg4-2103328-bd-comm1-rs485-to-abb-266j-w-rtd-176c20a422)
 
 - UD/2105379.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named FLUSH MOUNTED PILOT LIGHT WITH INTEGRAL
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002154\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric FLUSH MOUNTED PILOT LIGHT WITH INTEGRAL LED SCREW CLAMP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-flush-mounted-pilot-light-with-integral-led-screw-clamp-acb727da6b/se-ec7f55768c9ea1c2a21b?asset=30bdf3b2b1e1e71e779a1768949fac2c2bc8b21cf33c9e1bb74187eda84091d3&view=thumb&v=1c154a6cab45373d)
+![Schneider Electric FLUSH MOUNTED PILOT LIGHT WITH INTEGRAL LED SCREW CLAMP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ed/eddde5ce51e093428d38c675031e2e16d7a71c3255a9466c600e8bcff7661269.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-flush-mounted-pilot-light-with-integral-led-screw-clamp-acb727da6b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002154\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADID0002154\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

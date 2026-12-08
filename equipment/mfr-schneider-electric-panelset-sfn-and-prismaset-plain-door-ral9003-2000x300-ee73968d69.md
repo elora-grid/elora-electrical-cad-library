@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SFN and PrismaSeT Plain door R
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSFND203ED\_2D-front.dxf (revision V0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric PanelSeT SFN and PrismaSeT Plain door RAL9003 2000x300: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69/se-184d735f5220b7e41e32?asset=9361a150e968cfd0fdf2562fced91deba75b7fb3987ba84fd0a56d01e56966a6&view=thumb&v=ae973e26738899d5)
+![Schneider Electric PanelSeT SFN and PrismaSeT Plain door RAL9003 2000x300: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e4894c67682e3d1b73c2e645ef1e86887f45c3a401c3fd26cbbcee6e701886e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-prismaset-plain-door-ral9003-2000x300-ee73968d69). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSFND203ED\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSFND203ED\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

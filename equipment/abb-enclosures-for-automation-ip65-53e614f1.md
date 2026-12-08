@@ -29,40 +29,39 @@ Original DWG drawing for Enclosures for automation IP65; ABB document 9AKK105713
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-When coordinating Enclosures for automation IP65 in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg (revision -) to insert the supplied editable drawing into your layout.
 
-Use ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg for Enclosures for automation IP65. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK105713A7745 revision - when checking a replacement.
+Use ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg (revision -) to insert the supplied editable drawing into your layout. Use ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “Enclosures for automation IP65”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK105713A7745, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB Enclosures for automation IP65 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg — -; ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dxf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies Enclosures for automation IP65?
+### Which original files are supplied for Enclosures for automation IP65?
 
-The acquired file is ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg, document 9AKK105713A7745, revision -. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB Enclosures for automation IP65: ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg (DWG); ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for Enclosures for automation IP65 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7745&LanguageCode=pl&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7745&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg for Enclosures for automation IP65. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK105713A7745 revision - when checking a replacement.
+Use ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg (revision -) to insert the supplied editable drawing into your layout. Use ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Enclosures for automation IP65: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-enclosures-for-automation-ip65-53e614f1/original?asset=c8b3d5fce8e753b1b7087184ed3e7968ff35fff1bad27ae6cb2672ea733e2750)
+![ABB Enclosures for automation IP65: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/12/12107dc87d1b7dd8f2c6b3fa296213326720b8a8dba81d1492ccdb768651aa29.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-enclosures-for-automation-ip65-53e614f1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - ABB\_Obudowy\_dla\_automatyki\_IP65\_\_SR\_v2013.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named OS60GJ40K.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use OS60GJ40K.IGS.igs to place the original solid geometry in your 3D assembly. 
 
 ## Preview
 
-![ABB OS60GJ40K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os60gj40k-bb8b2cf48e/abb-2735eb93d4ba608b0682?asset=0e3d543a238b802873d3349b1513e46822343fb74f06529979bc01b35b80066f&view=thumb&v=479807abe3ddde39)
+![ABB OS60GJ40K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ff/ffb78a1ad63d2b669215e0dda184433fc2389ecdc417d81a5b022d45102810ac.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os60gj40k-bb8b2cf48e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os60gj40k-bb8b2cf48e)
 
 - OS60GJ40K.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

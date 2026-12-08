@@ -33,7 +33,7 @@ The supplied configuration is “10LYL266\_28.94”. Keep those frame, mounting 
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,37 +46,37 @@ The supplied configuration is “10LYL266\_28.94”. Keep those frame, mounting 
 - Manufacturer reference: 10LYL266\_28.94; 10LYL266 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
 
-## Using the 10LYL266\_28.94 reference
+## What the equipment does
 
-ABB 10LYL266\_28.94: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 10LYL266\_28.94; 10LYL266.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 10LYL266\_28.94.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 10LYL266\_28.94.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-Use 10LYL266\_28.94.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYL266.pdf revision C to read the original manufacturer sheet and its annotations. 10LYL266\_28.94.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 10LYL266\_28.94.dxf (revision C) to insert the supplied editable drawing into your layout. Use 10LYL266.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 10LYL266\_28.94.sldprt (revision C) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “10LYL266\_28.94”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 10LYL266.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “10LYL266: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 10LYL266\_28.94 reference for?
+- Match ABB 10LYL266\_28.94 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 10LYL266\_28.94.dxf — C; 10LYL266.pdf — C; 10LYL266\_28.94.sldprt — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “10LYL266\_28.94”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 10LYL266\_28.94?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB 10LYL266\_28.94: 10LYL266\_28.94.dxf (DXF); 10LYL266.pdf (PDF); 10LYL266\_28.94.sldprt (SLDPRT).
 
-ABB reference 10LYL266\_28.94; 10LYL266. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=10LYL266\_28.94&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYL266_28.94&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 10LYL266\_28.94.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYL266.pdf revision C to read the original manufacturer sheet and its annotations. 10LYL266\_28.94.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 10LYL266\_28.94.dxf (revision C) to insert the supplied editable drawing into your layout. Use 10LYL266.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 10LYL266\_28.94.sldprt (revision C) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 10LYL266\_28.94: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488/a3cd1d16f54fd5a79636?asset=2e0b6a4fcd4fbfa612f6c377cb97ca67f13068e6e11621869e0d460d14b405c4)
+![ABB 10LYL266\_28.94: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8c/8ca2d4e049f711c6e174536bc5e0a7871f803d84fb29fba9961adacb870fc4c4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-10lyl266-28-94-dxf-2d-autocad-dxf-2000-359dca0488). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 - 10LYL266\_28.94.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 10LYL266.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 10LYL266\_28.94.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

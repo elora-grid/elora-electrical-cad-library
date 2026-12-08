@@ -26,32 +26,31 @@ Use Alfen’s model table to match the product family and mounting configuration
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-27
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What this resource helps you do
 
 This manufacturer resource helps you find drawings or select versions of electric vehicle charging stations, Eve Single chargers, Eve Double chargers. Use it to locate the matching equipment outline or model for your design.
 
-A designer can choose the exact Eve model and mounting arrangement before placing it beside a parking bay or building wall.
-
-Use Alfen’s model table to match the product family and mounting configuration, then download the corresponding available STEP model. Check the installation documents separately for fixing, supply and service requirements. A useful request includes the complete variant instead of only the word Eve.
+Alfen provides 3D models for selected Eve charging-station variants. Eve Single and Eve Double are different equipment arrangements, and a wall-mounted unit needs different coordination from a pole-mounted installation.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- State Eve Single/Double and the exact product line.
-- Identify wall/pole mounting and cable or socket arrangement.
-- Request the corresponding model and installation documents.
+- Match Alfen Alfen Eve Single and Eve Double STEP-model guide and the exact source filename shown above.
+- The source was checked on 2026-10-27. Use Documentation & sources to check for a newer issue.
 
-### Can one Eve model represent every mounting option?
+### Which original files are supplied for Alfen Eve Single and Eve Double STEP-model guide?
 
-No. Match the actual product and mounting configuration. A related family model does not prove identical geometry or installation interfaces.
+0 inspected originals for Alfen Alfen Eve Single and Eve Double STEP-model guide: .
+
+### Where did these Alfen files come from?
+
+Alfen supplied the original files through https://knowledge.alfen.com/de/categories/CAT-00930/KA-01150. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Alfen official source](https://knowledge.alfen.com/de/categories/CAT-00930/KA-01150)
 
 ## Choosing a file
-
-Use Alfen’s model table to match the product family and mounting configuration, then download the corresponding available STEP model. Check the installation documents separately for fixing, supply and service requirements. A useful request includes the complete variant instead of only the word Eve.
 
 ## Equipment references and drawing guides
 
@@ -65,7 +64,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/alfen-eve-charger-models)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

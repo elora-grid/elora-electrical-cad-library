@@ -31,41 +31,44 @@ The supplied configuration is “OZXR300”. Keep those frame, mounting and acce
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OZXR300.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXR300.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXR300.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OZXR300 reference
+## What the equipment does
 
-ABB OZXR300: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OZXR300.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-ozxr300.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use ozxr300.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-ozxr300.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use ozxr300.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OZXR300”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OZXR300 reference for?
+- Match ABB 1SCA115533R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: ozxr300.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OZXR300”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OZXR300?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OZXR300: ozxr300.igs (IGS).
 
-ABB reference OZXR300.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OZXR300.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OZXR300.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OZXR300.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-ozxr300.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use ozxr300.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OZXR300: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ozxr300-igs-file-8c6459dc6a/8d5f083207136cd1a28a?asset=8d5f083207136cd1a28a770d3d82c8f33eb22a25994e143315a7d06cacb212cc&view=thumb&v=eaec00e71313d251)
+![ABB OZXR300: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/49341284f6d7363f157bd16f9748e8fd3c5b0806e01b5e74adc8e814fee3650c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ozxr300-igs-file-8c6459dc6a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ozxr300-igs-file-8c6459dc6a)
 
 - ozxr300.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

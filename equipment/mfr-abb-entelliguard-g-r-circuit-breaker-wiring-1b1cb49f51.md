@@ -30,7 +30,7 @@ ABB acquired GE Industrial Solutions in 2018. This is a legacy-GE document with 
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 4TLB000281.pdf (revision A) to read the original sheet, including its annota
 
 ## Preview
 
-![ABB EntelliGuard G/R Circuit Breaker Wiring: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-entelliguard-g-r-circuit-breaker-wiring-1b1cb49f51/abb-f7f8badbc0a48ebb6beb?asset=ec6708778af8bbd92239fc3d83185c6497738f06d226e9b02ed34b12c948a120)
+![ABB EntelliGuard G/R Circuit Breaker Wiring: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/59/596a5bca7a9cb2e181a76c55a8df3ab769a9aa0b7f58a5d38d51a77ed1f05a06.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-entelliguard-g-r-circuit-breaker-wiring-1b1cb49f51). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-entelliguard-g-r-circuit-breaker-wiring-1b1cb49f51)
 
 - 4TLB000281.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

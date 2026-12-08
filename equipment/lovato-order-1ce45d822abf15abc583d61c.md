@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_DM0T0060.dwg to insert the supplied editable drawing into your layout. T
 
 ## Preview
 
-![LOVATO Electric DM0T0060 — Current transformer, solid core, for O22mm cable, primary current 60A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-1ce45d822abf15abc583d61c/native-c197cd3ad032bf4e9ce5c6c9-dxf?asset=c197cd3ad032bf4e9ce5c6c9d70ceb694554b9a409ea710a97f72be811d92513)
+![LOVATO Electric DM0T0060 — Current transformer, solid core, for O22mm cable, primary current 60A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b3921e37b85c57f508182a7210f9593ad68a2f40373b269ae3b1b779a56ba22c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-1ce45d822abf15abc583d61c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_DM0T0060.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_DM0T0060.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_UPPP\_017A.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

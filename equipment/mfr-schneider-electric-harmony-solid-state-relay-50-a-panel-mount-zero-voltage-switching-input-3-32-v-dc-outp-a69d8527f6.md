@@ -31,7 +31,7 @@ Use the manufacturer configuration named Harmony, Solid state relay, 50 A, panel
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use ssp1a150bd-3dCAD\_2D-front.DXF (revision 1.0) to insert the supplied editabl
 
 ## Preview
 
-![Schneider Electric Harmony, Solid state relay, 50 A, panel mount, zero voltage switching, input 3...32 V DC, output 24…300 V AC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-a69d8527f6/se-777327837721de63871f?asset=97cc0c36c880217ab5a5b428bd3d31275019867c81b8dbd45251bd071795ca62&view=thumb&v=ad37686586d97bae)
+![Schneider Electric Harmony, Solid state relay, 50 A, panel mount, zero voltage switching, input 3...32 V DC, output 24…300 V AC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/3975fb099504a0c093e4ba8c9a871b561eec3f377172e65f20907d0b202f2e23.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-harmony-solid-state-relay-50-a-panel-mount-zero-voltage-switching-input-3-32-v-dc-outp-a69d8527f6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ssp1a150bd-3dCAD\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - ssp1a150bd-3dCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

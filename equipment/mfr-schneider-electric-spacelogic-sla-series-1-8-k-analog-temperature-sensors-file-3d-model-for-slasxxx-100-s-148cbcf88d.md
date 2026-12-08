@@ -32,7 +32,7 @@ The SpaceLogic SLA Series of 1.8 kΩ temperature sensors for living space is a f
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use LSA-SLASXC2-3D-SIMPLIFIED-EC.STEP (revision 1.0) to place the original solid
 
 ## Preview
 
-![Schneider Electric SpaceLogic SLA Series 1.8 kΩ Analog Temperature Sensors, File (3D Model) for SLASXXX-100, SLASXX2-100 and SLASXC2-100: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-spacelogic-sla-series-1-8-k-analog-temperature-sensors-file-3d-model-for-slasxxx-100-s-148cbcf88d/se-35b14609642123b07882?asset=157c8a9d3d3ebb445f476582b6f3f8eea0714bba66819dcb413f97aad322d0ea&view=thumb&v=a51e934e6c3e8218)
+![Schneider Electric SpaceLogic SLA Series 1.8 kΩ Analog Temperature Sensors, File (3D Model) for SLASXXX-100, SLASXX2-100 and SLASXC2-100: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/35/35b74af52e8f3054377a7d5f81d6e085d326f1d8fbf4a6f971e9c798cb8ee93e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-spacelogic-sla-series-1-8-k-analog-temperature-sensors-file-3d-model-for-slasxxx-100-s-148cbcf88d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-spacelogic-sla-series-1-8-k-analog-temperature-sensors-file-3d-model-for-slasxxx-100-s-148cbcf88d)
 
 - LSA-SLASXC2-3D-SIMPLIFIED-EC.STEP: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

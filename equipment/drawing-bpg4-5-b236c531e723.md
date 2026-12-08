@@ -26,41 +26,35 @@ The exact supplied files are BPG4.5.dwg. Use the listed geometry for the matchin
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For a layout that specifies BPG4.5, use the exact named drawing above to establish its position alongside the matching enclosure or adjacent equipment.
+bpg.zip is the original Abtech archive. Open BPG4.5.dwg inside it to insert the supplied editable drawing into your layout.
 
-The exact supplied files are BPG4.5.dwg. Use the listed geometry for the matching part in your layout. Keep the manufacturer model suffix when comparing it with another size in the same range.
+bpg.zip is the original Abtech archive. Open BPG4.5.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the BPG4.5 size and suffix to the selected Abtech enclosure or accessory.
-- Find BPG4.5.dwg in the archive path shown above.
-- Check cable-entry locations, mounting features and cover access against the selected product documentation.
-- Confirm material and any hazardous-area approval from the selected product documentation; the CAD filename does not establish these.
+- Match Abtech Abtech BPG4.5 enclosure CAD files and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### Which CAD formats are available for BPG4.5?
+### Which original files are supplied for Abtech BPG4.5 enclosure CAD files?
 
-This page lists DWG geometry. The exact native filenames are BPG4.5.dwg. Downloads retain the original manufacturer ZIPs.
+1 inspected original for Abtech Abtech BPG4.5 enclosure CAD files: bpg.zip (ZIP).
 
-### Does the BPG4.5 CAD file establish an enclosure approval?
+### Where did these Abtech files come from?
 
-The geometry helps with placement and mounting coordination. Material, environmental rating and any hazardous-area certification belong to the selected product documentation and configuration.
-
-### How do I find the BPG4.5 drawing inside the download?
-
-Use the exact archive path printed under each download. A 2D range archive can include other enclosure sizes; a 3D archive can contain the selected assembly. This page keeps the matching model filenames together.
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-The exact supplied files are BPG4.5.dwg. Use the listed geometry for the matching part in your layout. Keep the manufacturer model suffix when comparing it with another size in the same range.
+bpg.zip is the original Abtech archive. Open BPG4.5.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -70,7 +64,7 @@ The exact supplied files are BPG4.5.dwg. Use the listed geometry for the matchin
 
 ## Preview
 
-![Abtech Abtech BPG4.5 enclosure CAD files: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/drawing-bpg4-5-b236c531e723/reviewed-75eeb7256b3d4ae83517?asset=d2d2f0b226966974f4d8fa6ed3f9dc2cabcb37c938e7936a36b98686c7946019)
+![Abtech Abtech BPG4.5 enclosure CAD files: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/6312a4822584657061e1164803c1a85a6b28dd5df13fc833b2fc0ad36c349980.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-bpg4-5-b236c531e723). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,22 +78,12 @@ The exact supplied files are BPG4.5.dwg. Use the listed geometry for the matchin
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### BPG4.5.dwg
-
-- Format: DWG
-- Original bytes: 88840
-- Original SHA-256: d2d2f0b226966974f4d8fa6ed3f9dc2cabcb37c938e7936a36b98686c7946019
-- Containing archive SHA-256: 4908f8d73874a44eaf051107f493df7451e6e4df9ba9c90b9c32b9bd2dfc3d85
-- [Original publisher source](https://www.abtech-inc.com/downloads/127/bpg.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-bpg4-5-b236c531e723)
 
 - bpg.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

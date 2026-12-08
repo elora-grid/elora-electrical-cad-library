@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT6 3p Fixed 800A EF top; ABB document 1SDH002065A
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT6 3p Fixed 800A EF top; ABB document 1SDH002065A
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating XT6 3p Fixed 800A EF top in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 18.5 × 190.0 × 78.0 mm along its own X, Y and Z axes.
+Use 1SDH002065A1193.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1193.stp for XT6 3p Fixed 800A EF top. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1193 revision B when checking a replacement.
+Use 1SDH002065A1193.stp (revision B) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1193.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT6 3p Fixed 800A EF top”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002065A1193, revision B, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 18.5 × 190.0 × 78.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT6 3p Fixed 800A EF top and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1193.stp — B; 1SDH002065A1193.dxf — B. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT6 3p Fixed 800A EF top?
+### Which original files are supplied for XT6 3p Fixed 800A EF top?
 
-The acquired file is 1SDH002065A1193.stp, document 1SDH002065A1193, revision B. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT6 3p Fixed 800A EF top: 1SDH002065A1193.stp (STEP); 1SDH002065A1193.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 18.5 × 190.0 × 78.0 mm along its own X, Y and Z axes. Use the installation requirements for XT6 3p Fixed 800A EF top and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1193&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1193&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SDH002065A1193.stp for XT6 3p Fixed 800A EF top. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1193 revision B when checking a replacement.
+Use 1SDH002065A1193.stp (revision B) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1193.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT6 3p Fixed 800A EF top: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt6-3p-fixed-800a-ef-top-6b710fe0/original?asset=52371e5922c91d08c04d331938ae03b564a34fc5cb14e4f6f725aa4cf76a4673&view=thumb&v=c5f100805713ff04)
+![ABB XT6 3p Fixed 800A EF top: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/92/922fbadb809dd5896bcd2b6cc3f50dc6a9221938ec4b120bc99c05f182699aa4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt6-3p-fixed-800a-ef-top-6b710fe0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1193.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1193.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

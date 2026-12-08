@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1756 PBXT ASM.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1756-PBXT-ASM-STP-3D-CAD-Block.zip is the original NHP Electrical 
 
 ## Preview
 
-![Allen-Bradley 1756 PBXT ASM: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1756-pbxt-asm-038829a3b7/nhp-198689?asset=db1e33a90f4a7a9b53e6835aded6835665425ad5ae75e88cd2e367e67ea5cb4d&view=thumb&v=cacd31e1e657ca8f)
+![Allen-Bradley 1756 PBXT ASM: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ff/ff3453618a1cca9d4034798dbc1dc0d558af5dc9171d16180cc3b9fa3e9a0e87.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1756-pbxt-asm-038829a3b7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1756-pbxt-asm-038829a3b7)
 
 - Allen-Bradley-1756-PBXT-ASM-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

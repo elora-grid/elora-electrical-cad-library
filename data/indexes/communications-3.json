@@ -4,6 +4,524 @@
   "page": 3,
   "entries": [
     {
+      "id": "weidmueller-article-1233160012",
+      "name": "IE-C6FP8LD0012M40W40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, Angled 270°, RJ45 IP 20, Number of poles: 8, 1.2 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1233160012",
+      "recordPath": "equipment/weidmueller-article-1233160012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1233160012.json"
+    },
+    {
+      "id": "weidmueller-article-1166030700",
+      "name": "IE-C6FP8LR0700M40M40-R — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 70 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1166030700",
+      "recordPath": "equipment/weidmueller-article-1166030700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1166030700.json"
+    },
+    {
+      "id": "weidmueller-article-2776740050",
+      "name": "IE-C5DB4BB0050MCSMSA-X — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 angled socket, Number of poles: 4, Length: 5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2776740050",
+      "recordPath": "equipment/weidmueller-article-2776740050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2776740050.json"
+    },
+    {
+      "id": "weidmueller-article-1233160100",
+      "name": "IE-C6FP8LD0100M40W40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, Angled 270°, RJ45 IP 20, Number of poles: 8, 10 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1233160100",
+      "recordPath": "equipment/weidmueller-article-1233160100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1233160100.json"
+    },
+    {
+      "id": "weidmueller-article-2703320050",
+      "name": "IE-C6FP8LD0050M40L40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° left, Number of poles: 8, 5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2703320050",
+      "recordPath": "equipment/weidmueller-article-2703320050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2703320050.json"
+    },
+    {
+      "id": "weidmueller-article-2703330050",
+      "name": "IE-C6FP8LD0050M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2703330050",
+      "recordPath": "equipment/weidmueller-article-2703330050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2703330050.json"
+    },
+    {
+      "id": "weidmueller-article-2701550050",
+      "name": "IE-C6FP8LV0050M40M40-V — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2701550050",
+      "recordPath": "equipment/weidmueller-article-2701550050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2701550050.json"
+    },
+    {
+      "id": "weidmueller-article-2672350070",
+      "name": "IE-C5DB4BB0070MCSMSS-X — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) Connecting line, M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight socket, Number of poles: 4",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2672350070",
+      "recordPath": "equipment/weidmueller-article-2672350070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2672350070.json"
+    },
+    {
+      "id": "weidmueller-article-2563810030",
+      "name": "IE-C6FP8LO0030M40M40-O — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 3 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2563810030",
+      "recordPath": "equipment/weidmueller-article-2563810030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2563810030.json"
+    },
+    {
+      "id": "weidmueller-article-2671890075",
+      "name": "IE-C5DB4BB0075MCSXXX-X — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 7.5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2671890075",
+      "recordPath": "equipment/weidmueller-article-2671890075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2671890075.json"
+    },
+    {
+      "id": "weidmueller-article-1269740010",
+      "name": "IE-C5DB4WE0010MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 1 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1269740010",
+      "recordPath": "equipment/weidmueller-article-1269740010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1269740010.json"
+    },
+    {
+      "id": "weidmueller-article-2672320020",
+      "name": "IE-C5DB4BB0020MCSMCS-X — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 2 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2672320020",
+      "recordPath": "equipment/weidmueller-article-2672320020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2672320020.json"
+    },
+    {
+      "id": "weidmueller-article-2901280055",
+      "name": "IE-C5DB4BB0055MCAA70-X — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 angled pin, RJ45 IP 20, Number of poles: 4, Length: 5.5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2901280055",
+      "recordPath": "equipment/weidmueller-article-2901280055.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2901280055.json"
+    },
+    {
+      "id": "weidmueller-article-1165940150",
+      "name": "IE-C6FP8LD0150M40M40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 15 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1165940150",
+      "recordPath": "equipment/weidmueller-article-1165940150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1165940150.json"
+    },
+    {
+      "id": "weidmueller-article-1059340050",
+      "name": "IE-C5DB4RE0050MSSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight socket, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1059340050",
+      "recordPath": "equipment/weidmueller-article-1059340050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1059340050.json"
+    },
+    {
+      "id": "weidmueller-article-1165940500",
+      "name": "IE-C6FP8LD0500M40M40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 50 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1165940500",
+      "recordPath": "equipment/weidmueller-article-1165940500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1165940500.json"
+    },
+    {
+      "id": "weidmueller-article-1251590150",
+      "name": "IE-C6FP8LG0150M40M40-G — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 15 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1251590150",
+      "recordPath": "equipment/weidmueller-article-1251590150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251590150.json"
+    },
+    {
+      "id": "weidmueller-article-1251590500",
+      "name": "IE-C6FP8LG0500M40M40-G — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 50 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1251590500",
+      "recordPath": "equipment/weidmueller-article-1251590500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251590500.json"
+    },
+    {
+      "id": "weidmueller-article-1251590015",
+      "name": "IE-C6FP8LG0015M40M40-G — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 1.5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1251590015",
+      "recordPath": "equipment/weidmueller-article-1251590015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251590015.json"
+    },
+    {
+      "id": "weidmueller-article-1165940015",
+      "name": "IE-C6FP8LD0015M40M40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 1.5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1165940015",
+      "recordPath": "equipment/weidmueller-article-1165940015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1165940015.json"
+    },
+    {
+      "id": "weidmueller-article-1201270050",
+      "name": "IE-C6FP8LM0050M40M40-M — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1201270050",
+      "recordPath": "equipment/weidmueller-article-1201270050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1201270050.json"
+    },
+    {
+      "id": "weidmueller-article-1010850250",
+      "name": "IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1010850250",
+      "recordPath": "equipment/weidmueller-article-1010850250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1010850250.json"
+    },
+    {
+      "id": "weidmueller-article-1165940003",
+      "name": "IE-C6FP8LD0003M40M40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 0.3 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1165940003",
+      "recordPath": "equipment/weidmueller-article-1165940003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1165940003.json"
+    },
+    {
+      "id": "weidmueller-article-1251610100",
+      "name": "IE-C6FP8LE0100M40M40-E — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 10 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1251610100",
+      "recordPath": "equipment/weidmueller-article-1251610100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251610100.json"
+    },
+    {
+      "id": "weidmueller-article-1251590003",
+      "name": "IE-C6FP8LG0003M40M40-G — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 0.3 m, 0.3 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1251590003",
+      "recordPath": "equipment/weidmueller-article-1251590003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251590003.json"
+    },
+    {
+      "id": "weidmueller-article-1166030002",
+      "name": "IE-C6FP8LR0002M40M40-R — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 0.2 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1166030002",
+      "recordPath": "equipment/weidmueller-article-1166030002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1166030002.json"
+    },
+    {
+      "id": "weidmueller-article-1248280005",
+      "name": "IE-C6FP8LD0005M40V40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90°, Number of poles: 8, 0.5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1248280005",
+      "recordPath": "equipment/weidmueller-article-1248280005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1248280005.json"
+    },
+    {
+      "id": "weidmueller-article-1165940110",
+      "name": "IE-C6FP8LD0110M40M40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 11 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1165940110",
+      "recordPath": "equipment/weidmueller-article-1165940110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1165940110.json"
+    },
+    {
+      "id": "weidmueller-article-2672330060",
+      "name": "IE-C5DB4BB0060MCSMCA-X — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 angled pin, Number of poles: 4, Length: 6 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2672330060",
+      "recordPath": "equipment/weidmueller-article-2672330060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2672330060.json"
+    },
+    {
+      "id": "weidmueller-article-2672320060",
+      "name": "IE-C5DB4BB0060MCSMCS-X — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, 6 m, Length: 6 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2672320060",
+      "recordPath": "equipment/weidmueller-article-2672320060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2672320060.json"
+    },
+    {
+      "id": "weidmueller-article-1269740050",
+      "name": "IE-C5DB4WE0050MCSXXX-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) One end without connector, M12 D-code – IP 67 straight pin, Open, Number of poles: 4, Length: 5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1269740050",
+      "recordPath": "equipment/weidmueller-article-1269740050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1269740050.json"
+    },
+    {
+      "id": "weidmueller-article-1165940002",
+      "name": "IE-C6FP8LD0002M40M40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 0.2 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1165940002",
+      "recordPath": "equipment/weidmueller-article-1165940002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1165940002.json"
+    },
+    {
+      "id": "weidmueller-article-1251590002",
+      "name": "IE-C6FP8LG0002M40M40-G — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 0.2 m, 0.2 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1251590002",
+      "recordPath": "equipment/weidmueller-article-1251590002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251590002.json"
+    },
+    {
+      "id": "weidmueller-article-1165900020",
+      "name": "IE-C6FP8LB0020M40M40-B — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 2 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1165900020",
+      "recordPath": "equipment/weidmueller-article-1165900020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1165900020.json"
+    },
+    {
+      "id": "weidmueller-article-1248280100",
+      "name": "IE-C6FP8LD0100M40V40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90°, Number of poles: 8, 10 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1248280100",
+      "recordPath": "equipment/weidmueller-article-1248280100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1248280100.json"
+    },
+    {
+      "id": "weidmueller-article-1201270010",
+      "name": "IE-C6FP8LM0010M40M40-M — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 1 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1201270010",
+      "recordPath": "equipment/weidmueller-article-1201270010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1201270010.json"
+    },
+    {
+      "id": "weidmueller-article-1251610005",
+      "name": "IE-C6FP8LE0005M40M40-E — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 0.5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1251610005",
+      "recordPath": "equipment/weidmueller-article-1251610005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251610005.json"
+    },
+    {
+      "id": "weidmueller-article-1248280012",
+      "name": "IE-C6FP8LD0012M40V40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90°, Number of poles: 8, 1.2 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1248280012",
+      "recordPath": "equipment/weidmueller-article-1248280012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1248280012.json"
+    },
+    {
+      "id": "weidmueller-article-1166030015",
+      "name": "IE-C6FP8LR0015M40M40-R — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 1.5 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1166030015",
+      "recordPath": "equipment/weidmueller-article-1166030015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1166030015.json"
+    },
+    {
+      "id": "weidmueller-article-1166030150",
+      "name": "IE-C6FP8LR0150M40M40-R — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Number of poles: 8, 15 m",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1166030150",
+      "recordPath": "equipment/weidmueller-article-1166030150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1166030150.json"
+    },
+    {
       "id": "weidmueller-article-2776730200",
       "name": "IE-C5DB4BB0200MSAXXX-X — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 angled socket, Open, Number of poles: 4, Length: 20 m",
       "manufacturer": "Weidmüller",
@@ -576,304 +1094,70 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1324440000.json"
     },
     {
-      "id": "se-article-trv00121",
-      "name": "TRV00121 — Ethernet switchboard display FDM 121, 1 connected device, screen 96mm x 96mm, IP54 on front face",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-user-2102372-03d26bb4b9",
+      "name": "User - 2102372",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-trv00121",
-      "recordPath": "equipment/se-article-trv00121.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-trv00121.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-2102372-03d26bb4b9",
+      "recordPath": "equipment/mfr-abb-user-2102372-03d26bb4b9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-user-2102372-03d26bb4b9.json"
     },
     {
-      "id": "se-article-lv851200",
-      "name": "LV851200 — Embedded Ethernet interface EIFE, MasterPact MTZ2/MTZ3 drawout",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-user-2102913-303f397fbb",
+      "name": "User - 2102913",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lv851200",
-      "recordPath": "equipment/se-article-lv851200.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lv851200.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-2102913-303f397fbb",
+      "recordPath": "equipment/mfr-abb-user-2102913-303f397fbb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-user-2102913-303f397fbb.json"
     },
     {
-      "id": "se-article-bmxp342020",
-      "name": "BMXP342020 — processor, Modicon M340, max 1024 discrete, 256 analog IO, Modbus, Ethernet",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-user-2103152-62793ce1e5",
+      "name": "User - 2103152",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxp342020",
-      "recordPath": "equipment/se-article-bmxp342020.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxp342020.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-2103152-62793ce1e5",
+      "recordPath": "equipment/mfr-abb-user-2103152-62793ce1e5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-user-2103152-62793ce1e5.json"
     },
     {
-      "id": "se-article-bmenoc0302",
-      "name": "BMENOC0302 — Communication module, Modicon M580, performance, Ethernet IP/Modbus TCP",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-d1m-20-ethernet-354a6fbbfe",
+      "name": "D1M 20 Ethernet",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmenoc0302",
-      "recordPath": "equipment/se-article-bmenoc0302.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmenoc0302.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-d1m-20-ethernet-354a6fbbfe",
+      "recordPath": "equipment/mfr-abb-d1m-20-ethernet-354a6fbbfe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-d1m-20-ethernet-354a6fbbfe.json"
     },
     {
-      "id": "se-article-bmexbp0400",
-      "name": "BMEXBP0400 — rack, Modicon X80, 4 slots, Ethernet backplane",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-m4m-20-m-ethernet-98df130501",
+      "name": "M4M 20-M Ethernet",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0400",
-      "recordPath": "equipment/se-article-bmexbp0400.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0400.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m4m-20-m-ethernet-98df130501",
+      "recordPath": "equipment/mfr-abb-m4m-20-m-ethernet-98df130501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-m4m-20-m-ethernet-98df130501.json"
     },
     {
-      "id": "se-article-bmenoc0302h",
-      "name": "BMENOC0302H — Modicon X80 - Module réseau EtherNet/IP et Modbus/TCP - 10/100/1000Mbit/s-Durcie",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-m4m-30-m-ethernet-e07b0ac433",
+      "name": "M4M 30-M Ethernet",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmenoc0302h",
-      "recordPath": "equipment/se-article-bmenoc0302h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmenoc0302h.json"
-    },
-    {
-      "id": "se-article-bmexbp0602",
-      "name": "BMEXBP0602 — backplane rack, Modicon X80, 6 slots, redundant Ethernet backplane",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0602",
-      "recordPath": "equipment/se-article-bmexbp0602.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0602.json"
-    },
-    {
-      "id": "se-article-bmexbp0400h",
-      "name": "BMEXBP0400H — rack, Modicon X80, 4 slots, Ethernet backplane, ruggedized",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0400h",
-      "recordPath": "equipment/se-article-bmexbp0400h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0400h.json"
-    },
-    {
-      "id": "se-article-bmexbp0602h",
-      "name": "BMEXBP0602H — backplane rack, Modicon X80, 6 slots, redundant Ethernet backplane, severe environment",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0602h",
-      "recordPath": "equipment/se-article-bmexbp0602h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0602h.json"
-    },
-    {
-      "id": "se-article-bmexbp0800h",
-      "name": "BMEXBP0800H — rack, Modicon X80, 8 slots, Ethernet backplane, ruggedized",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0800h",
-      "recordPath": "equipment/se-article-bmexbp0800h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0800h.json"
-    },
-    {
-      "id": "se-article-bmxp3420302",
-      "name": "BMXP3420302 — processor, Modicon M340, max 1024 discrete, 256 analog IO, CANopen, Ethernet",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxp3420302",
-      "recordPath": "equipment/se-article-bmxp3420302.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxp3420302.json"
-    },
-    {
-      "id": "se-article-bmexbp1002",
-      "name": "BMEXBP1002 — rack, Modicon X80, 10 slots, Redundant PS, Ethernet backplane",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp1002",
-      "recordPath": "equipment/se-article-bmexbp1002.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp1002.json"
-    },
-    {
-      "id": "se-article-hmistm6200",
-      "name": "HMISTM6200 — touch panel display ,Harmony STM6, 4inch wide display, 1COM, 2Ethernet, USB host and device, 24V DC",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmistm6200",
-      "recordPath": "equipment/se-article-hmistm6200.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmistm6200.json"
-    },
-    {
-      "id": "se-article-bmexbp1200",
-      "name": "BMEXBP1200 — rack, Modicon X80, 12 slots, Ethernet backplane",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp1200",
-      "recordPath": "equipment/se-article-bmexbp1200.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp1200.json"
-    },
-    {
-      "id": "se-article-bmenoc0301",
-      "name": "BMENOC0301 — network module, Modicon M580, Ethernet IP/Modbus TCP",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmenoc0301",
-      "recordPath": "equipment/se-article-bmenoc0301.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmenoc0301.json"
-    },
-    {
-      "id": "se-article-bmexbp1200h",
-      "name": "BMEXBP1200H — rack, Modicon X80, 12 slots, Ethernet backplane, ruggedized",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp1200h",
-      "recordPath": "equipment/se-article-bmexbp1200h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp1200h.json"
-    },
-    {
-      "id": "se-article-bmxnoe0100",
-      "name": "BMXNOE0100 — network module, Modicon M340, Modbus/TCP, 1 x RJ45, flash memory card",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxnoe0100",
-      "recordPath": "equipment/se-article-bmxnoe0100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxnoe0100.json"
-    },
-    {
-      "id": "se-article-bmxnoe0100h",
-      "name": "BMXNOE0100H — network module, Modicon M340, Modbus/TCP, 1 x RJ45, flash memory card, for severe environments",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxnoe0100h",
-      "recordPath": "equipment/se-article-bmxnoe0100h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxnoe0100h.json"
-    },
-    {
-      "id": "se-article-hmistm6400",
-      "name": "HMISTM6400 — touch panel display, Harmony ST6, 7inch wide display, 1COM, 2Ethernet, USB host&device, 24V DC",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmistm6400",
-      "recordPath": "equipment/se-article-hmistm6400.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmistm6400.json"
-    },
-    {
-      "id": "se-article-hmistm6boxiot",
-      "name": "HMISTM6BOXIOT — Edge Box HMI, Harmony ST6, 1COM, 2Ethernet, 2 USB, 24 VDC",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmistm6boxiot",
-      "recordPath": "equipment/se-article-hmistm6boxiot.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmistm6boxiot.json"
-    },
-    {
-      "id": "se-article-bmxnoe0110h",
-      "name": "BMXNOE0110H — Ethernet TCP/IP network module, Modicon M340 automation platform, transparent ready class C30 server",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxnoe0110h",
-      "recordPath": "equipment/se-article-bmxnoe0110h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxnoe0110h.json"
-    },
-    {
-      "id": "se-article-bmexbp1002h",
-      "name": "BMEXBP1002H — rack, Modicon X80, 10 slots, Redundant PS, Ethernet backplane, ruggedized",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp1002h",
-      "recordPath": "equipment/se-article-bmexbp1002h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp1002h.json"
-    },
-    {
-      "id": "se-article-bmexbp0800",
-      "name": "BMEXBP0800 — rack, Modicon X80, 8 slots, Ethernet backplane",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmexbp0800",
-      "recordPath": "equipment/se-article-bmexbp0800.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmexbp0800.json"
-    },
-    {
-      "id": "se-article-bmxnoc0401",
-      "name": "BMXNOC0401 — network module, Modicon M340, EtherNet/IP and Modbus/TCP, 4 x RJ45",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxnoc0401",
-      "recordPath": "equipment/se-article-bmxnoc0401.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxnoc0401.json"
-    },
-    {
-      "id": "se-article-hmistm6b",
-      "name": "HMISTM6B — touch panel screen, Harmony ST6, spare part , rear module, 1COM, 2Ethernet, USB host&device, 24VDC",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmistm6b",
-      "recordPath": "equipment/se-article-hmistm6b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmistm6b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m4m-30-m-ethernet-e07b0ac433",
+      "recordPath": "equipment/mfr-abb-m4m-30-m-ethernet-e07b0ac433.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-m4m-30-m-ethernet-e07b0ac433.json"
     },
     {
       "id": "eaton-article-199117",
@@ -2783,253 +3067,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174479",
       "recordPath": "equipment/eaton-article-174479.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174479.json"
-    },
-    {
-      "id": "eaton-article-199700",
-      "name": "XP-503-21-A10-A00-2B — Panel PC, Capacitive multitouch (PCT), 21.5\", 2 x Ethernet, 2 x USB 3.0, 1 x RS232, 1 x RS485, Windows 10, Galileo Runtime License",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199700",
-      "recordPath": "equipment/eaton-article-199700.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199700.json"
-    },
-    {
-      "id": "eaton-article-140043",
-      "name": "XNE-1SWIRE — ECO gateway for XI/ON I/O system, SmartWire",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140043",
-      "recordPath": "equipment/eaton-article-140043.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140043.json"
-    },
-    {
-      "id": "eaton-article-140045",
-      "name": "XNE-GWBR-PBDP — ECO gateway for XI/ON I/O system, PROFIBUS DP",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140045",
-      "recordPath": "equipment/eaton-article-140045.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140045.json"
-    },
-    {
-      "id": "eaton-article-140016",
-      "name": "XV-102-B6-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, RS485, CAN, PLC",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140016",
-      "recordPath": "equipment/eaton-article-140016.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140016.json"
-    },
-    {
-      "id": "eaton-article-142530",
-      "name": "XV-102-D0-57TVR-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS232, (PLC)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-142530",
-      "recordPath": "equipment/eaton-article-142530.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-142530.json"
-    },
-    {
-      "id": "eaton-article-150620",
-      "name": "XV-102-D4-57TVR-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS232, RS485, (PLC)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150620",
-      "recordPath": "equipment/eaton-article-150620.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150620.json"
-    },
-    {
-      "id": "eaton-article-150608",
-      "name": "XV-152-D4-10TVR-10 — Touch panel, 24 V DC, 10.4z, TFTcolor, ethernet, RS232, RS485, (PLC)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150608",
-      "recordPath": "equipment/eaton-article-150608.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150608.json"
-    },
-    {
-      "id": "eaton-article-142532",
-      "name": "XV-102-D8-57TVR-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS232, RS485, profibus, (PLC)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-142532",
-      "recordPath": "equipment/eaton-article-142532.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-142532.json"
-    },
-    {
-      "id": "eaton-article-140007",
-      "name": "XV-102-B0-35TQR-10 — Touch panel, 24 V DC, 3.5z, TFTcolor, ethernet, (PLC)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140007",
-      "recordPath": "equipment/eaton-article-140007.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140007.json"
-    },
-    {
-      "id": "eaton-article-140012",
-      "name": "XV-102-B0-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, PLC",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140012",
-      "recordPath": "equipment/eaton-article-140012.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140012.json"
-    },
-    {
-      "id": "eaton-article-142535",
-      "name": "XV-102-D0-70TWR-10 — Touch panel, 24 V DC, 7z, TFTcolor, ethernet, RS232, (PLC)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-142535",
-      "recordPath": "equipment/eaton-article-142535.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-142535.json"
-    },
-    {
-      "id": "eaton-article-150601",
-      "name": "XV-152-D0-84TVR-10 — Touch panel, 24 V DC, 8.4z, TFTcolor, ethernet, RS232, (PLC)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150601",
-      "recordPath": "equipment/eaton-article-150601.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150601.json"
-    },
-    {
-      "id": "eaton-article-171163",
-      "name": "XV-102-H4-70TWRL-10 — Control tableau, 24 VDC, human-machine interface, 7 inch, Ethernet, USB, RS485, CE50C",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171163",
-      "recordPath": "equipment/eaton-article-171163.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-171163.json"
-    },
-    {
-      "id": "eaton-article-198513",
-      "name": "XV-102-A0-35TQRB-1E4 — Touch display for easyE4, 24 V DC, 3.5z, TFTcolor, ethernet",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198513",
-      "recordPath": "equipment/eaton-article-198513.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198513.json"
-    },
-    {
-      "id": "eaton-article-179663",
-      "name": "XV-303-10-B02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,1xEthernet,1xRS232,1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179663",
-      "recordPath": "equipment/eaton-article-179663.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179663.json"
-    },
-    {
-      "id": "eaton-article-179664",
-      "name": "XV-303-10-C02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,2xEthernet,1xRS232, 1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179664",
-      "recordPath": "equipment/eaton-article-179664.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179664.json"
-    },
-    {
-      "id": "eaton-article-179657",
-      "name": "XV-303-70-BE2-A00-1C — Control panel with PLC as SWD coordinator, 24 VDC, 7 Inches PCT-Display, 1024x600, 1xEthernet, 1xRS232, 1xRS485, 1xCAN,1xSWD, 1xProfibus",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179657",
-      "recordPath": "equipment/eaton-article-179657.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179657.json"
-    },
-    {
-      "id": "eaton-article-179659",
-      "name": "XV-303-10-B00-A00-1B — Control panel, 24VDC, 10 Inches PCT-Display, 1024x600 pixels, 1xEthernet, 1xRS232, 1xRS485, 1xCAN, 1xSD card slot, PLC function can be fitted by user",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179659",
-      "recordPath": "equipment/eaton-article-179659.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179659.json"
-    },
-    {
-      "id": "eaton-article-150528",
-      "name": "XV-152-D8-57TVR-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS232, RS485, profibus, (PLC)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150528",
-      "recordPath": "equipment/eaton-article-150528.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150528.json"
-    },
-    {
-      "id": "eaton-article-179672",
-      "name": "XV-313-10-B00-A00-1C — Rear mounting control panel; 24VDC;10 Inches PCT-Displ.;1024x600;2xEthernet;1xRS232;1xRS485;1xCAN;1xSD slot;PLC function can be fitted by user",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179672",
-      "recordPath": "equipment/eaton-article-179672.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179672.json"
-    },
-    {
-      "id": "eaton-article-166704",
-      "name": "XV-152-E6-10TVRC-10 — Touch panel, 24 V DC, 10.4z, TFTcolor, ethernet, RS485, CAN, SWDT, PLC",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-166704",
-      "recordPath": "equipment/eaton-article-166704.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-166704.json"
     }
   ]
 }

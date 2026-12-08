@@ -30,41 +30,44 @@ The supplied configuration is “Drawing of OVR T1-T2 3N 20(25)-275s P QS”. Ke
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108467A1828 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1828&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1828&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing of OVR T1-T2 3N 20(25)-275s P QS reference
+## What the equipment does
 
-ABB Drawing of OVR T1-T2 3N 20(25)-275s P QS: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK108467A1828.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 11.stp revision A for the supplied solid assembly in your 3D layout. Match the Drawing of OVR T1-T2 3N 20(25)-275s P QS configuration named by ABB.
+Use 11.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 11.stp revision A for the supplied solid assembly in your 3D layout.
+Use 11.stp (revision A) to place the original solid geometry in your 3D assembly. Use 11.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “Drawing of OVR T1-T2 3N 20(25)-275s P QS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing of OVR T1-T2 3N 20(25)-275s P QS reference for?
+- Match ABB Drawing of OVR T1-T2 3N 20(25)-275s P QS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 11.stp — A; 11.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing of OVR T1-T2 3N 20(25)-275s P QS”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing of OVR T1-T2 3N 20(25)-275s P QS?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Drawing of OVR T1-T2 3N 20(25)-275s P QS: 11.stp (STEP); 11.dxf (DXF).
 
-ABB reference 9AKK108467A1828. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1828&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1828&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A1828&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 11.stp revision A for the supplied solid assembly in your 3D layout.
+Use 11.stp (revision A) to place the original solid geometry in your 3D assembly. Use 11.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Drawing of OVR T1-T2 3N 20(25)-275s P QS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-drawing-of-ovr-t1-t2-3n-20-25-275s-p-qs-3675a7302f/012fc483dd89c711afa4?asset=012fc483dd89c711afa4c0b8192b737ff9a3f4b1a15bd440e189dd79bb717ec7&view=thumb&v=9631b46351aec823)
+![ABB Drawing of OVR T1-T2 3N 20(25)-275s P QS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5d/5d49681728fab148aed5fc056eff6c10120bf9881ccbb8fb657fabfe247d1d59.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-of-ovr-t1-t2-3n-20-25-275s-p-qs-3675a7302f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 11.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 11.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

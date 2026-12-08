@@ -31,7 +31,7 @@ Use the manufacturer configuration named Thermal overload relay LR9G 115A Screw.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use LR9G115C\_2D-front.dxf (revision 01) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric Thermal overload relay LR9G 115A Screw: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-screw-785a73c10f/se-a8731d39bf0a22690db7?asset=9194429e7de40642b438c3231dd5df1b09c2852dc5f58a59543de84ad4b7cc61&view=thumb&v=5fe7637724dd235a)
+![Schneider Electric Thermal overload relay LR9G 115A Screw: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cd/cdb7263789ae60c97a1c1e535439cc15418690e155c600d4b21b5450df9cc0f8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-thermal-overload-relay-lr9g-115a-screw-785a73c10f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LR9G115C\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - FR5\_OLR\_Screw\_simplified\_00.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

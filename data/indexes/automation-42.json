@@ -4,6 +4,1063 @@
   "page": 42,
   "entries": [
     {
+      "id": "eaton-article-216668",
+      "name": "M22S-DRH-R — Pushbutton, RMQ-Titan, Extended, maintained, red, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216668",
+      "recordPath": "equipment/eaton-article-216668.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216668.json"
+    },
+    {
+      "id": "eaton-article-216807",
+      "name": "M22-DRLH-W-X1 — Illuminated pushbutton actuator, RMQ-Titan, Extended, maintained, White, inscribed 1, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216807",
+      "recordPath": "equipment/eaton-article-216807.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216807.json"
+    },
+    {
+      "id": "eaton-article-216801",
+      "name": "M22S-DRLH-Y — Illuminated pushbutton actuator, RMQ-Titan, Extended, maintained, yellow, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216801",
+      "recordPath": "equipment/eaton-article-216801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216801.json"
+    },
+    {
+      "id": "eaton-article-216791",
+      "name": "M22S-DRLH-W — Illuminated pushbutton actuator, RMQ-Titan, Extended, maintained, White, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216791",
+      "recordPath": "equipment/eaton-article-216791.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216791.json"
+    },
+    {
+      "id": "eaton-article-216846",
+      "name": "M22S-WRLK3-R — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, maintained, 3 positions, red, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216846",
+      "recordPath": "equipment/eaton-article-216846.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216846.json"
+    },
+    {
+      "id": "eaton-article-216819",
+      "name": "M22S-WLK-Y — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, momentary, 2 positions, yellow, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216819",
+      "recordPath": "equipment/eaton-article-216819.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216819.json"
+    },
+    {
+      "id": "eaton-article-216854",
+      "name": "M22S-W — Selector switch, RMQ-Titan, With rotary head, momentary, 2 positions, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216854",
+      "recordPath": "equipment/eaton-article-216854.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216854.json"
+    },
+    {
+      "id": "eaton-article-216821",
+      "name": "M22S-WLK-B — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, momentary, 2 positions, Blue, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216821",
+      "recordPath": "equipment/eaton-article-216821.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216821.json"
+    },
+    {
+      "id": "eaton-article-216852",
+      "name": "M22S-WRLK3-B — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, maintained, 3 positions, Blue, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216852",
+      "recordPath": "equipment/eaton-article-216852.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216852.json"
+    },
+    {
+      "id": "eaton-article-216850",
+      "name": "M22S-WRLK3-Y — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, maintained, 3 positions, yellow, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216850",
+      "recordPath": "equipment/eaton-article-216850.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216850.json"
+    },
+    {
+      "id": "eaton-article-216672",
+      "name": "M22S-DRH-Y — Pushbutton, RMQ-Titan, Extended, maintained, yellow, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216672",
+      "recordPath": "equipment/eaton-article-216672.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216672.json"
+    },
+    {
+      "id": "eaton-article-216811",
+      "name": "M22S-DRLH-W-X1 — Illuminated pushbutton actuator, RMQ-Titan, Extended, maintained, White, inscribed 1, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216811",
+      "recordPath": "equipment/eaton-article-216811.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216811.json"
+    },
+    {
+      "id": "eaton-article-216803",
+      "name": "M22S-DRLH-B — Illuminated pushbutton actuator, RMQ-Titan, Extended, maintained, Blue, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216803",
+      "recordPath": "equipment/eaton-article-216803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216803.json"
+    },
+    {
+      "id": "eaton-article-216707",
+      "name": "M22S-DDL-WS-X1/X0 — Double actuator pushbutton, RMQ-Titan, Actuators and indicator lights non-flush, momentary, White lens, white, black, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216707",
+      "recordPath": "equipment/eaton-article-216707.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216707.json"
+    },
+    {
+      "id": "eaton-article-216666",
+      "name": "M22S-DRH-W — Pushbutton, RMQ-Titan, Extended, maintained, White, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216666",
+      "recordPath": "equipment/eaton-article-216666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216666.json"
+    },
+    {
+      "id": "eaton-article-216709",
+      "name": "M22S-DDL-WS-GB1/GB0 — Double actuator pushbutton, RMQ-Titan, Actuators and indicator lights non-flush, momentary, White lens, white, black, inscribed, Bezel: black, START/STOP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216709",
+      "recordPath": "equipment/eaton-article-216709.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216709.json"
+    },
+    {
+      "id": "eaton-article-216809",
+      "name": "M22S-DRLH-G-X1 — Illuminated pushbutton actuator, RMQ-Titan, Extended, maintained, green, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216809",
+      "recordPath": "equipment/eaton-article-216809.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216809.json"
+    },
+    {
+      "id": "eaton-article-216873",
+      "name": "M22S-WRK3 — Selector switch, RMQ-Titan, With thumb-grip, maintained, 3 positions, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216873",
+      "recordPath": "equipment/eaton-article-216873.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216873.json"
+    },
+    {
+      "id": "eaton-article-216949",
+      "name": "M22S-DRL-G — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, green, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216949",
+      "recordPath": "equipment/eaton-article-216949.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216949.json"
+    },
+    {
+      "id": "eaton-article-216861",
+      "name": "M22-W3 — Selector switch, RMQ-Titan, With rotary head, momentary, 3 positions, inscribed, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216861",
+      "recordPath": "equipment/eaton-article-216861.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216861.json"
+    },
+    {
+      "id": "eaton-article-216865",
+      "name": "M22-WK — Selector switch, RMQ-Titan, With thumb-grip, momentary, 2 positions, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216865",
+      "recordPath": "equipment/eaton-article-216865.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216865.json"
+    },
+    {
+      "id": "eaton-article-216870",
+      "name": "M22-WK3 — Selector switch, RMQ-Titan, With thumb-grip, momentary, 3 positions, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216870",
+      "recordPath": "equipment/eaton-article-216870.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216870.json"
+    },
+    {
+      "id": "eaton-article-216965",
+      "name": "M22-DLH-W — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, White, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216965",
+      "recordPath": "equipment/eaton-article-216965.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216965.json"
+    },
+    {
+      "id": "eaton-article-216930",
+      "name": "M22S-DL-Y — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, yellow, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216930",
+      "recordPath": "equipment/eaton-article-216930.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216930.json"
+    },
+    {
+      "id": "eaton-article-216948",
+      "name": "M22-DRL-G — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, green, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216948",
+      "recordPath": "equipment/eaton-article-216948.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216948.json"
+    },
+    {
+      "id": "eaton-article-216871",
+      "name": "M22S-WK3 — Selector switch, RMQ-Titan, With thumb-grip, momentary, 3 positions, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216871",
+      "recordPath": "equipment/eaton-article-216871.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216871.json"
+    },
+    {
+      "id": "eaton-article-216929",
+      "name": "M22-DL-Y — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, yellow, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216929",
+      "recordPath": "equipment/eaton-article-216929.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216929.json"
+    },
+    {
+      "id": "eaton-article-216857",
+      "name": "M22-WR-X92 — Selector switch, RMQ-Titan, With rotary head, maintained, 2 positions, inscribed, Bezel: titanium, II I",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216857",
+      "recordPath": "equipment/eaton-article-216857.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216857.json"
+    },
+    {
+      "id": "eaton-article-216968",
+      "name": "M22S-DLH-R — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, red, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216968",
+      "recordPath": "equipment/eaton-article-216968.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216968.json"
+    },
+    {
+      "id": "eaton-article-216928",
+      "name": "M22S-DL-G — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, green, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216928",
+      "recordPath": "equipment/eaton-article-216928.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216928.json"
+    },
+    {
+      "id": "eaton-article-216863",
+      "name": "M22-WR3 — Selector switch, RMQ-Titan, With rotary head, maintained, 3 positions, inscribed, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216863",
+      "recordPath": "equipment/eaton-article-216863.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216863.json"
+    },
+    {
+      "id": "eaton-article-216925",
+      "name": "M22-DL-R — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, red, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216925",
+      "recordPath": "equipment/eaton-article-216925.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216925.json"
+    },
+    {
+      "id": "eaton-article-216967",
+      "name": "M22-DLH-R — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, red, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216967",
+      "recordPath": "equipment/eaton-article-216967.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216967.json"
+    },
+    {
+      "id": "eaton-article-216932",
+      "name": "M22S-DL-B — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Blue, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216932",
+      "recordPath": "equipment/eaton-article-216932.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216932.json"
+    },
+    {
+      "id": "eaton-article-216924",
+      "name": "M22S-DL-W — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, White, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216924",
+      "recordPath": "equipment/eaton-article-216924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216924.json"
+    },
+    {
+      "id": "eaton-article-216952",
+      "name": "M22-DRL-B — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, Blue, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216952",
+      "recordPath": "equipment/eaton-article-216952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216952.json"
+    },
+    {
+      "id": "eaton-article-216963",
+      "name": "M22-DRL-W-X1 — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, White, inscribed 1, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216963",
+      "recordPath": "equipment/eaton-article-216963.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216963.json"
+    },
+    {
+      "id": "eaton-article-216878",
+      "name": "M22-PVL — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, 38 mm, Illuminated with LED element, Pull-to-release function, Red, yellow, RAL 3000",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216878",
+      "recordPath": "equipment/eaton-article-216878.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216878.json"
+    },
+    {
+      "id": "eaton-article-216922",
+      "name": "M22-DL-W — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, White, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216922",
+      "recordPath": "equipment/eaton-article-216922.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216922.json"
+    },
+    {
+      "id": "eaton-article-216944",
+      "name": "M22-DRL-W — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, White, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216944",
+      "recordPath": "equipment/eaton-article-216944.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216944.json"
+    },
+    {
+      "id": "eaton-article-216859",
+      "name": "M22-WR-X91 — Selector switch, RMQ-Titan, With rotary head, maintained, 2 positions, inscribed, Bezel: titanium, AUTO HAND",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216859",
+      "recordPath": "equipment/eaton-article-216859.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216859.json"
+    },
+    {
+      "id": "eaton-article-216935",
+      "name": "M22S-DL-X — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Without button plate, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216935",
+      "recordPath": "equipment/eaton-article-216935.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216935.json"
+    },
+    {
+      "id": "eaton-article-216879",
+      "name": "M22-PVS — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, 38 mm, Non-illuminated, Key-release, Red, yellow, RAL 3000, Not suitable for master key systems",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216879",
+      "recordPath": "equipment/eaton-article-216879.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216879.json"
+    },
+    {
+      "id": "eaton-article-216926",
+      "name": "M22S-DL-R — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, red, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216926",
+      "recordPath": "equipment/eaton-article-216926.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216926.json"
+    },
+    {
+      "id": "eaton-article-216866",
+      "name": "M22S-WK — Selector switch, RMQ-Titan, With thumb-grip, momentary, 2 positions, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216866",
+      "recordPath": "equipment/eaton-article-216866.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216866.json"
+    },
+    {
+      "id": "eaton-article-216971",
+      "name": "M22-DLH-Y — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, yellow, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216971",
+      "recordPath": "equipment/eaton-article-216971.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216971.json"
+    },
+    {
+      "id": "eaton-article-216933",
+      "name": "M22-DL-X — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Without button plate, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216933",
+      "recordPath": "equipment/eaton-article-216933.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216933.json"
+    },
+    {
+      "id": "eaton-article-216931",
+      "name": "M22-DL-B — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Blue, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216931",
+      "recordPath": "equipment/eaton-article-216931.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216931.json"
+    },
+    {
+      "id": "eaton-article-216872",
+      "name": "M22-WRK3 — Selector switch, RMQ-Titan, With thumb-grip, maintained, 3 positions, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216872",
+      "recordPath": "equipment/eaton-article-216872.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216872.json"
+    },
+    {
+      "id": "eaton-article-216927",
+      "name": "M22-DL-G — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, green, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216927",
+      "recordPath": "equipment/eaton-article-216927.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216927.json"
+    },
+    {
+      "id": "eaton-article-216946",
+      "name": "M22-DRL-R — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, red, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216946",
+      "recordPath": "equipment/eaton-article-216946.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216946.json"
+    },
+    {
+      "id": "eaton-article-216959",
+      "name": "M22-DRL-G-X1 — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, green, inscribed, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216959",
+      "recordPath": "equipment/eaton-article-216959.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216959.json"
+    },
+    {
+      "id": "eaton-article-216950",
+      "name": "M22-DRL-Y — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, yellow, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216950",
+      "recordPath": "equipment/eaton-article-216950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216950.json"
+    },
+    {
+      "id": "eaton-article-216867",
+      "name": "M22-WRK — Selector switch, RMQ-Titan, With thumb-grip, maintained, 2 positions, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216867",
+      "recordPath": "equipment/eaton-article-216867.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216867.json"
+    },
+    {
+      "id": "eaton-article-216938",
+      "name": "M22-DL-G-X1 — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, green, inscribed, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216938",
+      "recordPath": "equipment/eaton-article-216938.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216938.json"
+    },
+    {
+      "id": "eaton-article-216875",
+      "name": "M22S-WKV — Selector switch, RMQ-Titan, With thumb-grip, maintained, 2 positions (V position), Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216875",
+      "recordPath": "equipment/eaton-article-216875.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216875.json"
+    },
+    {
+      "id": "eaton-article-216936",
+      "name": "M22-DL-R-X0 — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, red, inscribed, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216936",
+      "recordPath": "equipment/eaton-article-216936.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216936.json"
+    },
+    {
+      "id": "eaton-article-216876",
+      "name": "M22-PV — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, 38 mm, Non-illuminated, Pull-to-release function, Red, yellow, RAL 3000",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216876",
+      "recordPath": "equipment/eaton-article-216876.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216876.json"
+    },
+    {
+      "id": "eaton-article-216874",
+      "name": "M22-WKV — Selector switch, RMQ-Titan, With thumb-grip, maintained, 2 positions (V position), Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216874",
+      "recordPath": "equipment/eaton-article-216874.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216874.json"
+    },
+    {
+      "id": "eaton-article-216869",
+      "name": "M22S-WRK — Selector switch, RMQ-Titan, With thumb-grip, maintained, 2 positions, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216869",
+      "recordPath": "equipment/eaton-article-216869.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216869.json"
+    },
+    {
+      "id": "eaton-article-216940",
+      "name": "M22-DL-W-X0 — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, White, inscribed 0, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216940",
+      "recordPath": "equipment/eaton-article-216940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216940.json"
+    },
+    {
+      "id": "eaton-article-216942",
+      "name": "M22-DL-W-X1 — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, White, inscribed 1, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216942",
+      "recordPath": "equipment/eaton-article-216942.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216942.json"
+    },
+    {
+      "id": "eaton-article-216969",
+      "name": "M22-DLH-G — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, green, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216969",
+      "recordPath": "equipment/eaton-article-216969.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216969.json"
+    },
+    {
+      "id": "eaton-article-216954",
+      "name": "M22-DRL-X — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, Without button plate, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216954",
+      "recordPath": "equipment/eaton-article-216954.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216954.json"
+    },
+    {
+      "id": "eaton-article-216957",
+      "name": "M22-DRL-R-X0 — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, red, inscribed, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216957",
+      "recordPath": "equipment/eaton-article-216957.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216957.json"
+    },
+    {
+      "id": "eaton-article-216945",
+      "name": "M22S-DRL-W — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, White, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216945",
+      "recordPath": "equipment/eaton-article-216945.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216945.json"
+    },
+    {
+      "id": "eaton-article-216966",
+      "name": "M22S-DLH-W — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, White, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216966",
+      "recordPath": "equipment/eaton-article-216966.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216966.json"
+    },
+    {
+      "id": "eaton-article-216868",
+      "name": "M22-WRK-GVP — Selector switch, RMQ-Titan, With thumb-grip, maintained, 2 positions, Bezel: titanium, big pack",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216868",
+      "recordPath": "equipment/eaton-article-216868.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216868.json"
+    },
+    {
+      "id": "eaton-article-216858",
+      "name": "M22S-WR-X92 — Selector switch, RMQ-Titan, With rotary head, maintained, 2 positions, inscribed, Bezel: black, II I",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216858",
+      "recordPath": "equipment/eaton-article-216858.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216858.json"
+    },
+    {
+      "id": "eaton-article-216970",
+      "name": "M22S-DLH-G — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, green, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216970",
+      "recordPath": "equipment/eaton-article-216970.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216970.json"
+    },
+    {
+      "id": "eaton-article-216962",
+      "name": "M22S-DRL-W-X0 — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, White, inscribed 0, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216962",
+      "recordPath": "equipment/eaton-article-216962.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216962.json"
+    },
+    {
+      "id": "eaton-article-216961",
+      "name": "M22-DRL-W-X0 — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, White, inscribed 0, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216961",
+      "recordPath": "equipment/eaton-article-216961.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216961.json"
+    },
+    {
+      "id": "eaton-article-216958",
+      "name": "M22S-DRL-R-X0 — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, red, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216958",
+      "recordPath": "equipment/eaton-article-216958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216958.json"
+    },
+    {
+      "id": "eaton-article-216943",
+      "name": "M22S-DL-W-X1 — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, White, inscribed 1, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216943",
+      "recordPath": "equipment/eaton-article-216943.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216943.json"
+    },
+    {
+      "id": "eaton-article-216960",
+      "name": "M22S-DRL-G-X1 — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, green, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216960",
+      "recordPath": "equipment/eaton-article-216960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216960.json"
+    },
+    {
+      "id": "eaton-article-216862",
+      "name": "M22S-W3 — Selector switch, RMQ-Titan, With rotary head, momentary, 3 positions, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216862",
+      "recordPath": "equipment/eaton-article-216862.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216862.json"
+    },
+    {
+      "id": "eaton-article-216864",
+      "name": "M22S-WR3 — Selector switch, RMQ-Titan, With rotary head, maintained, 3 positions, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216864",
+      "recordPath": "equipment/eaton-article-216864.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216864.json"
+    },
+    {
+      "id": "eaton-article-216955",
+      "name": "M22-DRL-X-GVP — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, Without button plate, Bezel: titanium, big pack",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216955",
+      "recordPath": "equipment/eaton-article-216955.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216955.json"
+    },
+    {
+      "id": "eaton-article-216951",
+      "name": "M22S-DRL-Y — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, yellow, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216951",
+      "recordPath": "equipment/eaton-article-216951.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216951.json"
+    },
+    {
+      "id": "eaton-article-216953",
+      "name": "M22S-DRL-B — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, Blue, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216953",
+      "recordPath": "equipment/eaton-article-216953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216953.json"
+    },
+    {
+      "id": "eaton-article-216941",
+      "name": "M22S-DL-W-X0 — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, White, inscribed 0, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216941",
+      "recordPath": "equipment/eaton-article-216941.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216941.json"
+    },
+    {
+      "id": "eaton-article-216856",
+      "name": "M22S-WR — Selector switch, RMQ-Titan, With rotary head, maintained, 2 positions, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216856",
+      "recordPath": "equipment/eaton-article-216856.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216856.json"
+    },
+    {
+      "id": "eaton-article-216860",
+      "name": "M22S-WR-X91 — Selector switch, RMQ-Titan, With rotary head, maintained, 2 positions, inscribed, Bezel: black, AUTO HAND",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216860",
+      "recordPath": "equipment/eaton-article-216860.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216860.json"
+    },
+    {
+      "id": "eaton-article-216964",
+      "name": "M22S-DRL-W-X1 — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, White, inscribed 1, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216964",
+      "recordPath": "equipment/eaton-article-216964.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216964.json"
+    },
+    {
+      "id": "eaton-article-216956",
+      "name": "M22S-DRL-X — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, Without button plate, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216956",
+      "recordPath": "equipment/eaton-article-216956.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216956.json"
+    },
+    {
+      "id": "eaton-article-216937",
+      "name": "M22S-DL-R-X0 — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, red, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216937",
+      "recordPath": "equipment/eaton-article-216937.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216937.json"
+    },
+    {
+      "id": "eaton-article-216947",
+      "name": "M22S-DRL-R — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, red, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216947",
+      "recordPath": "equipment/eaton-article-216947.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216947.json"
+    },
+    {
+      "id": "eaton-article-216939",
+      "name": "M22S-DL-G-X1 — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, green, inscribed, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216939",
+      "recordPath": "equipment/eaton-article-216939.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216939.json"
+    },
+    {
+      "id": "eaton-article-216934",
+      "name": "M22-DL-X-GVP — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Without button plate, Bezel: titanium, big pack",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216934",
+      "recordPath": "equipment/eaton-article-216934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216934.json"
+    },
+    {
+      "id": "eaton-article-216877",
+      "name": "M22-PV-GVP — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, 38 mm, Non-illuminated, Pull-to-release function, Red, yellow, RAL 3000, big pack",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216877",
+      "recordPath": "equipment/eaton-article-216877.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216877.json"
+    },
+    {
+      "id": "eaton-article-226770",
+      "name": "M22-DDL-*-*-* — Double actuator pushbutton, RMQ-Titan, Actuators and indicator lights non-flush, momentary, White lens, selectable, individual facility for inscription, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-226770",
+      "recordPath": "equipment/eaton-article-226770.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-226770.json"
+    },
+    {
       "id": "eaton-article-216977",
       "name": "M22-DLH-G-X1 — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, green, inscribed, Bezel: titanium",
       "manufacturer": "Eaton",
@@ -1778,998 +2835,111 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-183179.json"
     },
     {
-      "id": "abb-article-acs580-01-169a-4",
-      "name": "ACS580-01-169A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
+      "id": "schneider-electric-article-lc1d09bd",
+      "name": "LC1D09BD — Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 9A, 24V DC coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
       "formats": [
         "PDF",
         "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-169a-4",
-      "recordPath": "equipment/abb-article-acs580-01-169a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-169a-4.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09bd",
+      "recordPath": "equipment/schneider-electric-article-lc1d09bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09bd.json"
     },
     {
-      "id": "abb-article-acs580-01-169a-4-b056",
-      "name": "ACS580-01-169A-4+B056 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-169a-4-b056",
-      "recordPath": "equipment/abb-article-acs580-01-169a-4-b056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-169a-4-b056.json"
-    },
-    {
-      "id": "abb-article-acs580-01-430a-4",
-      "name": "ACS580-01-430A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-430a-4",
-      "recordPath": "equipment/abb-article-acs580-01-430a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-430a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-206a-4-b056",
-      "name": "ACS580-01-206A-4+B056 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-206a-4-b056",
-      "recordPath": "equipment/abb-article-acs580-01-206a-4-b056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-206a-4-b056.json"
-    },
-    {
-      "id": "abb-article-acs580-01-246a-4-b056",
-      "name": "ACS580-01-246A-4+B056 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-246a-4-b056",
-      "recordPath": "equipment/abb-article-acs580-01-246a-4-b056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-246a-4-b056.json"
-    },
-    {
-      "id": "schneider-electric-article-lv434063",
-      "name": "LV434063 — I/O (input/output) application module, Enerlin'X",
+      "id": "schneider-electric-article-lc1d09g7",
+      "name": "TeSys Deca IEC contactor LC1D09G7",
       "manufacturer": "Schneider Electric",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434063",
-      "recordPath": "equipment/schneider-electric-article-lv434063.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434063.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09g7",
+      "recordPath": "equipment/schneider-electric-article-lc1d09g7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09g7.json"
     },
     {
-      "id": "abb-article-acs580-01-145a-4",
-      "name": "ACS580-01-145A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-145a-4",
-      "recordPath": "equipment/abb-article-acs580-01-145a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-145a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-026a-4",
-      "name": "ACS580-01-026A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-026a-4",
-      "recordPath": "equipment/abb-article-acs580-01-026a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-026a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-033a-4",
-      "name": "ACS580-01-033A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-033a-4",
-      "recordPath": "equipment/abb-article-acs580-01-033a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-033a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-039a-4",
-      "name": "ACS580-01-039A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-039a-4",
-      "recordPath": "equipment/abb-article-acs580-01-039a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-039a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-033a-4-b056",
-      "name": "ACS580-01-033A-4+B056 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-033a-4-b056",
-      "recordPath": "equipment/abb-article-acs580-01-033a-4-b056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-033a-4-b056.json"
-    },
-    {
-      "id": "abb-article-acs580-01-026a-4-b056",
-      "name": "ACS580-01-026A-4+B056 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-026a-4-b056",
-      "recordPath": "equipment/abb-article-acs580-01-026a-4-b056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-026a-4-b056.json"
-    },
-    {
-      "id": "abb-article-acs580-01-039a-4-b056",
-      "name": "ACS580-01-039A-4+B056 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-039a-4-b056",
-      "recordPath": "equipment/abb-article-acs580-01-039a-4-b056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-039a-4-b056.json"
-    },
-    {
-      "id": "schneider-electric-article-hmibscea53d1edl",
-      "name": "HMIBSCEA53D1EDL — EV charge controller, EcoStruxure EV Charging Expert, 100 charging stations, dynamic charge management",
+      "id": "schneider-electric-article-lc1d09b7",
+      "name": "TeSys D contactor LC1D09B7",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-hmibscea53d1edl",
-      "recordPath": "equipment/schneider-electric-article-hmibscea53d1edl.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-hmibscea53d1edl.json"
-    },
-    {
-      "id": "schneider-electric-article-hmibscea53d1edm",
-      "name": "HMIBSCEA53D1EDM — Charge controller, EVlink, 50 charging stations, dynamic charge management",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-hmibscea53d1edm",
-      "recordPath": "equipment/schneider-electric-article-hmibscea53d1edm.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-hmibscea53d1edm.json"
-    },
-    {
-      "id": "schneider-electric-article-hmibscea53d1eds",
-      "name": "HMIBSCEA53D1EDS — EcoStruxure EV Charging Expert",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-hmibscea53d1eds",
-      "recordPath": "equipment/schneider-electric-article-hmibscea53d1eds.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-hmibscea53d1eds.json"
-    },
-    {
-      "id": "danfoss-article-135x3842",
-      "name": "135X3842 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135x3842",
-      "recordPath": "equipment/danfoss-article-135x3842.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135x3842.json"
-    },
-    {
-      "id": "danfoss-article-131b8911",
-      "name": "131B8911 — VLT® AQUA Drive FC-202",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8911",
-      "recordPath": "equipment/danfoss-article-131b8911.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8911.json"
-    },
-    {
-      "id": "danfoss-article-131b0011",
-      "name": "131B0011 — VLT® AutomationDrive FC- 302, (P3K7) 3,7kW / 5,0HP, Triphasé, 200 - 240VCA, (E20) IP20 / Châssis, A3",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0011",
-      "recordPath": "equipment/danfoss-article-131b0011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0011.json"
-    },
-    {
-      "id": "danfoss-article-132f0001",
-      "name": "132F0001 — VLT® Micro Drive FC- 51, 0.18 KW / 0.25 HP, Single phase, 200 - 240 VAC, (E20) IP20 / Chassis, M1-FRAME",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0001",
-      "recordPath": "equipment/danfoss-article-132f0001.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0001.json"
-    },
-    {
-      "id": "danfoss-article-132b0200",
-      "name": "132B0200 — VLT® Control Panel LCP 31",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0200",
-      "recordPath": "equipment/danfoss-article-132b0200.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0200.json"
-    },
-    {
-      "id": "danfoss-article-134f9937",
-      "name": "134F9937 — VLT® AQUA Drive FC- 202, (N132) 132 kW / 200 hk, Trefaset, 380 - 480 VAC, IP54 med terminalafskærmning, D1H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f9937",
-      "recordPath": "equipment/danfoss-article-134f9937.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f9937.json"
-    },
-    {
-      "id": "danfoss-article-134f0372",
-      "name": "134F0372 — FC-202N200T4E20H2XGCXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f0372",
-      "recordPath": "equipment/danfoss-article-134f0372.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f0372.json"
-    },
-    {
-      "id": "danfoss-article-134f4177",
-      "name": "134F4177 — VLT® AQUA Drive FC-202, (N200) 200 KW / 300 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, D2H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f4177",
-      "recordPath": "equipment/danfoss-article-134f4177.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f4177.json"
-    },
-    {
-      "id": "danfoss-article-134f4178",
-      "name": "134F4178 — VLT® AQUA Drive FC-202, (N200) 200 KW / 300 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, D2H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f4178",
-      "recordPath": "equipment/danfoss-article-134f4178.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f4178.json"
-    },
-    {
-      "id": "danfoss-article-134h0029",
-      "name": "134H0029 — VLT® AQUA Drive FC-202, (N250) 250 KW / 350 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, D4H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134h0029",
-      "recordPath": "equipment/danfoss-article-134h0029.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134h0029.json"
-    },
-    {
-      "id": "danfoss-article-132n7493",
-      "name": "132N7493 — VLT® AQUA Drive FC-202, N450, 450 kW / 600 HP, IP20 / Chassis, E3H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132n7493",
-      "recordPath": "equipment/danfoss-article-132n7493.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132n7493.json"
-    },
-    {
-      "id": "danfoss-article-131h4577",
-      "name": "131H4577 — VLT® AutomationDrive FC- 302, 15kW, Trifásica, 200-240V, IP20, B4",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h4577",
-      "recordPath": "equipment/danfoss-article-131h4577.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h4577.json"
-    },
-    {
-      "id": "danfoss-article-132f0009",
-      "name": "132F0009 — VLT® Micro Drive FC-51, 0.37 kW, three phase, 200–240 VAC, IP20, M1 frame",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0009",
-      "recordPath": "equipment/danfoss-article-132f0009.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0009.json"
-    },
-    {
-      "id": "danfoss-article-132f0010",
-      "name": "132F0010 — VLT® Micro Drive FC-51, 0.75 kW, three phase, 200–240 VAC, IP20, M1 frame",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0010",
-      "recordPath": "equipment/danfoss-article-132f0010.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0010.json"
-    },
-    {
-      "id": "danfoss-article-131x0525",
-      "name": "131X0525 — FCD302P2K2T4W66H1X1FMFCFXXXXA0BXXXXXXD0",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131x0525",
-      "recordPath": "equipment/danfoss-article-131x0525.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131x0525.json"
-    },
-    {
-      "id": "danfoss-article-131n0186",
-      "name": "131N0186 — VLT® HVAC Drive FC- 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0186",
-      "recordPath": "equipment/danfoss-article-131n0186.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0186.json"
-    },
-    {
-      "id": "danfoss-article-130b1117",
-      "name": "130B1117 — LCP Mounting Kit, w/ no LCP",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1117",
-      "recordPath": "equipment/danfoss-article-130b1117.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1117.json"
-    },
-    {
-      "id": "danfoss-article-130b1129",
-      "name": "130B1129 — LCP Mounting Kit FC IP55/66, 8m",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1129",
-      "recordPath": "equipment/danfoss-article-130b1129.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1129.json"
-    },
-    {
-      "id": "abb-article-acs880-01-414a-5",
-      "name": "ACS880-01-414A-5 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-414a-5",
-      "recordPath": "equipment/abb-article-acs880-01-414a-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-414a-5.json"
-    },
-    {
-      "id": "abb-article-acs880-01-430a-3",
-      "name": "ACS880-01-430A-3 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-430a-3",
-      "recordPath": "equipment/abb-article-acs880-01-430a-3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-430a-3.json"
-    },
-    {
-      "id": "abb-article-acs580-01-046a-4",
-      "name": "ACS580-01-046A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-046a-4",
-      "recordPath": "equipment/abb-article-acs580-01-046a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-046a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-088a-4",
-      "name": "ACS580-01-088A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-088a-4",
-      "recordPath": "equipment/abb-article-acs580-01-088a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-088a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-106a-4",
-      "name": "ACS580-01-106A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-106a-4",
-      "recordPath": "equipment/abb-article-acs580-01-106a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-106a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-106a-4-b056",
-      "name": "ACS580-01-106A-4+B056 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-106a-4-b056",
-      "recordPath": "equipment/abb-article-acs580-01-106a-4-b056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-106a-4-b056.json"
-    },
-    {
-      "id": "abb-article-acs580-07-0640a-4",
-      "name": "ACS580-07-0640A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0640a-4",
-      "recordPath": "equipment/abb-article-acs580-07-0640a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0640a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-07-0715a-4",
-      "name": "ACS580-07-0715A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0715a-4",
-      "recordPath": "equipment/abb-article-acs580-07-0715a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0715a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-07-0870a-4",
-      "name": "ACS580-07-0870A-4 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0870a-4",
-      "recordPath": "equipment/abb-article-acs580-07-0870a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0870a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-01-045a-4-b056-v992",
-      "name": "ACS580-01-045A-4+B056+V992 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-045a-4-b056-v992",
-      "recordPath": "equipment/abb-article-acs580-01-045a-4-b056-v992.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-045a-4-b056-v992.json"
-    },
-    {
-      "id": "abb-article-acs580-01-046a-4-b056",
-      "name": "ACS580-01-046A-4+B056 — ABB variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-046a-4-b056",
-      "recordPath": "equipment/abb-article-acs580-01-046a-4-b056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-046a-4-b056.json"
-    },
-    {
-      "id": "schneider-electric-article-hmibscea53d1edb",
-      "name": "HMIBSCEA53D1EDB — Charge controller, EVlink, 5 charging stations, dynamic charge management",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-hmibscea53d1edb",
-      "recordPath": "equipment/schneider-electric-article-hmibscea53d1edb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-hmibscea53d1edb.json"
-    },
-    {
-      "id": "danfoss-article-132f0008",
-      "name": "132F0008 — VLT® Micro Drive FC-51, (PK25) 0.25 kW / 0.33 HP, Three phase, 200–240 VAC, (E20) IP20 / Chassis, M1-FRAME",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0008",
-      "recordPath": "equipment/danfoss-article-132f0008.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0008.json"
-    },
-    {
-      "id": "danfoss-article-132f0028",
-      "name": "132F0028 — VLT® Micro Drive FC-51, (P5K5) 5.5 kW / 7.5 HP, Three phase, 380–480 VAC, (E20) IP20 / Chassis, M3-FRAME",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0028",
-      "recordPath": "equipment/danfoss-article-132f0028.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0028.json"
-    },
-    {
-      "id": "danfoss-article-132f0061",
-      "name": "132F0061 — VLT® Micro Drive FC-51, (P22K) 22 kW / 30 HP, Three phase, 380–480 VAC, (E20) IP20 / Chassis, M5-FRAME",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0061",
-      "recordPath": "equipment/danfoss-article-132f0061.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0061.json"
-    },
-    {
-      "id": "danfoss-article-130b1078",
-      "name": "130B1078 — VLT® Control Panel LCP 102, graphical",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1078",
-      "recordPath": "equipment/danfoss-article-130b1078.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1078.json"
-    },
-    {
-      "id": "danfoss-article-130b1107",
-      "name": "130B1107 — VLT® Control Panel LCP 102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1107",
-      "recordPath": "equipment/danfoss-article-130b1107.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1107.json"
-    },
-    {
-      "id": "danfoss-article-134b0564",
-      "name": "134B0564 — LCP 102 mounting kit, FCP/FCM106",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134b0564",
-      "recordPath": "equipment/danfoss-article-134b0564.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134b0564.json"
-    },
-    {
-      "id": "danfoss-article-141f4176",
-      "name": "141F4176 — VACON-PAN-HMGR-MC05-X",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4176",
-      "recordPath": "equipment/danfoss-article-141f4176.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4176.json"
-    },
-    {
-      "id": "mennekes-article-18624",
-      "name": "18624 — Nachrüstset AMEDIO Downgrade",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18624",
-      "recordPath": "equipment/mennekes-article-18624.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18624.json"
-    },
-    {
-      "id": "mennekes-article-30714",
-      "name": "30714 — AMEDIO RFID Karten 10x User",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-30714",
-      "recordPath": "equipment/mennekes-article-30714.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-30714.json"
-    },
-    {
-      "id": "legrand-article-0-288-12",
-      "name": "0 288 12 — Module programmable DMX³6300, DMX³4000 et DMX³2500 avec 6 sorties programmables",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-288-12",
-      "recordPath": "equipment/legrand-article-0-288-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-288-12.json"
-    },
-    {
-      "id": "danfoss-article-131b3603",
-      "name": "131B3603 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3603",
-      "recordPath": "equipment/danfoss-article-131b3603.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3603.json"
-    },
-    {
-      "id": "danfoss-article-131b3611",
-      "name": "131B3611 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3611",
-      "recordPath": "equipment/danfoss-article-131b3611.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3611.json"
-    },
-    {
-      "id": "danfoss-article-131b1271",
-      "name": "131B1271 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1271",
-      "recordPath": "equipment/danfoss-article-131b1271.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1271.json"
-    },
-    {
-      "id": "danfoss-article-131b1272",
-      "name": "131B1272 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1272",
-      "recordPath": "equipment/danfoss-article-131b1272.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1272.json"
-    },
-    {
-      "id": "danfoss-article-131f6629",
-      "name": "131F6629 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f6629",
-      "recordPath": "equipment/danfoss-article-131f6629.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f6629.json"
-    },
-    {
-      "id": "danfoss-article-131b0007",
-      "name": "131B0007 — VLT® AutomationDrive FC- 302, (P2K2) 2,2kW / 3,0HP, Triphasé, 200 - 240VCA, (E20) IP20 / Châssis, A2",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0007",
-      "recordPath": "equipment/danfoss-article-131b0007.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0007.json"
-    },
-    {
-      "id": "danfoss-article-131b0008",
-      "name": "131B0008 — VLT® AutomationDrive FC- 302, (P2K2) 2,2kW / 3,0HP, Triphasé, 200 - 240VCA, (E20) IP20 / Châssis, A2",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0008",
-      "recordPath": "equipment/danfoss-article-131b0008.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0008.json"
-    },
-    {
-      "id": "danfoss-article-131b0009",
-      "name": "131B0009 — VLT® AutomationDrive FC- 302, (P3K7) 3,7kW / 5,0HP, Triphasé, 200 - 240VCA, (E20) IP20 / Châssis, A3",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0009",
-      "recordPath": "equipment/danfoss-article-131b0009.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0009.json"
-    },
-    {
-      "id": "danfoss-article-131b1592",
-      "name": "131B1592 — FC-302P11KT5E21H2BGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1592",
-      "recordPath": "equipment/danfoss-article-131b1592.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1592.json"
-    },
-    {
-      "id": "danfoss-article-131b0004",
-      "name": "131B0004 — FC-302P7K5T5E20H1BXXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0004",
-      "recordPath": "equipment/danfoss-article-131b0004.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0004.json"
-    },
-    {
-      "id": "danfoss-article-134f6520",
-      "name": "134F6520 — FC-302N160T5E20H4XGC7XXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f6520",
-      "recordPath": "equipment/danfoss-article-134f6520.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f6520.json"
-    },
-    {
-      "id": "danfoss-article-130b1110",
-      "name": "130B1110 — VLT® Relay Option MCB 105, uncoated",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1110",
-      "recordPath": "equipment/danfoss-article-130b1110.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1110.json"
-    },
-    {
-      "id": "danfoss-article-130b1124",
-      "name": "130B1124 — VLT® Control Panel LCP 101, numeric",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1124",
-      "recordPath": "equipment/danfoss-article-130b1124.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1124.json"
-    },
-    {
-      "id": "danfoss-article-130b1125",
-      "name": "130B1125 — VLT® General Purpose I/O MCB 101,unctd",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1125",
-      "recordPath": "equipment/danfoss-article-130b1125.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1125.json"
-    },
-    {
-      "id": "danfoss-article-130b1210",
-      "name": "130B1210 — VLT® Relay Option MCB 105, coated",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1210",
-      "recordPath": "equipment/danfoss-article-130b1210.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1210.json"
-    },
-    {
-      "id": "danfoss-article-130b1234",
-      "name": "130B1234 — VLT® Motion Control MCO 305, coated",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1234",
-      "recordPath": "equipment/danfoss-article-130b1234.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1234.json"
-    },
-    {
-      "id": "danfoss-article-132b0100",
-      "name": "132B0100 — VLT® Control Panel LCP 11, bez potenciom",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0100",
-      "recordPath": "equipment/danfoss-article-132b0100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0100.json"
-    },
-    {
-      "id": "danfoss-article-132b0101",
-      "name": "132B0101 — VLT® Control Panel LCP 12, w. potmeter",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0101",
-      "recordPath": "equipment/danfoss-article-132b0101.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0101.json"
-    },
-    {
-      "id": "danfoss-article-132b0102",
-      "name": "132B0102 — LCP Remote Mounting Kit,w/ 3m cable",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0102",
-      "recordPath": "equipment/danfoss-article-132b0102.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0102.json"
-    },
-    {
-      "id": "danfoss-article-134u2995",
-      "name": "134U2995 — VLT® Midi Drive FC- 280, 1.1 kW / 1.5 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u2995",
-      "recordPath": "equipment/danfoss-article-134u2995.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u2995.json"
-    },
-    {
-      "id": "danfoss-article-134u3011",
-      "name": "134U3011 — VLT® Midi Drive FC- 280, 2.2 kW / 3.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u3011",
-      "recordPath": "equipment/danfoss-article-134u3011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u3011.json"
-    },
-    {
-      "id": "danfoss-article-130b1113",
-      "name": "130B1113 — LCP Mounting Kit w/ graphical LCP102, 3m",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1113",
-      "recordPath": "equipment/danfoss-article-130b1113.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1113.json"
-    },
-    {
-      "id": "danfoss-article-130b1114",
-      "name": "130B1114 — LCP-Einbausatz num. LCP101,3m",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1114",
-      "recordPath": "equipment/danfoss-article-130b1114.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1114.json"
-    },
-    {
-      "id": "danfoss-article-132b0281",
-      "name": "132B0281 — Adaptor, Graphical LCP",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0281",
-      "recordPath": "equipment/danfoss-article-132b0281.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0281.json"
-    },
-    {
-      "id": "danfoss-article-132b0359",
-      "name": "132B0359 — VLT® Memory Module MCM 102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0359",
-      "recordPath": "equipment/danfoss-article-132b0359.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0359.json"
-    },
-    {
-      "id": "danfoss-article-132b0363",
-      "name": "132B0363 — Adapter Plate, VLT2800 size A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0363",
-      "recordPath": "equipment/danfoss-article-132b0363.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0363.json"
-    },
-    {
-      "id": "danfoss-article-132b0466",
-      "name": "132B0466 — VLT® Memory Module MCM 103",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0466",
-      "recordPath": "equipment/danfoss-article-132b0466.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0466.json"
-    },
-    {
-      "id": "danfoss-article-130b1000",
-      "name": "130B1000 — VLT® Motion Control Tool MCT 10",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1000",
-      "recordPath": "equipment/danfoss-article-130b1000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1000.json"
-    },
-    {
-      "id": "danfoss-article-131h5972",
-      "name": "131H5972 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h5972",
-      "recordPath": "equipment/danfoss-article-131h5972.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h5972.json"
-    },
-    {
-      "id": "danfoss-article-131b8511",
-      "name": "131B8511 — VLT® AQUA Drive FC- 202, 1,5kW, Trifásica, 380-480V CA, IP66, A5",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8511",
-      "recordPath": "equipment/danfoss-article-131b8511.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8511.json"
-    },
-    {
-      "id": "danfoss-article-131b8499",
-      "name": "131B8499 — VLT® HVAC Drive FC-102, (P3K0) 3.0 kW / 4.0 HP, Three phase, 380–480 VAC, IP55 / Type 12, A5",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "DXF",
+        "DWG",
         "PDF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8499",
-      "recordPath": "equipment/danfoss-article-131b8499.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8499.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09b7",
+      "recordPath": "equipment/schneider-electric-article-lc1d09b7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09b7.json"
     },
     {
-      "id": "danfoss-article-132b0254",
-      "name": "132B0254 — VLT® Control Panel LCP 21, numeric",
-      "manufacturer": "Danfoss",
+      "id": "schneider-electric-article-la1kn40",
+      "name": "LA1KN40 — Auxiliary contact block, TeSys K, 4NO, front mounting, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la1kn40",
+      "recordPath": "equipment/schneider-electric-article-la1kn40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la1kn40.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5av5b1",
+      "name": "XB5AV5B1 — Pilot light, Harmony XB5, grey plastic, white, 22mm, universal LED, plain lens, 400V AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5av5b1",
+      "recordPath": "equipment/schneider-electric-article-xb5av5b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5av5b1.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5avb3",
+      "name": "XB5AVB3 — Harmony XB5 Pilot light grey plastic, green, 22mm, universal LED, plain lens, 24V AC DC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5avb3",
+      "recordPath": "equipment/schneider-electric-article-xb5avb3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5avb3.json"
+    },
+    {
+      "id": "schneider-electric-article-xb5avb5",
+      "name": "XB5AVB5 — Harmony XB5 Pilot light grey plastic, orange, 22mm, universal LED, plain lens, 24V AC DC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5avb5",
+      "recordPath": "equipment/schneider-electric-article-xb5avb5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5avb5.json"
+    },
+    {
+      "id": "schneider-electric-article-xb7na15",
+      "name": "XB7NA15 — Push button, Harmony XB7, PB, Spring Rtn, white, NO+NC",
+      "manufacturer": "Schneider Electric",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0254",
-      "recordPath": "equipment/danfoss-article-132b0254.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0254.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb7na15",
+      "recordPath": "equipment/schneider-electric-article-xb7na15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb7na15.json"
     },
     {
-      "id": "danfoss-article-132b0364",
-      "name": "132B0364 — Adapter Plate, VLT2800 size B",
-      "manufacturer": "Danfoss",
+      "id": "schneider-electric-article-xb5avb6",
+      "name": "XB5AVB6 — Harmony XB5 Pilot light grey plastic, blue, 22mm, universal LED, plain lens, 24V AC DC",
+      "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "PDF",
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0364",
-      "recordPath": "equipment/danfoss-article-132b0364.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0364.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xb5avb6",
+      "recordPath": "equipment/schneider-electric-article-xb5avb6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xb5avb6.json"
     }
   ]
 }

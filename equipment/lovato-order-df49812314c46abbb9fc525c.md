@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_FALO\_023.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric IND4090 — Three-phase inductance, 90-110kW: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-df49812314c46abbb9fc525c/native-61ad5a0499640d14b8c684ac-dxf?asset=61ad5a0499640d14b8c684ac61dedb6722bb4573d8d8f50c3f747f290e00ce4b)
+![LOVATO Electric IND4090 — Three-phase inductance, 90-110kW: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8e/8e96f674d3223fada5bea0bbb2309bb2073400ff912d8320727064e50557d569.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-df49812314c46abbb9fc525c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-df49812314c46abbb9fc525c)
 
 - 2D\_FALO\_023.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ The supplied configuration is “Dimension drawing Nema enclosed safety switch 4
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC920068D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920068D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920068D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316 reference
+## What the equipment does
 
-ABB Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SQC920068D0201.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 1SQC920068D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920068D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC920068D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920068D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316 reference for?
+- Match ABB Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC920068D0201.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316: 1SQC920068D0201.pdf (PDF).
 
-ABB reference 1SQC920068D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920068D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC920068D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920068D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SQC920068D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920068D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-nema-enclosed-safety-switch-400-600-a-heavy-duty-4x316-4d95682758/ca1d6df2ae4bd2ede541?asset=95924caa9da3b0ec6ef69707e964896dc5f916a1d28a2248d2f7243a90ec7675)
+![ABB Dimension drawing Nema enclosed safety switch 400/600 A Heavy Duty 4X316: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/16/1633d13d2c1e7724c2e8f4d9e057a27b65bf2ac5c5c799d913a1145ec8a3a925.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-nema-enclosed-safety-switch-400-600-a-heavy-duty-4x316-4d95682758). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimension-drawing-nema-enclosed-safety-switch-400-600-a-heavy-duty-4x316-4d95682758)
 
 - 1SQC920068D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1SEP407793R0002 XLP1 Cable shroud.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK108466A0355.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB 1SEP407793R0002 XLP1 Cable shroud: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-1sep407793r0002-xlp1-cable-shroud-0289a3c3be/abb-40bbbcedb66295b0bb09?asset=472ec4c189578c04306c9f5a7c507de650ca7169e12b75ea8ec089c5d0184931&view=thumb&v=249d5bca11b08770)
+![ABB 1SEP407793R0002 XLP1 Cable shroud: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0e808c6c3fb5dbe4940f02655b26559491d9866f67a87af29071fab4de666b51.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep407793r0002-xlp1-cable-shroud-0289a3c3be). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep407793r0002-xlp1-cable-shroud-0289a3c3be)
 
 - 9AKK108466A0355.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

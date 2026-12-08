@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+Use 0573600000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0573600000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 0573600000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0573600000.stp. 0573600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0573600000\_back.DWG, 0573600000\_bottom.DWG, 0573600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm before placing it. 0573600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0573600000\_back.DXF, 0573600000\_bottom.DXF, 0573600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 0573600000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm?
+
+3 inspected originals for Weidmüller KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm: 0573600000.stp (STEP); 0573600000\_DWG.zip (ZIP); 0573600000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/klippon-k61/p/0573600000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/klippon-k61/p/0573600000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 0573600000. The files above belong to Weidmüller's KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 0573600000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0573600000.stp. 0573600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0573600000\_back.DWG, 0573600000\_bottom.DWG, 0573600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm before placing it. 0573600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0573600000\_back.DXF, 0573600000\_bottom.DXF, 0573600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm before placing it.
 
 ## Preview
 
-![Weidmüller KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-0573600000/native-a30a4282f9668c0712b5c0f0-zip?asset=94c8baeac3251ff1d58cf0f5bc3b771bea227e377d0570e072540e3883e48e98)
+![Weidmüller KLIPPON K61 — Metal housing / Metal housing, Klippon K (aluminium empty enclosure), Aluminium enclosure, 260 x 160 x 91 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/aa/aaae69aa28145a815c2b95aa0d85cab7ffa169275fadc98d466fb4ba0fe171ae.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0573600000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 0573600000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 0573600000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 0573600000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

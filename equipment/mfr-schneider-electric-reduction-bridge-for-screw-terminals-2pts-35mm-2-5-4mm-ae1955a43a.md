@@ -31,7 +31,7 @@ Use the manufacturer configuration named Reduction Bridge, for screw terminals, 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010428\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Reduction Bridge, for screw terminals, 2pts, 35mm² -\> 2,5/4mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-35mm-2-5-4mm-ae1955a43a/se-fcc06458ce83e1ac8929?asset=65b74248c5d8339b47254bf472f54ddd416819bba9ac42f398437d705291917b&view=thumb&v=5e73e0287f2cf998)
+![Schneider Electric Reduction Bridge, for screw terminals, 2pts, 35mm² -\> 2,5/4mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2b/2bd70294e66ca9517f190206376239cd3d44542da593ad5e5b91ab123ce559c5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-reduction-bridge-for-screw-terminals-2pts-35mm-2-5-4mm-ae1955a43a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010428\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010428\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

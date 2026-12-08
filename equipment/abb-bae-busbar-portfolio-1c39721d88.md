@@ -30,36 +30,40 @@ Manufacturer reference 9AKK108470A7434 identifies this busbar-system reference.
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108470A7434 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A7434&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A7434&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the BAE busbar portfolio reference
+## What the equipment does
 
-ABB BAE busbar portfolio: busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 9AKK108470A7434.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-9AKK108470A7434.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK108470A7434.zip (revision A) is the original ABB archive. Its 56 indexed drawing/model members include BAE busbar portfolio/BAE-G 1-12-10.pdf, BAE busbar portfolio/BAE-G 1-2-10.pdf, BAE busbar portfolio/BAE-G 1-3-10.pdf. Open the unmodified archive for its complete contents. Match the member to BAE busbar portfolio before placing it.
 
-9AKK108470A7434.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK108470A7434.zip (revision A) is the original ABB archive. Its 56 indexed drawing/model members include BAE busbar portfolio/BAE-G 1-12-10.pdf, BAE busbar portfolio/BAE-G 1-2-10.pdf, BAE busbar portfolio/BAE-G 1-3-10.pdf. Open the unmodified archive for its complete contents. Match the member to BAE busbar portfolio before placing it.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the BAE busbar portfolio reference for?
+- Match ABB BAE busbar portfolio and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108470A7434.zip — A. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for BAE busbar portfolio?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB BAE busbar portfolio: 9AKK108470A7434.zip (ZIP).
 
-ABB reference 9AKK108470A7434. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A7434&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A7434&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A7434&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-9AKK108470A7434.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK108470A7434.zip (revision A) is the original ABB archive. Its 56 indexed drawing/model members include BAE busbar portfolio/BAE-G 1-12-10.pdf, BAE busbar portfolio/BAE-G 1-2-10.pdf, BAE busbar portfolio/BAE-G 1-3-10.pdf. Open the unmodified archive for its complete contents. Match the member to BAE busbar portfolio before placing it.
 
 ## Equipment references and drawing guides
 
@@ -74,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-bae-busbar-portfolio-1c39721d88)
 
 - 9AKK108470A7434.zip: public (official\_source); delivered format ZIP, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

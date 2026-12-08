@@ -27,29 +27,39 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-In a substation, a gateway can make equipment measurements available to a station control system using the supported communication protocols.
+Use 2d\_EXCCON02.dwg to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2d\_EXCCON02.dwg to insert the supplied editable drawing into your layout. Use 2d\_EXCCON02.dxf to insert the supplied editable drawing into your layout. Use 3d\_EXCCON02.stp to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match LOVATO Electric EXCCON02 and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EXCCON02 RS485/Ethernet Modbus converter?
+
+3 inspected originals for LOVATO Electric EXCCON02 RS485/Ethernet Modbus converter: 2d\_EXCCON02.dwg (DWG); 2d\_EXCCON02.dxf (DXF); 3d\_EXCCON02.stp (STP).
+
+### Where did these LOVATO Electric files come from?
+
+LOVATO Electric supplied the original files through https://catalogue.lovatoelectric.com/de\_de/Erweiterungsmodul-Konverter-MODBUS-RS485-Ethernet-mit-Montageset-fur-die-DIN-Schiene/EXCCON02/snp. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [LOVATO Electric official source](https://catalogue.lovatoelectric.com/de_de/Erweiterungsmodul-Konverter-MODBUS-RS485-Ethernet-mit-Montageset-fur-die-DIN-Schiene/EXCCON02/snp)
 
 ## Choosing a file
 
-Start with EXCCON02. The files above belong to LOVATO Electric's EXCCON02 RS485/Ethernet Modbus converter resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, DXF, STP. The individual filenames above distinguish the supplied variants.
+Use 2d\_EXCCON02.dwg to insert the supplied editable drawing into your layout. Use 2d\_EXCCON02.dxf to insert the supplied editable drawing into your layout. Use 3d\_EXCCON02.stp to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![LOVATO Electric EXCCON02 RS485/Ethernet Modbus converter: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/europe-lovato-exccon02/europe-lovato-exccon02-610d64b7f087?asset=57cda641009cc5ab3f4516640445bbc7d44c836dfe372658fcbc9791631f3b04&view=thumb&v=f0dd1694b303213a)
+![LOVATO Electric EXCCON02 RS485/Ethernet Modbus converter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/00/00ab9750c4334aa338b45073ec8139e983e29e39f7d3f2f952f16d21ced25734.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/europe-lovato-exccon02). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_EXCCON02.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 2d\_EXCCON02.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 3d\_EXCCON02.stp: public (public\_original); delivered format STP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

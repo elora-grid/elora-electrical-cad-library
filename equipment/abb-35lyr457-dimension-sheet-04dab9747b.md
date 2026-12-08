@@ -32,7 +32,7 @@ The supplied configuration is “35LYR457: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,36 +44,37 @@ The supplied configuration is “35LYR457: Dimension Sheet”. Keep those frame,
 - Manufacturer reference: 35LYR457 (510-520); 35LYR457 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457%20(510-520)&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
 
-## Using the 35LYR457 motor dimension drawing reference
+## What the equipment does
 
-ABB 35LYR457 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYR457.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYR457.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 35LYR457.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 35LYR457.pdf revision D to read the original manufacturer sheet and its annotations. 35LYR457\_\_510\_520\_.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use 35LYR457\_\_510\_520\_.step revision D for the supplied solid assembly in your 3D layout. Match the 35LYR457 (510-520).IGS: 3D IGES configuration named by ABB. 35LYR457\_\_510\_520\_.sldprt is the manufacturer’s SOLIDWORKS part file for “35LYR457 (510-520)”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 35LYR457\_\_510\_520\_.step revision D for the supplied solid assembly in your 3D layout. Match the 35LYR457 (510-520).SLDPRT: 3D SolidWorks Part configuration named by ABB.
+Use 35LYR457.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 35LYR457\_\_510\_520\_.igs (revision D) to place the original solid geometry in your 3D assembly. Use 35LYR457\_\_510\_520\_.step (revision D) to place the original solid geometry in your 3D assembly. Use 35LYR457\_\_510\_520\_.sldprt (revision D) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “35LYR457: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “35LYR457 (510-520)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYR457 motor dimension drawing reference for?
+- Match ABB 35LYR457 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYR457.pdf — D; 35LYR457\_\_510\_520\_.igs — D; 35LYR457\_\_510\_520\_.step — D; 35LYR457\_\_510\_520\_.sldprt — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYR457: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYR457 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB 35LYR457 motor dimension drawing: 35LYR457.pdf (PDF); 35LYR457\_\_510\_520\_.igs (IGS); 35LYR457\_\_510\_520\_.step (STEP); 35LYR457\_\_510\_520\_.sldprt (SLDPRT).
 
-ABB reference 35LYR457. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYR457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYR457&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 35LYR457.pdf revision D to read the original manufacturer sheet and its annotations. 35LYR457\_\_510\_520\_.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use 35LYR457\_\_510\_520\_.step revision D for the supplied solid assembly in your 3D layout. Match the 35LYR457 (510-520).IGS: 3D IGES configuration named by ABB. 35LYR457\_\_510\_520\_.sldprt is the manufacturer’s SOLIDWORKS part file for “35LYR457 (510-520)”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 35LYR457\_\_510\_520\_.step revision D for the supplied solid assembly in your 3D layout. Match the 35LYR457 (510-520).SLDPRT: 3D SolidWorks Part configuration named by ABB.
+Use 35LYR457.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 35LYR457\_\_510\_520\_.igs (revision D) to place the original solid geometry in your 3D assembly. Use 35LYR457\_\_510\_520\_.step (revision D) to place the original solid geometry in your 3D assembly. Use 35LYR457\_\_510\_520\_.sldprt (revision D) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 35LYR457 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-35lyr457-dimension-sheet-04dab9747b/75d2f550b182595cfdbf?asset=75d2f550b182595cfdbf0eb2f4f9444bf252e72cedc20601590a7965db18ca22&view=thumb&v=f65913dbd50608eb)
+![ABB 35LYR457 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0b/0bf784398c8082538992c6c348a96c5419b042692caae75b22524308b533fd49.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lyr457-dimension-sheet-04dab9747b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 - 35LYR457\_\_510\_520\_.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 35LYR457\_\_510\_520\_.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 35LYR457\_\_510\_520\_.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

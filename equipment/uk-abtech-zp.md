@@ -26,29 +26,39 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: 19 drawing previews; 21 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+zp\_2d.zip is the original Abtech archive. Its 19 indexed drawing/model members include ZP1.dwg, ZP10.dwg, ZP11.dwg. Open the unmodified archive for its complete contents. Match the member to ZP enclosure CAD before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+zp\_2d.zip is the original Abtech archive. Its 19 indexed drawing/model members include ZP1.dwg, ZP10.dwg, ZP11.dwg. Open the unmodified archive for its complete contents. Match the member to ZP enclosure CAD before placing it. ZP 1.zip is the original Abtech archive. Open ZP 1 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 2.zip is the original Abtech archive. Open ZP 2 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 3.zip is the original Abtech archive. Open ZP 3 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 4.zip is the original Abtech archive. Open ZP 4 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 5.zip is the original Abtech archive. Open ZP 5 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 6.zip is the original Abtech archive. Open ZP 6 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 7.zip is the original Abtech archive. Open ZP 7 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 8.zip is the original Abtech archive. Open ZP 8 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 9.zip is the original Abtech archive. Open ZP 9 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 10.zip is the original Abtech archive. Open ZP 10 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 11.zip is the original Abtech archive. Open ZP 11 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 12.zip is the original Abtech archive. Open ZP 12 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 13.zip is the original Abtech archive. Open ZP 13 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 14.zip is the original Abtech archive. Open ZP 14 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 15.zip is the original Abtech archive. Open ZP 15 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 16.zip is the original Abtech archive. Open ZP 16 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 17.zip is the original Abtech archive. Open ZP 17 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 18.zip is the original Abtech archive. Open ZP 18 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 19.zip is the original Abtech archive. Open ZP 19 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP L Foot.zip is the original Abtech archive. Open ZP L Foot.STEP inside it to place the original solid geometry in your 3D assembly. ZP R Foot.zip is the original Abtech archive. Open ZP R Foot.STEP inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Abtech ZP enclosure CAD and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ZP enclosure CAD?
+
+22 inspected originals for Abtech ZP enclosure CAD: zp\_2d.zip (ZIP); ZP 1.zip (ZIP); ZP 2.zip (ZIP); ZP 3.zip (ZIP); ZP 4.zip (ZIP); ZP 5.zip (ZIP); ZP 6.zip (ZIP); ZP 7.zip (ZIP); ZP 8.zip (ZIP); ZP 9.zip (ZIP); ZP 10.zip (ZIP); ZP 11.zip (ZIP); ZP 12.zip (ZIP); ZP 13.zip (ZIP); ZP 14.zip (ZIP); ZP 15.zip (ZIP); ZP 16.zip (ZIP); ZP 17.zip (ZIP); ZP 18.zip (ZIP); ZP 19.zip (ZIP); ZP L Foot.zip (ZIP); ZP R Foot.zip (ZIP).
+
+### Where did these Abtech files come from?
+
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-This is Abtech's ZP enclosure CAD collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+zp\_2d.zip is the original Abtech archive. Its 19 indexed drawing/model members include ZP1.dwg, ZP10.dwg, ZP11.dwg. Open the unmodified archive for its complete contents. Match the member to ZP enclosure CAD before placing it. ZP 1.zip is the original Abtech archive. Open ZP 1 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 2.zip is the original Abtech archive. Open ZP 2 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 3.zip is the original Abtech archive. Open ZP 3 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 4.zip is the original Abtech archive. Open ZP 4 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 5.zip is the original Abtech archive. Open ZP 5 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 6.zip is the original Abtech archive. Open ZP 6 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 7.zip is the original Abtech archive. Open ZP 7 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 8.zip is the original Abtech archive. Open ZP 8 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 9.zip is the original Abtech archive. Open ZP 9 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 10.zip is the original Abtech archive. Open ZP 10 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 11.zip is the original Abtech archive. Open ZP 11 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 12.zip is the original Abtech archive. Open ZP 12 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 13.zip is the original Abtech archive. Open ZP 13 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 14.zip is the original Abtech archive. Open ZP 14 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 15.zip is the original Abtech archive. Open ZP 15 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 16.zip is the original Abtech archive. Open ZP 16 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 17.zip is the original Abtech archive. Open ZP 17 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 18.zip is the original Abtech archive. Open ZP 18 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP 19.zip is the original Abtech archive. Open ZP 19 asm.STEP inside it to place the original solid geometry in your 3D assembly. ZP L Foot.zip is the original Abtech archive. Open ZP L Foot.STEP inside it to place the original solid geometry in your 3D assembly. ZP R Foot.zip is the original Abtech archive. Open ZP R Foot.STEP inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Abtech ZP enclosure CAD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/uk-abtech-zp/uk-abtech-zp-7cac80a059ff?asset=3028f3cdb46a549c941bc0a24935db065531e0cabf165667188af06fc9b90f1e-45bf605c3b9f560c&view=thumb&v=ab49b85fe7d3c696)
+![Abtech ZP enclosure CAD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b5/b522bdf1cb1f48505ac12fa584cb3cdc32ae6b2cc7eda7999d999b7d9e950d17.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/uk-abtech-zp). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - ZP 19.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - ZP L Foot.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - ZP R Foot.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

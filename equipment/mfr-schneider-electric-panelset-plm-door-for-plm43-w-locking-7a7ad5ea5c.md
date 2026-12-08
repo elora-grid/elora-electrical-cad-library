@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT PLM Door for PLM43 w/ locking.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYDPLM43G\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric PanelSeT PLM Door for PLM43 w/ locking: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-plm-door-for-plm43-w-locking-7a7ad5ea5c/se-e06587b849d01cf2b0f0?asset=4d42d7c7b9bcdb458fb5f7e9ef7eb1feb0a06b5e257f36e0e0261058c6f4470d&view=thumb&v=a69ba8adc73ef506)
+![Schneider Electric PanelSeT PLM Door for PLM43 w/ locking: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/14/147576cd5e5cf582ef0ee5be41aa28945ffdfa2314c8b416ad9a7834d2fc7c3b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-plm-door-for-plm43-w-locking-7a7ad5ea5c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYDPLM43G\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYDPLM43G\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

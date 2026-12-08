@@ -30,41 +30,44 @@ The supplied configuration is “M3ET 180 C4 B35, t.box LHS”. Keep those frame
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GZF500618-52 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-52&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-52&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the M3ET 180 C4 B35, t.box LHS reference
+## What the equipment does
 
-ABB M3ET 180 C4 B35, t.box LHS: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 3GZF500618-52.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 3GZF500618-52.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500618-52.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500618-52.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500618-52.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “M3ET 180 C4 B35, t.box LHS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3ET 180 C4 B35, t.box LHS reference for?
+- Match ABB M3ET 180 C4 B35, t.box LHS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500618-52.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “M3ET 180 C4 B35, t.box LHS”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for M3ET 180 C4 B35, t.box LHS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3ET 180 C4 B35, t.box LHS: 3GZF500618-52.pdf (PDF).
 
-ABB reference 3GZF500618-52. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-52&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-52&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500618-52&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 3GZF500618-52.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500618-52.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M3ET 180 C4 B35, t.box LHS: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m3et-180-c4-b35-t-box-lhs-da2a0163fa/5fd71b588bfebc83bd85?asset=5bc6d9592372709a9249c7a53a1c296842ce0cdfdb5d28d8f9cf0534c5e53ad7)
+![ABB M3ET 180 C4 B35, t.box LHS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c6/c611b13a8651a4e656a50dba02797f9ac6130aa7144aaf5b750eb757f95b7612.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m3et-180-c4-b35-t-box-lhs-da2a0163fa). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3et-180-c4-b35-t-box-lhs-da2a0163fa)
 
 - 3GZF500618-52.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

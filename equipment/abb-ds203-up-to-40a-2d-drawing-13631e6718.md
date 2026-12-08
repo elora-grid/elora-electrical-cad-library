@@ -30,41 +30,44 @@ The supplied configuration is “DS203 up to 40A - 2D Drawing”. Keep those fra
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106713A1590 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1590&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1590&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the DS203 up to 40A - 2D Drawing reference
+## What the equipment does
 
-ABB DS203 up to 40A - 2D Drawing: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK106713A1590.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use DS203\_up\_to\_40A.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use DS203\_up\_to\_40A.dwg (revision -) to insert the supplied editable drawing into your layout.
 
-Use DS203\_up\_to\_40A.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use DS203\_up\_to\_40A.dwg (revision -) to insert the supplied editable drawing into your layout. Use DS203\_up\_to\_40A.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “DS203 up to 40A - 2D Drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the DS203 up to 40A - 2D Drawing reference for?
+- Match ABB DS203 up to 40A - 2D Drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: DS203\_up\_to\_40A.dwg — -; DS203\_up\_to\_40A.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “DS203 up to 40A - 2D Drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for DS203 up to 40A - 2D Drawing?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB DS203 up to 40A - 2D Drawing: DS203\_up\_to\_40A.dwg (DWG); DS203\_up\_to\_40A.dxf (DXF).
 
-ABB reference 9AKK106713A1590. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1590&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1590&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1590&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use DS203\_up\_to\_40A.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use DS203\_up\_to\_40A.dwg (revision -) to insert the supplied editable drawing into your layout. Use DS203\_up\_to\_40A.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB DS203 up to 40A - 2D Drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-ds203-up-to-40a-2d-drawing-13631e6718/b5e8e0c9fd115e6d5c36?asset=b5e8e0c9fd115e6d5c36b880891eff67b71d8fd42b784ccce23b2d123d1371a9)
+![ABB DS203 up to 40A - 2D Drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/99/99816aeb1a31a3d8a9cad6cca0b3be217eee030b738b298c4b9049c82f6554b9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ds203-up-to-40a-2d-drawing-13631e6718). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - DS203\_up\_to\_40A.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - DS203\_up\_to\_40A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

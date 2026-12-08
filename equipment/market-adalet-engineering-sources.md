@@ -30,7 +30,7 @@ This is a manufacturer source collection. Use the original catalogue to select a
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,32 +43,25 @@ This is a manufacturer source collection. Use the original catalogue to select a
 
 This manufacturer resource helps you find drawings or select versions of enclosure and hardware equipment. Use it to locate the matching equipment outline or model for your design.
 
-For Adalet enclosure and hardware equipment, use this source to reserve enclosure space and check equipment mounting positions. Choose the exact model before transferring dimensions into the project layout.
-
-Adalet enclosures and panel hardware catalogue and drawing sources: check external and usable internal dimensions; mounting plate and gland plate positions; door swing and installation space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Find the Adalet source catalogue for enclosures and panel hardware equipment used in switchboard or switchroom design. Select the exact product at the original source to establish available drawings and model formats.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact Adalet family, model and revision.
-- Check external and usable internal dimensions against the selected original.
-- Check mounting plate and gland plate positions against the selected original.
-- Check door swing and installation space against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match Adalet Adalet enclosures and panel hardware catalogue and drawing sources and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for Adalet enclosures and panel hardware catalogue and drawing sources?
 
-TraceParts supplier-certified catalogue listing is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for Adalet Adalet enclosures and panel hardware catalogue and drawing sources: .
 
-### Does this cover every manufacturer model?
+### Where did these Adalet files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+TraceParts supplier-certified catalogue listing supplied the original files through https://www.traceparts.com/en/search/adalet?CatalogPath=ADALET%3AF\_ADALET. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Adalet official source](https://www.traceparts.com/en/search/adalet?CatalogPath=ADALET%3AF_ADALET)
 
 ## Choosing a file
-
-Adalet enclosures and panel hardware catalogue and drawing sources: check external and usable internal dimensions; mounting plate and gland plate positions; door swing and installation space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -83,7 +76,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-adalet-engineering-sources)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

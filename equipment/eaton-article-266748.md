@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ Switchgear groups the devices that connect, disconnect and protect power circuit
 
 Use nzm1\_xipa.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm1\_xipa.stp.
 
-Use nzm1\_xipa.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm1\_xipa.stp. Use eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg.
+Use nzm1\_xipa.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm1\_xipa.stp. Use eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg. Use nzm1\_xipa.3mf to open the manufacturer package and select its exact named drawing. Use nzm1\_xipa.igs to place the original solid geometry in your 3D assembly. Use nzm1\_xipa.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use nzm1\_xipa.stp to place the original solid geometry in your 3D assembly. The
 
 ### Which original files are supplied for NZM1-XIPA — Protection against contact with a finger, IP2X, 3p, size 1?
 
-2 inspected originals for Eaton NZM1-XIPA — Protection against contact with a finger, IP2X, 3p, size 1: nzm1\_xipa.stp (STEP); eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg (DWG).
+5 inspected originals for Eaton NZM1-XIPA — Protection against contact with a finger, IP2X, 3p, size 1: nzm1\_xipa.stp (STEP); eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg (DWG); nzm1\_xipa.3mf (3MF); nzm1\_xipa.igs (IGES); nzm1\_xipa.stl (STL).
 
 ### Where did these Eaton files come from?
 
@@ -64,7 +64,7 @@ Eaton supplied the original files through https://ecat.eaton.com/downloads/bb33a
 
 ## Choosing a file
 
-Use nzm1\_xipa.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm1\_xipa.stp. Use eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg.
+Use nzm1\_xipa.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm1\_xipa.stp. Use eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-mccb-terminal-accessories-mcad-drawings-nzm1-xipa.dwg. Use nzm1\_xipa.3mf to open the manufacturer package and select its exact named drawing. Use nzm1\_xipa.igs to place the original solid geometry in your 3D assembly. Use nzm1\_xipa.stl to open the manufacturer package and select its exact named drawing.
 
 ## Equipment references and drawing guides
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 - nzm1\_xipa.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - nzm1\_xipa.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - nzm1\_xipa.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

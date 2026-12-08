@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_DMG8000.dwg to insert the supplied editable drawing into your layout. Th
 
 ## Preview
 
-![LOVATO Electric DMG8000 — Power analyzer with widescreen colour LCD. Auxiliary supply 100...240VAC. Expandable with 3 EXP... modules, built-in Ethernet port, data memory for logging, compatible with Easy Branch power monitoring system: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-16651b1e7bce17cfa1164144/native-7edde57adfda480ef7cbf416-dxf?asset=7edde57adfda480ef7cbf4164254734fb537cc7a7a33f751e0577998db5e6097)
+![LOVATO Electric DMG8000 — Power analyzer with widescreen colour LCD. Auxiliary supply 100...240VAC. Expandable with 3 EXP... modules, built-in Ethernet port, data memory for logging, compatible with Easy Branch power monitoring system: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ca/cad30ce18c72c21c467c92c395a36a082f3652a5f74b19540d26bde934b60456.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-16651b1e7bce17cfa1164144). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_DMG8000.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_DMG8000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_REMO\_013.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,36 +31,40 @@ Manufacturer reference application-notes-interfacing-deif-equipment-4189340670-f
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: application-notes-interfacing-deif-equipment-4189340670-fr.pdf; fas-has-lsu-2d-pdf.pdf; fas-has-lsu-3d-step-file.zip; fas-has-lsu-3d-pdf.pdf ([source](https://www.deif.com/documentation/lsu-114dg/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the LSU-114DG reference
+## What the equipment does
 
-DEIF LSU-114DG: control-equipment reference for control-panel arrangement. Manufacturer reference application-notes-interfacing-deif-equipment-4189340670-fr.pdf; fas-has-lsu-2d-pdf.pdf; fas-has-lsu-3d-step-file.zip.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use application-notes-interfacing-deif-equipment-4189340670-fr.pdf to read the original manufacturer sheet and its annotations.
+Use application-notes-interfacing-deif-equipment-4189340670-fr.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use application-notes-interfacing-deif-equipment-4189340670-fr.pdf to read the original manufacturer sheet and its annotations. Use fas-has-lsu-2d-pdf.pdf to read the original manufacturer sheet and its annotations. fas-has-lsu-3d-step-file.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. fas-has-lsu-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+Use application-notes-interfacing-deif-equipment-4189340670-fr.pdf to read the original sheet, including its annotations and any marked dimensions. Use fas-has-lsu-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. fas-has-lsu-3d-step-file.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to LSU-114DG before placing it. Use fas-has-lsu-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the LSU-114DG reference for?
+- Match DEIF LSU-114DG and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for LSU-114DG?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF LSU-114DG: application-notes-interfacing-deif-equipment-4189340670-fr.pdf (PDF); fas-has-lsu-2d-pdf.pdf (PDF); fas-has-lsu-3d-step-file.zip (ZIP); fas-has-lsu-3d-pdf.pdf (PDF).
 
-DEIF reference application-notes-interfacing-deif-equipment-4189340670-fr.pdf; fas-has-lsu-2d-pdf.pdf; fas-has-lsu-3d-step-file.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/lsu-114dg/)
+DEIF supplied the original files through https://www.deif.com/documentation/lsu-114dg/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/lsu-114dg/)
 
 ## Choosing a file
 
-Use application-notes-interfacing-deif-equipment-4189340670-fr.pdf to read the original manufacturer sheet and its annotations. Use fas-has-lsu-2d-pdf.pdf to read the original manufacturer sheet and its annotations. fas-has-lsu-3d-step-file.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. fas-has-lsu-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+Use application-notes-interfacing-deif-equipment-4189340670-fr.pdf to read the original sheet, including its annotations and any marked dimensions. Use fas-has-lsu-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. fas-has-lsu-3d-step-file.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to LSU-114DG before placing it. Use fas-has-lsu-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - fas-has-lsu-2d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - fas-has-lsu-3d-step-file.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - fas-has-lsu-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

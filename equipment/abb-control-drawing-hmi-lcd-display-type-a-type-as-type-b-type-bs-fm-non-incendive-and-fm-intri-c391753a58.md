@@ -30,40 +30,44 @@ Manufacturer reference DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751 identi
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751 ([source](https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FHMI_TYPE_A_AS_B_BS%2FFM%2FSAP_214748_214751&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FHMI_TYPE_A_AS_B_BS%2FFM%2FSAP_214748_214751&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Control Drawing - HMI LCD display Type A, Type AS, Type B, Type BS - FM Non-Incendive and FM Intrinsic Safety \| SAP\_214748 and SAP\_214751 reference
+## What the equipment does
 
-ABB Control Drawing - HMI LCD display Type A, Type AS, Type B, Type BS - FM Non-Incendive and FM Intrinsic Safety \| SAP\_214748 and SAP\_214751: control-equipment reference for control-panel arrangement. Manufacturer reference DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.
+An operator screen lets a person see equipment status, measurements and alarms, and use the controls provided by the system.
 
-Use DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf revision - to read the original manufacturer sheet and its annotations.
+Use DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf revision - to read the original manufacturer sheet and its annotations.
+Use DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Control Drawing - HMI LCD display Type A, Type AS, Type B, Type BS - FM Non-Incendive and FM Intrinsic Safety \| SAP\_214748 and SAP\_214751 reference for?
+- Match ABB Control Drawing - HMI LCD display Type A, Type AS, Type B, Type BS - FM Non-Incendive and FM Intrinsic Safety \| SAP\_214748 and SAP\_214751 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf — -. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for Control Drawing - HMI LCD display Type A, Type AS, Type B, Type BS - FM Non-Incendive and FM Intrinsic Safety \| SAP\_214748 and SAP\_214751?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Control Drawing - HMI LCD display Type A, Type AS, Type B, Type BS - FM Non-Incendive and FM Intrinsic Safety \| SAP\_214748 and SAP\_214751: DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf (PDF).
 
-ABB reference DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FHMI_TYPE_A_AS_B_BS%2FFM%2FSAP_214748_214751&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FHMI\_TYPE\_A\_AS\_B\_BS%2FFM%2FSAP\_214748\_214751&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FHMI_TYPE_A_AS_B_BS%2FFM%2FSAP_214748_214751&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf revision - to read the original manufacturer sheet and its annotations.
+Use DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Control Drawing - HMI LCD display Type A, Type AS, Type B, Type BS - FM Non-Incendive and FM Intrinsic Safety \| SAP\_214748 and SAP\_214751: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-control-drawing-hmi-lcd-display-type-a-type-as-type-b-type-bs-fm-non-incendive-and-fm-intri-c391753a58/61ea70aa466abbddda38?asset=302613425c496a270b5474e7f49e455263c2bdb0b76892d97275f672b60ae447)
+![ABB Control Drawing - HMI LCD display Type A, Type AS, Type B, Type BS - FM Non-Incendive and FM Intrinsic Safety \| SAP\_214748 and SAP\_214751: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e7/e7718e0322b055ae3875f9b788bdc71e666138fe6210499cfbce3f870ca5c74d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-control-drawing-hmi-lcd-display-type-a-type-as-type-b-type-bs-fm-non-incendive-and-fm-intri-c391753a58). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-control-drawing-hmi-lcd-display-type-a-type-as-type-b-type-bs-fm-non-incendive-and-fm-intri-c391753a58)
 
 - DWG/HMI\_TYPE\_A\_AS\_B\_BS/FM/SAP\_214748\_214751.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

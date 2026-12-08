@@ -29,7 +29,7 @@ Use the manufacturer configuration named Lighting Contactor 360L (270A7298).
 - Available previews: 2 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -67,7 +67,7 @@ Use 1SQC912568D0201.dxf (revision B) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB Lighting Contactor 360L (270A7298): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-lighting-contactor-360l-270a7298-3be68dfbfb/abb-59b37d4f10e889c084bf?asset=fd9a8d4fca948bca6991b8fccd6ce2a814a41bb92d74dfdeeeecf2127527a9c9)
+![ABB Lighting Contactor 360L (270A7298): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2f/2f352c304652099f3a660516b40abbb152926f28f01ca28c616b32324d3c4593.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-lighting-contactor-360l-270a7298-3be68dfbfb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SQC912568D0201.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SQC912568D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

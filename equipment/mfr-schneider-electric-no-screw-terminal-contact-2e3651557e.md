@@ -31,7 +31,7 @@ Use the manufacturer configuration named NO SCREW TERMINAL CONTACT.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.2
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use zbe101\_201\_front.dxf (revision 1.2) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric NO SCREW TERMINAL CONTACT: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e/se-2268210f6a0cac3870cb?asset=b0fa5deb6e66ea97b26e8294ba970ce8b74b2439614f71a14224b51870680ab3&view=thumb&v=26190df9e4137c52)
+![Schneider Electric NO SCREW TERMINAL CONTACT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/91/911dc24124a4979c24311e06e1ee45d2620f051140175065d9ab01b0089e4c5f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-no-screw-terminal-contact-2e3651557e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - zbe101\_201\_front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - ZBE101\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

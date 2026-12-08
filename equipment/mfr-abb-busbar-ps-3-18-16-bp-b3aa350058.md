@@ -31,7 +31,7 @@ Use the manufacturer configuration named Busbar PS 3/18/16 BP.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK108467A8875.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB Busbar PS 3/18/16 BP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-busbar-ps-3-18-16-bp-b3aa350058/abb-ca0ee8d91c579e462b2a?asset=18e5efd3bdad20b3de7a00e4527aaa8f7b5bb04ba1346ce3c9a44398f1c1fb3d&view=thumb&v=f778310ac5bcd4bc)
+![ABB Busbar PS 3/18/16 BP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/06/065fecf350f7c47cd2e20e4f53d82e42ff0eb1a26dbc16ffaf8e5919f8d1f459.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-busbar-ps-3-18-16-bp-b3aa350058). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-busbar-ps-3-18-16-bp-b3aa350058)
 
 - 9AKK108467A8875.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

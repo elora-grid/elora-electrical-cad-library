@@ -31,41 +31,44 @@ The supplied configuration is “1SDA085244R6”. Keep those frame, mounting and
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDA085244R6\_IGS-FILE; 1SDA085244R6\_STP-FILE ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_IGS-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_IGS-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SDA085244R6 reference
+## What the equipment does
 
-ABB 1SDA085244R6: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SDA085244R6\_IGS-FILE; 1SDA085244R6\_STP-FILE.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-1SDA085244R6\_IGS-FILE.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 1SDA085244R6\_IGS-FILE.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-1SDA085244R6\_IGS-FILE.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use 1SDA085244R6\_STP-FILE.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDA085244R6\_IGS-FILE.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDA085244R6\_STP-FILE.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDA085244R6\_STP-FILE.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “1SDA085244R6”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SDA085244R6 reference for?
+- Match ABB 1SDA085244R6 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDA085244R6\_IGS-FILE.igs — A; 1SDA085244R6\_STP-FILE.stp — A; 1SDA085244R6\_STP-FILE.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1SDA085244R6”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1SDA085244R6?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB 1SDA085244R6: 1SDA085244R6\_IGS-FILE.igs (IGS); 1SDA085244R6\_STP-FILE.stp (STEP); 1SDA085244R6\_STP-FILE.dxf (DXF).
 
-ABB reference 1SDA085244R6\_IGS-FILE; 1SDA085244R6\_STP-FILE. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_IGS-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6\_IGS-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDA085244R6_IGS-FILE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-1SDA085244R6\_IGS-FILE.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use 1SDA085244R6\_STP-FILE.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDA085244R6\_IGS-FILE.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDA085244R6\_STP-FILE.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDA085244R6\_STP-FILE.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 1SDA085244R6: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1sda085244r6-igs-file-0ccf191105/de0a5a507c55454dae34?asset=de0a5a507c55454dae34358628cfe4fd2d49f0ade2441fb646a0513be1990e53&view=thumb&v=fcb0bd9c953969d3)
+![ABB 1SDA085244R6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/0130d290a38a390422940971a1f17c9e8b2ae95c76dc229ea20d3cb979dbc394.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sda085244r6-igs-file-0ccf191105). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDA085244R6\_IGS-FILE.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 1SDA085244R6\_STP-FILE.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDA085244R6\_STP-FILE.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

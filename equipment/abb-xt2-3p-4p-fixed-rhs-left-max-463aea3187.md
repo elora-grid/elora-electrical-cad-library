@@ -34,7 +34,7 @@ The supplied configuration is “XT2 3p 4p Fixed RHS left max”. Keep those fra
 - Available previews: 2 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,38 +46,37 @@ The supplied configuration is “XT2 3p 4p Fixed RHS left max”. Keep those fra
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0840.stp: 568.5 × 117.3 × 75.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0840&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT2 3p 4p Fixed RHS left max reference
+## What the equipment does
 
-ABB XT2 3p 4p Fixed RHS left max: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001295R0832.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001295R0832.stp revision A for the supplied solid assembly in your 3D layout. Match the XT2 3p 4p Fixed RHS left max configuration named by ABB.
+Use 1SDH001295R0832.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0832.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001295R0840.stp revision A for the supplied solid assembly in your 3D layout. Match the XT4 3p 4p Fixed RHS left max configuration named by ABB.
+Use 1SDH001295R0832.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0832.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0840.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0840.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT2 3p 4p Fixed RHS left max”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001295R0832.stp has approximate model bounds of 568.5 × 117.3 × 75.8 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “XT4 3p 4p Fixed RHS left max”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001295R0840.stp has approximate model bounds of 568.5 × 117.3 × 75.8 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT2 3p 4p Fixed RHS left max reference for?
+- Match ABB XT2 3p 4p Fixed RHS left max and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0832.stp — A; 1SDH001295R0832.dxf — A; 1SDH001295R0840.stp — A; 1SDH001295R0840.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT2 3p 4p Fixed RHS left max”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT2 3p 4p Fixed RHS left max?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB XT2 3p 4p Fixed RHS left max: 1SDH001295R0832.stp (STEP); 1SDH001295R0832.dxf (DXF); 1SDH001295R0840.stp (STEP); 1SDH001295R0840.dxf (DXF).
 
-ABB reference 1SDH001295R0832. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0832&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0832&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0832&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0832.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001295R0840.stp revision A for the supplied solid assembly in your 3D layout. Match the XT4 3p 4p Fixed RHS left max configuration named by ABB.
+Use 1SDH001295R0832.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0832.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0840.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0840.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT2 3p 4p Fixed RHS left max: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187/3d612713fabb04d3c186?asset=3d612713fabb04d3c18666e4e50b32d69f5116f62497ccfd7d966dfccc26665e&view=thumb&v=74d9fca7156c5216)
+![ABB XT2 3p 4p Fixed RHS left max: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/16/165cf8c7e574a3030bb5e6f41a4c1c06011f989badd9c3383bb3d951da1d02e8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt2-3p-4p-fixed-rhs-left-max-463aea3187). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -97,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001295R0832.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 1SDH001295R0840.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0840.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

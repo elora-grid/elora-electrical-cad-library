@@ -31,7 +31,7 @@ Use the manufacturer configuration named 60mm,24V,R,Buzzer,L bracket with Pole.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use XV6\_C2\_1\_LENS\_3DCAD\_front.dxf (revision 1.0) to insert the supplied edi
 
 ## Preview
 
-![Schneider Electric 60mm,24V,R,Buzzer,L bracket with Pole: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf/se-fec75df9b0d5e1676168?asset=a0e552bf85770a9288d8e50077b31bf81d90cec27c6ed6bda859c20c4d4b3af5&view=thumb&v=96617faba0f1e27a)
+![Schneider Electric 60mm,24V,R,Buzzer,L bracket with Pole: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/46/463155ce6b35685cb5494cb2c53ee79d704e0a6215095495709e6b640c662c11.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-04f66ea2bf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - XV6\_C2\_1\_LENS\_3DCAD\_front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - XV6\_C2\_1\_LENS\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

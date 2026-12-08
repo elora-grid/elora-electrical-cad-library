@@ -30,41 +30,44 @@ The supplied configuration is “Drawing DXF T1 ProM Profile 4L”. Keep those f
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2CTC800010F1001.DXF; 2CTC800010F1000.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F1001.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F1001.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing DXF T1 ProM Profile 4L reference
+## What the equipment does
 
-ABB Drawing DXF T1 ProM Profile 4L: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2CTC800010F1001.DXF; 2CTC800010F1000.PDF.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2CTC800010F1001.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 2CTC800010F1001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 2CTC800010F1001.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 2CTC800010F1000.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800010F1001.dxf (revision A) to insert the supplied editable drawing into your layout. Use 2CTC800010F1000.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing DXF T1 ProM Profile 4L”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing DXF T1 ProM Profile 4L reference for?
+- Match ABB Drawing DXF T1 ProM Profile 4L and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800010F1001.dxf — A; 2CTC800010F1000.PDF — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing DXF T1 ProM Profile 4L”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing DXF T1 ProM Profile 4L?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Drawing DXF T1 ProM Profile 4L: 2CTC800010F1001.dxf (DXF); 2CTC800010F1000.PDF (PDF).
 
-ABB reference 2CTC800010F1001.DXF; 2CTC800010F1000.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F1001.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F1001.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800010F1001.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2CTC800010F1001.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 2CTC800010F1000.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800010F1001.dxf (revision A) to insert the supplied editable drawing into your layout. Use 2CTC800010F1000.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing DXF T1 ProM Profile 4L: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-dxf-t1-prom-profile-4l-0aeb96387e/350a972868350c85fbd1?asset=1ff9683db05829418587f1c7c89a2bb471170b1bd33c3f577243a3b2503a363c)
+![ABB Drawing DXF T1 ProM Profile 4L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4c/4cf0ab4edab3cad88778ffa2d031f287ee6645f706093aba611858a9680b9221.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-dxf-t1-prom-profile-4l-0aeb96387e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2CTC800010F1001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 2CTC800010F1000.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

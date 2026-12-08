@@ -32,7 +32,7 @@ Use the manufacturer configuration named MAX9 Switchboard Metal Plate 2Row 18M.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MX9EMP218\_2D-front.dxf (revision 1.0) to insert the supplied editable drawi
 
 ## Preview
 
-![Schneider Electric MAX9 Switchboard Metal Plate 2Row 18M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1/se-c95a60ee751eca521ca5?asset=f54ac0b62aaf12c2c536c45370cad1561c0cce71f564fd84611e2bf8e0d27ae6&view=thumb&v=ed92c21d40ebc464)
+![Schneider Electric MAX9 Switchboard Metal Plate 2Row 18M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6f/6f2be219d1af07858bb26f60d434634c55a00d38c090dfcac8815492306826f0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-max9-switchboard-metal-plate-2row-18m-b54ce666e1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MX9EMP218\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MX9EMP218\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

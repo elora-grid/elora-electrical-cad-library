@@ -26,41 +26,35 @@ This set uses the exact filename stem XH800-4p. Its views are stored in Tembreak
 - Available previews: 3 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When updating a panel drawing for XH800-4p, insert the front DWG for the panel elevation, then compare the bottom and top views before locating the terminal connections. Retain the original filenames in the drawing register so a later revision can be matched to this set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XH800-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout.
 
-This set uses the exact filename stem XH800-4p. Its views are stored in Tembreak 1/MCCB. Keep these views together when coordinating the breaker outline and its terminal orientation; a different pole or connection suffix identifies a different drawing set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XH800-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XH800-4p-front.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XH800-4p-top.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the XH800-4p filename stem and all connection suffixes to the existing equipment.
-- Use the bottom, front, top views from this set together; do not substitute a similarly numbered frame.
-- Locate the drawings under Tembreak 1/MCCB after extracting the original ZIP.
-- Treat this as a legacy drawing resource; confirm replacement equipment and accessory compatibility separately with NHP.
+- Match Terasaki Terasaki XH800-4p legacy CAD drawing set and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Which views are provided for XH800-4p?
+### Which original files are supplied for Terasaki XH800-4p legacy CAD drawing set?
 
-The original archive lists 3 matching DWG files: XH800-4p-bottom.DWG, XH800-4p-front.DWG, XH800-4p-top.DWG. They are consolidated on this page as one drawing set.
+3 inspected originals for Terasaki Terasaki XH800-4p legacy CAD drawing set: Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP).
 
-### Is this a current-product selection guide?
+### Where did these Terasaki files come from?
 
-This is the archived TemBreak 1 drawing collection. Use it to identify geometry for legacy equipment. The source product page is evidence for the collection, rather than a specification covering every filename in the archive.
-
-### Where do I find these XH800-4p drawings after downloading?
-
-Download the original NHP ZIP and extract it. Open the Tembreak 1/MCCB folder and match the full filenames shown in the file list above.
+NHP Electrical Engineering Products supplied the original files through https://www.nhp.com.au/product/tl1250ne12503fc. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Terasaki official source](https://www.nhp.com.au/product/tl1250ne12503fc)
 
 ## Choosing a file
 
-This set uses the exact filename stem XH800-4p. Its views are stored in Tembreak 1/MCCB. Keep these views together when coordinating the breaker outline and its terminal orientation; a different pole or connection suffix identifies a different drawing set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XH800-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XH800-4p-front.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XH800-4p-top.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -72,7 +66,7 @@ This set uses the exact filename stem XH800-4p. Its views are stored in Tembreak
 
 ## Preview
 
-![Terasaki Terasaki XH800-4p legacy CAD drawing set: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/drawing-xh800-4p-bottom-a1acd6304625/cad-xh800-4p-bottom-dwg-e27b58c4239887?asset=dd19b1a50702dd8964a9b1eba0417b95081b7ae1e5383a06bcd18e757d4e1dba)
+![Terasaki Terasaki XH800-4p legacy CAD drawing set: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bf/bf54a977f3bb2ec0a49ee5bce24c32b0e03205726fccd0f44b1ffcf8c9ebe98b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-xh800-4p-bottom-a1acd6304625). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,32 +79,6 @@ This set uses the exact filename stem XH800-4p. Its views are stored in Tembreak
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Tembreak 1/MCCB/XH800-4p-bottom.DWG
-
-- Format: DWG
-- Original bytes: 40475
-- Original SHA-256: dd19b1a50702dd8964a9b1eba0417b95081b7ae1e5383a06bcd18e757d4e1dba
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
-### Tembreak 1/MCCB/XH800-4p-front.DWG
-
-- Format: DWG
-- Original bytes: 45028
-- Original SHA-256: 5291502059e4193e12a72bdf1154e94072c2a4f971432cabc8240bffeda8af32
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
-### Tembreak 1/MCCB/XH800-4p-top.DWG
-
-- Format: DWG
-- Original bytes: 40533
-- Original SHA-256: ab90664683e139da4f7986c7795dec7c4c3e49936979be8bc24b637a7ea17c39
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-xh800-4p-bottom-a1acd6304625)
@@ -118,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

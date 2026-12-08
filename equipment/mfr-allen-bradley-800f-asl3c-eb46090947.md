@@ -31,7 +31,7 @@ Use the manufacturer configuration named 800F ASL3C.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-800F-ASL3C-STEP-3D-CAD-Block.zip is the original NHP Electrical En
 
 ## Preview
 
-![Allen-Bradley 800F ASL3C: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-800f-asl3c-eb46090947/nhp-192069?asset=2f9d524c5288b91a49809bf34b3a78cf52192b6e4a8592bc7bbcf421074eda4a&view=thumb&v=8fbc47f8c4f39845)
+![Allen-Bradley 800F ASL3C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/85/850ded7ba87210c755d302844b811dc70dae3782b457cfe2ef34023993ed61b0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-800f-asl3c-eb46090947). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-800f-asl3c-eb46090947)
 
 - Allen-Bradley-800F-ASL3C-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the manufacturer configuration named ACS580-01 IP21, R5.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB ACS580-01 IP21, R5: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-acs580-01-ip21-r5-7bbd21175b/abb-1812645716b345127cd0?asset=784f6402401c1bca9f42d361fc475a111b8ea2100ff7e8287a7a6dd05bcb3815)
+![ABB ACS580-01 IP21, R5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f3/f39c5147065b7239a20c1acac91c6d1cb0703bcd97bf6531213a88f7ea0f69df.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-acs580-01-ip21-r5-7bbd21175b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-acs580-01-ip21-r5-7bbd21175b)
 
 - 3AXD10000258138.zip: public (public\_original); delivered format ZIP, contained formats DXF, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

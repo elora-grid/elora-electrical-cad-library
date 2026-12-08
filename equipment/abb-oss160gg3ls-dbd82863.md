@@ -30,7 +30,7 @@ Original STEP 3D geometry for OSS160GG3LS; ABB document OSS160GG3LS.STP
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OSS160GG3LS; ABB document OSS160GG3LS.STP
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating OSS160GG3LS in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 122.0 × 99.9 × 102.4 mm along its own X, Y and Z axes.
+Use oss160gg3ls.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use oss160gg3ls.stp for OSS160GG3LS. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OSS160GG3LS.STP revision A when checking a replacement.
+Use oss160gg3ls.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OSS160GG3LS”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OSS160GG3LS.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 122.0 × 99.9 × 102.4 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OSS160GG3LS and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: oss160gg3ls.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OSS160GG3LS?
+### Which original files are supplied for OSS160GG3LS?
 
-The acquired file is oss160gg3ls.stp, document OSS160GG3LS.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OSS160GG3LS: oss160gg3ls.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 122.0 × 99.9 × 102.4 mm along its own X, Y and Z axes. Use the installation requirements for OSS160GG3LS and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OSS160GG3LS.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OSS160GG3LS.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use oss160gg3ls.stp for OSS160GG3LS. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OSS160GG3LS.STP revision A when checking a replacement.
+Use oss160gg3ls.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OSS160GG3LS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oss160gg3ls-dbd82863/original?asset=4613d358ea1c79531b402ec2b66f47654feb343877a7aee6bd3cda197be926bb&view=thumb&v=a46ba6cd6875c54e)
+![ABB OSS160GG3LS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/44c60159a6b899966a55b1c1085a0ea4e872fe46c253afed0cdfa4db203a1309.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oss160gg3ls-dbd82863). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oss160gg3ls-dbd82863)
 
 - oss160gg3ls.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

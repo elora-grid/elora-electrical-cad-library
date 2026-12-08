@@ -32,7 +32,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,23 +46,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+Use EVlink Pro AC Metal cable holder simplified 3D CAD to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use EVlink Pro AC Metal cable holder simplified 3D CAD to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric EVA1FWHS12 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EVA1FWHS12 — EVlink Pro AC Metal Cable Holder Installed on Side of Metal Kit Enclosure?
+
+1 inspected original for Schneider Electric EVA1FWHS12 — EVlink Pro AC Metal Cable Holder Installed on Side of Metal Kit Enclosure: EVlink Pro AC Metal cable holder simplified 3D CAD (STEP).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/cable-holder-installed-on-side-of-metal-kit-enclosure-eva1fwhs12?itemno=EVA1FWHS12. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/cable-holder-installed-on-side-of-metal-kit-enclosure-eva1fwhs12?itemno=EVA1FWHS12)
 
 ## Choosing a file
 
-Start with EVA1FWHS12. The files above belong to Schneider Electric's EVA1FWHS12 — EVlink Pro AC Metal Cable Holder Installed on Side of Metal Kit Enclosure resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is EVlink Pro AC Metal cable holder simplified 3D CAD.
+Use EVlink Pro AC Metal cable holder simplified 3D CAD to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Schneider Electric EVA1FWHS12 — EVlink Pro AC Metal Cable Holder Installed on Side of Metal Kit Enclosure: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-eva1fwhs12/native-ccc8b7c61e2e3041ea881ced-step?asset=ccc8b7c61e2e3041ea881cedfa5cc7a54fa649bafe31a513fd35f1aea0831899&view=thumb&v=996b3eb9ac973377)
+![Schneider Electric EVA1FWHS12 — EVlink Pro AC Metal Cable Holder Installed on Side of Metal Kit Enclosure: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/7932429f897b30545bbb88f4b137eff026de0393ae120f65af90f2982ada0a06.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1fwhs12). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-eva1fwhs12)
 
 - EVlink Pro AC Metal cable holder simplified 3D CAD: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

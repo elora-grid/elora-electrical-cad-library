@@ -33,7 +33,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use RCOV\_4000A\_3P\_top-bot\_ANSI\_ONLY.stp (revision 1.0) to place the origina
 
 ## Preview
 
-![Schneider Electric RCOV TOP\_BOTTOM MASTERPACT MTZ2 4000 A 3P ANSI ONLY: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-4000-a-3p-ansi-only-fde851e704/se-e20b3e839508ea6f88f9?asset=6de048f325a510e6b3935ec3c4f950b6cd29ef38fdaef509d07a53a05efbe5a2&view=thumb&v=a339b65b5a4e8ec7)
+![Schneider Electric RCOV TOP\_BOTTOM MASTERPACT MTZ2 4000 A 3P ANSI ONLY: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1a/1ad1ca5c9243323d201484d2dc9cc73139d5ba9f9d29b32919854b421c002ab1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-4000-a-3p-ansi-only-fde851e704). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-rcov-top-bottom-masterpact-mtz2-4000-a-3p-ansi-only-fde851e704)
 
 - RCOV\_4000A\_3P\_top-bot\_ANSI\_ONLY.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

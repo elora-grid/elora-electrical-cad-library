@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “XT4 3p-4p withdraw
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH000722R0129 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000722R0129&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000722R0129&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the XT4 3p-4p withdrawable front terminals with residual current reference
+## What the equipment does
 
-ABB XT4 3p-4p withdrawable front terminals with residual current: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH000722R0129.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 1SDH000722R0129.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000722R0129.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000722R0129.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000722R0129.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “XT4 3p-4p withdrawable front terminals with residual current”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “XT4 3p-4p withdrawable front terminals with residual current”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT4 3p-4p withdrawable front terminals with residual current reference for?
+- Match ABB XT4 3p-4p withdrawable front terminals with residual current and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH000722R0129.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “XT4 3p-4p withdrawable front terminals with residual current”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for XT4 3p-4p withdrawable front terminals with residual current?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XT4 3p-4p withdrawable front terminals with residual current: 1SDH000722R0129.dxf (DXF).
 
-ABB reference 1SDH000722R0129. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000722R0129&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000722R0129&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000722R0129&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SDH000722R0129.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000722R0129.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT4 3p-4p withdrawable front terminals with residual current: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-xt4-3p-4p-withdrawable-front-terminals-with-residual-current-d161f557ad/2533c9e04403f7044347?asset=2533c9e04403f70443477800ab39f8b203a88830b39e6ae772c0300d0cd0f747)
+![ABB XT4 3p-4p withdrawable front terminals with residual current: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c0eb293bcc4b3b35924fceea0eb3a47eb3235bcd9e2c9e737700f6e5c5410269.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt4-3p-4p-withdrawable-front-terminals-with-residual-current-d161f557ad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xt4-3p-4p-withdrawable-front-terminals-with-residual-current-d161f557ad)
 
 - 1SDH000722R0129.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

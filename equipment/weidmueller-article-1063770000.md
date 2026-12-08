@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-At a substation cable interface, it can help limit a transient voltage reaching connected equipment.
+Use 1063770000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1063770000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1063770000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1063770000.stp. 1063770000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1063770000\_back.DXF, 1063770000\_bottom.DXF, 1063770000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal before placing it. 1063770000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1063770000\_back.DWG, 1063770000\_bottom.DWG, 1063770000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1063770000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal?
+
+3 inspected originals for Weidmüller VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal: 1063770000.stp (STEP); 1063770000\_DXF.zip (ZIP); 1063770000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vssc4-cl-fg24vacdc0-5a/p/1063770000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vssc4-cl-fg24vacdc0-5a/p/1063770000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1063770000. The files above belong to Weidmüller's VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1063770000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1063770000.stp. 1063770000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1063770000\_back.DXF, 1063770000\_bottom.DXF, 1063770000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal before placing it. 1063770000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1063770000\_back.DWG, 1063770000\_bottom.DWG, 1063770000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal before placing it.
 
 ## Preview
 
-![Weidmüller VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1063770000/native-5a29b8f40c76369d55b6f9aa-zip?asset=7e894654b68482d62119a31a7515280e917c7664bb9f1134e151bc24b02e0599)
+![Weidmüller VSSC4 CL FG24VAC/DC0.5A — Surge voltage arrester (data networks/MCR-technology) / Surge voltage arrester (data networks/MCR-technology) Surge protection for measurement and control, analogue, Number of signals: 1, AC/DC, 24 V, 34 V, 500 mA, Terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4a/4a147a69a98fd40464a3268445bf5ad623518b358b5f2d673e73a131873c51e9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1063770000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1063770000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1063770000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1063770000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

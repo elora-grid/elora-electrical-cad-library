@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+Use 1569030000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1569030000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1569030000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1569030000.stp. 1569030000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1569030000\_back.DWG, 1569030000\_bottom.DWG, 1569030000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67 before placing it. 1569030000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1569030000\_back.DXF, 1569030000\_bottom.DXF, 1569030000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1569030000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67?
+
+3 inspected originals for Weidmüller VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67: 1569030000.stp (STEP); 1569030000\_DWG.zip (ZIP); 1569030000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vg-29-k68/p/1569030000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vg-29-k68/p/1569030000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1569030000. The files above belong to Weidmüller's VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1569030000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1569030000.stp. 1569030000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1569030000\_back.DWG, 1569030000\_bottom.DWG, 1569030000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67 before placing it. 1569030000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1569030000\_back.DXF, 1569030000\_bottom.DXF, 1569030000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67 before placing it.
 
 ## Preview
 
-![Weidmüller VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1569030000/native-0c2d927ccdcc1339a9f4a6a9-zip?asset=61a8d16fe7710025318c310529c0d633c8266f00f1b0905c6d4b35465db82834)
+![Weidmüller VG 29-K68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 29, 11 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3bf28e08aeb3f34da06d0969c6f676c4c5697d4fcabfa8f2fba02b0561147022.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1569030000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1569030000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1569030000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1569030000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

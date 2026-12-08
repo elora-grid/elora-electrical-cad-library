@@ -32,7 +32,7 @@ The supplied configuration is “39LYE734\_21.69”. Keep those frame, mounting 
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,36 +44,37 @@ The supplied configuration is “39LYE734\_21.69”. Keep those frame, mounting 
 - Manufacturer reference: 39LYE734\_21.69; 39LYE734 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=C))
 
-## Using the 39LYE734\_21.69 reference
+## What the equipment does
 
-ABB 39LYE734\_21.69: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 39LYE734\_21.69; 39LYE734.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 39LYE734\_21.69.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 39LYE734\_21.69.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 39LYE734\_21.69.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 39LYE734.pdf revision C to read the original manufacturer sheet and its annotations. 39LYE734\_21.69.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 39LYE734\_21.69.dwg (revision C) to insert the supplied editable drawing into your layout. Use 39LYE734\_21.69.dxf (revision C) to insert the supplied editable drawing into your layout. Use 39LYE734.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 39LYE734\_21.69.igs (revision C) to place the original solid geometry in your 3D assembly. Use 39LYE734\_21.69.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “39LYE734\_21.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “39LYE734: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 39LYE734\_21.69 reference for?
+- Match ABB 39LYE734\_21.69 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 39LYE734\_21.69.dwg — C; 39LYE734\_21.69.dxf — C; 39LYE734.pdf — C; 39LYE734\_21.69.igs — C; 39LYE734\_21.69.dxf — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “39LYE734\_21.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 39LYE734\_21.69?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for ABB 39LYE734\_21.69: 39LYE734\_21.69.dwg (DWG); 39LYE734\_21.69.dxf (DXF); 39LYE734.pdf (PDF); 39LYE734\_21.69.igs (IGS); 39LYE734\_21.69.dxf (DXF).
 
-ABB reference 39LYE734\_21.69; 39LYE734. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=39LYE734\_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE734_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 39LYE734\_21.69.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 39LYE734.pdf revision C to read the original manufacturer sheet and its annotations. 39LYE734\_21.69.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 39LYE734\_21.69.dwg (revision C) to insert the supplied editable drawing into your layout. Use 39LYE734\_21.69.dxf (revision C) to insert the supplied editable drawing into your layout. Use 39LYE734.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 39LYE734\_21.69.igs (revision C) to place the original solid geometry in your 3D assembly. Use 39LYE734\_21.69.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 39LYE734\_21.69: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f/fc34f0d458a0c3a07f87?asset=4964832fa7bf9bb2228c8a2edc897527afac86edd7bc57844a6009d8b8262386)
+![ABB 39LYE734\_21.69: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ac/ac8223a4de5b852e42ec0f416dc2310d0a603c493913881c747b8b470ae9e9d1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-39lye734-21-69-dwg-2d-autocad-dwg-2000-4b236f576f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 - 39LYE734.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 39LYE734\_21.69.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 39LYE734\_21.69.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

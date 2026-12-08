@@ -35,7 +35,7 @@ The supplied configuration is “617429-003”. Keep those frame, mounting and a
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -51,38 +51,38 @@ The supplied configuration is “617429-003”. Keep those frame, mounting and a
 - Manufacturer reference: 617429-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=IGS&Action=Launch&DocumentRevisionId=B))
 
-## Using the 617429-003 reference
+## What the equipment does
 
-ABB 617429-003: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 617429-003.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 617429\_003.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 617429\_003.dwg (revision B) to insert the supplied editable drawing into your layout.
 
-Use 617429\_003.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 617429-003.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document. Use 617429\_003.step revision B for the supplied solid assembly in your 3D layout. 617429\_003.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 617429\_003.dwg (revision B) to insert the supplied editable drawing into your layout. Use 617429\_003.dxf (revision B) to insert the supplied editable drawing into your layout. Use 617429-003.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 617429\_003.step (revision B) to place the original solid geometry in your 3D assembly. Use 617429\_003.igs (revision B) to place the original solid geometry in your 3D assembly. Use 617429-003.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “617429-003”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The unit note on 617429-003.pdf, page 1, states inches / millimetres. Use that unit setting when inserting or scaling the source.
-- The manufacturer sheet identifies enclosure: TOTALLY ENCLOSED FRAME G405TC ABOVE NEMA RATINGS COOLING: FAN COOLED; mounting: FOOT INCLUDES 404TC FRAME MOUNTING HOLES STANDARD INDUSTRIAL ENCLOSURE.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “617429-003: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 617429-003 reference for?
+- Match ABB 617429-003 and the exact source filename shown above.
+- MOUNTING (617429-003): FOOT INCLUDES 404TC FRAME MOUNTING HOLES STANDARD INDUSTRIAL ENCLOSURE
+- The source was checked on 2026-11-04; recorded file revisions: 617429\_003.dwg — B; 617429\_003.dxf — B; 617429-003.pdf — B; 617429\_003.step — B; 617429\_003.igs — B; 617429-003.dxf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “617429-003”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 617429-003?
 
-### Which manufacturer reference identifies this drawing?
+6 inspected originals for ABB 617429-003: 617429\_003.dwg (DWG); 617429\_003.dxf (DXF); 617429-003.pdf (PDF); 617429\_003.step (STEP); 617429\_003.igs (IGS); 617429-003.dxf (DXF).
 
-ABB reference 617429-003. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=617429-003&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 617429\_003.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 617429-003.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document. Use 617429\_003.step revision B for the supplied solid assembly in your 3D layout. 617429\_003.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 617429\_003.dwg (revision B) to insert the supplied editable drawing into your layout. Use 617429\_003.dxf (revision B) to insert the supplied editable drawing into your layout. Use 617429-003.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 617429\_003.step (revision B) to place the original solid geometry in your 3D assembly. Use 617429\_003.igs (revision B) to place the original solid geometry in your 3D assembly. Use 617429-003.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 617429-003: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf/a83f163a1dbe72444b0f?asset=a83f163a1dbe72444b0f167c28ee12f3445b530669316785182bbf8a9f64d0c0&view=thumb&v=bc96113d8d2f8bc1)
+![ABB 617429-003: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6a/6adc45bd90deec2f9012661d44ac15f14bcfb4ec62e6251f784271bbc13078b5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-617429-003-dwg-2d-autocad-dwg-2000-213240ebbf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -104,7 +104,7 @@ Related GA references provide equipment context; a related category does not est
 - 617429\_003.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 617429\_003.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 617429-003.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

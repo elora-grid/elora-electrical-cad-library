@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-In a switchroom, a local pushbutton can send a start or stop request to a ventilation control circuit.
+Use drucktaste\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_flach.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use drucktaste\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_flach.stp. Use eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 216598 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22-D-Y — Pushbutton, RMQ-Titan, Flat, momentary, yellow, Blank, Bezel: titanium?
+
+2 inspected originals for Eaton M22-D-Y — Pushbutton, RMQ-Titan, Flat, momentary, yellow, Blank, Bezel: titanium: drucktaste\_flach.stp (STEP); eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/e16e3a03-fd3c-40a5-b7cd-307e2094a776/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 216598. The files above belong to Eaton's M22-D-Y — Pushbutton, RMQ-Titan, Flat, momentary, yellow, Blank, Bezel: titanium resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use drucktaste\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_flach.stp. Use eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg.
 
 ## Preview
 
-![Eaton M22-D-Y — Pushbutton, RMQ-Titan, Flat, momentary, yellow, Blank, Bezel: titanium: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-216598/native-909b4ff545ca9df3ffde0f8e-dwg?asset=909b4ff545ca9df3ffde0f8eb97c3a1ca24891b2753e966c9df371ad6bb7c618)
+![Eaton M22-D-Y — Pushbutton, RMQ-Titan, Flat, momentary, yellow, Blank, Bezel: titanium: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5f/5fb00f92073672eea245babef75ad6dadd4776189c997934c3748f53ca29ad9f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216598). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - drucktaste\_flach.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

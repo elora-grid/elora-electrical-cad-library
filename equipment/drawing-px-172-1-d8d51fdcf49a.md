@@ -26,42 +26,35 @@ The verified native member is Other PLC Products/Protos X IO/PX-172-1.dwg. Its i
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An input module brings measurements or on/off signals from equipment into a controller so its program can respond.
 
-For example, in a pump panel collecting status from level and position switches, use the PX-172-1 reference to coordinate field-input terminals, identification labels and module replacement. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-172-1.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Other PLC Products/Protos X IO/PX-172-1.dwg. Its identity was checked against the acquired manufacturer archive. Coordinate the field-I/O assembly and its cable approach, then map the selected hardware to the control drawing. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: PX-172-2, PX-272-1. Grouping does not establish electrical interchangeability.
+pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-172-1.dwg inside it to insert the supplied editable drawing into your layout. pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-172-2.dwg inside it to insert the supplied editable drawing into your layout. pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-272-1.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for PX-172-1 or an explicitly documented associated drawing identity.
-- Coordinate the field-I/O assembly and its cable approach, then map the selected hardware to the control drawing.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Map the shown hardware to the intended station position, terminal approach and control drawing; reserve access to ports and removable terminals.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect PX-172-1 digital input module and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the PX-172-1 reference verify?
+### Which original files are supplied for PX-172-1 digital input module?
 
-It verifies the acquired native drawing identity and its place in the official Protos X field-I/O hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+3 inspected originals for AutomationDirect PX-172-1 digital input module: pxio.zip (ZIP); pxio.zip (ZIP); pxio.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Other PLC Products/Protos X IO/PX-172-1.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Other PLC Products/Protos X IO/PX-172-1.dwg. Its identity was checked against the acquired manufacturer archive. Coordinate the field-I/O assembly and its cable approach, then map the selected hardware to the control drawing. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: PX-172-2, PX-272-1. Grouping does not establish electrical interchangeability.
+pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-172-1.dwg inside it to insert the supplied editable drawing into your layout. pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-172-2.dwg inside it to insert the supplied editable drawing into your layout. pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-272-1.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -81,32 +74,6 @@ The verified native member is Other PLC Products/Protos X IO/PX-172-1.dwg. Its i
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Other PLC Products/Protos X IO/PX-172-1.dwg
-
-- Format: DWG
-- Original bytes: 237623
-- Original SHA-256: cacf79ad80dc7382b3be7c1a27977d3553c2b787d5d6f86ee39ebccd7357e568
-- Containing archive SHA-256: ecfac391a72e937ec5e91a111454d6f36c1427e88d7b1c345c9de8c0315f040f
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
-
-### Other PLC Products/Protos X IO/PX-172-2.dwg
-
-- Format: DWG
-- Original bytes: 237618
-- Original SHA-256: 5dc93a78947b5f5f11618a060bb5f55cd8af2c88db90784663134f10b2bfbf64
-- Containing archive SHA-256: ecfac391a72e937ec5e91a111454d6f36c1427e88d7b1c345c9de8c0315f040f
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
-
-### Other PLC Products/Protos X IO/PX-272-1.dwg
-
-- Format: DWG
-- Original bytes: 237418
-- Original SHA-256: 2416c723e04fd603d042a1a1c8146b91c20654220eb9d60b8e6536dd79db5f01
-- Containing archive SHA-256: ecfac391a72e937ec5e91a111454d6f36c1427e88d7b1c345c9de8c0315f040f
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-px-172-1-d8d51fdcf49a)
@@ -114,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 - pxio.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - pxio.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - pxio.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

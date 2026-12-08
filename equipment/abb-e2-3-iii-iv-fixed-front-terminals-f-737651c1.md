@@ -29,41 +29,39 @@ Original PDF drawing for E2.3 III-IV FIXED FRONT TERMINALS F; ABB document 1SDH0
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating E2.3 III-IV FIXED FRONT TERMINALS F in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SDH002310A1101\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SDH002310A1101\_PDF.pdf for E2.3 III-IV FIXED FRONT TERMINALS F. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH002310A1101 revision C when checking a replacement.
+Use 1SDH002310A1101\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E2.3 III-IV FIXED FRONT TERMINALS F”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002310A1101, revision C, to check the mounting and connection details before placing this item in the assembly.
-- The source names front terminals. Reserve access to the front connections and check any extended-terminal option shown in the drawing.
-- Read the actual dimensions and notes in 1SDH002310A1101\_PDF.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB E2.3 III-IV FIXED FRONT TERMINALS F and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002310A1101\_PDF.pdf — C. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E2.3 III-IV FIXED FRONT TERMINALS F?
+### Which original files are supplied for E2.3 III-IV FIXED FRONT TERMINALS F?
 
-The acquired file is 1SDH002310A1101\_PDF.pdf, document 1SDH002310A1101, revision C. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB E2.3 III-IV FIXED FRONT TERMINALS F: 1SDH002310A1101\_PDF.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for E2.3 III-IV FIXED FRONT TERMINALS F and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1101&LanguageCode=en&DocumentPartId=PDF&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1101&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SDH002310A1101\_PDF.pdf for E2.3 III-IV FIXED FRONT TERMINALS F. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH002310A1101 revision C when checking a replacement.
+Use 1SDH002310A1101\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E2.3 III-IV FIXED FRONT TERMINALS F: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e2-3-iii-iv-fixed-front-terminals-f-737651c1/original?asset=9598ac185748ca1c7b052ee909d1d396f9cf59b08f93eb944f7eecc928d1c3ab)
+![ABB E2.3 III-IV FIXED FRONT TERMINALS F: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/18/185278a2b32974a04b9b5020c908dd061d5d1329fb87e836594da2ea05fa1396.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e2-3-iii-iv-fixed-front-terminals-f-737651c1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e2-3-iii-iv-fixed-front-terminals-f-737651c1)
 
 - 1SDH002310A1101\_PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ The supplied configuration is “P2 4p FIXED ES 70mm UP”. Keep those frame, mo
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “P2 4p FIXED ES 70mm UP”. Keep those frame, mo
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH0020651707&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH0020651707.stp: 165 × 33.2 × 71.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH0020651707&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the P2 4p FIXED ES 70mm UP reference
+## What the equipment does
 
-ABB P2 4p FIXED ES 70mm UP: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH0020651707.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH0020651707.stp revision A for the supplied solid assembly in your 3D layout. Match the P2 4p FIXED ES 70mm UP configuration named by ABB.
+Use 1SDH0020651707.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH0020651707.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH0020651707.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH0020651707.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “P2 4p FIXED ES 70mm UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH0020651707.stp has approximate model bounds of 165 × 33.2 × 71.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the P2 4p FIXED ES 70mm UP reference for?
+- Match ABB P2 4p FIXED ES 70mm UP and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH0020651707.stp — A; 1SDH0020651707.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “P2 4p FIXED ES 70mm UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for P2 4p FIXED ES 70mm UP?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB P2 4p FIXED ES 70mm UP: 1SDH0020651707.stp (STEP); 1SDH0020651707.dxf (DXF).
 
-ABB reference 1SDH0020651707. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH0020651707&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH0020651707&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH0020651707&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH0020651707.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH0020651707.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH0020651707.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB P2 4p FIXED ES 70mm UP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-p2-4p-fixed-es-70mm-up-9c54312e9d/6b5ea32796c04894fc50?asset=6b5ea32796c04894fc50aec215d25c08cfb12beb6d84f6fc642bfeec19a0f89f&view=thumb&v=4630dcaf05e87adc)
+![ABB P2 4p FIXED ES 70mm UP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c0156e5b45cc47468adf6e8cb5c5d757f77f9fe355f822eececcf1e3833711bc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-p2-4p-fixed-es-70mm-up-9c54312e9d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH0020651707.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH0020651707.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

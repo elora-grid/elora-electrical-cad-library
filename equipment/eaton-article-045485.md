@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use tm2\_e\_svb.stp to place the original solid geometry in your 3D assembly. Th
 
 ## Preview
 
-![Eaton TM-2-8293/E/SVB — Control circuit switches, TM, 10 A, flush mounting, Contacts: 4, Emergency switching off, red rotary handle, yellow locking ring: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-045485/native-2b6a4ea2b53bafcb912f30a5-dwg?asset=2b6a4ea2b53bafcb912f30a503f2eb9aa9daf473e051a183f959896a02a2eab2)
+![Eaton TM-2-8293/E/SVB — Control circuit switches, TM, 10 A, flush mounting, Contacts: 4, Emergency switching off, red rotary handle, yellow locking ring: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/68/68760fe48cba4b1c82ad22dcf2cd58681b59ca05335c6221b2755dfd1eb99e72.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-045485). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - tm2\_e\_svb.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessory-mcad-drawings-tm2-e-svb.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference UD/2105378 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2105378 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105378&LanguageCode=en&DocumentPartId=2105378&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105378&LanguageCode=en&DocumentPartId=2105378&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing - UD - 2105378 - XRC (2100355 BD) COMM1 (RS-485) tp ABB 266J W/RTD reference
+## What the equipment does
 
-ABB Drawing - UD - 2105378 - XRC (2100355 BD) COMM1 (RS-485) tp ABB 266J W/RTD: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2105378.
+A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-Use UD/2105378.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2105378.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2105378.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2105378.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - UD - 2105378 - XRC (2100355 BD) COMM1 (RS-485) tp ABB 266J W/RTD reference for?
+- Match ABB Drawing - UD - 2105378 - XRC (2100355 BD) COMM1 (RS-485) tp ABB 266J W/RTD and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2105378.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - UD - 2105378 - XRC (2100355 BD) COMM1 (RS-485) tp ABB 266J W/RTD?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - UD - 2105378 - XRC (2100355 BD) COMM1 (RS-485) tp ABB 266J W/RTD: UD/2105378.pdf (PDF).
 
-ABB reference UD/2105378. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105378&LanguageCode=en&DocumentPartId=2105378&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105378&LanguageCode=en&DocumentPartId=2105378&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105378&LanguageCode=en&DocumentPartId=2105378&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2105378.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2105378.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - UD - 2105378 - XRC (2100355 BD) COMM1 (RS-485) tp ABB 266J W/RTD: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-ud-2105378-xrc-2100355-bd-comm1-rs-485-tp-abb-266j-w-rtd-c1b85871a1/9df17c5c1d6944ebe801?asset=9532f461bb71209392cdf3275798b3c1cac66add425c6f9e01fb7dbfbe9845a6)
+![ABB Drawing - UD - 2105378 - XRC (2100355 BD) COMM1 (RS-485) tp ABB 266J W/RTD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c7/c799f13a83b884ded140f9cfc989b3aa73e4d0d7d575086ee4d95f272cbdc00a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-ud-2105378-xrc-2100355-bd-comm1-rs-485-tp-abb-266j-w-rtd-c1b85871a1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-ud-2105378-xrc-2100355-bd-comm1-rs-485-tp-abb-266j-w-rtd-c1b85871a1)
 
 - UD/2105378.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

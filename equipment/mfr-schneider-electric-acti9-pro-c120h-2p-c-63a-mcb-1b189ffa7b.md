@@ -32,7 +32,7 @@ Use the manufacturer configuration named Acti9 Pro C120H 2P C 63A MCB.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use SB115435\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Acti9 Pro C120H 2P C 63A MCB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-acti9-pro-c120h-2p-c-63a-mcb-1b189ffa7b/se-c2b185456f8b9e2f1101?asset=2954a4d65f34f2350d62810cee96c8a023730fa37ad07956b6c37a41702fff23&view=thumb&v=aa0fdee787125cbd)
+![Schneider Electric Acti9 Pro C120H 2P C 63A MCB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ec/ec6466f9d4eb79ce288e6ff7af182bfe901e1cea2f2efdb088a9df5d2450da46.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-acti9-pro-c120h-2p-c-63a-mcb-1b189ffa7b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115435\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115435\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

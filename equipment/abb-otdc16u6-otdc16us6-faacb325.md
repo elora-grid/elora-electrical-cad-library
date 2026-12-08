@@ -29,40 +29,39 @@ Original DXF drawing for OTDC16U6, OTDC16US6; ABB document 1SCC307483F0001
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OTDC16U6, OTDC16US6 in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SCC307483F0001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1SCC307483F0001.dxf for OTDC16U6, OTDC16US6. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SCC307483F0001 revision A when checking a replacement.
+Use 1SCC307483F0001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OTDC16U6, OTDC16US6”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SCC307483F0001, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1SCC307483F0001.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB OTDC16U6, OTDC16US6 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SCC307483F0001.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OTDC16U6, OTDC16US6?
+### Which original files are supplied for OTDC16U6, OTDC16US6?
 
-The acquired file is 1SCC307483F0001.dxf, document 1SCC307483F0001, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OTDC16U6, OTDC16US6: 1SCC307483F0001.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for OTDC16U6, OTDC16US6 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC307483F0001&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307483F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SCC307483F0001.dxf for OTDC16U6, OTDC16US6. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SCC307483F0001 revision A when checking a replacement.
+Use 1SCC307483F0001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OTDC16U6, OTDC16US6: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-otdc16u6-otdc16us6-faacb325/original?asset=3372b6859a819f611b474f698f29c1f6f1faa43efa501b2a9c0b0329b8a14eb3)
+![ABB OTDC16U6, OTDC16US6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d8/d8f72090b067afe02c256d73b8f8e09ad2b81a8580526f046d612bfcd48e4b10.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdc16u6-otdc16us6-faacb325). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otdc16u6-otdc16us6-faacb325)
 
 - 1SCC307483F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

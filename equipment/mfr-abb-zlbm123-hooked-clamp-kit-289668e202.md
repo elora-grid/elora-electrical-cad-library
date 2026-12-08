@@ -31,7 +31,7 @@ Use the manufacturer configuration named ZLBM123 Hooked clamp kit.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK108466A5113.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB ZLBM123 Hooked clamp kit: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-zlbm123-hooked-clamp-kit-289668e202/abb-3f0259afc478bab2478c?asset=1ea7da3e9cb6ded50ddaf86893625229a8192344b68aba5d691c4469eb836b5a&view=thumb&v=1b35068ca5adb529)
+![ABB ZLBM123 Hooked clamp kit: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7e/7ea1e29d036c2bbfc808a11ea8215323d3e1b4b6d46e2e725d99aafbab8cb603.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-zlbm123-hooked-clamp-kit-289668e202). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-zlbm123-hooked-clamp-kit-289668e202)
 
 - 9AKK108466A5113.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

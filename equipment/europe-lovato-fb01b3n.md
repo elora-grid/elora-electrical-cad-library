@@ -28,29 +28,39 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A fuse holder supports a replaceable fuse and connects it into the circuit. The fuse is the part designed to open under specified excessive-current conditions.
 
-In a switchgear control panel, a holder gives a fuse a defined mounting and connection point in the control supply.
+Use 2d\_FB01B3N.dwg to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2d\_FB01B3N.dwg to insert the supplied editable drawing into your layout. Use 2d\_FB01B3N.dxf to insert the supplied editable drawing into your layout. Use 3d\_FB01B3N.stp to place the original solid geometry in your 3D assembly. Use 2D\_PBBZ\_016.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_PBBZ\_016.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match LOVATO Electric FB01B3N and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for FB01B3N 3P+N 10×38 fuse holder?
+
+4 inspected originals for LOVATO Electric FB01B3N 3P+N 10×38 fuse holder: 2d\_FB01B3N.dwg (DWG); 2d\_FB01B3N.dxf (DXF); 3d\_FB01B3N.stp (STP); 2D\_PBBZ\_016.dxf (DXF).
+
+### Where did these LOVATO Electric files come from?
+
+LOVATO Electric supplied the original files through https://catalogue.lovatoelectric.com/us\_en/Fuse-holder-for-10X38mm-fuses-32A-rated-current-at-690VAC-3P-N-Without-status-indicator-4-modules/FB01B3N/snp. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [LOVATO Electric official source](https://catalogue.lovatoelectric.com/us_en/Fuse-holder-for-10X38mm-fuses-32A-rated-current-at-690VAC-3P-N-Without-status-indicator-4-modules/FB01B3N/snp)
 
 ## Choosing a file
 
-Start with FB01B3N. The files above belong to LOVATO Electric's FB01B3N 3P+N 10×38 fuse holder resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, DXF, STP. The individual filenames above distinguish the supplied variants.
+Use 2d\_FB01B3N.dwg to insert the supplied editable drawing into your layout. Use 2d\_FB01B3N.dxf to insert the supplied editable drawing into your layout. Use 3d\_FB01B3N.stp to place the original solid geometry in your 3D assembly. Use 2D\_PBBZ\_016.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_PBBZ\_016.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
 
 ## Preview
 
-![LOVATO Electric FB01B3N 3P+N 10×38 fuse holder: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/europe-lovato-fb01b3n/europe-lovato-fb01b3n-7e27d1bffbb0?asset=7ee65b58357ed3e760ac53147497ea3ab38d2b753b187f3a000f6eac2cdb34b3&view=thumb&v=bc55780216862287)
+![LOVATO Electric FB01B3N 3P+N 10×38 fuse holder: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9f/9f1f20503dd92e42d403e838e9583478140bb36cb678512f493aeb498c3f2b97.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/europe-lovato-fb01b3n). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -71,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_FB01B3N.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 3d\_FB01B3N.stp: public (public\_original); delivered format STP, contained formats STEP.
 - 2D\_PBBZ\_016.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

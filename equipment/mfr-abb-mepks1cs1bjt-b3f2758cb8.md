@@ -30,7 +30,7 @@ MEPKS1CS1BJT Outline Drawing - For Midwest SE- Single Meter Sockets Product
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use MEPKS1CS1BJT.pdf (revision A) to read the original sheet, including its anno
 
 ## Preview
 
-![ABB MEPKS1CS1BJT: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-mepks1cs1bjt-b3f2758cb8/abb-5eaed49e7b4c494b5078?asset=8546965b37b5cec2a6f8f408a0e8d5c2322cdc2101ee6e478f80ac2330ce9c1f)
+![ABB MEPKS1CS1BJT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4c/4cc205f8e245597658c64c9cee8ae50289e541d2eed540bc54f57b57a16b908f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mepks1cs1bjt-b3f2758cb8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-mepks1cs1bjt-b3f2758cb8)
 
 - MEPKS1CS1BJT.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

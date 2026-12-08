@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1492-P10.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-1492-P10-DXF-2D-CAD-Block.dxf to insert the supplied editable 
 
 ## Preview
 
-![Allen-Bradley 1492-P10: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1492-p10-35217edc9c/nhp-194446?asset=a22533e44a63c24f0b70bfadb00b98b17151404c3a4246b54b8aa571b5312096&view=thumb&v=4bd5c1b6a7539ab3)
+![Allen-Bradley 1492-P10: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5e/5e4b65ab056b1beb8416b1e4357a60be95ef3bc86e9369811bd8c1ca63cec4cb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1492-p10-35217edc9c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-1492-P10-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - Allen-Bradley-1492-P10-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

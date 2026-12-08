@@ -27,32 +27,35 @@ The package contains part DEIF.2916990010.06 and iE 7 macros. Use EPLAN’s supp
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A synchronising controller helps generators connect to an AC system and share the load. It checks and adjusts their electrical output before a permitted connection.
 
-An EPLAN user can import the supplied part and macro data when documenting the local display separately from the base-mounted controller.
+ie-250-eplan-drawings-7-10.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to DEIF iE 7 local-display EPLAN package before placing it.
 
-The package contains part DEIF.2916990010.06 and iE 7 macros. Use EPLAN’s supported import workflow and verify the imported item against the exact equipment. Check connections and installation documents separately; an EDZ package is not an ordinary STEP solid or a complete panel design.
+ie-250-eplan-drawings-7-10.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to DEIF iE 7 local-display EPLAN package before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Import the exact EDZ member in a compatible EPLAN environment.
-- Verify iE 7 and part 2916990010.06 after import.
-- Check the matching display installation and controller-interface documents.
+- Match DEIF 2916990010.06 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Does EPLAN\_10 mean this is a ten-inch display?
+### Which original files are supplied for DEIF iE 7 local-display EPLAN package?
 
-No. The inspected manufacturer part data identifies iE 7 Local Display. Treat the archive number as an identifier and use the internal part information to select the equipment.
+1 inspected original for DEIF DEIF iE 7 local-display EPLAN package: ie-250-eplan-drawings-7-10.zip (ZIP).
+
+### Where did these DEIF files come from?
+
+DEIF supplied the original files through https://www.deif.com/documentation/ie-250. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [DEIF official source](https://www.deif.com/documentation/ie-250)
 
 ## Choosing a file
 
-The package contains part DEIF.2916990010.06 and iE 7 macros. Use EPLAN’s supported import workflow and verify the imported item against the exact equipment. Check connections and installation documents separately; an EDZ package is not an ordinary STEP solid or a complete panel design.
+ie-250-eplan-drawings-7-10.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to DEIF iE 7 local-display EPLAN package before placing it.
 
 ## Drawing family
 
@@ -74,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-ie-250-eplan-10-f87afffd9888)
 
 - ie-250-eplan-drawings-7-10.zip: public (official\_source); delivered format ZIP, contained formats EDZ.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

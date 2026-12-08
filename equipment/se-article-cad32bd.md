@@ -29,7 +29,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,19 +40,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A relay uses an electrical input or measured condition to change its contacts or output. This lets one circuit pass a command or indication to another.
 
-In a switchgear panel, an interface relay can pass a controller's command to a separate control circuit.
+Use MCADPP0003371\_3D-simplified.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use MCADPP0003371\_3D-simplified.stp to place the original solid geometry in your 3D assembly. Use MCADPP0003371\_2D-front.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric CAD32BD and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for CAD32BD — Control Relay, TeSys K, 3NO+2NC, 0 to 690V, 24VDC standard coil, screw clamp?
+
+2 inspected originals for Schneider Electric CAD32BD — Control Relay, TeSys K, 3NO+2NC, 0 to 690V, 24VDC standard coil, screw clamp: MCADPP0003371\_3D-simplified.stp (STEP); MCADPP0003371\_2D-front.dxf (DXF).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/au/en/product/CAD32BD/control-relay-tesys-k-3no+2nc-0-to-690v-24vdc-standard-coil-screw-clamp/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/au/en/product/CAD32BD/control-relay-tesys-k-3no+2nc-0-to-690v-24vdc-standard-coil-screw-clamp/)
 
 ## Choosing a file
 
-Start with CAD32BD. The files above belong to Schneider Electric's CAD32BD — Control Relay, TeSys K, 3NO+2NC, 0 to 690V, 24VDC standard coil, screw clamp resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DXF. The individual filenames above distinguish the supplied variants.
+Use MCADPP0003371\_3D-simplified.stp to place the original solid geometry in your 3D assembly. Use MCADPP0003371\_2D-front.dxf to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0003371\_3D-simplified.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - MCADPP0003371\_2D-front.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

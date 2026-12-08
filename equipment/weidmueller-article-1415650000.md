@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 1415650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DWG, 1415650000\_bottom.DWG, 1415650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it.
 
-1415650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DWG, 1415650000\_bottom.DWG, 1415650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it. 1415650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DXF, 1415650000\_bottom.DXF, 1415650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it. Use 1415650000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1415650000.stp.
+1415650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DWG, 1415650000\_bottom.DWG, 1415650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it. 1415650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DXF, 1415650000\_bottom.DXF, 1415650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it. Use 1415650000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1415650000.stp. Use 1415650000.3mf to open the manufacturer package and select its exact named drawing. Use 1415650000.igs to place the original solid geometry in your 3D assembly. Use 1415650000.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 ### Which original files are supplied for THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver?
 
-3 inspected originals for Weidmüller THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver: 1415650000\_DWG.zip (ZIP); 1415650000\_DXF.zip (ZIP); 1415650000.stp (STEP).
+6 inspected originals for Weidmüller THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver: 1415650000\_DWG.zip (ZIP); 1415650000\_DXF.zip (ZIP); 1415650000.stp (STEP); 1415650000.3mf (3MF); 1415650000.igs (IGES); 1415650000.stl (STL).
 
 ### Where did these Weidmüller files come from?
 
@@ -64,7 +64,7 @@ Weidmüller supplied the original files through https://eshop.weidmueller.com.cn
 
 ## Choosing a file
 
-1415650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DWG, 1415650000\_bottom.DWG, 1415650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it. 1415650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DXF, 1415650000\_bottom.DXF, 1415650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it. Use 1415650000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1415650000.stp.
+1415650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DWG, 1415650000\_bottom.DWG, 1415650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it. 1415650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1415650000\_back.DXF, 1415650000\_bottom.DXF, 1415650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to THM FS 76.2/50.8 SI — Device marking / Device marking, Self-adhesive, 76.2 mm, Polyester, silver before placing it. Use 1415650000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1415650000.stp. Use 1415650000.3mf to open the manufacturer package and select its exact named drawing. Use 1415650000.igs to place the original solid geometry in your 3D assembly. Use 1415650000.stl to open the manufacturer package and select its exact named drawing.
 
 ## Equipment references and drawing guides
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 - 1415650000.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1415650000.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1415650000.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

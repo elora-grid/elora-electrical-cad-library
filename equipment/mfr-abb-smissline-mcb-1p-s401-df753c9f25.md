@@ -33,7 +33,7 @@ Use the manufacturer configuration named SMISSLINE MCB 1P S401.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use SMISSLINE TP\_S401\_2D.dxf (revision A) to insert the supplied editable draw
 
 ## Preview
 
-![ABB SMISSLINE MCB 1P S401: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-mcb-1p-s401-df753c9f25/abb-eeef048edeefd5953da7?asset=b5c10f581c279746549f1b6ebe923ac36a45d1ad260067c33ac32b16dda538d7&view=thumb&v=c16a668835cdd78d)
+![ABB SMISSLINE MCB 1P S401: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bca92309ff1b67d118913223434952adc17e3c01e2266fdd21d3de709ce97d5b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-mcb-1p-s401-df753c9f25). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SMISSLINE TP\_S401\_2D.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - SMISSLINE MCB\_S401\_1P.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

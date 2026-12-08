@@ -32,7 +32,7 @@ YMF-MB10862SET.stp, YMF-MB10861SET, 1SCA022715R9090, C-flange YMF-MB10862SET, 1S
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use YMF-MB10862SET.STP.stp (revision A) to place the original solid geometry in 
 
 ## Preview
 
-![ABB YMF-MB10862SET: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ymf-mb10862set-d66178ba14/abb-5c3012d4c9d0ce51200c?asset=de53fc7e4cb801a00bbdc1b5039a58a0f829fba903b12f0287761106c41dadfa&view=thumb&v=845f7b14687a8b57)
+![ABB YMF-MB10862SET: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7f/7ff7efba9942b3dd9c734619ea943e8536609f70b32d3005733edecc57113901.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ymf-mb10862set-d66178ba14). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ymf-mb10862set-d66178ba14)
 
 - YMF-MB10862SET.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

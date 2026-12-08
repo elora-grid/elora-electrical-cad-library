@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1783 ETAP 1T2SFP.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1783-ETAP-1T2SFP-STP-3D-CAD-Block.zip is the original NHP Electric
 
 ## Preview
 
-![Allen-Bradley 1783 ETAP 1T2SFP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1783-etap-1t2sfp-ebaa8a9388/nhp-204238?asset=1b97425db44b90ac651f6a376c0448343401fa19f42a0379170f0ea6084a3999&view=thumb&v=2a62ce0da531d3ea)
+![Allen-Bradley 1783 ETAP 1T2SFP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2df4ed3cbc9141641788e695cc56a2db270688381a822cd150525ff0e663c6c0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1783-etap-1t2sfp-ebaa8a9388). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1783-etap-1t2sfp-ebaa8a9388)
 
 - Allen-Bradley-1783-ETAP-1T2SFP-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

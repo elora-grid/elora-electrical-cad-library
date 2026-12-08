@@ -33,7 +33,7 @@ OEM MBM326 Main Breaker Kit Hardware CAD Model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use 1SQC173175D0201.stp (revision B) to place the original solid geometry in you
 
 ## Preview
 
-![ABB OEM XT5 2P 600A M BRK KIT HDWARE: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oem-xt5-2p-600a-m-brk-kit-hdware-6fafe1bcba/abb-3fe379ceab5b291282f4?asset=62e7302854834514b53160ea226f9f08d0803e7a7db286a25c17ee5e8bf50a43&view=thumb&v=8434ca3e85cff678)
+![ABB OEM XT5 2P 600A M BRK KIT HDWARE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/56/5665ccbc19c54283ff7f7724510447fb17ff63c8403a0c565e0105a282f9d80e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oem-xt5-2p-600a-m-brk-kit-hdware-6fafe1bcba). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oem-xt5-2p-600a-m-brk-kit-hdware-6fafe1bcba)
 
 - 1SQC173175D0201.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

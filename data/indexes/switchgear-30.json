@@ -4,1830 +4,15 @@
   "page": 30,
   "entries": [
     {
-      "id": "lovato-order-2235c0a8c33e7615aee15d68",
-      "name": "31PS31 — Three pole electrode",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2235c0a8c33e7615aee15d68",
-      "recordPath": "equipment/lovato-order-2235c0a8c33e7615aee15d68.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2235c0a8c33e7615aee15d68.json"
-    },
-    {
-      "id": "lovato-order-560cc59c216c47e125a7bc4b",
-      "name": "31PS3S — Electrode holder (for 3 rod probes)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-560cc59c216c47e125a7bc4b",
-      "recordPath": "equipment/lovato-order-560cc59c216c47e125a7bc4b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-560cc59c216c47e125a7bc4b.json"
-    },
-    {
-      "id": "lovato-order-44f22a46ed07f10ce9041d1a",
-      "name": "31ASTA460MM4 — Rod probe, for SCM electrode, 460mm, O4mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-44f22a46ed07f10ce9041d1a",
-      "recordPath": "equipment/lovato-order-44f22a46ed07f10ce9041d1a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-44f22a46ed07f10ce9041d1a.json"
-    },
-    {
-      "id": "lovato-order-4f2f55d645cbf4e1647acc9f",
-      "name": "31ASTA960MM4 — Rod probe, for SCM electrode, 960mm, O4mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4f2f55d645cbf4e1647acc9f",
-      "recordPath": "equipment/lovato-order-4f2f55d645cbf4e1647acc9f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4f2f55d645cbf4e1647acc9f.json"
-    },
-    {
-      "id": "lovato-order-62336c51a2286e0dc6ce3681",
-      "name": "31ASTA460MM6 — Rod probe, for PS3S electrode holder, 460mm, O6mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-62336c51a2286e0dc6ce3681",
-      "recordPath": "equipment/lovato-order-62336c51a2286e0dc6ce3681.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-62336c51a2286e0dc6ce3681.json"
-    },
-    {
-      "id": "lovato-order-cc5d0b18d93ff389000daf8a",
-      "name": "31ASTA960MM6 — Rod probe, for PS3S electrode holder, 960mm, O6mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-cc5d0b18d93ff389000daf8a",
-      "recordPath": "equipment/lovato-order-cc5d0b18d93ff389000daf8a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-cc5d0b18d93ff389000daf8a.json"
-    },
-    {
-      "id": "lovato-order-2a68f477f848b618287331fe",
-      "name": "LVFSP1W03 — Float switch for grey water, PVC cable, 3mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2a68f477f848b618287331fe",
-      "recordPath": "equipment/lovato-order-2a68f477f848b618287331fe.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2a68f477f848b618287331fe.json"
-    },
-    {
-      "id": "lovato-order-fa5963716e32d5fe3f10cfed",
-      "name": "LVFSP1W05 — Float switch for grey water, PVC cable, 5mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fa5963716e32d5fe3f10cfed",
-      "recordPath": "equipment/lovato-order-fa5963716e32d5fe3f10cfed.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fa5963716e32d5fe3f10cfed.json"
-    },
-    {
-      "id": "lovato-order-f427d6530ff577c038243ffa",
-      "name": "LVFSP1W10 — Float switch for grey water, PVC cable, 10mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f427d6530ff577c038243ffa",
-      "recordPath": "equipment/lovato-order-f427d6530ff577c038243ffa.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f427d6530ff577c038243ffa.json"
-    },
-    {
-      "id": "lovato-order-e211e28971d1c567fd908e4f",
-      "name": "LVFSP1W15 — Float switch for grey water, PVC cable, 15mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e211e28971d1c567fd908e4f",
-      "recordPath": "equipment/lovato-order-e211e28971d1c567fd908e4f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e211e28971d1c567fd908e4f.json"
-    },
-    {
-      "id": "lovato-order-ede93f3f5d517d050f2717f4",
-      "name": "LVFSP1W20 — Float switch for grey water, PVC cable, 20mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ede93f3f5d517d050f2717f4",
-      "recordPath": "equipment/lovato-order-ede93f3f5d517d050f2717f4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ede93f3f5d517d050f2717f4.json"
-    },
-    {
-      "id": "lovato-order-29a744a3d690d703e8e772de",
-      "name": "LVFSN1W03 — Float switch for grey water, Neoprene cable, 3mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-29a744a3d690d703e8e772de",
-      "recordPath": "equipment/lovato-order-29a744a3d690d703e8e772de.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-29a744a3d690d703e8e772de.json"
-    },
-    {
-      "id": "lovato-order-8c968b8d6dec621234945366",
-      "name": "LVFSN1W05 — Float switch for grey water, Neoprene cable, 5mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8c968b8d6dec621234945366",
-      "recordPath": "equipment/lovato-order-8c968b8d6dec621234945366.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8c968b8d6dec621234945366.json"
-    },
-    {
-      "id": "lovato-order-0aa7aaf35ef1545a136a08e2",
-      "name": "LVFSN1W10 — Float switch for grey water, Neoprene cable, 10mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0aa7aaf35ef1545a136a08e2",
-      "recordPath": "equipment/lovato-order-0aa7aaf35ef1545a136a08e2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0aa7aaf35ef1545a136a08e2.json"
-    },
-    {
-      "id": "lovato-order-9fc2b24123085db1ff8dcb7b",
-      "name": "LVFSN1W15 — Float switch for grey water, Neoprene cable, 15mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9fc2b24123085db1ff8dcb7b",
-      "recordPath": "equipment/lovato-order-9fc2b24123085db1ff8dcb7b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9fc2b24123085db1ff8dcb7b.json"
-    },
-    {
-      "id": "lovato-order-caa3a1487d50e828841ccee4",
-      "name": "LVFSN1W20 — Float switch for grey water, Neoprene cable, 20mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-caa3a1487d50e828841ccee4",
-      "recordPath": "equipment/lovato-order-caa3a1487d50e828841ccee4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-caa3a1487d50e828841ccee4.json"
-    },
-    {
-      "id": "lovato-order-2d3ef3bc44aff1d09f068223",
-      "name": "LVFSN1B05 — Float switch for dirty water, Neoprene cable, 5mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2d3ef3bc44aff1d09f068223",
-      "recordPath": "equipment/lovato-order-2d3ef3bc44aff1d09f068223.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2d3ef3bc44aff1d09f068223.json"
-    },
-    {
-      "id": "lovato-order-1002d10e03028dfeaab46eb7",
-      "name": "LVFSN1B10 — Float switch for dirty water, Neoprene cable, 10mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-1002d10e03028dfeaab46eb7",
-      "recordPath": "equipment/lovato-order-1002d10e03028dfeaab46eb7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-1002d10e03028dfeaab46eb7.json"
-    },
-    {
-      "id": "lovato-order-7dc48191004e15e52e0023a6",
-      "name": "LVFSN1B15 — Float switch for dirty water, Neoprene cable, 15mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7dc48191004e15e52e0023a6",
-      "recordPath": "equipment/lovato-order-7dc48191004e15e52e0023a6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7dc48191004e15e52e0023a6.json"
-    },
-    {
-      "id": "lovato-order-72159f1b6b82dc88d143e492",
-      "name": "LVFSN1B20 — Float switch for dirty water, Neoprene cable, 20mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-72159f1b6b82dc88d143e492",
-      "recordPath": "equipment/lovato-order-72159f1b6b82dc88d143e492.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-72159f1b6b82dc88d143e492.json"
-    },
-    {
-      "id": "lovato-order-0c1746745873e876491bddf2",
-      "name": "LVFSA1D03 — Float switch for drinking water, PVC ACS+AD8 certificated cable, 3mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0c1746745873e876491bddf2",
-      "recordPath": "equipment/lovato-order-0c1746745873e876491bddf2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0c1746745873e876491bddf2.json"
-    },
-    {
-      "id": "lovato-order-c2265a65e1aca9f99b008732",
-      "name": "LVFSA1D05 — Float switch for drinking water, PVC ACS+AD8 certificated cable, 5mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c2265a65e1aca9f99b008732",
-      "recordPath": "equipment/lovato-order-c2265a65e1aca9f99b008732.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c2265a65e1aca9f99b008732.json"
-    },
-    {
-      "id": "lovato-order-9691cc3298495fe130928c41",
-      "name": "LVFSA1D10 — Float switch for drinking water, PVC ACS+AD8 certificated cable, 10mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9691cc3298495fe130928c41",
-      "recordPath": "equipment/lovato-order-9691cc3298495fe130928c41.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9691cc3298495fe130928c41.json"
-    },
-    {
-      "id": "lovato-order-cc1a742b143b02729818f65b",
-      "name": "LVFSA1D15 — Float switch for drinking water, PVC ACS+AD8 certificated cable, 15mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-cc1a742b143b02729818f65b",
-      "recordPath": "equipment/lovato-order-cc1a742b143b02729818f65b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-cc1a742b143b02729818f65b.json"
-    },
-    {
-      "id": "lovato-order-d713a2c27f74a2f38297f87e",
-      "name": "LVFSA1D20 — Float switch for drinking water, PVC ACS+AD8 certificated cable, 20mt long",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d713a2c27f74a2f38297f87e",
-      "recordPath": "equipment/lovato-order-d713a2c27f74a2f38297f87e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d713a2c27f74a2f38297f87e.json"
-    },
-    {
-      "id": "lovato-order-672bc7560bc8aae8497857ae",
-      "name": "LVMP05 — 24-48VDC {@ ROZ_045 @}24-240VAC, 1 {@ PRZE_POZ_019",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-672bc7560bc8aae8497857ae",
-      "recordPath": "equipment/lovato-order-672bc7560bc8aae8497857ae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-672bc7560bc8aae8497857ae.json"
-    },
-    {
-      "id": "lovato-order-a0328c8f06a96640eb1efced",
-      "name": "LVMP10A127 — 110-127VAC, 2 {@ PRZE_POZ_011",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a0328c8f06a96640eb1efced",
-      "recordPath": "equipment/lovato-order-a0328c8f06a96640eb1efced.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a0328c8f06a96640eb1efced.json"
-    },
-    {
-      "id": "lovato-order-c736cde7a1e1bb7802a60a7d",
-      "name": "LVMP10A240 — ",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c736cde7a1e1bb7802a60a7d",
-      "recordPath": "equipment/lovato-order-c736cde7a1e1bb7802a60a7d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c736cde7a1e1bb7802a60a7d.json"
-    },
-    {
-      "id": "lovato-order-a650b29719832dd75d119697",
-      "name": "LVMP10A415 — ",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a650b29719832dd75d119697",
-      "recordPath": "equipment/lovato-order-a650b29719832dd75d119697.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a650b29719832dd75d119697.json"
-    },
-    {
-      "id": "lovato-order-12f0ff08043c5f0c27c38b33",
-      "name": "31RE213 — Coupler unit for extensions rod probe ASTA...MM4",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-12f0ff08043c5f0c27c38b33",
-      "recordPath": "equipment/lovato-order-12f0ff08043c5f0c27c38b33.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-12f0ff08043c5f0c27c38b33.json"
-    },
-    {
-      "id": "lovato-order-7cbc7a46ad09bb0820c8058e",
-      "name": "HR1X30 — Marker tags",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7cbc7a46ad09bb0820c8058e",
-      "recordPath": "equipment/lovato-order-7cbc7a46ad09bb0820c8058e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7cbc7a46ad09bb0820c8058e.json"
-    },
-    {
-      "id": "lovato-order-2114a20f93f33813218346ca",
-      "name": "HR1X3016 — Marker tags - strip with 16 plates",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2114a20f93f33813218346ca",
-      "recordPath": "equipment/lovato-order-2114a20f93f33813218346ca.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2114a20f93f33813218346ca.json"
-    },
-    {
-      "id": "lovato-order-d2cb87a68503fbdcbc0720cb",
-      "name": "HR6X77024 — Plug-in noise filters. 6...24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d2cb87a68503fbdcbc0720cb",
-      "recordPath": "equipment/lovato-order-d2cb87a68503fbdcbc0720cb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d2cb87a68503fbdcbc0720cb.json"
-    },
-    {
-      "id": "lovato-order-d4bb5dd7a5ad0131322a3206",
-      "name": "HR5X30 — Marker tags",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d4bb5dd7a5ad0131322a3206",
-      "recordPath": "equipment/lovato-order-d4bb5dd7a5ad0131322a3206.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d4bb5dd7a5ad0131322a3206.json"
-    },
-    {
-      "id": "lovato-order-077f8138d0a7317630e2f269",
-      "name": "HR3X88 — Retain/release clip",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-077f8138d0a7317630e2f269",
-      "recordPath": "equipment/lovato-order-077f8138d0a7317630e2f269.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-077f8138d0a7317630e2f269.json"
-    },
-    {
-      "id": "lovato-order-37474e33494217f525fed601",
-      "name": "HR5X88 — Retain/release clip",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-37474e33494217f525fed601",
-      "recordPath": "equipment/lovato-order-37474e33494217f525fed601.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-37474e33494217f525fed601.json"
-    },
-    {
-      "id": "lovato-order-bb46cf245b40fca5d81e137e",
-      "name": "HR6X88 — Retain/release clip",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bb46cf245b40fca5d81e137e",
-      "recordPath": "equipment/lovato-order-bb46cf245b40fca5d81e137e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bb46cf245b40fca5d81e137e.json"
-    },
-    {
-      "id": "lovato-order-26f4c2fed6392ef6acdc8a7d",
-      "name": "HR6X30 — Marker tags",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-26f4c2fed6392ef6acdc8a7d",
-      "recordPath": "equipment/lovato-order-26f4c2fed6392ef6acdc8a7d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-26f4c2fed6392ef6acdc8a7d.json"
-    },
-    {
-      "id": "lovato-order-afeff840ebc06d14a466549e",
-      "name": "HR7X87 — Metal retaining clip",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-afeff840ebc06d14a466549e",
-      "recordPath": "equipment/lovato-order-afeff840ebc06d14a466549e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-afeff840ebc06d14a466549e.json"
-    },
-    {
-      "id": "lovato-order-61a7c630f9ee57e0aa91a7b3",
-      "name": "LRE02AD024 — Expansion module, 2 analog outputs 0/4...20mA, 0...10VDC, supply 24VDC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-61a7c630f9ee57e0aa91a7b3",
-      "recordPath": "equipment/lovato-order-61a7c630f9ee57e0aa91a7b3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-61a7c630f9ee57e0aa91a7b3.json"
-    },
-    {
-      "id": "lovato-order-36db24f2cca440f33c009f39",
-      "name": "LRE04AD024 — Expansion module, 4 analog inputs 0/4...20mA, 0...10VDC, supply 24VDC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-36db24f2cca440f33c009f39",
-      "recordPath": "equipment/lovato-order-36db24f2cca440f33c009f39.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-36db24f2cca440f33c009f39.json"
-    },
-    {
-      "id": "lovato-order-850f8f7d3bbe4d49499409f1",
-      "name": "LRE04PD024 — Expansion module, 4 inputs for temperature sensors PT100, supply 24VDC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-850f8f7d3bbe4d49499409f1",
-      "recordPath": "equipment/lovato-order-850f8f7d3bbe4d49499409f1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-850f8f7d3bbe4d49499409f1.json"
-    },
-    {
-      "id": "lovato-order-91bfcd9648ec2e13f3cdbd4c",
-      "name": "LRE08TD024 — Expansion module, 4 digital inputs, 4 digital transistor outputs, supply 24VDC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-91bfcd9648ec2e13f3cdbd4c",
-      "recordPath": "equipment/lovato-order-91bfcd9648ec2e13f3cdbd4c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-91bfcd9648ec2e13f3cdbd4c.json"
-    },
-    {
-      "id": "lovato-order-52176f783d0b8f154f2ec132",
-      "name": "LRE08RA240 — ",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-52176f783d0b8f154f2ec132",
-      "recordPath": "equipment/lovato-order-52176f783d0b8f154f2ec132.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-52176f783d0b8f154f2ec132.json"
-    },
-    {
-      "id": "lovato-order-04ca1327db3acc00328c27da",
-      "name": "LREP00 — Expansion module, communication module, Modbus protocols",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-04ca1327db3acc00328c27da",
-      "recordPath": "equipment/lovato-order-04ca1327db3acc00328c27da.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-04ca1327db3acc00328c27da.json"
-    },
-    {
-      "id": "lovato-order-4abe21260fb40677255cfd75",
-      "name": "LRX1V3D024 — Alimentatore 100-240VAC/24VDC, 1,3A",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4abe21260fb40677255cfd75",
-      "recordPath": "equipment/lovato-order-4abe21260fb40677255cfd75.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4abe21260fb40677255cfd75.json"
-    },
-    {
-      "id": "lovato-order-8a5e1ea8ad665de707ed1b60",
-      "name": "11RFA9015 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8a5e1ea8ad665de707ed1b60",
-      "recordPath": "equipment/lovato-order-8a5e1ea8ad665de707ed1b60.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8a5e1ea8ad665de707ed1b60.json"
-    },
-    {
-      "id": "lovato-order-d494339ca2861ce78ead3439",
-      "name": "11RFA9023 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d494339ca2861ce78ead3439",
-      "recordPath": "equipment/lovato-order-d494339ca2861ce78ead3439.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d494339ca2861ce78ead3439.json"
-    },
-    {
-      "id": "lovato-order-3e0da1f289fe51bb247a67da",
-      "name": "11RFA9033 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3e0da1f289fe51bb247a67da",
-      "recordPath": "equipment/lovato-order-3e0da1f289fe51bb247a67da.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3e0da1f289fe51bb247a67da.json"
-    },
-    {
-      "id": "lovato-order-05bfc1755acafa20a7bbdf63",
-      "name": "11RFA905 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-05bfc1755acafa20a7bbdf63",
-      "recordPath": "equipment/lovato-order-05bfc1755acafa20a7bbdf63.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-05bfc1755acafa20a7bbdf63.json"
-    },
-    {
-      "id": "lovato-order-8c72a581da2d0c1029fd24dd",
-      "name": "11RFA9075 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8c72a581da2d0c1029fd24dd",
-      "recordPath": "equipment/lovato-order-8c72a581da2d0c1029fd24dd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8c72a581da2d0c1029fd24dd.json"
-    },
-    {
-      "id": "lovato-order-ecd33c8046c1128109da05f7",
-      "name": "11RFA91 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ecd33c8046c1128109da05f7",
-      "recordPath": "equipment/lovato-order-ecd33c8046c1128109da05f7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ecd33c8046c1128109da05f7.json"
-    },
-    {
-      "id": "lovato-order-e19e9d68ad964253ce4a44e2",
-      "name": "11RFA91V5 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e19e9d68ad964253ce4a44e2",
-      "recordPath": "equipment/lovato-order-e19e9d68ad964253ce4a44e2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e19e9d68ad964253ce4a44e2.json"
-    },
-    {
-      "id": "lovato-order-41080f6330d2be79a347ae8c",
-      "name": "11RFA92V3 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-41080f6330d2be79a347ae8c",
-      "recordPath": "equipment/lovato-order-41080f6330d2be79a347ae8c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-41080f6330d2be79a347ae8c.json"
-    },
-    {
-      "id": "lovato-order-8cac42c56944179c3e8539d8",
-      "name": "11RFA933 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8cac42c56944179c3e8539d8",
-      "recordPath": "equipment/lovato-order-8cac42c56944179c3e8539d8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8cac42c56944179c3e8539d8.json"
-    },
-    {
-      "id": "lovato-order-6aebd2bd8616e8ab738c1108",
-      "name": "11RFA95 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6aebd2bd8616e8ab738c1108",
-      "recordPath": "equipment/lovato-order-6aebd2bd8616e8ab738c1108.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6aebd2bd8616e8ab738c1108.json"
-    },
-    {
-      "id": "lovato-order-9a369eb4496b3e95af4393c8",
-      "name": "11RFA975 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9a369eb4496b3e95af4393c8",
-      "recordPath": "equipment/lovato-order-9a369eb4496b3e95af4393c8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9a369eb4496b3e95af4393c8.json"
-    },
-    {
-      "id": "lovato-order-031d97f6c8043a121ff9cb9f",
-      "name": "11RFA910 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-031d97f6c8043a121ff9cb9f",
-      "recordPath": "equipment/lovato-order-031d97f6c8043a121ff9cb9f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-031d97f6c8043a121ff9cb9f.json"
-    },
-    {
-      "id": "lovato-order-1078ebc62a4ebd22cefbdfa6",
-      "name": "11RFA915 — RFA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-1078ebc62a4ebd22cefbdfa6",
-      "recordPath": "equipment/lovato-order-1078ebc62a4ebd22cefbdfa6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-1078ebc62a4ebd22cefbdfa6.json"
-    },
-    {
-      "id": "lovato-order-2af2e9c031a6a52a83f17de8",
-      "name": "11RFN9015 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2af2e9c031a6a52a83f17de8",
-      "recordPath": "equipment/lovato-order-2af2e9c031a6a52a83f17de8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2af2e9c031a6a52a83f17de8.json"
-    },
-    {
-      "id": "lovato-order-c9a6c489ebfce09c6134dcf1",
-      "name": "11RFN9023 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c9a6c489ebfce09c6134dcf1",
-      "recordPath": "equipment/lovato-order-c9a6c489ebfce09c6134dcf1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c9a6c489ebfce09c6134dcf1.json"
-    },
-    {
-      "id": "lovato-order-024665f7ff5fb5ffdba47a15",
-      "name": "11RFN9033 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-024665f7ff5fb5ffdba47a15",
-      "recordPath": "equipment/lovato-order-024665f7ff5fb5ffdba47a15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-024665f7ff5fb5ffdba47a15.json"
-    },
-    {
-      "id": "lovato-order-a29d2545156caef0a3273f78",
-      "name": "11RFN905 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a29d2545156caef0a3273f78",
-      "recordPath": "equipment/lovato-order-a29d2545156caef0a3273f78.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a29d2545156caef0a3273f78.json"
-    },
-    {
-      "id": "lovato-order-50e68ec290a57655564cf28d",
-      "name": "11RFN9075 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-50e68ec290a57655564cf28d",
-      "recordPath": "equipment/lovato-order-50e68ec290a57655564cf28d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-50e68ec290a57655564cf28d.json"
-    },
-    {
-      "id": "lovato-order-c51e5a7e664bb18b4a024881",
-      "name": "11RFN91 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c51e5a7e664bb18b4a024881",
-      "recordPath": "equipment/lovato-order-c51e5a7e664bb18b4a024881.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c51e5a7e664bb18b4a024881.json"
-    },
-    {
-      "id": "lovato-order-624db83d279303754f7e22ba",
-      "name": "11RFN91V5 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-624db83d279303754f7e22ba",
-      "recordPath": "equipment/lovato-order-624db83d279303754f7e22ba.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-624db83d279303754f7e22ba.json"
-    },
-    {
-      "id": "lovato-order-8c91dba46eff6b861c541850",
-      "name": "11RFN92V3 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8c91dba46eff6b861c541850",
-      "recordPath": "equipment/lovato-order-8c91dba46eff6b861c541850.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8c91dba46eff6b861c541850.json"
-    },
-    {
-      "id": "lovato-order-0342ab2470e730434fca500d",
-      "name": "11RFN933 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0342ab2470e730434fca500d",
-      "recordPath": "equipment/lovato-order-0342ab2470e730434fca500d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0342ab2470e730434fca500d.json"
-    },
-    {
-      "id": "lovato-order-29bd292d2e217fa8e333e5b8",
-      "name": "11RFN95 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-29bd292d2e217fa8e333e5b8",
-      "recordPath": "equipment/lovato-order-29bd292d2e217fa8e333e5b8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-29bd292d2e217fa8e333e5b8.json"
-    },
-    {
-      "id": "lovato-order-9a7506edf89c1717b1c78ffe",
-      "name": "11RFN975 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9a7506edf89c1717b1c78ffe",
-      "recordPath": "equipment/lovato-order-9a7506edf89c1717b1c78ffe.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9a7506edf89c1717b1c78ffe.json"
-    },
-    {
-      "id": "lovato-order-7f6ffc9771ee9c764c201f1a",
-      "name": "11RFN910 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7f6ffc9771ee9c764c201f1a",
-      "recordPath": "equipment/lovato-order-7f6ffc9771ee9c764c201f1a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7f6ffc9771ee9c764c201f1a.json"
-    },
-    {
-      "id": "lovato-order-92314779f64c5edd368dc3ab",
-      "name": "11RFN915 — RFN9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-92314779f64c5edd368dc3ab",
-      "recordPath": "equipment/lovato-order-92314779f64c5edd368dc3ab.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-92314779f64c5edd368dc3ab.json"
-    },
-    {
-      "id": "lovato-order-9d4f8122dbea4ccf94d5dc92",
-      "name": "11RFNA9015 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9d4f8122dbea4ccf94d5dc92",
-      "recordPath": "equipment/lovato-order-9d4f8122dbea4ccf94d5dc92.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9d4f8122dbea4ccf94d5dc92.json"
-    },
-    {
-      "id": "lovato-order-38b64577fe7aa41e84c442f6",
-      "name": "11RFNA9023 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-38b64577fe7aa41e84c442f6",
-      "recordPath": "equipment/lovato-order-38b64577fe7aa41e84c442f6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-38b64577fe7aa41e84c442f6.json"
-    },
-    {
-      "id": "lovato-order-35a6883bebd75d9bf79a8cf0",
-      "name": "11RFNA9033 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-35a6883bebd75d9bf79a8cf0",
-      "recordPath": "equipment/lovato-order-35a6883bebd75d9bf79a8cf0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-35a6883bebd75d9bf79a8cf0.json"
-    },
-    {
-      "id": "lovato-order-feccdd5247a3fdcebc2af065",
-      "name": "11RFNA905 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-feccdd5247a3fdcebc2af065",
-      "recordPath": "equipment/lovato-order-feccdd5247a3fdcebc2af065.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-feccdd5247a3fdcebc2af065.json"
-    },
-    {
-      "id": "lovato-order-85acf65400cbdc8234b02d70",
-      "name": "11RFNA9075 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-85acf65400cbdc8234b02d70",
-      "recordPath": "equipment/lovato-order-85acf65400cbdc8234b02d70.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-85acf65400cbdc8234b02d70.json"
-    },
-    {
-      "id": "lovato-order-7378b604236bd92ca93a281b",
-      "name": "11RFNA91 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7378b604236bd92ca93a281b",
-      "recordPath": "equipment/lovato-order-7378b604236bd92ca93a281b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7378b604236bd92ca93a281b.json"
-    },
-    {
-      "id": "lovato-order-9de2b094e3d91bbe260e15df",
-      "name": "11RFNA91V5 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9de2b094e3d91bbe260e15df",
-      "recordPath": "equipment/lovato-order-9de2b094e3d91bbe260e15df.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9de2b094e3d91bbe260e15df.json"
-    },
-    {
-      "id": "lovato-order-04223c97165ceb372bde6126",
-      "name": "11RFNA92V3 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-04223c97165ceb372bde6126",
-      "recordPath": "equipment/lovato-order-04223c97165ceb372bde6126.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-04223c97165ceb372bde6126.json"
-    },
-    {
-      "id": "lovato-order-99faf17cb698d3183dfb525d",
-      "name": "11RFNA933 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-99faf17cb698d3183dfb525d",
-      "recordPath": "equipment/lovato-order-99faf17cb698d3183dfb525d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-99faf17cb698d3183dfb525d.json"
-    },
-    {
-      "id": "lovato-order-3f838a4ec0cfd32c08dd76c7",
-      "name": "11RFNA95 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3f838a4ec0cfd32c08dd76c7",
-      "recordPath": "equipment/lovato-order-3f838a4ec0cfd32c08dd76c7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3f838a4ec0cfd32c08dd76c7.json"
-    },
-    {
-      "id": "lovato-order-6207b1cac983854c10b7de49",
-      "name": "11RFNA975 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6207b1cac983854c10b7de49",
-      "recordPath": "equipment/lovato-order-6207b1cac983854c10b7de49.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6207b1cac983854c10b7de49.json"
-    },
-    {
-      "id": "lovato-order-5f381714bae5735d06defcbc",
-      "name": "11RFNA910 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5f381714bae5735d06defcbc",
-      "recordPath": "equipment/lovato-order-5f381714bae5735d06defcbc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5f381714bae5735d06defcbc.json"
-    },
-    {
-      "id": "lovato-order-6106ba58fe9f5fa88f877e3c",
-      "name": "11RFNA915 — RFNA9",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6106ba58fe9f5fa88f877e3c",
-      "recordPath": "equipment/lovato-order-6106ba58fe9f5fa88f877e3c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6106ba58fe9f5fa88f877e3c.json"
-    },
-    {
-      "id": "lovato-order-a2f0787922aec6f1d021980c",
-      "name": "RFN380016 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a2f0787922aec6f1d021980c",
-      "recordPath": "equipment/lovato-order-a2f0787922aec6f1d021980c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a2f0787922aec6f1d021980c.json"
-    },
-    {
-      "id": "lovato-order-f94181a08ea521a74896e669",
-      "name": "RFN380025 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f94181a08ea521a74896e669",
-      "recordPath": "equipment/lovato-order-f94181a08ea521a74896e669.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f94181a08ea521a74896e669.json"
-    },
-    {
-      "id": "lovato-order-0274e12b97196bb602815df5",
-      "name": "RFN380040 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0274e12b97196bb602815df5",
-      "recordPath": "equipment/lovato-order-0274e12b97196bb602815df5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0274e12b97196bb602815df5.json"
-    },
-    {
-      "id": "lovato-order-1d7ea1eb8855bc86ff17bb07",
-      "name": "RFN380063 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-1d7ea1eb8855bc86ff17bb07",
-      "recordPath": "equipment/lovato-order-1d7ea1eb8855bc86ff17bb07.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-1d7ea1eb8855bc86ff17bb07.json"
-    },
-    {
-      "id": "lovato-order-4910567cf380b07dfebc9371",
-      "name": "RFN380100 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4910567cf380b07dfebc9371",
-      "recordPath": "equipment/lovato-order-4910567cf380b07dfebc9371.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4910567cf380b07dfebc9371.json"
-    },
-    {
-      "id": "lovato-order-a81d4d53a002647d3020dd1e",
-      "name": "RFN380160 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a81d4d53a002647d3020dd1e",
-      "recordPath": "equipment/lovato-order-a81d4d53a002647d3020dd1e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a81d4d53a002647d3020dd1e.json"
-    },
-    {
-      "id": "lovato-order-9ef67159bdca35ac6281a360",
-      "name": "RFN380250 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9ef67159bdca35ac6281a360",
-      "recordPath": "equipment/lovato-order-9ef67159bdca35ac6281a360.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9ef67159bdca35ac6281a360.json"
-    },
-    {
-      "id": "lovato-order-f97705c1977d117c5204b859",
-      "name": "RFN380400 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f97705c1977d117c5204b859",
-      "recordPath": "equipment/lovato-order-f97705c1977d117c5204b859.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f97705c1977d117c5204b859.json"
-    },
-    {
-      "id": "lovato-order-2c2448b032aa78d94d32d402",
-      "name": "RFN380650 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2c2448b032aa78d94d32d402",
-      "recordPath": "equipment/lovato-order-2c2448b032aa78d94d32d402.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2c2448b032aa78d94d32d402.json"
-    },
-    {
-      "id": "lovato-order-f89e5e97f5e3454f9eb5d4c0",
-      "name": "RFN381000 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f89e5e97f5e3454f9eb5d4c0",
-      "recordPath": "equipment/lovato-order-f89e5e97f5e3454f9eb5d4c0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f89e5e97f5e3454f9eb5d4c0.json"
-    },
-    {
-      "id": "lovato-order-4dee8bebd18d89fcce7424e6",
-      "name": "RFN381400 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4dee8bebd18d89fcce7424e6",
-      "recordPath": "equipment/lovato-order-4dee8bebd18d89fcce7424e6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4dee8bebd18d89fcce7424e6.json"
-    },
-    {
-      "id": "lovato-order-515bb423a8a7052f546a6790",
-      "name": "RFN381800 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-515bb423a8a7052f546a6790",
-      "recordPath": "equipment/lovato-order-515bb423a8a7052f546a6790.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-515bb423a8a7052f546a6790.json"
-    },
-    {
-      "id": "lovato-order-6743b3d0cb1c8507d923003e",
-      "name": "RFN382300 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6743b3d0cb1c8507d923003e",
-      "recordPath": "equipment/lovato-order-6743b3d0cb1c8507d923003e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6743b3d0cb1c8507d923003e.json"
-    },
-    {
-      "id": "lovato-order-cdf35e818f59c9362a7ad94e",
-      "name": "RFN382500 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-cdf35e818f59c9362a7ad94e",
-      "recordPath": "equipment/lovato-order-cdf35e818f59c9362a7ad94e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-cdf35e818f59c9362a7ad94e.json"
-    },
-    {
-      "id": "lovato-order-75c463d2780804278198e908",
-      "name": "RFN383200 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-75c463d2780804278198e908",
-      "recordPath": "equipment/lovato-order-75c463d2780804278198e908.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-75c463d2780804278198e908.json"
-    },
-    {
-      "id": "lovato-order-7df6ff69e60038462f2cee3a",
-      "name": "RFN383800 — RFN38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7df6ff69e60038462f2cee3a",
-      "recordPath": "equipment/lovato-order-7df6ff69e60038462f2cee3a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7df6ff69e60038462f2cee3a.json"
-    },
-    {
-      "id": "lovato-order-83986785f27add475b9c4e75",
-      "name": "11RF95333 — RF95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-83986785f27add475b9c4e75",
-      "recordPath": "equipment/lovato-order-83986785f27add475b9c4e75.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-83986785f27add475b9c4e75.json"
-    },
-    {
-      "id": "lovato-order-3643b29882224c2227c753a8",
-      "name": "11RF95342 — RF95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3643b29882224c2227c753a8",
-      "recordPath": "equipment/lovato-order-3643b29882224c2227c753a8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3643b29882224c2227c753a8.json"
-    },
-    {
-      "id": "lovato-order-a021fc44c8bb17f2b0870dee",
-      "name": "11RF95350 — RF95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a021fc44c8bb17f2b0870dee",
-      "recordPath": "equipment/lovato-order-a021fc44c8bb17f2b0870dee.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a021fc44c8bb17f2b0870dee.json"
-    },
-    {
-      "id": "lovato-order-bbfa3383564087a0d11f1271",
-      "name": "11RF95365 — RF95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bbfa3383564087a0d11f1271",
-      "recordPath": "equipment/lovato-order-bbfa3383564087a0d11f1271.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bbfa3383564087a0d11f1271.json"
-    },
-    {
-      "id": "lovato-order-48d31962c29653b3e9819ff0",
-      "name": "11RF95382 — RF95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-48d31962c29653b3e9819ff0",
-      "recordPath": "equipment/lovato-order-48d31962c29653b3e9819ff0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-48d31962c29653b3e9819ff0.json"
-    },
-    {
-      "id": "lovato-order-fda78c42f4fb97d4852ffd7d",
-      "name": "11RF95395 — RF95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fda78c42f4fb97d4852ffd7d",
-      "recordPath": "equipment/lovato-order-fda78c42f4fb97d4852ffd7d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fda78c42f4fb97d4852ffd7d.json"
-    },
-    {
-      "id": "lovato-order-a8aa912c93dfe08af8601b1e",
-      "name": "11RF953110 — RF95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a8aa912c93dfe08af8601b1e",
-      "recordPath": "equipment/lovato-order-a8aa912c93dfe08af8601b1e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a8aa912c93dfe08af8601b1e.json"
-    },
-    {
-      "id": "lovato-order-89616b3cd9af55e9d95316d0",
-      "name": "RFA823300 — RFA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-89616b3cd9af55e9d95316d0",
-      "recordPath": "equipment/lovato-order-89616b3cd9af55e9d95316d0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-89616b3cd9af55e9d95316d0.json"
-    },
-    {
-      "id": "lovato-order-4385cab29f566fe4f7b81d97",
-      "name": "RFA824200 — RFA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4385cab29f566fe4f7b81d97",
-      "recordPath": "equipment/lovato-order-4385cab29f566fe4f7b81d97.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4385cab29f566fe4f7b81d97.json"
-    },
-    {
-      "id": "lovato-order-cc54980d5dcd7415d7588dbc",
-      "name": "RFA825000 — RFA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-cc54980d5dcd7415d7588dbc",
-      "recordPath": "equipment/lovato-order-cc54980d5dcd7415d7588dbc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-cc54980d5dcd7415d7588dbc.json"
-    },
-    {
-      "id": "lovato-order-f30b1b61ff3c8e043a3307c9",
-      "name": "RFA826500 — RFA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f30b1b61ff3c8e043a3307c9",
-      "recordPath": "equipment/lovato-order-f30b1b61ff3c8e043a3307c9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f30b1b61ff3c8e043a3307c9.json"
-    },
-    {
-      "id": "lovato-order-28e9c68f792f842a65602a08",
-      "name": "RFA828200 — RFA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-28e9c68f792f842a65602a08",
-      "recordPath": "equipment/lovato-order-28e9c68f792f842a65602a08.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-28e9c68f792f842a65602a08.json"
-    },
-    {
-      "id": "lovato-order-7c7544e60de3a72b2918d5d8",
-      "name": "11RFA95333 — RFA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7c7544e60de3a72b2918d5d8",
-      "recordPath": "equipment/lovato-order-7c7544e60de3a72b2918d5d8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7c7544e60de3a72b2918d5d8.json"
-    },
-    {
-      "id": "lovato-order-e39fd0c634cb287f87b18607",
-      "name": "11RFA95342 — RFA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e39fd0c634cb287f87b18607",
-      "recordPath": "equipment/lovato-order-e39fd0c634cb287f87b18607.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e39fd0c634cb287f87b18607.json"
-    },
-    {
-      "id": "lovato-order-ebde3624b35bc0c9123e50c1",
-      "name": "11RFA95350 — RFA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ebde3624b35bc0c9123e50c1",
-      "recordPath": "equipment/lovato-order-ebde3624b35bc0c9123e50c1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ebde3624b35bc0c9123e50c1.json"
-    },
-    {
-      "id": "lovato-order-56fe7f5fdaae7e5975dfaa8b",
-      "name": "11RFA95365 — RFA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-56fe7f5fdaae7e5975dfaa8b",
-      "recordPath": "equipment/lovato-order-56fe7f5fdaae7e5975dfaa8b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-56fe7f5fdaae7e5975dfaa8b.json"
-    },
-    {
-      "id": "lovato-order-0556dc0876d4d85f0595c104",
-      "name": "11RFA95382 — RFA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0556dc0876d4d85f0595c104",
-      "recordPath": "equipment/lovato-order-0556dc0876d4d85f0595c104.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0556dc0876d4d85f0595c104.json"
-    },
-    {
-      "id": "lovato-order-249f5381a35b3420a781112c",
-      "name": "11RFA95395 — RFA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-249f5381a35b3420a781112c",
-      "recordPath": "equipment/lovato-order-249f5381a35b3420a781112c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-249f5381a35b3420a781112c.json"
-    },
-    {
-      "id": "lovato-order-07a8dd4e39c46db5f6407051",
-      "name": "11RFA953110 — RFA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-07a8dd4e39c46db5f6407051",
-      "recordPath": "equipment/lovato-order-07a8dd4e39c46db5f6407051.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-07a8dd4e39c46db5f6407051.json"
-    },
-    {
-      "id": "lovato-order-e784cbe33f8fbcfbea1bb37f",
-      "name": "RFN824200 — RFN82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e784cbe33f8fbcfbea1bb37f",
-      "recordPath": "equipment/lovato-order-e784cbe33f8fbcfbea1bb37f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e784cbe33f8fbcfbea1bb37f.json"
-    },
-    {
-      "id": "lovato-order-d4c6fd8c119601f9ffd9ce98",
-      "name": "RFN825000 — RFN82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d4c6fd8c119601f9ffd9ce98",
-      "recordPath": "equipment/lovato-order-d4c6fd8c119601f9ffd9ce98.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d4c6fd8c119601f9ffd9ce98.json"
-    },
-    {
-      "id": "lovato-order-b33410a542bdcb47e79894f3",
-      "name": "RFN826500 — RFN82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b33410a542bdcb47e79894f3",
-      "recordPath": "equipment/lovato-order-b33410a542bdcb47e79894f3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b33410a542bdcb47e79894f3.json"
-    },
-    {
-      "id": "lovato-order-1757365d941baec1a97787ee",
-      "name": "RFN828200 — RFN82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-1757365d941baec1a97787ee",
-      "recordPath": "equipment/lovato-order-1757365d941baec1a97787ee.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-1757365d941baec1a97787ee.json"
-    },
-    {
-      "id": "lovato-order-5066ba465fa5eb1b54670df0",
-      "name": "11RFN95342 — RFN95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5066ba465fa5eb1b54670df0",
-      "recordPath": "equipment/lovato-order-5066ba465fa5eb1b54670df0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5066ba465fa5eb1b54670df0.json"
-    },
-    {
-      "id": "lovato-order-e50b75952e856f2dd5387c6c",
-      "name": "11RFN95350 — RFN95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e50b75952e856f2dd5387c6c",
-      "recordPath": "equipment/lovato-order-e50b75952e856f2dd5387c6c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e50b75952e856f2dd5387c6c.json"
-    },
-    {
-      "id": "lovato-order-fb7f8f6d0f91dc5835628342",
-      "name": "11RFN95365 — RFN95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fb7f8f6d0f91dc5835628342",
-      "recordPath": "equipment/lovato-order-fb7f8f6d0f91dc5835628342.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fb7f8f6d0f91dc5835628342.json"
-    },
-    {
-      "id": "lovato-order-ff337cfe79aa620ced71e820",
-      "name": "11RFN95382 — RFN95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ff337cfe79aa620ced71e820",
-      "recordPath": "equipment/lovato-order-ff337cfe79aa620ced71e820.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ff337cfe79aa620ced71e820.json"
-    },
-    {
-      "id": "lovato-order-49de4302997a385f334d3546",
-      "name": "11RFN95395 — RFN95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-49de4302997a385f334d3546",
-      "recordPath": "equipment/lovato-order-49de4302997a385f334d3546.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-49de4302997a385f334d3546.json"
-    },
-    {
-      "id": "lovato-order-4a7a14faf5a4c7f6263dbd88",
-      "name": "11RFN953110 — RFN95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4a7a14faf5a4c7f6263dbd88",
-      "recordPath": "equipment/lovato-order-4a7a14faf5a4c7f6263dbd88.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4a7a14faf5a4c7f6263dbd88.json"
-    },
-    {
-      "id": "lovato-order-96b3f49035120b1cf4c85884",
-      "name": "RFNA824200 — RFNA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-96b3f49035120b1cf4c85884",
-      "recordPath": "equipment/lovato-order-96b3f49035120b1cf4c85884.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-96b3f49035120b1cf4c85884.json"
-    },
-    {
-      "id": "lovato-order-6f2858f6af811e28156a6c80",
-      "name": "RFNA825000 — RFNA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6f2858f6af811e28156a6c80",
-      "recordPath": "equipment/lovato-order-6f2858f6af811e28156a6c80.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6f2858f6af811e28156a6c80.json"
-    },
-    {
-      "id": "lovato-order-5a0cd846a8f421b0776e3196",
-      "name": "RFNA826500 — RFNA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5a0cd846a8f421b0776e3196",
-      "recordPath": "equipment/lovato-order-5a0cd846a8f421b0776e3196.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5a0cd846a8f421b0776e3196.json"
-    },
-    {
-      "id": "lovato-order-9c9cd633a42718c72e7b98e0",
-      "name": "RFNA828200 — RFNA82",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9c9cd633a42718c72e7b98e0",
-      "recordPath": "equipment/lovato-order-9c9cd633a42718c72e7b98e0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9c9cd633a42718c72e7b98e0.json"
-    },
-    {
-      "id": "lovato-order-4750073f1af86585ea567be8",
-      "name": "11RFNA95342 — RFNA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4750073f1af86585ea567be8",
-      "recordPath": "equipment/lovato-order-4750073f1af86585ea567be8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4750073f1af86585ea567be8.json"
-    },
-    {
-      "id": "lovato-order-d3e68356d85286ca3ebf1fc6",
-      "name": "11RFNA95350 — RFNA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d3e68356d85286ca3ebf1fc6",
-      "recordPath": "equipment/lovato-order-d3e68356d85286ca3ebf1fc6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d3e68356d85286ca3ebf1fc6.json"
-    },
-    {
-      "id": "lovato-order-9dd0ce79a5e3730d04704e5b",
-      "name": "11RFNA95365 — RFNA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9dd0ce79a5e3730d04704e5b",
-      "recordPath": "equipment/lovato-order-9dd0ce79a5e3730d04704e5b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9dd0ce79a5e3730d04704e5b.json"
-    },
-    {
-      "id": "lovato-order-23156c8f39c139a43fcb4ab8",
-      "name": "11RFNA95382 — RFNA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-23156c8f39c139a43fcb4ab8",
-      "recordPath": "equipment/lovato-order-23156c8f39c139a43fcb4ab8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-23156c8f39c139a43fcb4ab8.json"
-    },
-    {
-      "id": "lovato-order-8f1f8c5fc253170435e0252e",
-      "name": "11RFNA95395 — RFNA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8f1f8c5fc253170435e0252e",
-      "recordPath": "equipment/lovato-order-8f1f8c5fc253170435e0252e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8f1f8c5fc253170435e0252e.json"
-    },
-    {
-      "id": "lovato-order-8fa082e868cab861aad96811",
-      "name": "11RFNA953110 — RFNA95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8fa082e868cab861aad96811",
-      "recordPath": "equipment/lovato-order-8fa082e868cab861aad96811.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8fa082e868cab861aad96811.json"
-    },
-    {
-      "id": "lovato-order-fb89ba2ded52e7502379b832",
-      "name": "RFN200100 — RFN200",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fb89ba2ded52e7502379b832",
-      "recordPath": "equipment/lovato-order-fb89ba2ded52e7502379b832.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fb89ba2ded52e7502379b832.json"
-    },
-    {
-      "id": "lovato-order-91ca15c1160ba12b111daff9",
-      "name": "RFN200125 — RFN200",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-91ca15c1160ba12b111daff9",
-      "recordPath": "equipment/lovato-order-91ca15c1160ba12b111daff9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-91ca15c1160ba12b111daff9.json"
-    },
-    {
-      "id": "lovato-order-c1738cd2398775b761fde6b0",
-      "name": "RFN200150 — RFN200",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c1738cd2398775b761fde6b0",
-      "recordPath": "equipment/lovato-order-c1738cd2398775b761fde6b0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c1738cd2398775b761fde6b0.json"
-    },
-    {
-      "id": "lovato-order-a35fa333068abae3442f4567",
-      "name": "RFN200200 — RFN200",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a35fa333068abae3442f4567",
-      "recordPath": "equipment/lovato-order-a35fa333068abae3442f4567.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a35fa333068abae3442f4567.json"
-    },
-    {
-      "id": "lovato-order-772e047b8627a9953e24718e",
-      "name": "RFN420250 — RFN420",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-772e047b8627a9953e24718e",
-      "recordPath": "equipment/lovato-order-772e047b8627a9953e24718e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-772e047b8627a9953e24718e.json"
-    },
-    {
-      "id": "lovato-order-fbe9dd7201e4f8c2fd209bd8",
-      "name": "RFN420300 — RFN420",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fbe9dd7201e4f8c2fd209bd8",
-      "recordPath": "equipment/lovato-order-fbe9dd7201e4f8c2fd209bd8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fbe9dd7201e4f8c2fd209bd8.json"
-    },
-    {
-      "id": "lovato-order-f07aa7abbe77eebf137b1b51",
-      "name": "RFN420420 — RFN420",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f07aa7abbe77eebf137b1b51",
-      "recordPath": "equipment/lovato-order-f07aa7abbe77eebf137b1b51.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f07aa7abbe77eebf137b1b51.json"
-    },
-    {
-      "id": "lovato-order-790b016b0e8f61b0e3c38e47",
-      "name": "11G372 — G372 {@ 11G372",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-790b016b0e8f61b0e3c38e47",
-      "recordPath": "equipment/lovato-order-790b016b0e8f61b0e3c38e47.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-790b016b0e8f61b0e3c38e47.json"
-    },
-    {
-      "id": "lovato-order-72d68fc5e5b811bbdffb0457",
-      "name": "11G373 — G373 {@ 11G373",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-72d68fc5e5b811bbdffb0457",
-      "recordPath": "equipment/lovato-order-72d68fc5e5b811bbdffb0457.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-72d68fc5e5b811bbdffb0457.json"
-    },
-    {
-      "id": "lovato-order-d7118a46cedfd1fe9c03b9eb",
-      "name": "11G376 — G376 {@ 11G376",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d7118a46cedfd1fe9c03b9eb",
-      "recordPath": "equipment/lovato-order-d7118a46cedfd1fe9c03b9eb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d7118a46cedfd1fe9c03b9eb.json"
-    },
-    {
-      "id": "lovato-order-acd57b5fc69b513e271d4fb5",
-      "name": "RFX3804 — Adapter for independend mounting for RF...38",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-acd57b5fc69b513e271d4fb5",
-      "recordPath": "equipment/lovato-order-acd57b5fc69b513e271d4fb5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-acd57b5fc69b513e271d4fb5.json"
-    },
-    {
-      "id": "lovato-order-646e974a4049303416feba76",
-      "name": "11G270 — Adapter for independend mounting for RF...95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-646e974a4049303416feba76",
-      "recordPath": "equipment/lovato-order-646e974a4049303416feba76.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-646e974a4049303416feba76.json"
-    },
-    {
-      "id": "lovato-order-94a07ef16ced0d777a0649fe",
-      "name": "11G22824 — Electrical reset 24VAC 50/60Hz for RF...9 - RF...95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-94a07ef16ced0d777a0649fe",
-      "recordPath": "equipment/lovato-order-94a07ef16ced0d777a0649fe.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-94a07ef16ced0d777a0649fe.json"
-    },
-    {
-      "id": "lovato-order-e678e78f628c4d27f991a658",
-      "name": "11G22848 — Electrical reset 48VAC 50/60Hz for RF...9- RF...95",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e678e78f628c4d27f991a658",
-      "recordPath": "equipment/lovato-order-e678e78f628c4d27f991a658.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e678e78f628c4d27f991a658.json"
-    },
-    {
-      "id": "lovato-order-3c8f4fd03660d12a85c0487b",
-      "name": "11G228110 — ",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3c8f4fd03660d12a85c0487b",
-      "recordPath": "equipment/lovato-order-3c8f4fd03660d12a85c0487b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3c8f4fd03660d12a85c0487b.json"
-    },
-    {
-      "id": "lovato-order-5e1f72a95643c147afdd3de7",
-      "name": "11G228220 — ",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5e1f72a95643c147afdd3de7",
-      "recordPath": "equipment/lovato-order-5e1f72a95643c147afdd3de7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5e1f72a95643c147afdd3de7.json"
-    },
-    {
-      "id": "lovato-order-0f53d52c513521b1ff83da4e",
-      "name": "11G228380 — ",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0f53d52c513521b1ff83da4e",
-      "recordPath": "equipment/lovato-order-0f53d52c513521b1ff83da4e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0f53d52c513521b1ff83da4e.json"
-    },
-    {
-      "id": "lovato-order-8da93f68ccb37b6b5153fd4f",
-      "name": "31DRPT220 — DRPT",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8da93f68ccb37b6b5153fd4f",
-      "recordPath": "equipment/lovato-order-8da93f68ccb37b6b5153fd4f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8da93f68ccb37b6b5153fd4f.json"
-    },
-    {
-      "id": "lovato-order-564ea590523d05eed39c0448",
-      "name": "31RX10 — Multiplier x10",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-564ea590523d05eed39c0448",
-      "recordPath": "equipment/lovato-order-564ea590523d05eed39c0448.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-564ea590523d05eed39c0448.json"
-    },
-    {
-      "id": "lovato-order-01b08ce6536d7017cdb32e65",
-      "name": "DCRM2 — DCRM",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-01b08ce6536d7017cdb32e65",
-      "recordPath": "equipment/lovato-order-01b08ce6536d7017cdb32e65.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-01b08ce6536d7017cdb32e65.json"
-    },
-    {
-      "id": "lovato-order-42a1cee4c084f48955bb475c",
-      "name": "DCRL3 — DCRL3",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-42a1cee4c084f48955bb475c",
-      "recordPath": "equipment/lovato-order-42a1cee4c084f48955bb475c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-42a1cee4c084f48955bb475c.json"
-    },
-    {
-      "id": "lovato-order-33838e6a6646087e5cf97800",
-      "name": "DCRL5 — DCRL5",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-33838e6a6646087e5cf97800",
-      "recordPath": "equipment/lovato-order-33838e6a6646087e5cf97800.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-33838e6a6646087e5cf97800.json"
-    },
-    {
-      "id": "lovato-order-9f2a00edae82d2a8d87792d3",
-      "name": "DCRL8 — DCRL8",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9f2a00edae82d2a8d87792d3",
-      "recordPath": "equipment/lovato-order-9f2a00edae82d2a8d87792d3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9f2a00edae82d2a8d87792d3.json"
-    },
-    {
-      "id": "lovato-order-dc7a2f31ed8de80b8f2ac6cd",
-      "name": "DCRK3 — DCRK",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-dc7a2f31ed8de80b8f2ac6cd",
-      "recordPath": "equipment/lovato-order-dc7a2f31ed8de80b8f2ac6cd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-dc7a2f31ed8de80b8f2ac6cd.json"
-    },
-    {
-      "id": "lovato-order-9dcabcc55d562c2e64aa6656",
-      "name": "DCRK5 — DCRK",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9dcabcc55d562c2e64aa6656",
-      "recordPath": "equipment/lovato-order-9dcabcc55d562c2e64aa6656.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9dcabcc55d562c2e64aa6656.json"
-    },
-    {
-      "id": "lovato-order-9483193deeee76c3b4bc8ae5",
-      "name": "DCRK7 — DCRK",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9483193deeee76c3b4bc8ae5",
-      "recordPath": "equipment/lovato-order-9483193deeee76c3b4bc8ae5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9483193deeee76c3b4bc8ae5.json"
+      "id": "eaton-article-015189",
+      "name": "T0-5-8486/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 10, Maintained, 0-2, Design: 8486",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015189",
+      "recordPath": "equipment/eaton-article-015189.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015189.json"
     },
     {
       "id": "lovato-order-f4013999ea824d251ee860a6",
@@ -1841,6 +26,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f4013999ea824d251ee860a6.json"
     },
     {
+      "id": "eaton-article-014755",
+      "name": "T0-5-8248/EZ — Step switch, 20 A, Center mounting, 5 contact unit(s), Contacts: 10, Maintained, 0-10, Design: 8248",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014755",
+      "recordPath": "equipment/eaton-article-014755.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014755.json"
+    },
+    {
       "id": "lovato-order-699e340e4585f4aa5c459617",
       "name": "DCRK12 — DCRK",
       "manufacturer": "LOVATO Electric",
@@ -1850,6 +46,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-699e340e4585f4aa5c459617",
       "recordPath": "equipment/lovato-order-699e340e4585f4aa5c459617.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-699e340e4585f4aa5c459617.json"
+    },
+    {
+      "id": "eaton-article-014215",
+      "name": "T0-5-15250/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 9, Maintained, 1-9, Design: 15250",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014215",
+      "recordPath": "equipment/eaton-article-014215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014215.json"
     },
     {
       "id": "lovato-order-a12c372c57dbf88d8e146876",
@@ -1863,6 +70,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a12c372c57dbf88d8e146876.json"
     },
     {
+      "id": "eaton-article-015333",
+      "name": "T0-6-15057/E — Step switch, 20 A, Flush mounting, 6 contact unit(s), Contacts: 12, Maintained, 1-4, Design: 15057",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015333",
+      "recordPath": "equipment/eaton-article-015333.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015333.json"
+    },
+    {
       "id": "lovato-order-b4f0f7ce838ce6e9ec7fe7bb",
       "name": "DCRJ12 — DCRJ",
       "manufacturer": "LOVATO Electric",
@@ -1872,6 +90,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b4f0f7ce838ce6e9ec7fe7bb",
       "recordPath": "equipment/lovato-order-b4f0f7ce838ce6e9ec7fe7bb.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b4f0f7ce838ce6e9ec7fe7bb.json"
+    },
+    {
+      "id": "eaton-article-014635",
+      "name": "T0-5-33/E — Multi-speed switch, 20 A, flush mounting, 5 contact units, Contacts: 9, 60 °, maintained, 0 (Off) position, 2-0-1, Design no. 33",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014635",
+      "recordPath": "equipment/eaton-article-014635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014635.json"
     },
     {
       "id": "lovato-order-88bf3d4b12b3725b2e37a520",
@@ -1885,6 +114,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-88bf3d4b12b3725b2e37a520.json"
     },
     {
+      "id": "eaton-article-014542",
+      "name": "T0-5-15899/EZ — Star-delta switch, 20 A, center mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, 0-Y-D, Design no. 15899",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014542",
+      "recordPath": "equipment/eaton-article-014542.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014542.json"
+    },
+    {
       "id": "lovato-order-e7fbad997769e967a5f0feca",
       "name": "DCTM3400030 — Thyristor modules",
       "manufacturer": "LOVATO Electric",
@@ -1894,6 +134,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e7fbad997769e967a5f0feca",
       "recordPath": "equipment/lovato-order-e7fbad997769e967a5f0feca.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e7fbad997769e967a5f0feca.json"
+    },
+    {
+      "id": "eaton-article-014626",
+      "name": "T0-5-31/IVS — Multi-speed switch, 20 A, service distr. board mounting, 5 contact units, Contacts: 9, 60 °, maintained, 0 (Off) position, 0-1-2, Design no. 31",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014626",
+      "recordPath": "equipment/eaton-article-014626.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014626.json"
     },
     {
       "id": "lovato-order-105047e3657ad1c83762be2c",
@@ -1907,6 +159,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-105047e3657ad1c83762be2c.json"
     },
     {
+      "id": "eaton-article-015137",
+      "name": "TM-1-8210/EZ — Changeoverswitches, TM, 10 A, centre mounting, 1 contact unit(s), Contacts: 2, 60 °, maintained, With 0 (Off) position, 1-0-2, Design number 8210",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015137",
+      "recordPath": "equipment/eaton-article-015137.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015137.json"
+    },
+    {
       "id": "lovato-order-a88f0bb3438063b36f58257a",
       "name": "DCTM3400100 — Thyristor modules",
       "manufacturer": "LOVATO Electric",
@@ -1916,6 +180,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a88f0bb3438063b36f58257a",
       "recordPath": "equipment/lovato-order-a88f0bb3438063b36f58257a.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a88f0bb3438063b36f58257a.json"
+    },
+    {
+      "id": "eaton-article-015112",
+      "name": "T0-3-8228/E — Reversing switch, 20 A, flush mounting, 3 contact units, Contacts: 5, 45 °, momentary, 0 (Off) position, spring-return to 0, 1>0<2, Design no. 8228",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015112",
+      "recordPath": "equipment/eaton-article-015112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015112.json"
     },
     {
       "id": "lovato-order-174fd50b09fe725e6a1382ab",
@@ -1929,6 +205,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-174fd50b09fe725e6a1382ab.json"
     },
     {
+      "id": "eaton-article-015348",
+      "name": "T0-6-15105/E — Reversing multi-speed switch, 20 A, flush mounting, 6 contact units, Contacts: 12, 45 °, maintained, 0 (Off) position, 2-0-1-0-1-0-2, Design no. 15105",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015348",
+      "recordPath": "equipment/eaton-article-015348.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015348.json"
+    },
+    {
       "id": "lovato-order-8fcd19b80486957a4cd52baa",
       "name": "31PA96X96 — Protective cover, IP54 (96x96mm) for DMK2..., DMK3..., DMK 40, ADX TAST, DCRK 5, DCRK 7, ATL 10",
       "manufacturer": "LOVATO Electric",
@@ -1938,6 +225,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8fcd19b80486957a4cd52baa",
       "recordPath": "equipment/lovato-order-8fcd19b80486957a4cd52baa.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8fcd19b80486957a4cd52baa.json"
+    },
+    {
+      "id": "eaton-article-015279",
+      "name": "T0-5-89/E — Changeover switch, 20 A, flush mounting, 5 contact units, Contacts: 9, 60 °, maintained, 0 (Off) position, 2-0-1, Design no. 89",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015279",
+      "recordPath": "equipment/eaton-article-015279.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015279.json"
     },
     {
       "id": "lovato-order-a153745bf2b1d36167df0c8d",
@@ -1951,6 +249,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a153745bf2b1d36167df0c8d.json"
     },
     {
+      "id": "eaton-article-015343",
+      "name": "T0-6-15083/E — Star-delta switch, 20 A, flush mounting, 6 contact units, Contacts: 11, 60 °, maintained, 0 (Off) position, 0-Y-1-D, Design number 15083",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015343",
+      "recordPath": "equipment/eaton-article-015343.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015343.json"
+    },
+    {
       "id": "lovato-order-a29065e351520e030bbc6283",
       "name": "GAX41063SA — ",
       "manufacturer": "LOVATO Electric",
@@ -1960,6 +269,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a29065e351520e030bbc6283",
       "recordPath": "equipment/lovato-order-a29065e351520e030bbc6283.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a29065e351520e030bbc6283.json"
+    },
+    {
+      "id": "eaton-article-014541",
+      "name": "T0-5-15899/E — Star-delta switch, 20 A, flush mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, 0-Y-D, Design no. 15899",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014541",
+      "recordPath": "equipment/eaton-article-014541.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014541.json"
     },
     {
       "id": "lovato-order-226f2e782abf4854544749c0",
@@ -1984,6 +304,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5e0ae5a4b08c4c6eba68999b.json"
     },
     {
+      "id": "eaton-article-015118",
+      "name": "T0-3-8222/EZ — Changeover switch, 20 A, center mounting, 3 contact units, Contacts: 6, 90 °, maintained, 1-2, Design number 8222",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015118",
+      "recordPath": "equipment/eaton-article-015118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015118.json"
+    },
+    {
       "id": "lovato-order-81404f8f7994e2d0d8f61b7e",
       "name": "GAX41125C — ",
       "manufacturer": "LOVATO Electric",
@@ -1993,6 +324,98 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-81404f8f7994e2d0d8f61b7e",
       "recordPath": "equipment/lovato-order-81404f8f7994e2d0d8f61b7e.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-81404f8f7994e2d0d8f61b7e.json"
+    },
+    {
+      "id": "eaton-article-015036",
+      "name": "T0-5-8361/E — Changeover switch, 20 A, flush mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, 1-0-2, Design number 8361",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015036",
+      "recordPath": "equipment/eaton-article-015036.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015036.json"
+    },
+    {
+      "id": "eaton-article-014612",
+      "name": "T0-5-29/EZ — Multi-speed switches, T0, 20 A, centre mounting, 5 contact unit(s), Contacts: 10, 60 °, maintained, With 0 (Off) position, 0-1-2, SOND 28, Design number 29",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014612",
+      "recordPath": "equipment/eaton-article-014612.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014612.json"
+    },
+    {
+      "id": "eaton-article-014155",
+      "name": "T0-5-15178/E — Voltage current measuring switch, T0, 20 A, flush mounting, 5 contact unit(s), Contacts: 10, 90 °, maintained, With 0 (Off) position, 0-1-2-3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014155",
+      "recordPath": "equipment/eaton-article-014155.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014155.json"
+    },
+    {
+      "id": "eaton-article-014844",
+      "name": "P1-25/Z/2HI11 — On-Off switch, P1, 25 A, rear mounting, 3 pole, 2 N/O, 2 N/C, STOP function, with black thumb grip and front plate",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014844",
+      "recordPath": "equipment/eaton-article-014844.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014844.json"
+    },
+    {
+      "id": "eaton-article-014536",
+      "name": "P1-32/EA/SVB-SW/2HI11 — Main switch, P1, 32 A, flush mounting, 3 pole, 2 N/O, 2 N/C, STOP function, With black rotary handle and locking ring",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014536",
+      "recordPath": "equipment/eaton-article-014536.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014536.json"
+    },
+    {
+      "id": "eaton-article-015148",
+      "name": "P1-32/Z/N — On-Off switch, P1, 32 A, rear mounting, 3 pole + N, with black thumb grip and front plate",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015148",
+      "recordPath": "equipment/eaton-article-015148.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015148.json"
+    },
+    {
+      "id": "se-article-tpscon40",
+      "name": "TPSCON40 — spreaders with interphase barriers, TransferPacT, accessories for Frame 630A, 3P, set of 3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-tpscon40",
+      "recordPath": "equipment/se-article-tpscon40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-tpscon40.json"
+    },
+    {
+      "id": "eaton-article-014106",
+      "name": "T0-5-15017/EZ — Step switch, 20 A, Center mounting, 5 contact unit(s), Contacts: 9, Maintained, 1-3, Design: 15017",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014106",
+      "recordPath": "equipment/eaton-article-014106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014106.json"
     },
     {
       "id": "lovato-order-fb1b985c6460ba682d792011",
@@ -2006,6 +429,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fb1b985c6460ba682d792011.json"
     },
     {
+      "id": "eaton-article-014142",
+      "name": "T0-5-15144/IVS — Step switch, 20 A, Service distribution board mounting, 5 contact unit(s), Contacts: 9, Maintained, 0-3, Design: 15144",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014142",
+      "recordPath": "equipment/eaton-article-014142.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014142.json"
+    },
+    {
       "id": "lovato-order-093eec3760719edd57f95ed8",
       "name": "GAX1110EA — GAX11 10EA 1NOO {@ ROZ_041 @} GA016A-GA040A",
       "manufacturer": "LOVATO Electric",
@@ -2015,6 +450,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-093eec3760719edd57f95ed8",
       "recordPath": "equipment/lovato-order-093eec3760719edd57f95ed8.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-093eec3760719edd57f95ed8.json"
+    },
+    {
+      "id": "eaton-article-014221",
+      "name": "T0-5-15251/EZ — Step switch, 20 A, Center mounting, 5 contact unit(s), Contacts: 10, Maintained, 1-10, Design: 15251",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014221",
+      "recordPath": "equipment/eaton-article-014221.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014221.json"
     },
     {
       "id": "lovato-order-2ef745d92e7c9b4ea3c9d1cf",
@@ -2028,6 +474,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2ef745d92e7c9b4ea3c9d1cf.json"
     },
     {
+      "id": "eaton-article-014785",
+      "name": "T0-5-8252/EZ — Step switch, 20 A, Center mounting, 5 contact unit(s), Contacts: 10, Maintained, 1-5, Design: 8252",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014785",
+      "recordPath": "equipment/eaton-article-014785.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014785.json"
+    },
+    {
       "id": "lovato-order-d75e04f2e85a6833c5d4436c",
       "name": "GAX31A — ",
       "manufacturer": "LOVATO Electric",
@@ -2037,6 +494,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d75e04f2e85a6833c5d4436c",
       "recordPath": "equipment/lovato-order-d75e04f2e85a6833c5d4436c.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d75e04f2e85a6833c5d4436c.json"
+    },
+    {
+      "id": "eaton-article-014593",
+      "name": "T0-5-15902/E — Changeover switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 9, Maintained, 0-Auto-Hand 1-Hand 2, Design: 15902",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014593",
+      "recordPath": "equipment/eaton-article-014593.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014593.json"
     },
     {
       "id": "lovato-order-36f0daedd66e8fbf56f14e40",
@@ -2050,6 +518,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-36f0daedd66e8fbf56f14e40.json"
     },
     {
+      "id": "eaton-article-014147",
+      "name": "T0-5-15150/IVS — Step switch, 20 A, Service distribution board mounting, 5 contact unit(s), Contacts: 9, Maintained, 1-3, Design: 15150",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014147",
+      "recordPath": "equipment/eaton-article-014147.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014147.json"
+    },
+    {
       "id": "lovato-order-004e896cae8a0e2b3d1bec3f",
       "name": "GAX31C — ",
       "manufacturer": "LOVATO Electric",
@@ -2059,6 +539,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-004e896cae8a0e2b3d1bec3f",
       "recordPath": "equipment/lovato-order-004e896cae8a0e2b3d1bec3f.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-004e896cae8a0e2b3d1bec3f.json"
+    },
+    {
+      "id": "eaton-article-015226",
+      "name": "TM-1-8240/EZ — Step switch, 10 A, Center mounting, 1 contact unit(s), Contacts: 2, Maintained, 0-1-2, Design: 8240",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015226",
+      "recordPath": "equipment/eaton-article-015226.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015226.json"
     },
     {
       "id": "lovato-order-0f10c83ba867e27272550d71",
@@ -2072,6 +564,50 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0f10c83ba867e27272550d71.json"
     },
     {
+      "id": "eaton-article-014781",
+      "name": "T0-5-8252/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 10, Maintained, 1-5, Design: 8252",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014781",
+      "recordPath": "equipment/eaton-article-014781.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014781.json"
+    },
+    {
+      "id": "eaton-article-014225",
+      "name": "T0-5-15270/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 9, Maintained, 1-3, Design: 15270",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014225",
+      "recordPath": "equipment/eaton-article-014225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014225.json"
+    },
+    {
+      "id": "eaton-article-014687",
+      "name": "T0-5-8236/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 9, Maintained, 1-9, Design: 8236",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014687",
+      "recordPath": "equipment/eaton-article-014687.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014687.json"
+    },
+    {
+      "id": "eaton-article-014100",
+      "name": "T0-5-15012/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 10, Maintained, 1-5, Design: 15012",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014100",
+      "recordPath": "equipment/eaton-article-014100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014100.json"
+    },
+    {
       "id": "lovato-order-4393505bed278862ffa0f8ef",
       "name": "GAX66 — GAX66 {@ ROZ_046 @} {@ ROZ_041 @} GA...A {@ ROZ_045 @} GA...D",
       "manufacturer": "LOVATO Electric",
@@ -2081,6 +617,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4393505bed278862ffa0f8ef",
       "recordPath": "equipment/lovato-order-4393505bed278862ffa0f8ef.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4393505bed278862ffa0f8ef.json"
+    },
+    {
+      "id": "eaton-article-015127",
+      "name": "T0-3-15453/E — Changeover switch, 20 A, Flush mounting, 3 contact unit(s), Contacts: 6, Maintained, HAND-AUTO, Design: 15453",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015127",
+      "recordPath": "equipment/eaton-article-015127.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015127.json"
     },
     {
       "id": "lovato-order-ef2cfe8b02358b600eea2433",
@@ -2094,6 +642,39 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ef2cfe8b02358b600eea2433.json"
     },
     {
+      "id": "eaton-article-015285",
+      "name": "T0-6-103/E — Multi-speed switch, 20 A, flush mounting, 6 contact units, Contacts: 11, 60 °, maintained, 0 (Off) position, 0-Y-D-2, Design number 103",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015285",
+      "recordPath": "equipment/eaton-article-015285.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015285.json"
+    },
+    {
+      "id": "eaton-article-014557",
+      "name": "T0-5-15900/E — Star-delta switch, 20 A, flush mounting, 5 contact units, Contacts: 9, 60 °, maintained, 0 (Off) position, 0-1-2, Design number 15900",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014557",
+      "recordPath": "equipment/eaton-article-014557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014557.json"
+    },
+    {
+      "id": "eaton-article-014611",
+      "name": "T0-5-29/E — Multi-speed switch, 20 A, flush mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, 0-1-2, Design no. 29",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014611",
+      "recordPath": "equipment/eaton-article-014611.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014611.json"
+    },
+    {
       "id": "lovato-order-e642f359b6dac273d59f6fd1",
       "name": "GAX66B — GAX66 B {@ ROZ_046 @} {@ ROZ_041 @} GA...A, GA...C {@ ROZ_045 @} GA...D",
       "manufacturer": "LOVATO Electric",
@@ -2103,6 +684,40 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e642f359b6dac273d59f6fd1",
       "recordPath": "equipment/lovato-order-e642f359b6dac273d59f6fd1.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e642f359b6dac273d59f6fd1.json"
+    },
+    {
+      "id": "eaton-article-014156",
+      "name": "T0-5-15178/EZ — Voltage current measuring switch, 20 A, center mounting, 5 contact units, Contacts: 10, 90 °, maintained, 0 (Off) position, 0-1-2-3, Design no. 15178",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014156",
+      "recordPath": "equipment/eaton-article-014156.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014156.json"
+    },
+    {
+      "id": "eaton-article-014374",
+      "name": "T3-1-102/EA/SVB — Main switch, T3, 32 A, flush mounting, 1 contact unit(s), 2 pole, Emergency switching off, red rotary handle, yellow locking ring",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014374",
+      "recordPath": "equipment/eaton-article-014374.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014374.json"
+    },
+    {
+      "id": "eaton-article-015297",
+      "name": "T0-6-126/E — Star-delta switch, 20 A, flush mounting, 6 contact units, Contacts: 11, 60 °, maintained, 0 (Off) position, 0-Y-D, Design no. 126",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015297",
+      "recordPath": "equipment/eaton-article-015297.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015297.json"
     },
     {
       "id": "lovato-order-8a148dae4b7f92d4b72eef00",
@@ -2116,6 +731,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8a148dae4b7f92d4b72eef00.json"
     },
     {
+      "id": "eaton-article-014110",
+      "name": "T0-5-15032/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 10, Maintained, 0-5, Design: 15032",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014110",
+      "recordPath": "equipment/eaton-article-014110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014110.json"
+    },
+    {
       "id": "lovato-order-dbd90ed46de7629666517075",
       "name": "GAX5001 — ",
       "manufacturer": "LOVATO Electric",
@@ -2125,6 +751,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-dbd90ed46de7629666517075",
       "recordPath": "equipment/lovato-order-dbd90ed46de7629666517075.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-dbd90ed46de7629666517075.json"
+    },
+    {
+      "id": "eaton-article-014211",
+      "name": "T0-5-15248/EZ — Step switch, 20 A, Center mounting, 5 contact unit(s), Contacts: 10, Maintained, 0-10, Design: 15248",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014211",
+      "recordPath": "equipment/eaton-article-014211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014211.json"
     },
     {
       "id": "lovato-order-8e8e234ef50044085a592205",
@@ -2138,6 +775,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8e8e234ef50044085a592205.json"
     },
     {
+      "id": "eaton-article-014130",
+      "name": "T0-5-15133/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 10, Maintained, 0-5, Design: 15133",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014130",
+      "recordPath": "equipment/eaton-article-014130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014130.json"
+    },
+    {
       "id": "lovato-order-dae196c346f594a45ad1a0a8",
       "name": "GAX6001 — ",
       "manufacturer": "LOVATO Electric",
@@ -2147,6 +795,41 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-dae196c346f594a45ad1a0a8",
       "recordPath": "equipment/lovato-order-dae196c346f594a45ad1a0a8.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-dae196c346f594a45ad1a0a8.json"
+    },
+    {
+      "id": "eaton-article-014205",
+      "name": "T0-5-15247/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 9, Maintained, 0-9, Design: 15247",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014205",
+      "recordPath": "equipment/eaton-article-014205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014205.json"
+    },
+    {
+      "id": "se-article-tpsoth73",
+      "name": "TPSOTH73 — installation accessory, TransferPacT, kit for TA1A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-tpsoth73",
+      "recordPath": "equipment/se-article-tpsoth73.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-tpsoth73.json"
+    },
+    {
+      "id": "eaton-article-015145",
+      "name": "P1-32/V/SVB/HI11 — Main switch, P1, 32 A, rear mounting, 3 pole, 1 N/O, 1 N/C, Emergency switching off, red rotary handle, yellow locking ring",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015145",
+      "recordPath": "equipment/eaton-article-015145.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015145.json"
     },
     {
       "id": "lovato-order-ed22d041e1613acc13bda149",
@@ -2160,6 +843,448 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ed22d041e1613acc13bda149.json"
     },
     {
+      "id": "eaton-article-015144",
+      "name": "P3-63/V/SVB/N — Main switch, P3, 63 A, rear mounting, 3 pole + N, Emergency switching off, red rotary handle, yellow locking ring, Lockable in 0 (Off) position",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015144",
+      "recordPath": "equipment/eaton-article-015144.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015144.json"
+    },
+    {
+      "id": "eaton-article-014949",
+      "name": "T0-5-8315/IVS — Step switch, 20 A, service distr. board mounting, 5 contact units, Contacts: 9, 45 °, maintained, 0 (Off) position, 0-3, Design no. 8315",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014949",
+      "recordPath": "equipment/eaton-article-014949.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014949.json"
+    },
+    {
+      "id": "eaton-article-014151",
+      "name": "T0-5-15172/EZ — Voltage current measuring switch, 20 A, center mounting, 5 contact units, Contacts: 10, 90 °, maintained, L1/L2- L2/L3 -L3/L1, Design no. 15172",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014151",
+      "recordPath": "equipment/eaton-article-014151.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014151.json"
+    },
+    {
+      "id": "eaton-article-014465",
+      "name": "P3-63/V/SVB/2HI11 — Main switch, P3, 63 A, rear mounting, 3 pole, 2 N/O, 2 N/C, Emergency switching off function, With red rotary handle and yellow locking ring",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014465",
+      "recordPath": "equipment/eaton-article-014465.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014465.json"
+    },
+    {
+      "id": "eaton-article-014976",
+      "name": "T0-5-8346/E — On-Off switch, T0, 20 A, flush mounting, 5 contact unit(s), 10-pole, with black thumb grip and front plate",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014976",
+      "recordPath": "equipment/eaton-article-014976.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014976.json"
+    },
+    {
+      "id": "eaton-article-014979",
+      "name": "T0-5-8346/IVS — On-Off switch, T0, 20 A, service distribution board mounting, 5 contact unit(s), 10-pole, with black thumb grip and front plate",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014979",
+      "recordPath": "equipment/eaton-article-014979.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014979.json"
+    },
+    {
+      "id": "eaton-article-014978",
+      "name": "T0-5-8346/EZ — On-Off switch, T0, 20 A, centre mounting, 5 contact unit(s), 10-pole, with black thumb grip and front plate",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014978",
+      "recordPath": "equipment/eaton-article-014978.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014978.json"
+    },
+    {
+      "id": "eaton-article-014220",
+      "name": "T0-5-15251/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 10, Maintained, 1-10, Design: 15251",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014220",
+      "recordPath": "equipment/eaton-article-014220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014220.json"
+    },
+    {
+      "id": "eaton-article-014185",
+      "name": "T0-5-15224/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 9, Maintained, 0-9, Design: 15224",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014185",
+      "recordPath": "equipment/eaton-article-014185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014185.json"
+    },
+    {
+      "id": "eaton-article-014140",
+      "name": "T0-5-15144/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 9, Maintained, 0-3, Design: 15144",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014140",
+      "recordPath": "equipment/eaton-article-014140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014140.json"
+    },
+    {
+      "id": "eaton-article-014789",
+      "name": "T0-5-8263/E — Step switch, 20 A, Flush mounting, 5 contact unit(s), Contacts: 10, Maintained, 0-5, Design: 8263",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014789",
+      "recordPath": "equipment/eaton-article-014789.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014789.json"
+    },
+    {
+      "id": "se-article-tpsiso31",
+      "name": "TPSISO31 — terminal shield,TransferPacT, insulation accessory, frame 160A, set of 3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-tpsiso31",
+      "recordPath": "equipment/se-article-tpsiso31.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-tpsiso31.json"
+    },
+    {
+      "id": "eaton-article-015314",
+      "name": "T0-6-15013/EZ — Step switch, 20 A, Center mounting, 6 contact unit(s), Contacts: 12, Maintained, 1-6, Design: 15013",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015314",
+      "recordPath": "equipment/eaton-article-015314.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015314.json"
+    },
+    {
+      "id": "eaton-article-014404",
+      "name": "T3-2-8241/E — Step switch, 32 A, Flush mounting, 2 contact unit(s), Contacts: 3, Maintained, 0-3, Design: 8241",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014404",
+      "recordPath": "equipment/eaton-article-014404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014404.json"
+    },
+    {
+      "id": "eaton-article-015123",
+      "name": "T0-2-8231/EZ — Step switch, 20 A, Center mounting, 2 contact unit(s), Contacts: 4, Maintained, 1-4, Design: 8231",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015123",
+      "recordPath": "equipment/eaton-article-015123.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015123.json"
+    },
+    {
+      "id": "eaton-article-014146",
+      "name": "T0-5-15150/EZ — Step switch, 20 A, Center mounting, 5 contact unit(s), Contacts: 9, Maintained, 1-3, Design: 15150",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014146",
+      "recordPath": "equipment/eaton-article-014146.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014146.json"
+    },
+    {
+      "id": "eaton-article-015124",
+      "name": "T0-6-8271/E — Step switch, 20 A, Flush mounting, 6 contact unit(s), Contacts: 12, Maintained, 1-4, Design: 8271",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015124",
+      "recordPath": "equipment/eaton-article-015124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015124.json"
+    },
+    {
+      "id": "eaton-article-014226",
+      "name": "T0-5-15270/EZ — Step switch, 20 A, Center mounting, 5 contact unit(s), Contacts: 9, Maintained, 1-3, Design: 15270",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014226",
+      "recordPath": "equipment/eaton-article-014226.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014226.json"
+    },
+    {
+      "id": "eaton-article-015130",
+      "name": "T0-2-8177/E — Spring-return switch, 20 A, Flush mounting, 2 contact unit(s), Contacts: 4, Maintained/momentary, START>1-0-2<START, Design: 8177",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015130",
+      "recordPath": "equipment/eaton-article-015130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015130.json"
+    },
+    {
+      "id": "eaton-article-014150",
+      "name": "T0-5-15172/E — Voltage current measuring switch, 20 A, flush mounting, 5 contact units, Contacts: 10, 90 °, maintained, L1/L2- L2/L3 -L3/L1, Design no. 15172",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014150",
+      "recordPath": "equipment/eaton-article-014150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014150.json"
+    },
+    {
+      "id": "eaton-article-014160",
+      "name": "T0-5-15203/E — Multi-speed switch, 20 A, flush mounting, 5 contact units, Contacts: 9, 90 °, maintained, 1-2, Design number 15203",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014160",
+      "recordPath": "equipment/eaton-article-014160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014160.json"
+    },
+    {
+      "id": "eaton-article-014605",
+      "name": "T0-5-25/E — Star-delta switch, 20 A, flush mounting, 5 contact units, Contacts: 9, 60 °, maintained, 0 (Off) position, 0-Y-D, Design no. 25",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014605",
+      "recordPath": "equipment/eaton-article-014605.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014605.json"
+    },
+    {
+      "id": "eaton-article-014310",
+      "name": "T0-5-15892/E — Star-delta switch, 20 A, flush mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, spring-return, B>0-Y-D, Design no. 15892",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014310",
+      "recordPath": "equipment/eaton-article-014310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014310.json"
+    },
+    {
+      "id": "eaton-article-014641",
+      "name": "T0-5-71/E — Reversing multi-speed switch, 20 A, flush mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, 2-1-0-1-2, Design no. 71",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014641",
+      "recordPath": "equipment/eaton-article-014641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014641.json"
+    },
+    {
+      "id": "eaton-article-014466",
+      "name": "T0-5-15896/E — Reversing star-delta switch, 20 A, flush mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, D-Y-0-Y-D, Design no. 15896",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014466",
+      "recordPath": "equipment/eaton-article-014466.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014466.json"
+    },
+    {
+      "id": "se-article-dfcc1",
+      "name": "DFCC1 — Fuse carrier, TeSys DF, 1P, 30A, 600VAC, fuse class CC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-dfcc1",
+      "recordPath": "equipment/se-article-dfcc1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-dfcc1.json"
+    },
+    {
+      "id": "eaton-article-014091",
+      "name": "T0-5-124/IVS — Multi-speed switch, 20 A, service distr. board mounting, 5 contact units, Contacts: 9, 60 °, maintained, 0 (Off) position, 2-0-1, Design no. 124",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014091",
+      "recordPath": "equipment/eaton-article-014091.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014091.json"
+    },
+    {
+      "id": "eaton-article-015286",
+      "name": "T0-6-103/EZ — Multi-speed switch, 20 A, center mounting, 6 contact units, Contacts: 11, 60 °, maintained, 0 (Off) position, 0-Y-D-2, Design number 103",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015286",
+      "recordPath": "equipment/eaton-article-015286.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015286.json"
+    },
+    {
+      "id": "eaton-article-014377",
+      "name": "T3-3-15683/E — On-Off switch, T3, 32 A, flush mounting, 3 contact unit(s), 3 pole, 2 N/O, 1 N/C, with black thumb grip and front plate",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014377",
+      "recordPath": "equipment/eaton-article-014377.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014377.json"
+    },
+    {
+      "id": "eaton-article-014375",
+      "name": "T3-3-15680/EA/SVB-SW — Main switch, T3, 32 A, flush mounting, 3 contact unit(s), 3 pole + N, 1 N/O, 1 N/C, STOP function, black rotary handle and locking ring",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014375",
+      "recordPath": "equipment/eaton-article-014375.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014375.json"
+    },
+    {
+      "id": "eaton-article-015166",
+      "name": "TM-2-8211/EZ — Changeover switch, 10 A, center mounting, 2 contact units, Contacts: 4, 60 °, maintained, 0 (Off) position, 1-0-2, Design number 8211",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015166",
+      "recordPath": "equipment/eaton-article-015166.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015166.json"
+    },
+    {
+      "id": "eaton-article-015157",
+      "name": "T0-5-8444/E — Multi-speed switch, 20 A, flush mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, 0-1-2, Design no. 8444",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015157",
+      "recordPath": "equipment/eaton-article-015157.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015157.json"
+    },
+    {
+      "id": "eaton-article-015197",
+      "name": "TM-2-8221/EZ — Changeover switch, 10 A, center mounting, 2 contact units, Contacts: 4, 60 °, maintained, 1-2, Design number 8221",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015197",
+      "recordPath": "equipment/eaton-article-015197.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015197.json"
+    },
+    {
+      "id": "eaton-article-014952",
+      "name": "T0-5-8345/E — On-Off switch, T0, 20 A, flush mounting, 5 contact unit(s), 9-pole, with black thumb grip and front plate",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014952",
+      "recordPath": "equipment/eaton-article-014952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014952.json"
+    },
+    {
+      "id": "eaton-article-015147",
+      "name": "T0-1-102/IVS — On-Off switch, T0, 20 A, service distribution board mounting, 1 contact unit(s), 2 pole, with black thumb grip and front plate",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015147",
+      "recordPath": "equipment/eaton-article-015147.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015147.json"
+    },
+    {
+      "id": "eaton-article-015038",
+      "name": "T0-5-8361/IVS — Changeover switch, 20 A, service distr. board mounting, 5 contact units, Contacts: 10, 60 °, maintained, 0 (Off) position, 1-0-2, Design no. 8361",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015038",
+      "recordPath": "equipment/eaton-article-015038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015038.json"
+    },
+    {
+      "id": "eaton-article-014822",
+      "name": "P1-25/EA/SVB-SW/2HI11 — Main switch, P1, 25 A, flush mounting, 3 pole, 2 N/O, 2 N/C, STOP function, With black rotary handle and locking ring",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014822",
+      "recordPath": "equipment/eaton-article-014822.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014822.json"
+    },
+    {
+      "id": "eaton-article-014933",
+      "name": "T0-1-102/EZ/S — ON-OFF switches, T0, 20 A, center mounting, 2 pole, front plate, Key operated lock mechanism S-T0",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-014933",
+      "recordPath": "equipment/eaton-article-014933.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-014933.json"
+    },
+    {
+      "id": "eaton-article-015073",
+      "name": "TM-1-8291/EZ — ON-OFF switches, TM, 10 A, centre mounting, 1 contact unit(s), Contacts: 2, 90 °, maintained, With 0 (Off) position, 0-1, Design number 8291",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015073",
+      "recordPath": "equipment/eaton-article-015073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015073.json"
+    },
+    {
       "id": "lovato-order-00a876e615647e7c4d909915",
       "name": "GAZ1 — ",
       "manufacturer": "LOVATO Electric",
@@ -2169,6 +1294,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-00a876e615647e7c4d909915",
       "recordPath": "equipment/lovato-order-00a876e615647e7c4d909915.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-00a876e615647e7c4d909915.json"
+    },
+    {
+      "id": "eaton-article-015096",
+      "name": "TM-2-8292/EZ — ON-OFF switches, TM, 10 A, centre mounting, 2 contact unit(s), Contacts: 3, 90 °, maintained, With 0 (Off) position, 0-1, Design number 8292",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-015096",
+      "recordPath": "equipment/eaton-article-015096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-015096.json"
     },
     {
       "id": "lovato-order-a1ea2a6411117700c7d7359f",
@@ -2325,6 +1461,42 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-80ebc47811e23f2c6857a97e.json"
     },
     {
+      "id": "abb-ts3-3p-adapter-for-mns-system-2000-7b8a777e0a",
+      "name": "Ts3 3p Adapter for MNS system 2000",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SDH000637R0128",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-ts3-3p-adapter-for-mns-system-2000-7b8a777e0a",
+      "recordPath": "equipment/abb-ts3-3p-adapter-for-mns-system-2000-7b8a777e0a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-ts3-3p-adapter-for-mns-system-2000-7b8a777e0a.json"
+    },
+    {
+      "id": "abb-ts3-4padapter-for-mns-system-cf793adba0",
+      "name": "Ts3 4pAdapter for MNS system",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SDH000637R0129",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-ts3-4padapter-for-mns-system-cf793adba0",
+      "recordPath": "equipment/abb-ts3-4padapter-for-mns-system-cf793adba0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-ts3-4padapter-for-mns-system-cf793adba0.json"
+    },
+    {
+      "id": "se-article-tpscon53",
+      "name": "TPSCON53 — aluminium cable connectors, TransferPacT, for 1 cable 35 to 300 mm², Frame 630 A, 3P, set of 3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-tpscon53",
+      "recordPath": "equipment/se-article-tpscon53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-tpscon53.json"
+    },
+    {
       "id": "lovato-order-2df74e7a872e13be84399940",
       "name": "GEX1011 — Auxiliary contacts, 1NO+1NC (without GE0160 N-NT4-E-ET4, GE0200 E-ET4)",
       "manufacturer": "LOVATO Electric",
@@ -2479,6 +1651,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c17f69c0f1ac15ede73c0d3c.json"
     },
     {
+      "id": "eaton-article-266846",
+      "name": "NZM4-XKSA — Cover, 3p, for screw connection, size 4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266846",
+      "recordPath": "equipment/eaton-article-266846.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266846.json"
+    },
+    {
       "id": "lovato-order-bad2f75be5f18ae14c0065ab",
       "name": "GEX65D — Direct control handle, padlockable, IP65, black",
       "manufacturer": "LOVATO Electric",
@@ -2488,6 +1672,21 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bad2f75be5f18ae14c0065ab",
       "recordPath": "equipment/lovato-order-bad2f75be5f18ae14c0065ab.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bad2f75be5f18ae14c0065ab.json"
+    },
+    {
+      "id": "eaton-article-266808",
+      "name": "NZM3-XIPA — Protection against contact with a finger, IP2X, 3p, size 3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP",
+        "3MF",
+        "IGES",
+        "STL"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266808",
+      "recordPath": "equipment/eaton-article-266808.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266808.json"
     },
     {
       "id": "lovato-order-50238283b60961410c3408b1",
@@ -2501,6 +1700,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-50238283b60961410c3408b1.json"
     },
     {
+      "id": "eaton-article-266773",
+      "name": "NZM2-XIPK — Protection against contact with a finger, IP2X, 3p, size 2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266773",
+      "recordPath": "equipment/eaton-article-266773.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266773.json"
+    },
+    {
       "id": "lovato-order-aa5bdbb3f8cb02d54c631b52",
       "name": "GEX67ND — Direct control handle, padlockable, IP65, black",
       "manufacturer": "LOVATO Electric",
@@ -2510,6 +1721,21 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-aa5bdbb3f8cb02d54c631b52",
       "recordPath": "equipment/lovato-order-aa5bdbb3f8cb02d54c631b52.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-aa5bdbb3f8cb02d54c631b52.json"
+    },
+    {
+      "id": "eaton-article-266777",
+      "name": "NZM2-XIPA — Protection against contact with a finger, IP2X, 3p, size 2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP",
+        "3MF",
+        "IGES",
+        "STL"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266777",
+      "recordPath": "equipment/eaton-article-266777.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266777.json"
     },
     {
       "id": "lovato-order-f6f50ba0ffe1509eab164bf7",
@@ -2532,6 +1758,54 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d8fd241b0010464f1f166487",
       "recordPath": "equipment/lovato-order-d8fd241b0010464f1f166487.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d8fd241b0010464f1f166487.json"
+    },
+    {
+      "id": "eaton-article-266805",
+      "name": "NZM3-4-XIPK — Protection against contact with a finger, IP2X, 4p, size 3/4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266805",
+      "recordPath": "equipment/eaton-article-266805.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266805.json"
+    },
+    {
+      "id": "se-article-tr63d4r4004tpe",
+      "name": "TR63D4R4004TPE — TransferPacT Remote, 400A, 400V, 4P, Remote, frame 630A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-tr63d4r4004tpe",
+      "recordPath": "equipment/se-article-tr63d4r4004tpe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-tr63d4r4004tpe.json"
+    },
+    {
+      "id": "eaton-article-266794",
+      "name": "+NZM3-4-XKRU — Connection, on rear, bottom 4p, size 3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266794",
+      "recordPath": "equipment/eaton-article-266794.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266794.json"
+    },
+    {
+      "id": "eaton-article-266804",
+      "name": "NZM3-XIPK — Protection against contact with a finger, IP2X, 3p, size 3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266804",
+      "recordPath": "equipment/eaton-article-266804.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266804.json"
     },
     {
       "id": "lovato-order-238ca1bfc1106da7a42253a9",
@@ -2622,6 +1896,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-28a51d11ea5588198775b726.json"
     },
     {
+      "id": "se-article-tpcdio14",
+      "name": "TPCDIO14 — function module, TransferPacT, fire protection, dry contact, passive, input signal",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-tpcdio14",
+      "recordPath": "equipment/se-article-tpcdio14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-tpcdio14.json"
+    },
+    {
       "id": "lovato-order-34f1aff3adc92c0aafa951dd",
       "name": "GMFL800C03 — Three-pole disconnect switches",
       "manufacturer": "LOVATO Electric",
@@ -2633,125 +1919,964 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-34f1aff3adc92c0aafa951dd.json"
     },
     {
-      "id": "lovato-order-be34da534a6e062453458ceb",
-      "name": "BFA00970024 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-cassette-1000mm-iges-4f5b3a4586",
+      "name": "XR Cassette 1000mm",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311151D0001",
       "formats": [
-        "DXF"
+        "IGS"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-be34da534a6e062453458ceb",
-      "recordPath": "equipment/lovato-order-be34da534a6e062453458ceb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-be34da534a6e062453458ceb.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-cassette-1000mm-iges-4f5b3a4586",
+      "recordPath": "equipment/abb-xr-cassette-1000mm-iges-4f5b3a4586.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-cassette-1000mm-iges-4f5b3a4586.json"
     },
     {
-      "id": "lovato-order-94afd219d9b429b1d4199678",
-      "name": "BFA00970048 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-cassette-1000mm-solid-works-1247f2e2c7",
+      "name": "XR Cassette 1000mm Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311229D0001",
       "formats": [
-        "DXF"
+        "SLDPRT"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-94afd219d9b429b1d4199678",
-      "recordPath": "equipment/lovato-order-94afd219d9b429b1d4199678.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-94afd219d9b429b1d4199678.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-cassette-1000mm-solid-works-1247f2e2c7",
+      "recordPath": "equipment/abb-xr-cassette-1000mm-solid-works-1247f2e2c7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-cassette-1000mm-solid-works-1247f2e2c7.json"
     },
     {
-      "id": "lovato-order-de922c3b20cdbce00eb783b1",
-      "name": "BFA00970110 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-cassette-1500mm-iges-06e41f8c65",
+      "name": "XR Cassette 1500mm",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311152D0001",
       "formats": [
-        "DXF"
+        "IGS"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-de922c3b20cdbce00eb783b1",
-      "recordPath": "equipment/lovato-order-de922c3b20cdbce00eb783b1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-de922c3b20cdbce00eb783b1.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-cassette-1500mm-iges-06e41f8c65",
+      "recordPath": "equipment/abb-xr-cassette-1500mm-iges-06e41f8c65.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-cassette-1500mm-iges-06e41f8c65.json"
     },
     {
-      "id": "lovato-order-66cc9a39b0f7aa70cc14b2f4",
-      "name": "BFA00970230 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-cassette-1500mm-solid-works-aa0fee9387",
+      "name": "XR Cassette 1500mm Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311230D0001",
       "formats": [
-        "DXF"
+        "SLDPRT"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-66cc9a39b0f7aa70cc14b2f4",
-      "recordPath": "equipment/lovato-order-66cc9a39b0f7aa70cc14b2f4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-66cc9a39b0f7aa70cc14b2f4.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-cassette-1500mm-solid-works-aa0fee9387",
+      "recordPath": "equipment/abb-xr-cassette-1500mm-solid-works-aa0fee9387.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-cassette-1500mm-solid-works-aa0fee9387.json"
     },
     {
-      "id": "lovato-order-a41ab9c8ebb2988759414dc7",
-      "name": "BFA00970400 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-cassette-2000mm-iges-6a38419f22",
+      "name": "XR Cassette 2000mm",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311153D0001",
       "formats": [
-        "DXF"
+        "IGS"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a41ab9c8ebb2988759414dc7",
-      "recordPath": "equipment/lovato-order-a41ab9c8ebb2988759414dc7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a41ab9c8ebb2988759414dc7.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-cassette-2000mm-iges-6a38419f22",
+      "recordPath": "equipment/abb-xr-cassette-2000mm-iges-6a38419f22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-cassette-2000mm-iges-6a38419f22.json"
     },
     {
-      "id": "lovato-order-59fc82be0394a5baf3926e73",
-      "name": "BFA0097002460 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "eaton-article-266790",
+      "name": "+NZM3-XKRO — Connection, on rear, top 3p, size 3",
+      "manufacturer": "Eaton",
       "formats": [
-        "DXF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-59fc82be0394a5baf3926e73",
-      "recordPath": "equipment/lovato-order-59fc82be0394a5baf3926e73.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-59fc82be0394a5baf3926e73.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266790",
+      "recordPath": "equipment/eaton-article-266790.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266790.json"
     },
     {
-      "id": "lovato-order-ba8fcb08760582b6847857f3",
-      "name": "BFA0097004860 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-cassette-2000mm-solid-works-8e7d8e23b2",
+      "name": "XR Cassette 2000mm Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311231D0001",
       "formats": [
-        "DXF"
+        "SLDPRT"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ba8fcb08760582b6847857f3",
-      "recordPath": "equipment/lovato-order-ba8fcb08760582b6847857f3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ba8fcb08760582b6847857f3.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-cassette-2000mm-solid-works-8e7d8e23b2",
+      "recordPath": "equipment/abb-xr-cassette-2000mm-solid-works-8e7d8e23b2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-cassette-2000mm-solid-works-8e7d8e23b2.json"
     },
     {
-      "id": "lovato-order-ce9940fbbb3eb19e67789b0d",
-      "name": "BFA0097012060 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-cassette-500mm-iges-207f672013",
+      "name": "XR Cassette 500mm",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311150D0001",
       "formats": [
-        "DXF"
+        "IGS"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ce9940fbbb3eb19e67789b0d",
-      "recordPath": "equipment/lovato-order-ce9940fbbb3eb19e67789b0d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ce9940fbbb3eb19e67789b0d.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-cassette-500mm-iges-207f672013",
+      "recordPath": "equipment/abb-xr-cassette-500mm-iges-207f672013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-cassette-500mm-iges-207f672013.json"
     },
     {
-      "id": "lovato-order-4367c5d92b4d18c5f689693b",
-      "name": "BFA0097022060 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-cassette-500mm-solid-works-6e44192e1c",
+      "name": "XR Cassette 500mm Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311228D0001",
       "formats": [
-        "DXF"
+        "SLDPRT"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4367c5d92b4d18c5f689693b",
-      "recordPath": "equipment/lovato-order-4367c5d92b4d18c5f689693b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4367c5d92b4d18c5f689693b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-cassette-500mm-solid-works-6e44192e1c",
+      "recordPath": "equipment/abb-xr-cassette-500mm-solid-works-6e44192e1c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-cassette-500mm-solid-works-6e44192e1c.json"
     },
     {
-      "id": "lovato-order-3120c44cfede5c27330879d1",
-      "name": "BFA0097023060 — Star-delta starter, open frame, for motors max 16A",
-      "manufacturer": "LOVATO Electric",
+      "id": "eaton-article-266795",
+      "name": "NZM3-4-XKR — Connection, on rear, 4p, 1 page, size 3",
+      "manufacturer": "Eaton",
       "formats": [
-        "DXF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3120c44cfede5c27330879d1",
-      "recordPath": "equipment/lovato-order-3120c44cfede5c27330879d1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3120c44cfede5c27330879d1.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266795",
+      "recordPath": "equipment/eaton-article-266795.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266795.json"
     },
     {
-      "id": "lovato-order-6e418af64036dbd752a13d45",
-      "name": "BFA01270024 — Star-delta starter, open frame, for motors max 22A",
-      "manufacturer": "LOVATO Electric",
+      "id": "abb-xr-ip20-cover-h-200mm-iges-0b53a602ab",
+      "name": "XR IP20 cover H 200mm",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311149D0001",
       "formats": [
-        "DXF"
+        "IGS"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6e418af64036dbd752a13d45",
-      "recordPath": "equipment/lovato-order-6e418af64036dbd752a13d45.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6e418af64036dbd752a13d45.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-ip20-cover-h-200mm-iges-0b53a602ab",
+      "recordPath": "equipment/abb-xr-ip20-cover-h-200mm-iges-0b53a602ab.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-ip20-cover-h-200mm-iges-0b53a602ab.json"
+    },
+    {
+      "id": "abb-xr-ip20-cover-h-200mm-solid-works-8d521917a9",
+      "name": "XR IP20 cover H 200mm Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311226D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-ip20-cover-h-200mm-solid-works-8d521917a9",
+      "recordPath": "equipment/abb-xr-ip20-cover-h-200mm-solid-works-8d521917a9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-ip20-cover-h-200mm-solid-works-8d521917a9.json"
+    },
+    {
+      "id": "eaton-article-266778",
+      "name": "NZM2-4-XIPA — Protection against contact with a finger, IP2X, 4p, size 2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266778",
+      "recordPath": "equipment/eaton-article-266778.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266778.json"
+    },
+    {
+      "id": "abb-xr-ventilated-frontcover-h-50mm-iges-1c9e407958",
+      "name": "XR Ventilated Frontcover H 50mm",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311148D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr-ventilated-frontcover-h-50mm-iges-1c9e407958",
+      "recordPath": "equipment/abb-xr-ventilated-frontcover-h-50mm-iges-1c9e407958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr-ventilated-frontcover-h-50mm-iges-1c9e407958.json"
+    },
+    {
+      "id": "abb-xr00-185mm-2pol-stp-67ddf19b50",
+      "name": "XR00 185mm 2pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0370",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-185mm-2pol-stp-67ddf19b50",
+      "recordPath": "equipment/abb-xr00-185mm-2pol-stp-67ddf19b50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-185mm-2pol-stp-67ddf19b50.json"
+    },
+    {
+      "id": "abb-xr00-185mm-2pole-solid-works-55220261c9",
+      "name": "XR00 185mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311184D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-185mm-2pole-solid-works-55220261c9",
+      "recordPath": "equipment/abb-xr00-185mm-2pole-solid-works-55220261c9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-185mm-2pole-solid-works-55220261c9.json"
+    },
+    {
+      "id": "abb-xr00-185mm-3pol-stp-8e1621bba0",
+      "name": "XR00 185mm 3pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0372",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-185mm-3pol-stp-8e1621bba0",
+      "recordPath": "equipment/abb-xr00-185mm-3pol-stp-8e1621bba0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-185mm-3pol-stp-8e1621bba0.json"
+    },
+    {
+      "id": "abb-xr00-185mm-3pole-solid-works-960ff7f818",
+      "name": "XR00 185mm 3pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311185D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-185mm-3pole-solid-works-960ff7f818",
+      "recordPath": "equipment/abb-xr00-185mm-3pole-solid-works-960ff7f818.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-185mm-3pole-solid-works-960ff7f818.json"
+    },
+    {
+      "id": "abb-xr00-185mm-4pol-stp-de029ddf51",
+      "name": "XR00 185mm 4pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0374",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-185mm-4pol-stp-de029ddf51",
+      "recordPath": "equipment/abb-xr00-185mm-4pol-stp-de029ddf51.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-185mm-4pol-stp-de029ddf51.json"
+    },
+    {
+      "id": "abb-xr00-185mm-4pole-solid-works-77982d29f3",
+      "name": "XR00 185mm 4pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311186D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-185mm-4pole-solid-works-77982d29f3",
+      "recordPath": "equipment/abb-xr00-185mm-4pole-solid-works-77982d29f3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-185mm-4pole-solid-works-77982d29f3.json"
+    },
+    {
+      "id": "abb-xr00-50mm-2pol-stp-911a303dc5",
+      "name": "XR00 50mm 2pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0364",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-50mm-2pol-stp-911a303dc5",
+      "recordPath": "equipment/abb-xr00-50mm-2pol-stp-911a303dc5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-50mm-2pol-stp-911a303dc5.json"
+    },
+    {
+      "id": "abb-xr00-50mm-2pole-solid-works-bf8e67bd93",
+      "name": "XR00 50mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311178D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-50mm-2pole-solid-works-bf8e67bd93",
+      "recordPath": "equipment/abb-xr00-50mm-2pole-solid-works-bf8e67bd93.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-50mm-2pole-solid-works-bf8e67bd93.json"
+    },
+    {
+      "id": "abb-xr00-50mm-3pol-stp-b288e9d8f0",
+      "name": "XR00 50mm 3pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0366",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-50mm-3pol-stp-b288e9d8f0",
+      "recordPath": "equipment/abb-xr00-50mm-3pol-stp-b288e9d8f0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-50mm-3pol-stp-b288e9d8f0.json"
+    },
+    {
+      "id": "abb-xr00-50mm-3pole-solid-works-3cb7d29656",
+      "name": "XR00 50mm 3pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311179D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-50mm-3pole-solid-works-3cb7d29656",
+      "recordPath": "equipment/abb-xr00-50mm-3pole-solid-works-3cb7d29656.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-50mm-3pole-solid-works-3cb7d29656.json"
+    },
+    {
+      "id": "abb-xr00-50mm-4pol-stp-707469e7c9",
+      "name": "XR00 50mm 4pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0368",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-50mm-4pol-stp-707469e7c9",
+      "recordPath": "equipment/abb-xr00-50mm-4pol-stp-707469e7c9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-50mm-4pol-stp-707469e7c9.json"
+    },
+    {
+      "id": "abb-xr00-50mm-4pole-solid-works-fb0dfe5159",
+      "name": "XR00 50mm 4pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311180D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-50mm-4pole-solid-works-fb0dfe5159",
+      "recordPath": "equipment/abb-xr00-50mm-4pole-solid-works-fb0dfe5159.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-50mm-4pole-solid-works-fb0dfe5159.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-185mm-2pole-iges-e1854b6001",
+      "name": "XR00 Contactextension 185mm 2pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311157D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-185mm-2pole-iges-e1854b6001",
+      "recordPath": "equipment/abb-xr00-contactextension-185mm-2pole-iges-e1854b6001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-185mm-2pole-iges-e1854b6001.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-185mm-2pole-solid-works-c092d2a479",
+      "name": "XR00 Contactextension 185mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311235D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-185mm-2pole-solid-works-c092d2a479",
+      "recordPath": "equipment/abb-xr00-contactextension-185mm-2pole-solid-works-c092d2a479.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-185mm-2pole-solid-works-c092d2a479.json"
+    },
+    {
+      "id": "eaton-article-266764",
+      "name": "+NZM2-XKRU — Connection, on rear, bottom 3p",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266764",
+      "recordPath": "equipment/eaton-article-266764.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266764.json"
+    },
+    {
+      "id": "se-article-ta10d2l0323tpe",
+      "name": "TA10D2L0323TPE — transfer switch, TransferPacT Active automatic, 32A, 230V, 2P, LCD,frame 100A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ta10d2l0323tpe",
+      "recordPath": "equipment/se-article-ta10d2l0323tpe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ta10d2l0323tpe.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-185mm-3pole-iges-cf33727bb5",
+      "name": "XR00 Contactextension 185mm 3pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311158D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-185mm-3pole-iges-cf33727bb5",
+      "recordPath": "equipment/abb-xr00-contactextension-185mm-3pole-iges-cf33727bb5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-185mm-3pole-iges-cf33727bb5.json"
+    },
+    {
+      "id": "se-article-tpsaux71",
+      "name": "TPSAUX71 — auxiliary contact, TransferPacT, indication for source I and souce II, frame 800-1600A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-tpsaux71",
+      "recordPath": "equipment/se-article-tpsaux71.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-tpsaux71.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-185mm-3pole-solid-works-4041869f73",
+      "name": "XR00 Contactextension 185mm 3pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311236D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-185mm-3pole-solid-works-4041869f73",
+      "recordPath": "equipment/abb-xr00-contactextension-185mm-3pole-solid-works-4041869f73.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-185mm-3pole-solid-works-4041869f73.json"
+    },
+    {
+      "id": "se-article-df222",
+      "name": "DF222 — Fuse carrier, TeSys DF, 2P, 125A, 690VAC, fuse size 22x58mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-df222",
+      "recordPath": "equipment/se-article-df222.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-df222.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-185mm-4pole-iges-c7fbb28697",
+      "name": "XR00 Contactextension 185mm 4pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311159D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-185mm-4pole-iges-c7fbb28697",
+      "recordPath": "equipment/abb-xr00-contactextension-185mm-4pole-iges-c7fbb28697.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-185mm-4pole-iges-c7fbb28697.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-185mm-4pole-solid-works-740ad20a83",
+      "name": "XR00 Contactextension 185mm 4pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311237D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-185mm-4pole-solid-works-740ad20a83",
+      "recordPath": "equipment/abb-xr00-contactextension-185mm-4pole-solid-works-740ad20a83.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-185mm-4pole-solid-works-740ad20a83.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-50mm-2pole-iges-490e9ea9d5",
+      "name": "XR00 Contactextension 50mm 2pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311154D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-50mm-2pole-iges-490e9ea9d5",
+      "recordPath": "equipment/abb-xr00-contactextension-50mm-2pole-iges-490e9ea9d5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-50mm-2pole-iges-490e9ea9d5.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-50mm-2pole-solid-works-7e79e48b2c",
+      "name": "XR00 Contactextension 50mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311232D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-50mm-2pole-solid-works-7e79e48b2c",
+      "recordPath": "equipment/abb-xr00-contactextension-50mm-2pole-solid-works-7e79e48b2c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-50mm-2pole-solid-works-7e79e48b2c.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-50mm-3pole-iges-6c3e29033d",
+      "name": "XR00 Contactextension 50mm 3pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311155D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-50mm-3pole-iges-6c3e29033d",
+      "recordPath": "equipment/abb-xr00-contactextension-50mm-3pole-iges-6c3e29033d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-50mm-3pole-iges-6c3e29033d.json"
+    },
+    {
+      "id": "eaton-article-266766",
+      "name": "+NZM2-4-XKRO — Connection, on rear, top 4p",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266766",
+      "recordPath": "equipment/eaton-article-266766.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266766.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-50mm-3pole-solid-works-3ed743b95d",
+      "name": "XR00 Contactextension 50mm 3pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311233D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-50mm-3pole-solid-works-3ed743b95d",
+      "recordPath": "equipment/abb-xr00-contactextension-50mm-3pole-solid-works-3ed743b95d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-50mm-3pole-solid-works-3ed743b95d.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-50mm-4pole-iges-0c58daca90",
+      "name": "XR00 Contactextension 50mm 4pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311156D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-50mm-4pole-iges-0c58daca90",
+      "recordPath": "equipment/abb-xr00-contactextension-50mm-4pole-iges-0c58daca90.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-50mm-4pole-iges-0c58daca90.json"
+    },
+    {
+      "id": "eaton-article-266801",
+      "name": "NZM3-4-XKSA — Cover, 4p, for screw connection",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266801",
+      "recordPath": "equipment/eaton-article-266801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266801.json"
+    },
+    {
+      "id": "abb-xr00-contactextension-50mm-4pole-solid-works-8c7fee3cfb",
+      "name": "XR00 Contactextension 50mm 4pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311234D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr00-contactextension-50mm-4pole-solid-works-8c7fee3cfb",
+      "recordPath": "equipment/abb-xr00-contactextension-50mm-4pole-solid-works-8c7fee3cfb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr00-contactextension-50mm-4pole-solid-works-8c7fee3cfb.json"
+    },
+    {
+      "id": "abb-xr1-185mm-2pol-stp-85af7e3b00",
+      "name": "XR1 185mm 2pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0382",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-185mm-2pol-stp-85af7e3b00",
+      "recordPath": "equipment/abb-xr1-185mm-2pol-stp-85af7e3b00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-185mm-2pol-stp-85af7e3b00.json"
+    },
+    {
+      "id": "abb-xr1-185mm-2pole-solid-works-81bfd245ac",
+      "name": "XR1 185mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311196D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-185mm-2pole-solid-works-81bfd245ac",
+      "recordPath": "equipment/abb-xr1-185mm-2pole-solid-works-81bfd245ac.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-185mm-2pole-solid-works-81bfd245ac.json"
+    },
+    {
+      "id": "eaton-article-266770",
+      "name": "NZM2-4-XKSA — Cover, 4p, for screw connection",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266770",
+      "recordPath": "equipment/eaton-article-266770.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266770.json"
+    },
+    {
+      "id": "abb-xr1-185mm-3pol-stp-78afd28511",
+      "name": "XR1 185mm 3pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0384",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-185mm-3pol-stp-78afd28511",
+      "recordPath": "equipment/abb-xr1-185mm-3pol-stp-78afd28511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-185mm-3pol-stp-78afd28511.json"
+    },
+    {
+      "id": "eaton-article-266765",
+      "name": "NZM2-XKR — Connection, on rear, 3p, 1 switch side",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266765",
+      "recordPath": "equipment/eaton-article-266765.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266765.json"
+    },
+    {
+      "id": "abb-xr1-185mm-3pole-solid-works-2664eda890",
+      "name": "XR1 185mm 3pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311197D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-185mm-3pole-solid-works-2664eda890",
+      "recordPath": "equipment/abb-xr1-185mm-3pole-solid-works-2664eda890.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-185mm-3pole-solid-works-2664eda890.json"
+    },
+    {
+      "id": "abb-xr1-185mm-4pol-stp-00efa59dec",
+      "name": "XR1 185mm 4pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0386",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-185mm-4pol-stp-00efa59dec",
+      "recordPath": "equipment/abb-xr1-185mm-4pol-stp-00efa59dec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-185mm-4pol-stp-00efa59dec.json"
+    },
+    {
+      "id": "abb-xr1-185mm-4pole-solid-works-214b29178d",
+      "name": "XR1 185mm 4pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311198D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-185mm-4pole-solid-works-214b29178d",
+      "recordPath": "equipment/abb-xr1-185mm-4pole-solid-works-214b29178d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-185mm-4pole-solid-works-214b29178d.json"
+    },
+    {
+      "id": "abb-xr1-50mm-2pol-stp-dc546a36be",
+      "name": "XR1 50mm 2pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0376",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-50mm-2pol-stp-dc546a36be",
+      "recordPath": "equipment/abb-xr1-50mm-2pol-stp-dc546a36be.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-50mm-2pol-stp-dc546a36be.json"
+    },
+    {
+      "id": "abb-xr1-50mm-2pole-solid-works-cf77116f90",
+      "name": "XR1 50mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311190D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-50mm-2pole-solid-works-cf77116f90",
+      "recordPath": "equipment/abb-xr1-50mm-2pole-solid-works-cf77116f90.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-50mm-2pole-solid-works-cf77116f90.json"
+    },
+    {
+      "id": "abb-xr1-50mm-3pol-stp-b68c9281f9",
+      "name": "XR1 50mm 3pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0378",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-50mm-3pol-stp-b68c9281f9",
+      "recordPath": "equipment/abb-xr1-50mm-3pol-stp-b68c9281f9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-50mm-3pol-stp-b68c9281f9.json"
+    },
+    {
+      "id": "abb-xr1-50mm-3pole-solid-works-94a028b384",
+      "name": "XR1 50mm 3pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311191D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-50mm-3pole-solid-works-94a028b384",
+      "recordPath": "equipment/abb-xr1-50mm-3pole-solid-works-94a028b384.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-50mm-3pole-solid-works-94a028b384.json"
+    },
+    {
+      "id": "abb-xr1-50mm-4pol-stp-cfbcfa1232",
+      "name": "XR1 50mm 4pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0380",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-50mm-4pol-stp-cfbcfa1232",
+      "recordPath": "equipment/abb-xr1-50mm-4pol-stp-cfbcfa1232.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-50mm-4pol-stp-cfbcfa1232.json"
+    },
+    {
+      "id": "eaton-article-266792",
+      "name": "NZM3-XKR — Connection, on rear, 3p, 1 page, size 3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266792",
+      "recordPath": "equipment/eaton-article-266792.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266792.json"
+    },
+    {
+      "id": "abb-xr1-50mm-4pole-solid-works-b5aa231b2e",
+      "name": "XR1 50mm 4pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311192D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-50mm-4pole-solid-works-b5aa231b2e",
+      "recordPath": "equipment/abb-xr1-50mm-4pole-solid-works-b5aa231b2e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-50mm-4pole-solid-works-b5aa231b2e.json"
+    },
+    {
+      "id": "eaton-article-266767",
+      "name": "+NZM2-4-XKRU — Connection, on rear, bottom 4p",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266767",
+      "recordPath": "equipment/eaton-article-266767.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266767.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-185mm-2pole-iges-675689bf4d",
+      "name": "XR1 Contactextension 185mm 2pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311163D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-185mm-2pole-iges-675689bf4d",
+      "recordPath": "equipment/abb-xr1-contactextension-185mm-2pole-iges-675689bf4d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-185mm-2pole-iges-675689bf4d.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-185mm-2pole-solid-works-9567f4ebe9",
+      "name": "XR1 Contactextension 185mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311241D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-185mm-2pole-solid-works-9567f4ebe9",
+      "recordPath": "equipment/abb-xr1-contactextension-185mm-2pole-solid-works-9567f4ebe9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-185mm-2pole-solid-works-9567f4ebe9.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-185mm-3pole-iges-cf2151050b",
+      "name": "XR1 Contactextension 185mm 3pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311164D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-185mm-3pole-iges-cf2151050b",
+      "recordPath": "equipment/abb-xr1-contactextension-185mm-3pole-iges-cf2151050b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-185mm-3pole-iges-cf2151050b.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-185mm-3pole-solid-works-bc8dc5a94d",
+      "name": "XR1 Contactextension 185mm 3pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311242D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-185mm-3pole-solid-works-bc8dc5a94d",
+      "recordPath": "equipment/abb-xr1-contactextension-185mm-3pole-solid-works-bc8dc5a94d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-185mm-3pole-solid-works-bc8dc5a94d.json"
+    },
+    {
+      "id": "eaton-article-266768",
+      "name": "NZM2-4-XKR — Connection, on rear, 4p, 1 switch side",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266768",
+      "recordPath": "equipment/eaton-article-266768.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266768.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-185mm-4pole-iges-4b0bcd137a",
+      "name": "XR1 Contactextension 185mm 4pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311165D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-185mm-4pole-iges-4b0bcd137a",
+      "recordPath": "equipment/abb-xr1-contactextension-185mm-4pole-iges-4b0bcd137a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-185mm-4pole-iges-4b0bcd137a.json"
+    },
+    {
+      "id": "eaton-article-266793",
+      "name": "+NZM3-4-XKRO — Connection, on rear, top 4p, size 3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266793",
+      "recordPath": "equipment/eaton-article-266793.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266793.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-185mm-4pole-solid-works-17c027f16b",
+      "name": "XR1 Contactextension 185mm 4pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311243D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-185mm-4pole-solid-works-17c027f16b",
+      "recordPath": "equipment/abb-xr1-contactextension-185mm-4pole-solid-works-17c027f16b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-185mm-4pole-solid-works-17c027f16b.json"
+    },
+    {
+      "id": "se-article-ta1ad3l10h4tpe",
+      "name": "TA1AD3L10H4TPE — automatic transfer switch, TransferPacT, 1000A, 400V, 3P, LCD, TA1A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ta1ad3l10h4tpe",
+      "recordPath": "equipment/se-article-ta1ad3l10h4tpe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ta1ad3l10h4tpe.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-50mm-2pole-iges-e99377b968",
+      "name": "XR1 Contactextension 50mm 2pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311160D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-50mm-2pole-iges-e99377b968",
+      "recordPath": "equipment/abb-xr1-contactextension-50mm-2pole-iges-e99377b968.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-50mm-2pole-iges-e99377b968.json"
+    },
+    {
+      "id": "eaton-article-266791",
+      "name": "+NZM3-XKRU — Connection, on rear, bottom 3p, size 3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266791",
+      "recordPath": "equipment/eaton-article-266791.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266791.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-50mm-2pole-solid-works-852428724d",
+      "name": "XR1 Contactextension 50mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311238D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-50mm-2pole-solid-works-852428724d",
+      "recordPath": "equipment/abb-xr1-contactextension-50mm-2pole-solid-works-852428724d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-50mm-2pole-solid-works-852428724d.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-50mm-3pole-iges-c9bc3e7e6f",
+      "name": "XR1 Contactextension 50mm 3pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311161D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-50mm-3pole-iges-c9bc3e7e6f",
+      "recordPath": "equipment/abb-xr1-contactextension-50mm-3pole-iges-c9bc3e7e6f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-50mm-3pole-iges-c9bc3e7e6f.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-50mm-3pole-solid-works-96a5f99655",
+      "name": "XR1 Contactextension 50mm 3pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311239D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-50mm-3pole-solid-works-96a5f99655",
+      "recordPath": "equipment/abb-xr1-contactextension-50mm-3pole-solid-works-96a5f99655.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-50mm-3pole-solid-works-96a5f99655.json"
+    },
+    {
+      "id": "se-article-df141v",
+      "name": "DF141V — Fuse carrier, TeSys DF, 1P, 50A, 690VAC, fuse size 14x51mm, blown fuse indicator",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-df141v",
+      "recordPath": "equipment/se-article-df141v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-df141v.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-50mm-4pole-iges-dd88cb8ff2",
+      "name": "XR1 Contactextension 50mm 4pole",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311162D0001",
+      "formats": [
+        "IGS"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-50mm-4pole-iges-dd88cb8ff2",
+      "recordPath": "equipment/abb-xr1-contactextension-50mm-4pole-iges-dd88cb8ff2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-50mm-4pole-iges-dd88cb8ff2.json"
+    },
+    {
+      "id": "abb-xr1-contactextension-50mm-4pole-solid-works-a75dc4b32e",
+      "name": "XR1 Contactextension 50mm 4pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311240D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-contactextension-50mm-4pole-solid-works-a75dc4b32e",
+      "recordPath": "equipment/abb-xr1-contactextension-50mm-4pole-solid-works-a75dc4b32e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr1-contactextension-50mm-4pole-solid-works-a75dc4b32e.json"
+    },
+    {
+      "id": "abb-xr2-185mm-2pol-stp-c463a00a99",
+      "name": "XR2 185mm 2pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0394",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr2-185mm-2pol-stp-c463a00a99",
+      "recordPath": "equipment/abb-xr2-185mm-2pol-stp-c463a00a99.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr2-185mm-2pol-stp-c463a00a99.json"
+    },
+    {
+      "id": "abb-xr2-185mm-2pole-solid-works-43e4facfbd",
+      "name": "XR2 185mm 2pole Solid Works",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SEC311208D0001",
+      "formats": [
+        "SLDPRT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr2-185mm-2pole-solid-works-43e4facfbd",
+      "recordPath": "equipment/abb-xr2-185mm-2pole-solid-works-43e4facfbd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr2-185mm-2pole-solid-works-43e4facfbd.json"
+    },
+    {
+      "id": "abb-xr2-185mm-3pol-stp-ab5f5b3aab",
+      "name": "XR2 185mm 3pol",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK107680A0396",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xr2-185mm-3pol-stp-ab5f5b3aab",
+      "recordPath": "equipment/abb-xr2-185mm-3pol-stp-ab5f5b3aab.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-xr2-185mm-3pol-stp-ab5f5b3aab.json"
     }
   ]
 }

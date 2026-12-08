@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use p1dilem.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified p1dilem.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use p1dilem.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified p1dilem.stp. Use eaton-accessories-mcad-drawings-p1dilem.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessories-mcad-drawings-p1dilem.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 019095 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for P1DILEM — Paralleling link, main terminals, for DILEM?
+
+2 inspected originals for Eaton P1DILEM — Paralleling link, main terminals, for DILEM: p1dilem.stp (STEP); eaton-accessories-mcad-drawings-p1dilem.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/078f644b-c71a-4ab6-94f9-b3e66ea6e9a1/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/078f644b-c71a-4ab6-94f9-b3e66ea6e9a1/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 019095. The files above belong to Eaton's P1DILEM — Paralleling link, main terminals, for DILEM resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use p1dilem.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified p1dilem.stp. Use eaton-accessories-mcad-drawings-p1dilem.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessories-mcad-drawings-p1dilem.dwg.
 
 ## Preview
 
-![Eaton P1DILEM — Paralleling link, main terminals, for DILEM: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-019095/native-92899530734863950c9df601-dwg?asset=92899530734863950c9df6017d4394e6beb154e9cca778a8d38d292e9e256fbb)
+![Eaton P1DILEM — Paralleling link, main terminals, for DILEM: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5e/5ee874ce1a2c1da2e534c72d5b13a924e28f4d1832f6b50c236ca1cfb7984e06.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-019095). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - p1dilem.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessories-mcad-drawings-p1dilem.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

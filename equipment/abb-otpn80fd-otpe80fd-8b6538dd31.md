@@ -32,7 +32,7 @@ The supplied configuration is “OTPN80FD, OTPE80FD”. Keep those frame, mounti
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OTPN80FD, OTPE80FD”. Keep those frame, mounti
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPN80FD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OTPN80FD.stp: 72.4 × 20.6 × 45.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPN80FD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTPN80FD, OTPE80FD reference
+## What the equipment does
 
-ABB OTPN80FD, OTPE80FD: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTPN80FD.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OTPN80FD.stp revision A for the supplied solid assembly in your 3D layout. Match the OTPN80FD, OTPE80FD configuration named by ABB.
+Use OTPN80FD.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OTPN80FD.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTPN80FD.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTPN80FD, OTPE80FD”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OTPN80FD.stp has approximate model bounds of 72.4 × 20.6 × 45.6 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTPN80FD, OTPE80FD reference for?
+- Match ABB 1SCA105446R1001, 1SCA105456R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTPN80FD.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTPN80FD, OTPE80FD”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTPN80FD, OTPE80FD?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTPN80FD, OTPE80FD: OTPN80FD.stp (STEP).
 
-ABB reference OTPN80FD. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTPN80FD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTPN80FD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTPN80FD&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OTPN80FD.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTPN80FD.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTPN80FD, OTPE80FD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otpn80fd-otpe80fd-8b6538dd31/eb2e8d8eecceffa50aba?asset=eb2e8d8eecceffa50aba340e079744fdb72a7eeb15423d7f9c3cf7586cfa05b6&view=thumb&v=38d6b7b85b1c7cfb)
+![ABB OTPN80FD, OTPE80FD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3a/3a5b1326be1fdb8b51507c32f60b766eab61e9fd9851a6ee224b9ab027a802ef.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otpn80fd-otpe80fd-8b6538dd31). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otpn80fd-otpe80fd-8b6538dd31)
 
 - OTPN80FD.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

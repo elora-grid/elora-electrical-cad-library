@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+2503870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2503870000\_back.DWG, 2503870000\_bottom.DWG, 2503870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2503870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2503870000\_back.DWG, 2503870000\_bottom.DWG, 2503870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid before placing it. 2503870000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2503870000\_back.DXF, 2503870000\_bottom.DXF, 2503870000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid before placing it. Use 2503870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2503870000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2503870000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid?
+
+3 inspected originals for Weidmüller AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid: 2503870000\_DWG.zip (ZIP); 2503870000\_DXF.zip (ZIP); 2503870000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/aap11-66x1-5-lo-li-or/p/2503870000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/aap11-66x1-5-lo-li-or/p/2503870000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2503870000. The files above belong to Weidmüller's AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2503870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2503870000\_back.DWG, 2503870000\_bottom.DWG, 2503870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid before placing it. 2503870000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2503870000\_back.DXF, 2503870000\_bottom.DXF, 2503870000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid before placing it. Use 2503870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2503870000.stp.
 
 ## Preview
 
-![Weidmüller AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2503870000/native-b847cc1b5f37ce428446b262-zip?asset=a8aec7aaa0e4be14bd79fac7d5149a4d2bd688fc6f30923e502bf77e1877a3d0)
+![Weidmüller AAP11 6/6X1.5 LO-LI OR — Feed-through terminal block / Supply terminal, PUSH IN, dark beige, 6 mm², 41 A, 500 V, Number of connections: 1, Number of levels: 1, TS 35, V-0, Wemid: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/77/77fa209f7d115025bc2f53d273284c8c4bdd2a6aa1a2933d090f8140af26ef4b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2503870000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2503870000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2503870000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2503870000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

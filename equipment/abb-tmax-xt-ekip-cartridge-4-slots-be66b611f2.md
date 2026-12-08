@@ -30,41 +30,44 @@ The supplied configuration is “Tmax XT Ekip Cartridge 4 slots”. Keep those f
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002065A1530 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1530&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1530&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Tmax XT Ekip Cartridge 4 slots reference
+## What the equipment does
 
-ABB Tmax XT Ekip Cartridge 4 slots: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1530.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp revision A for the supplied solid assembly in your 3D layout. Match the Tmax XT Ekip Cartridge 4 slots configuration named by ABB.
+Use 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “Tmax XT Ekip Cartridge 4 slots”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Tmax XT Ekip Cartridge 4 slots reference for?
+- Match ABB Tmax XT Ekip Cartridge 4 slots and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp — A; 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Tmax XT Ekip Cartridge 4 slots”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Tmax XT Ekip Cartridge 4 slots?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Tmax XT Ekip Cartridge 4 slots: 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp (STEP); 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.dxf (DXF).
 
-ABB reference 1SDH002065A1530. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1530&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1530&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1530&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Tmax XT Ekip Cartridge 4 slots: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-tmax-xt-ekip-cartridge-4-slots-be66b611f2/6ac40876ecab1c29cc05?asset=6ac40876ecab1c29cc059cfbc7b5699d37487751e67167927885ba72a19a077d&view=thumb&v=2d69dac63f120539)
+![ABB Tmax XT Ekip Cartridge 4 slots: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/cc7d3c2e748a5dcb3ba78684471e73830a1ba3dfe75f62c6d08391e23ee53e1f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-tmax-xt-ekip-cartridge-4-slots-be66b611f2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1530\_Ekip\_Cartridge\_4\_slots.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

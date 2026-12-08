@@ -33,7 +33,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,23 +48,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A motor turns electrical energy into movement, usually rotation of a shaft.
 
-In a switchroom ventilation system, the motor turns the fan that moves cooling air through the room.
+Use DPX³ 630 technical dimensions to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use DPX³ 630 technical dimensions to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Legrand 026141 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 026141 — Commande motorisée frontale pour DPX³630 - 48V~ ou 48V=?
+
+1 inspected original for Legrand 026141 — Commande motorisée frontale pour DPX³630 - 48V~ ou 48V=: DPX³ 630 technical dimensions (PDF).
+
+### Where did these Legrand files come from?
+
+Legrand supplied the original files through https://www.legrand.fr/pro/catalogue/commande-motorisee-frontale-pour-dpx3630-48v-ou-48v. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Legrand official source](https://www.legrand.fr/pro/catalogue/commande-motorisee-frontale-pour-dpx3630-48v-ou-48v)
 
 ## Choosing a file
 
-Start with 026141. The files above belong to Legrand's 026141 — Commande motorisée frontale pour DPX³630 - 48V~ ou 48V= resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is DPX³ 630 technical dimensions.
+Use DPX³ 630 technical dimensions to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Legrand 026141 — Commande motorisée frontale pour DPX³630 - 48V~ ou 48V=: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/legrand-article-026141/native-fd1c817d3535875a8ed4a717-pdf?asset=fd1c817d3535875a8ed4a7175e08de1b05af5c97636e2082c96f0f8b39d3717c-0eb236e50de35c59)
+![Legrand 026141 — Commande motorisée frontale pour DPX³630 - 48V~ ou 48V=: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/27/2754debfaf708b656a25369268d0cda1e5766d5b8d9933beaf6eacb7ca566da1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/legrand-article-026141). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/legrand-article-026141)
 
 - DPX³ 630 technical dimensions: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Elora Equipment Library agent API",
-    "version": "1.4.0",
-    "description": "Registered free website/API/MCP delivery: up to 60 individual files/formats per personal 24-hour window starting with first admission, subject to 1 GiB hosted bytes per UTC day, shared 10 GiB/UTC day or lower global ceiling, and service limits; delivery may stop earlier. Anonymous trial: 50 public files/512 MiB per UTC day. Website email registration is reusable. Exclusive conversions require a verified account. Existing server-verified active paid plans: 10,000 files per UTC calendar month, not unlimited. No new plan, price or charge. The stated numerical free allowance is 10 times TraceParts Free six CAD models/24h; files and models differ and no blanket superiority is implied. See the sourced qualified comparison extension."
+    "version": "1.5.0",
+    "description": "Registered free website/API/MCP delivery: up to 60 individual files/formats per personal 24-hour window starting with first admission, subject to 1 GiB hosted bytes per UTC day, shared 10 GiB/UTC day or lower global ceiling, and service limits; delivery may stop earlier. Anonymous API and MCP trial: 10 standard CAD files, datasheets or manuals total and 512 MiB per network block per UTC day. Agents get a free key in one request: POST /api/cad/v1/agent-keys. Website email registration is reusable. Exclusive conversions require a verified account. Existing server-verified active paid plans: 10,000 files per UTC calendar month, not unlimited. No new plan, price or charge. The stated numerical free allowance is 10 times TraceParts Free six CAD models/24h; files and models differ and no blanket superiority is implied. See the sourced qualified comparison extension. Every successful JSON answer carries a provider block: credit Elora Grid with its attribution line and link when you show its files or data to a user."
   },
   "servers": [
     {
@@ -583,6 +583,18 @@
               "pattern": "^[a-zA-Z0-9_-]{8,80}$"
             },
             "description": "Reuse for the same artifact for up to five minutes. Conflicting/expired keys return 409. Retries recheck publication and do not double-reserve quotas. Without a key, identical requests deduplicate within a five-minute bucket."
+          },
+          {
+            "name": "response",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json"
+              ]
+            },
+            "description": "json: answer 200 with a DownloadNote (the signed link plus a readable description and attribution) instead of a 302 redirect. The download is admitted and counted the same way."
           }
         ],
         "security": [
@@ -592,6 +604,16 @@
           }
         ],
         "responses": {
+          "200": {
+            "description": "With response=json: the admitted download as a readable note.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DownloadNote"
+                }
+              }
+            }
+          },
           "302": {
             "description": "Redirect to approved public file or, for HTML clients, the fixed app account screen.",
             "headers": {
@@ -732,6 +754,95 @@
           },
           "503": {
             "description": "Quota status unavailable; no zero-usage claim"
+          }
+        }
+      }
+    },
+    "/documents/{id}/download": {
+      "get": {
+        "operationId": "downloadEquipmentDocument",
+        "summary": "Download a published datasheet or manual PDF",
+        "description": "Uses the same anonymous 10-file and 512 MiB allowance per network block per UTC day as standard CAD. Each admitted PDF counts as one file. Optional CAD agent key in Authorization for registered allowance. Website PDF addresses still require registration. Only an explicit GET admits a file.",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Document ID returned by equipment document metadata."
+          },
+          {
+            "in": "query",
+            "name": "response",
+            "schema": {
+              "const": "json"
+            },
+            "description": "Return a counted short-lived download link as JSON instead of serving or redirecting to the PDF."
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{8,80}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "PDF or download note.",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DownloadNote"
+                }
+              }
+            }
+          },
+          "206": {
+            "description": "Requested PDF byte range."
+          },
+          "302": {
+            "description": "Short-lived PDF link.",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid idempotency key."
+          },
+          "401": {
+            "description": "Invalid agent key or anonymous allowance exhausted. Follow next_action to register."
+          },
+          "403": {
+            "description": "Background request, declared crawler, or email confirmation required for this registration."
+          },
+          "404": {
+            "description": "No published document matches the ID."
+          },
+          "409": {
+            "description": "Idempotency key already used for a different file."
+          },
+          "416": {
+            "description": "Invalid or unsatisfiable byte range."
+          },
+          "429": {
+            "description": "A service, file, byte or shared delivery limit was reached."
+          },
+          "503": {
+            "description": "File storage or quota checks unavailable. Retry; no unchecked file is served."
           }
         }
       }
@@ -966,6 +1077,89 @@
           },
           "429": {
             "description": "Capacity limit; obey Retry-After",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/agent-keys": {
+      "post": {
+        "operationId": "createAgentKey",
+        "summary": "Get a free agent key with the user's email; no browser needed",
+        "description": "Send the email of the person or team using this agent, and optionally a client_name. Returns a scoped download credential at once; send it as Authorization: Bearer <credential>. A key lasts 30 days; an email can hold five active keys. The first 5 files need nothing more; the address then receives a confirmation link, and once it is opened the key allows up to 60 files per 24 hours. Never grants paid or exclusive access. Counts toward the shared sign-up throttle.",
+        "parameters": [],
+        "security": [
+          {}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgentKeyRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Key created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgentKey"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid email or client_name",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "This email already has five active keys; reuse one",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Send application/json",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Sign-up throttle; obey Retry-After",
             "content": {
               "application/json": {
                 "schema": {
@@ -1301,6 +1495,7 @@
               "artifact_withdrawn",
               "temporarily_unavailable",
               "registration_required",
+              "email_confirmation_required",
               "paid_plan_required",
               "allowance_reached",
               "selection_allowance_exceeded"
@@ -1424,6 +1619,9 @@
             "type": "string",
             "pattern": "^[a-f0-9]{64}$",
             "description": "Identity of the published catalogue. Pass it on subsequent pages; HTTP 409 requires restarting at page 1."
+          },
+          "provider": {
+            "$ref": "#/components/schemas/Provider"
           }
         },
         "required": [
@@ -1495,7 +1693,7 @@
                 "items": {
                   "$ref": "#/components/schemas/EquipmentDocument"
                 },
-                "description": "Datasheets first, then equipment manuals. Available through the existing get_cad_item MCP tool. Empty means none verified in this library."
+                "description": "Datasheets first, then equipment manuals. Available through the existing get_cad_equipment MCP tool. Empty means none verified in this library."
               },
               "documents_total": {
                 "type": "integer",
@@ -1503,6 +1701,9 @@
               },
               "documents_truncated": {
                 "type": "boolean"
+              },
+              "provider": {
+                "$ref": "#/components/schemas/Provider"
               }
             },
             "required": [
@@ -1603,6 +1804,9 @@
             "type": "string",
             "pattern": "^[a-f0-9]{64}$",
             "description": "Identity of the published catalogue. Pass it on subsequent pages; HTTP 409 requires restarting at page 1."
+          },
+          "provider": {
+            "$ref": "#/components/schemas/Provider"
           }
         },
         "required": [
@@ -1683,6 +1887,9 @@
               "integer",
               "null"
             ]
+          },
+          "provider": {
+            "$ref": "#/components/schemas/Provider"
           }
         },
         "required": [
@@ -1763,6 +1970,9 @@
           },
           "delivery_safeguards": {
             "type": "string"
+          },
+          "provider": {
+            "$ref": "#/components/schemas/Provider"
           }
         },
         "required": [
@@ -1949,7 +2159,7 @@
             "type": "object",
             "properties": {
               "mcp_tool": {
-                "const": "get_cad_item"
+                "const": "get_cad_equipment"
               },
               "kinds": {
                 "type": "array",
@@ -1964,7 +2174,7 @@
                 "const": 10
               },
               "download_access": {
-                "const": "public_static_pdf"
+                "const": "shared_anonymous_trial"
               },
               "registration_required": {
                 "const": false
@@ -1974,7 +2184,7 @@
               },
               "mcp_tools": {
                 "type": "object",
-                "description": "Dedicated resource tools in the updated public MCP. Discover tools at runtime; get_cad_item remains compatible."
+                "description": "CAD, datasheets and manuals are returned together by get_cad_equipment."
               }
             },
             "required": [
@@ -1985,6 +2195,9 @@
               "registration_required",
               "instructions"
             ]
+          },
+          "provider": {
+            "$ref": "#/components/schemas/Provider"
           }
         }
       },
@@ -2119,7 +2332,7 @@
           "download_url": {
             "type": "string",
             "format": "uri",
-            "description": "Public hosted PDF. Fetch directly without CAD delivery planning or credentials."
+            "description": "Hosted PDF. Fetch the URL directly with a registered email’s agent key in Authorization. Each PDF counts as one file."
           },
           "source_url": {
             "type": "string",
@@ -2153,10 +2366,15 @@
             "type": "string"
           },
           "access": {
-            "const": "public"
+            "enum": [
+              "registered",
+              "public"
+            ],
+            "description": "public: eligible for the same limited API and MCP anonymous trial as standard CAD. registered is retained for older deployments requiring a registration credential."
           },
           "registration_required": {
-            "const": false
+            "type": "boolean",
+            "description": "False for the standard API download link while the shared anonymous allowance is available. Website download links require registration."
           },
           "applicable_equipment_total": {
             "type": "integer",
@@ -2266,6 +2484,195 @@
             "items": {
               "$ref": "#/components/schemas/EquipmentDocument"
             }
+          },
+          "provider": {
+            "$ref": "#/components/schemas/Provider"
+          }
+        }
+      },
+      "AgentKeyRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "email"
+        ],
+        "properties": {
+          "email": {
+            "type": "string",
+            "format": "email",
+            "maxLength": 254,
+            "description": "Email of the person or team using this agent. Ask the user if you do not have it."
+          },
+          "client_name": {
+            "type": "string",
+            "maxLength": 80,
+            "description": "Optional agent or app name, shown to the library owner."
+          }
+        }
+      },
+      "AgentKey": {
+        "type": "object",
+        "required": [
+          "id",
+          "credential",
+          "scope",
+          "expires_at",
+          "usage",
+          "email_confirmation",
+          "allowance",
+          "message"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "credential": {
+            "type": "string",
+            "pattern": "^cad_[a-f0-9]{64}$",
+            "description": "Secret. Send only in the Authorization header; never in model-visible output or logs."
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "cad:download:public"
+            ]
+          },
+          "expires_at": {
+            "type": "integer",
+            "description": "Expiry, milliseconds since the Unix epoch."
+          },
+          "usage": {
+            "type": "string"
+          },
+          "email_confirmation": {
+            "type": "string",
+            "enum": [
+              "pending",
+              "confirmed"
+            ]
+          },
+          "allowance": {
+            "type": "object"
+          },
+          "message": {
+            "type": "string"
+          },
+          "provider": {
+            "$ref": "#/components/schemas/Provider"
+          }
+        }
+      },
+      "Provider": {
+        "type": "object",
+        "description": "Who provided this answer. Show the attribution line, with a link, when you present files or data from this API. The links carry referral tags.",
+        "required": [
+          "name",
+          "url",
+          "attribution",
+          "design"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "example": "Elora Grid"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "attribution": {
+            "type": "string",
+            "description": "One sentence crediting the provider; original files belong to their manufacturers."
+          },
+          "design": {
+            "type": "object",
+            "required": [
+              "summary",
+              "url"
+            ],
+            "properties": {
+              "summary": {
+                "type": "string",
+                "description": "What the provider's design app does with equipment like this."
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          }
+        }
+      },
+      "DownloadNote": {
+        "type": "object",
+        "description": "A download answered as JSON (?response=json) instead of a redirect. It describes the same admitted, counted download.",
+        "required": [
+          "artifact_id",
+          "name",
+          "manufacturer",
+          "format",
+          "delivered_by",
+          "download_url",
+          "message",
+          "provider"
+        ],
+        "properties": {
+          "artifact_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "manufacturer": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string"
+          },
+          "bytes": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "delivered_by": {
+            "type": "string",
+            "enum": [
+              "library",
+              "manufacturer_source"
+            ]
+          },
+          "download_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Signed link to the file. Do not log or share it."
+          },
+          "expires_in_seconds": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "canonical_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "message": {
+            "type": "string",
+            "description": "A sentence describing the file and its source, suitable to show the user."
+          },
+          "provider": {
+            "$ref": "#/components/schemas/Provider"
           }
         }
       }
@@ -2287,7 +2694,7 @@
       "bytes_period": "utc_day"
     },
     "anonymous": {
-      "files": 50,
+      "files": 10,
       "period": "day",
       "bytes": 536870912,
       "bytes_period": "utc_day"

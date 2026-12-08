@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT S3DC - H1000xL1000xP300 plain 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYS3DC101030\_2D-front.dxf (revision V0) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric PanelSeT S3DC - H1000xL1000xP300 plain door: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-s3dc-h1000xl1000xp300-plain-door-59f1aaf4ee/se-6a85379e1ea258596f8a?asset=239b517551dc314dfe86c1c33b66b9c2bf8174cf7bc4b2d7be2f458e0a61fb3e&view=thumb&v=de61f9e41eddfbc5)
+![Schneider Electric PanelSeT S3DC - H1000xL1000xP300 plain door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c8178c8c0d1e20902bde8c3a27103f5b8aa42f0cdebb1605b983095d6212199.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3dc-h1000xl1000xp300-plain-door-59f1aaf4ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYS3DC101030\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYS3DC101030\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

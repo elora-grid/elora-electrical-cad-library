@@ -33,7 +33,7 @@ OT125GFCC3A, OT125GFCC3T, OT90GFCC3A, OT90GFCC3T, igs-file
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OT90-125GFCC3\_STEP.STP.stp (revision A) to place the original solid geometr
 
 ## Preview
 
-![ABB OT90..125GFCC3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot90-125gfcc3-900fa8fd9f/abb-29ccd4142fb13e63a49d?asset=780397cb3133239582ed60a2cbe5934e038064bad74eb846e1d791194d5e6828&view=thumb&v=9419961b6a739162)
+![ABB OT90..125GFCC3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6e/6efa4e38629039c697faa961478f96797644b5f67a325a384b307b384b6ce584.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot90-125gfcc3-900fa8fd9f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ot90-125gfcc3-900fa8fd9f)
 
 - OT90-125GFCC3\_STEP.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

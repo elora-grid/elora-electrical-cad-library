@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An energy-management controller gathers information about generation, storage and demand so the site's equipment can operate together.
 
-In a microgrid, it can request battery charging when solar generation exceeds demand and request generator support when stored energy is low.
+Use Cerbo GX 3D Model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Cerbo GX 3D Model to place the original solid geometry in your 3D assembly. Use Cerbo GX Dimension Drawing, Rev. 02 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy BPP900451130 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BPP900451130 — Cerbo GX MK3?
+
+2 inspected originals for Victron Energy BPP900451130 — Cerbo GX MK3: Cerbo GX 3D Model (STEP); Cerbo GX Dimension Drawing, Rev. 02 (PDF).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/communication-centres/cerbo-gx. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/communication-centres/cerbo-gx)
 
 ## Choosing a file
 
-Start with BPP900451130. The files above belong to Victron Energy's BPP900451130 — Cerbo GX MK3 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, PDF. The individual filenames above distinguish the supplied variants.
+Use Cerbo GX 3D Model to place the original solid geometry in your 3D assembly. Use Cerbo GX Dimension Drawing, Rev. 02 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Victron Energy BPP900451130 — Cerbo GX MK3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-article-bpp900451130/native-d1854c9b5e384426863ec1d1-step?asset=d1854c9b5e384426863ec1d1aa3b61c820c2ce0f23d447bc55d8b58ccea39ab5&view=thumb&v=47b3c7f4553e4f56)
+![Victron Energy BPP900451130 — Cerbo GX MK3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/91/91d5f597aabc81dbfb9335787191b61a785774a1e4bdd71b75b821c941eb833c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900451130). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Cerbo GX 3D Model: public (public\_original); delivered format STEP, contained formats STEP.
 - Cerbo GX Dimension Drawing, Rev. 02: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

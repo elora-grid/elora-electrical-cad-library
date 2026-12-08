@@ -29,40 +29,39 @@ Original DWG drawing for OTDC600UFS02S, OTDC600UFSV02S; ABB document 1SCC307777F
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OTDC600UFS02S, OTDC600UFSV02S in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use otdc600ufs\_02s\_1SCC307777F0201.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use otdc600ufs\_02s\_1SCC307777F0201.dwg for OTDC600UFS02S, OTDC600UFSV02S. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SCC307777F0201 revision A when checking a replacement.
+Use otdc600ufs\_02s\_1SCC307777F0201.dwg (revision A) to insert the supplied editable drawing into your layout. Use otdc600ufs\_02s\_1SCC307777F0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OTDC600UFS02S, OTDC600UFSV02S”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SCC307777F0201, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in otdc600ufs\_02s\_1SCC307777F0201.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB OTDC600UFS02S, OTDC600UFSV02S and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: otdc600ufs\_02s\_1SCC307777F0201.dwg — A; otdc600ufs\_02s\_1SCC307777F0201.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OTDC600UFS02S, OTDC600UFSV02S?
+### Which original files are supplied for OTDC600UFS02S, OTDC600UFSV02S?
 
-The acquired file is otdc600ufs\_02s\_1SCC307777F0201.dwg, document 1SCC307777F0201, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB OTDC600UFS02S, OTDC600UFSV02S: otdc600ufs\_02s\_1SCC307777F0201.dwg (DWG); otdc600ufs\_02s\_1SCC307777F0201.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for OTDC600UFS02S, OTDC600UFSV02S and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC307777F0201&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307777F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use otdc600ufs\_02s\_1SCC307777F0201.dwg for OTDC600UFS02S, OTDC600UFSV02S. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SCC307777F0201 revision A when checking a replacement.
+Use otdc600ufs\_02s\_1SCC307777F0201.dwg (revision A) to insert the supplied editable drawing into your layout. Use otdc600ufs\_02s\_1SCC307777F0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OTDC600UFS02S, OTDC600UFSV02S: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-otdc600ufs02s-otdc600ufsv02s-93b24304/original?asset=aa8fb3bc587580606ce9e6b63459769af4a6cfc5119b3eb6e41eabb63ddb7f0e)
+![ABB OTDC600UFS02S, OTDC600UFSV02S: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/eb/eb72496eae7f6185ca05ec61231b1ffb50f14dc4be4b2d447f448c293959f720.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdc600ufs02s-otdc600ufsv02s-93b24304). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 
 - otdc600ufs\_02s\_1SCC307777F0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - otdc600ufs\_02s\_1SCC307777F0201.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

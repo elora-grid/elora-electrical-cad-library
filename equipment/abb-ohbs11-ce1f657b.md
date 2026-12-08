@@ -30,7 +30,7 @@ Original STEP 3D geometry for OHBS11; ABB document OHBS11.STP
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OHBS11; ABB document OHBS11.STP
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OHBS11 in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 57.5 × 16.7 × 19.8 mm along its own X, Y and Z axes.
+Use ohbs11.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use ohbs11.stp for OHBS11. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OHBS11.STP revision A when checking a replacement.
+Use ohbs11.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OHBS11”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OHBS11.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 57.5 × 16.7 × 19.8 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OHBS11 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: ohbs11.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OHBS11?
+### Which original files are supplied for OHBS11?
 
-The acquired file is ohbs11.stp, document OHBS11.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OHBS11: ohbs11.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 57.5 × 16.7 × 19.8 mm along its own X, Y and Z axes. Use the installation requirements for OHBS11 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OHBS11.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OHBS11.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use ohbs11.stp for OHBS11. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OHBS11.STP revision A when checking a replacement.
+Use ohbs11.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OHBS11: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ohbs11-ce1f657b/original?asset=cf263934cdd140929392499a6314c2353b8b8c2dc28ea66957378174304abced&view=thumb&v=465eab40739c30ec)
+![ABB OHBS11: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3a/3a96b4669aff51f6fe979662c749e1d6badab93da42cd66669b9871ffda5dabc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ohbs11-ce1f657b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ohbs11-ce1f657b)
 
 - ohbs11.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

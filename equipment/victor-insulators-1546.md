@@ -36,7 +36,7 @@ Use the row for 1546 on PDF page 11. The download is the complete catalogue, not
 - Available previews: 1 catalogue page previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,35 +52,33 @@ Use the row for 1546 on PDF page 11. The download is the complete catalogue, not
 
 A station-post insulator supports an energised conductor while separating it electrically from its grounded support. Its end fittings, height and mechanical strength determine how it can be mounted.
 
-When positioning 1546 on a substation support, use PDF page 11 to compare its mounting interfaces with the structure and conductor connection. The listed Height (in.) is 43.5.
+Use Victor-Insulators-2026-Catalog\_full-Substation.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 11.
 
-Download Victor-Insulators-2026-Catalog\_full-Substation.pdf and open PDF page 11. Find the row for 1546; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use Victor-Insulators-2026-Catalog\_full-Substation.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 11.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- For 1546, the source records Height (in.): 43.5. Match that value to the conductor-support arrangement.
-- Compare the row for 1546 on PDF page 11 with the exact fixing or stud arrangement shown in the catalogue; use the dimensions for this exact reference.
-- The source also lists Bolt circle (in.): 5. Check the project requirement against the manufacturer’s specified units and conditions.
-- BIL or impulse withstand describes a short impulse test value. It is not the continuous operating-voltage rating.
+- Match Victor Insulators 1546 and the exact source filename shown above.
+- The source was checked on 2026-11-03. Use Documentation & sources to check for a newer issue.
 
-### Where is the 1546 information in this download?
+### Which original files are supplied for 1546 cap-and-pin replacement insulator?
 
-Open PDF page 11 of Victor-Insulators-2026-Catalog\_full-Substation.pdf and find the row for 1546. The page preview preserves the manufacturer table; the download contains the complete catalogue.
+1 inspected original for Victor Insulators 1546 cap-and-pin replacement insulator: Victor-Insulators-2026-Catalog\_full-Substation.pdf (PDF).
 
-### Is an editable CAD model included for 1546?
+### Where did these Victor Insulators files come from?
 
-This entry provides the manufacturer PDF reference and its model-specific values. A DWG, DXF or STEP model is not attached; request the exact model and preferred format here.
+Victor Insulators supplied the original files through https://www.victorinsulators.com/products/substation-products/station-posts/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victor Insulators official source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=11)
 
 ## Choosing a file
 
-Download Victor-Insulators-2026-Catalog\_full-Substation.pdf and open PDF page 11. Find the row for 1546; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use Victor-Insulators-2026-Catalog\_full-Substation.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 11.
 
 ## Preview
 
-![Victor Insulators 1546 cap-and-pin replacement insulator: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/victor-insulators-1546/catalogue?asset=1b8fcf321bcc26504c831c4159ea692003060b3d785445129ebd64c07d08b6b0)
+![Victor Insulators 1546 cap-and-pin replacement insulator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/13/13ebf08333e5c035740cd726d9b61f271a4628226b9181f1895cacea96c77215.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/victor-insulators-1546). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/victor-insulators-1546)
 
 - Victor-Insulators-2026-Catalog\_full-Substation.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

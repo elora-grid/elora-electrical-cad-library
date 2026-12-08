@@ -26,43 +26,35 @@ The verified native member is Operator Interface/Cmore Accessories/EA-10-COV2.dw
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An operator screen lets a person see equipment status, measurements and alarms, and use the controls provided by the system.
 
-When arranging EA-10-COV2 in the front face of an HMI, place the native component outline in its intended orientation beside the actual adjoining equipment. Match the protector to the exact display front, keep the viewing and touch area unobstructed, and plan access for replacement. The protector drawing does not define the HMI panel cutout, rear housing or mounting bracket.
+cmore\_acc.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Accessories/EA-10-COV2.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Operator Interface/Cmore Accessories/EA-10-COV2.dwg. Its signature, byte count and SHA-256 identify the original drawing inspected. The protector drawing does not define the HMI panel cutout, rear housing or mounting bracket. Confirm units and revision in the original before measuring or transferring geometry.
+cmore\_acc.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Accessories/EA-10-COV2.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that EA-10-COV2 is the intended HMI screen protector.
-- Check the original file units and revision before importing it into the project.
-- Match the protector to the exact display front, keep the viewing and touch area unobstructed, and plan access for replacement.
-- Include separately selected adjoining equipment and required installation hardware in the coordination review.
-- The protector drawing does not define the HMI panel cutout, rear housing or mounting bracket.
+- Match AutomationDirect EA-10-COV2 HMI screen protector CAD drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the EA-10-COV2 reference verify?
+### Which original files are supplied for EA-10-COV2 HMI screen protector CAD drawing?
 
-It verifies the named native HMI screen protector drawing in its official source archive. It does not replace the current manufacturer installation instructions.
+1 inspected original for AutomationDirect EA-10-COV2 HMI screen protector CAD drawing: cmore\_acc.zip (ZIP).
 
-### Does this outline describe the complete installation?
+### Where did these AutomationDirect files come from?
 
-The protector drawing does not define the HMI panel cutout, rear housing or mounting bracket. Match the protector to the exact display front, keep the viewing and touch area unobstructed, and plan access for replacement.
-
-### Which original should I use?
-
-Download the official source archive, locate Operator Interface/Cmore Accessories/EA-10-COV2.dwg, and check its units and revision before project use. Publisher access and reproduction terms remain applicable.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
-- [Manufacturer HMI screen protector evidence](https://cdn.automationdirect.com/static/specs/cutsheet/EA-7-COV2_cutsheet.pdf)
 
 ## Choosing a file
 
-The verified native member is Operator Interface/Cmore Accessories/EA-10-COV2.dwg. Its signature, byte count and SHA-256 identify the original drawing inspected. The protector drawing does not define the HMI panel cutout, rear housing or mounting bracket. Confirm units and revision in the original before measuring or transferring geometry.
+cmore\_acc.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Accessories/EA-10-COV2.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -78,22 +70,12 @@ The verified native member is Operator Interface/Cmore Accessories/EA-10-COV2.dw
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Operator Interface/Cmore Accessories/EA-10-COV2.dwg
-
-- Format: DWG
-- Original bytes: 103297
-- Original SHA-256: 5abac5fa5cf58f486472bda101e3f4242809ae4252a871bf42fc40accd66ac14
-- Containing archive SHA-256: 8599a3704728e864ea2959f2cdf340b62ea07b4c4cd8018826adf8ae6b2e2c54
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/cmore_acc.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-ea-10-cov2-e3760dab69f4)
 
 - cmore\_acc.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

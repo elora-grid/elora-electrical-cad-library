@@ -31,7 +31,7 @@ Use the manufacturer configuration named Light block for head Ø22, green, integ
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.2
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ZALVM3-3d.stp (revision 1.2) to place the original solid geometry in your 3D
 
 ## Preview
 
-![Schneider Electric Light block for head Ø22, green, integral LED, mounting in back of enclosure, screw clamp terminal, 24 V AC/DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-light-block-for-head-22-green-integral-led-mounting-in-back-of-enclosure-screw-clamp-t-1da75cd89d/se-6ded81e0bb9c85b1ba88?asset=06588b39885215e49fa435baa23d53e77a7de623d2c3d5a966c92b97ca23405f&view=thumb&v=c376c7fbad48b4b7)
+![Schneider Electric Light block for head Ø22, green, integral LED, mounting in back of enclosure, screw clamp terminal, 24 V AC/DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/74/74eff0e27ea0272e816b41e7e55eb2a3160adacb8abe8ddb5b12051976bddb77.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-light-block-for-head-22-green-integral-led-mounting-in-back-of-enclosure-screw-clamp-t-1da75cd89d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-light-block-for-head-22-green-integral-led-mounting-in-back-of-enclosure-screw-clamp-t-1da75cd89d)
 
 - ZALVM3-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference SMISSLINE TP\_OVR 404\_2D; SMISSLINE TP OVR 404\_3D ident
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: SMISSLINE TP\_OVR 404\_2D; SMISSLINE TP OVR 404\_3D ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_OVR%20404_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_OVR%20404_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the SMISSLINE TP OVR 404 reference
+## What the equipment does
 
-ABB SMISSLINE TP OVR 404: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference SMISSLINE TP\_OVR 404\_2D; SMISSLINE TP OVR 404\_3D.
+A measuring instrument turns a quantity such as current, voltage or power into a reading or signal that people and control systems can use.
 
-Use SMISSLINE\_TP\_OVR\_404\_2D.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use SMISSLINE\_TP\_OVR\_404\_2D.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use SMISSLINE\_TP\_OVR\_404\_2D.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use SMISSLINE\_TP\_OVR\_404\_3D.step revision A for the supplied solid assembly in your 3D layout.
+Use SMISSLINE\_TP\_OVR\_404\_2D.dxf (revision A) to insert the supplied editable drawing into your layout. Use SMISSLINE\_TP\_OVR\_404\_3D.step (revision A) to place the original solid geometry in your 3D assembly.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the SMISSLINE TP OVR 404 reference for?
+- Match ABB SMISSLINE TP OVR 404 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: SMISSLINE\_TP\_OVR\_404\_2D.dxf — A; SMISSLINE\_TP\_OVR\_404\_3D.step — A. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for SMISSLINE TP OVR 404?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB SMISSLINE TP OVR 404: SMISSLINE\_TP\_OVR\_404\_2D.dxf (DXF); SMISSLINE\_TP\_OVR\_404\_3D.step (STEP).
 
-ABB reference SMISSLINE TP\_OVR 404\_2D; SMISSLINE TP OVR 404\_3D. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_OVR%20404_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP\_OVR%20404\_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_OVR%20404_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use SMISSLINE\_TP\_OVR\_404\_2D.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use SMISSLINE\_TP\_OVR\_404\_3D.step revision A for the supplied solid assembly in your 3D layout.
+Use SMISSLINE\_TP\_OVR\_404\_2D.dxf (revision A) to insert the supplied editable drawing into your layout. Use SMISSLINE\_TP\_OVR\_404\_3D.step (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB SMISSLINE TP OVR 404: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-2d-file-smissline-tp-ovr-404-93522154f8/e925c9e30d11d372678f?asset=e925c9e30d11d372678fe72405c2aff249926935e1092be21261f2b37a955b8a&view=thumb&v=e81c193647f09632)
+![ABB SMISSLINE TP OVR 404: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dd/dd735db99572a9daeddf7ed27c984e26b89636bc86692a8040ae83b64a7e7b3c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-2d-file-smissline-tp-ovr-404-93522154f8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SMISSLINE\_TP\_OVR\_404\_2D.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SMISSLINE\_TP\_OVR\_404\_3D.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

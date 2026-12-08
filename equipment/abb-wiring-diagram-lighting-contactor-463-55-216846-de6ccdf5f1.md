@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC911070D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911070D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911070D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
 
-## Using the Wiring diagram, Lighting Contactor 463 (55-216846) reference
+## What the equipment does
 
-ABB Wiring diagram, Lighting Contactor 463 (55-216846): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+A luminaire is a complete light fitting. Emergency versions provide the lighting behaviour specified for a loss of normal supply.
 
-Use 1SQC911070D0201.pdf revision F to read the original manufacturer sheet and its annotations.
+Use 1SQC911070D0201.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC911070D0201.pdf revision F to read the original manufacturer sheet and its annotations.
+Use 1SQC911070D0201.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Wiring diagram, Lighting Contactor 463 (55-216846) reference for?
+- Match ABB Wiring diagram, Lighting Contactor 463 (55-216846) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC911070D0201.pdf — F. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Wiring diagram, Lighting Contactor 463 (55-216846)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Wiring diagram, Lighting Contactor 463 (55-216846): 1SQC911070D0201.pdf (PDF).
 
-ABB reference 1SQC911070D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911070D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC911070D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911070D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
 
 ## Choosing a file
 
-Use 1SQC911070D0201.pdf revision F to read the original manufacturer sheet and its annotations.
+Use 1SQC911070D0201.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Wiring diagram, Lighting Contactor 463 (55-216846): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-lighting-contactor-463-55-216846-de6ccdf5f1/c10f95d173a67a68c247?asset=7c502715bc2df864021869261874290c8dd3de3405b6c1e1f9438482acc76363)
+![ABB Wiring diagram, Lighting Contactor 463 (55-216846): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cb/cbc387040653b5aa406a92189d35a0babccc54f8fc957b224931245f1200d730.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-lighting-contactor-463-55-216846-de6ccdf5f1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-wiring-diagram-lighting-contactor-463-55-216846-de6ccdf5f1)
 
 - 1SQC911070D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

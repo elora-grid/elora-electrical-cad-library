@@ -31,7 +31,7 @@ Use the manufacturer configuration named 802TWSP Heavy Duty Limit Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Preview
 
-![Allen-Bradley 802TWSP Heavy Duty Limit Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-802twsp-heavy-duty-limit-switch-b5fd880ce4/nhp-189131?asset=639acc954b25f96519936d6fdad2f0d18b61c91bb242610322dcf79aae1dada6&view=thumb&v=55fdf613197f1246)
+![Allen-Bradley 802TWSP Heavy Duty Limit Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/02/020da59c88a441e2eadd36c4b40653d07215118619b512ff66b849ee904f8ced.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-802twsp-heavy-duty-limit-switch-b5fd880ce4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-802twsp-heavy-duty-limit-switch-b5fd880ce4)
 
 - 802TWSP-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

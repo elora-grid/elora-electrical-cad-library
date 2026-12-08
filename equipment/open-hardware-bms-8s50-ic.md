@@ -26,29 +26,39 @@ Native project CAD can depend on symbols and footprints in the official reposito
 - Available previews: 1 drawing previews
 - Recorded revisions: 390485867320
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A battery management system monitors the cells in a battery and controls whether charging and discharging are allowed. It helps keep the cells within their operating limits.
 
-In a microgrid battery rack, the management system can request that charging stops if a cell becomes too hot.
+Use bms-8s50-ic.FCStd (revision 390485867320) to open the manufacturer package and select its exact named drawing.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use bms-8s50-ic.FCStd (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use bms-8s50-ic.kicad\_pcb (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use bms-8s50-ic.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use isl94202.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use mcu.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use power\_part.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use power\_supply.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Libre Solar BMS 8S50 IC hardware and enclosure and the exact source filename shown above.
+- The source was checked on 2026-10-14; recorded file revisions: bms-8s50-ic.FCStd — 390485867320; bms-8s50-ic.kicad\_pcb — 390485867320; bms-8s50-ic.sch — 390485867320; isl94202.sch — 390485867320; mcu.sch — 390485867320; power\_part.sch — 390485867320; power\_supply.sch — 390485867320. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BMS 8S50 IC hardware and enclosure?
+
+7 inspected originals for Libre Solar BMS 8S50 IC hardware and enclosure: bms-8s50-ic.FCStd (FCSTD); bms-8s50-ic.kicad\_pcb (KICAD\_PCB); bms-8s50-ic.sch (SCH); isl94202.sch (SCH); mcu.sch (SCH); power\_part.sch (SCH); power\_supply.sch (SCH).
+
+### Where did these Libre Solar files come from?
+
+Libre Solar supplied the original files through https://github.com/LibreSolar/bms-8s50-ic. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Libre Solar official source](https://github.com/LibreSolar/bms-8s50-ic)
 
 ## Choosing a file
 
-This is Libre Solar's BMS 8S50 IC hardware and enclosure collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: FCSTD, KICAD\_PCB, SCH. The individual filenames above distinguish the supplied variants.
+Use bms-8s50-ic.FCStd (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use bms-8s50-ic.kicad\_pcb (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use bms-8s50-ic.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use isl94202.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use mcu.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use power\_part.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing. Use power\_supply.sch (revision 390485867320) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Libre Solar BMS 8S50 IC hardware and enclosure: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/open-hardware-bms-8s50-ic/open-hardware-bms-8s50-ic-d7d1207c6487?asset=6df22cef834e7e34a055ad06c4967208e9c63f0e0696ff4070fc83f21eb69d90)
+![Libre Solar BMS 8S50 IC hardware and enclosure: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a2ea8b89fe8b26cc027617346541592d224edc040aec0bf1d3d31c94091c288c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/open-hardware-bms-8s50-ic). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -73,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 - mcu.sch: public (public\_original); delivered format ZIP, contained formats SCH.
 - power\_part.sch: public (public\_original); delivered format ZIP, contained formats SCH.
 - power\_supply.sch: public (public\_original); delivered format ZIP, contained formats SCH.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

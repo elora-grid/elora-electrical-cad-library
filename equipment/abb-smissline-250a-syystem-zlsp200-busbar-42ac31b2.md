@@ -30,7 +30,7 @@ Original STEP 3D geometry for SMISSLINE 250A Syystem ZLSP200\_busbar; ABB docume
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for SMISSLINE 250A Syystem ZLSP200\_busbar; ABB docume
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-When coordinating SMISSLINE 250A Syystem ZLSP200\_busbar in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 1435.0 × 25.0 × 3.0 mm along its own X, Y and Z axes.
+Use Busbar\_250A\_3x25\_80PLE.step (revision A) to place the original solid geometry in your 3D assembly.
 
-Use Busbar\_250A\_3x25\_80PLE.step for SMISSLINE 250A Syystem ZLSP200\_busbar. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document BUSBAR 250A 3X25 80PLE revision A when checking a replacement.
+Use Busbar\_250A\_3x25\_80PLE.step (revision A) to place the original solid geometry in your 3D assembly. Use Busbar\_250A\_3x25\_80PLE.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use Busbar\_250A\_3x25\_80PLE.igs (revision A) to place the original solid geometry in your 3D assembly. Use Busbar\_250A\_3x25\_80PLE.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “SMISSLINE 250A Syystem ZLSP200\_busbar”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document BUSBAR 250A 3X25 80PLE, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 1435.0 × 25.0 × 3.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB SMISSLINE 250A Syystem ZLSP200\_busbar and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: Busbar\_250A\_3x25\_80PLE.step — A; Busbar\_250A\_3x25\_80PLE.3mf — A; Busbar\_250A\_3x25\_80PLE.igs — A; Busbar\_250A\_3x25\_80PLE.stl — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies SMISSLINE 250A Syystem ZLSP200\_busbar?
+### Which original files are supplied for SMISSLINE 250A Syystem ZLSP200\_busbar?
 
-The acquired file is Busbar\_250A\_3x25\_80PLE.step, document BUSBAR 250A 3X25 80PLE, revision A. The manufacturer source and pinned original link appear below.
+4 inspected originals for ABB SMISSLINE 250A Syystem ZLSP200\_busbar: Busbar\_250A\_3x25\_80PLE.step (STEP); Busbar\_250A\_3x25\_80PLE.3mf (3MF); Busbar\_250A\_3x25\_80PLE.igs (IGES); Busbar\_250A\_3x25\_80PLE.stl (STL).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 1435.0 × 25.0 × 3.0 mm along its own X, Y and Z axes. Use the installation requirements for SMISSLINE 250A Syystem ZLSP200\_busbar and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=BUSBAR%20250A%203X25%2080PLE&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=BUSBAR%20250A%203X25%2080PLE&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use Busbar\_250A\_3x25\_80PLE.step for SMISSLINE 250A Syystem ZLSP200\_busbar. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document BUSBAR 250A 3X25 80PLE revision A when checking a replacement.
+Use Busbar\_250A\_3x25\_80PLE.step (revision A) to place the original solid geometry in your 3D assembly. Use Busbar\_250A\_3x25\_80PLE.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use Busbar\_250A\_3x25\_80PLE.igs (revision A) to place the original solid geometry in your 3D assembly. Use Busbar\_250A\_3x25\_80PLE.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB SMISSLINE 250A Syystem ZLSP200\_busbar: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-smissline-250a-syystem-zlsp200-busbar-42ac31b2/original?asset=38773e2b8f7773e4488a77eaea123e52855993a6239e10899b41a8674d589208&view=thumb&v=6e576d6db5aa5f30)
+![ABB SMISSLINE 250A Syystem ZLSP200\_busbar: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fd/fd17a11104318f3d3ea73eac96924be90f8a822109a442d6c56d8847cdd469d4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-smissline-250a-syystem-zlsp200-busbar-42ac31b2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - Busbar\_250A\_3x25\_80PLE.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - Busbar\_250A\_3x25\_80PLE.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - Busbar\_250A\_3x25\_80PLE.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

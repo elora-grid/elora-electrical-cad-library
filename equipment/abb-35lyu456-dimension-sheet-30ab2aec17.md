@@ -31,7 +31,7 @@ The supplied configuration is “35LYU456: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “35LYU456: Dimension Sheet”. Keep those frame,
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYU456&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Drawing views (35LYU456.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYU456&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 35LYU456 motor dimension drawing reference
+## What the equipment does
 
-ABB 35LYU456 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYU456.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYU456.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 35LYU456.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 35LYU456.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 35LYU456.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “35LYU456: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 35LYU456.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYU456 motor dimension drawing reference for?
+- Match ABB 35LYU456 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYU456.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYU456: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYU456 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 35LYU456 motor dimension drawing: 35LYU456.pdf (PDF).
 
-ABB reference 35LYU456. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYU456&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYU456&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYU456&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 35LYU456.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 35LYU456.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 35LYU456 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-35lyu456-dimension-sheet-30ab2aec17/7388599aa84a27ce110f?asset=c6006a6133d382eac50dcf8b81c6ea4f172622bcdfc5d4c690905b3f039e1453)
+![ABB 35LYU456 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0d/0d2cb64ed9d8fed79cbdee85dbd7de4a93538a6216ceec4190e0b8fdbc29263f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lyu456-dimension-sheet-30ab2aec17). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-35lyu456-dimension-sheet-30ab2aec17)
 
 - 35LYU456.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

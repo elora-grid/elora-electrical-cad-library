@@ -30,41 +30,44 @@ The supplied configuration is “DDA202 up to 40A\_2D”. Keep those frame, moun
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106930A3984 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A3984&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A3984&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the DDA202 up to 40A\_2D reference
+## What the equipment does
 
-ABB DDA202 up to 40A\_2D: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK106930A3984.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg (revision A) to insert the supplied editable drawing into your layout. Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “DDA202 up to 40A\_2D”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the DDA202 up to 40A\_2D reference for?
+- Match ABB DDA202 up to 40A\_2D and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg — A; 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “DDA202 up to 40A\_2D”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for DDA202 up to 40A\_2D?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB DDA202 up to 40A\_2D: 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg (DWG); 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dxf (DXF).
 
-ABB reference 9AKK106930A3984. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A3984&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A3984&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A3984&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg (revision A) to insert the supplied editable drawing into your layout. Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB DDA202 up to 40A\_2D: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dda202-up-to-40a-2d-bd8cde5df9/e6a1e6f468a5ac301721?asset=e6a1e6f468a5ac3017217fc2fcd48c5b54eddb7095708831aa305d35d8951631)
+![ABB DDA202 up to 40A\_2D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b7/b7d8252cdb1462400624268981f6033239f1b45c3ec6e98a104557889b94d332.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dda202-up-to-40a-2d-bd8cde5df9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_2D\_DIMENSIONI\_INGOMBRO\_.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

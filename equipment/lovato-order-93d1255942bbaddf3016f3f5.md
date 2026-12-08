@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_HR604CD012.dwg to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![LOVATO Electric HR604CD012 — Industrial relay with led state indicator and mechanical actuator, 12VDC, 5A, 4 C/O contact. fitting on socket HR6XS4...: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-93d1255942bbaddf3016f3f5/native-20676329dcdcba5d3764c10a-dxf?asset=20676329dcdcba5d3764c10ae43680564cd4f2146917e40115f068f22aee70a8)
+![LOVATO Electric HR604CD012 — Industrial relay with led state indicator and mechanical actuator, 12VDC, 5A, 4 C/O contact. fitting on socket HR6XS4...: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e5/e5c02ef68421d9e2e4a081582beb59bcf2e9989cb8d6451fafca0a8854a4b0d0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-93d1255942bbaddf3016f3f5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_HR604CD012.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_HR604CD012.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_PPRZ\_011.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

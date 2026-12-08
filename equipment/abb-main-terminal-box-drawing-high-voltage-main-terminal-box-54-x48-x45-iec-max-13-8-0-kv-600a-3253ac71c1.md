@@ -30,40 +30,44 @@ Manufacturer reference 3GYB3917803 identifies this connection-hardware reference
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GYB3917803 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3917803&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3917803&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Main terminal box drawing: High voltage main terminal box 54"x48"x45, IEC, max 13.8.0 kV / 600A CT reference
+## What the equipment does
 
-ABB Main terminal box drawing: High voltage main terminal box 54"x48"x45, IEC, max 13.8.0 kV / 600A CT: connection-hardware reference for terminal and conductor routing. Manufacturer reference 3GYB3917803.
+A current transformer, or CT, produces a smaller measuring current related to the alternating current in a power conductor. Meters and protection relays use that signal to monitor the circuit.
 
-Use 3GYB3917803.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GYB3917803.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GYB3917803.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GYB3917803.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Main terminal box drawing: High voltage main terminal box 54"x48"x45, IEC, max 13.8.0 kV / 600A CT reference for?
+- Match ABB Main terminal box drawing: High voltage main terminal box 54"x48"x45, IEC, max 13.8.0 kV / 600A CT and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GYB3917803.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Main terminal box drawing: High voltage main terminal box 54"x48"x45, IEC, max 13.8.0 kV / 600A CT?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Main terminal box drawing: High voltage main terminal box 54"x48"x45, IEC, max 13.8.0 kV / 600A CT: 3GYB3917803.pdf (PDF).
 
-ABB reference 3GYB3917803. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3917803&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GYB3917803&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3917803&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 3GYB3917803.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GYB3917803.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Main terminal box drawing: High voltage main terminal box 54"x48"x45, IEC, max 13.8.0 kV / 600A CT: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-main-terminal-box-drawing-high-voltage-main-terminal-box-54-x48-x45-iec-max-13-8-0-kv-600a-3253ac71c1/7a3e1b620369ca702c62?asset=441fcce390e3c9bdc67b2e983285846280e338b19ca627c3063b426f354f8fe2)
+![ABB Main terminal box drawing: High voltage main terminal box 54"x48"x45, IEC, max 13.8.0 kV / 600A CT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bd/bd7c14afe513ecdfd5c0410e8b41d32ad0061ce1e05d4d4b009ff0d5e72baae8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-main-terminal-box-drawing-high-voltage-main-terminal-box-54-x48-x45-iec-max-13-8-0-kv-600a-3253ac71c1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-main-terminal-box-drawing-high-voltage-main-terminal-box-54-x48-x45-iec-max-13-8-0-kv-600a-3253ac71c1)
 
 - 3GYB3917803.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

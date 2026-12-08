@@ -32,7 +32,7 @@ Automatic Transfer Switches TruONE, OX\_260-400E\_1S3\_T\_, stp-file, 3D
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OX\_260-400E\_1S3\_T\_.stp (revision A) to place the original solid geometry
 
 ## Preview
 
-![ABB OX 260-400E 1S3 T: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ox-260-400e-1s3-t-73c0f8e0bf/abb-50a7c7db80f4eb72641d?asset=01f9df7310c6054824593a513f1091f6f9ec439689c60230c0d4ead4be0e564f&view=thumb&v=3c7129024036df2d)
+![ABB OX 260-400E 1S3 T: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a85bf20305fece308732ace0d355112de8440d76c0cb5ccd967f68a2b4533d3d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ox-260-400e-1s3-t-73c0f8e0bf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ox-260-400e-1s3-t-73c0f8e0bf)
 
 - OX\_260-400E\_1S3\_T\_.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

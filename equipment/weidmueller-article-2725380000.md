@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+2725380000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2725380000\_back.DWG, 2725380000\_bottom.DWG, 2725380000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2725380000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2725380000\_back.DWG, 2725380000\_bottom.DWG, 2725380000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it. Use 2725380000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2725380000.stp. 2725380000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2725380000\_back.DXF, 2725380000\_bottom.DXF, 2725380000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2725380000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1?
+
+3 inspected originals for Weidmüller WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1: 2725380000\_DWG.zip (ZIP); 2725380000.stp (STEP); 2725380000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/wpd-108-1x1202x353x254x16-bk/p/2725380000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/wpd-108-1x1202x353x254x16-bk/p/2725380000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2725380000. The files above belong to Weidmüller's WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2725380000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2725380000\_back.DWG, 2725380000\_bottom.DWG, 2725380000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it. Use 2725380000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2725380000.stp. 2725380000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2725380000\_back.DXF, 2725380000\_bottom.DXF, 2725380000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1 before placing it.
 
 ## Preview
 
-![Weidmüller WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2725380000/native-e1f78973f5b1bbffaeeaa4bb-zip?asset=e84cf6704366da8b08f96ec1ec98d1119d0e936e927a689ed759b5c83f081c12)
+![Weidmüller WPD 108 1X120/2X35+3X25+4X16 BK — Potential distribution terminal / Potential distributor terminal, Screw connection, black, 120 mm², 400 A, 1000 V, Number of connections: 10, Number of levels: 1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c0c8401994db8b5bdc85ed4804d75877a06d493df5f38057223b699bb4e81fe6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2725380000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2725380000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2725380000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2725380000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An emergency-stop operator sends a stop demand to the connected control system when someone operates it. The complete system determines how the equipment stops.
 
-In a microgrid generator enclosure, an emergency-stop station gives an operator a defined way to request an emergency stop.
+Use not\_aus\_60.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified not\_aus\_60.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use not\_aus\_60.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified not\_aus\_60.stp. Use eaton-cam-switches-mcad-drawings-not-aus-60.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-cam-switches-mcad-drawings-not-aus-60.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 152861 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22-PVL60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Illuminated with LED element, Pull-to-release function, Red, yellow?
+
+2 inspected originals for Eaton M22-PVL60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Illuminated with LED element, Pull-to-release function, Red, yellow: not\_aus\_60.stp (STEP); eaton-cam-switches-mcad-drawings-not-aus-60.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/9dda51e7-10c8-45c9-a095-e92365e2bfac/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/9dda51e7-10c8-45c9-a095-e92365e2bfac/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 152861. The files above belong to Eaton's M22-PVL60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Illuminated with LED element, Pull-to-release function, Red, yellow resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use not\_aus\_60.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified not\_aus\_60.stp. Use eaton-cam-switches-mcad-drawings-not-aus-60.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-cam-switches-mcad-drawings-not-aus-60.dwg.
 
 ## Preview
 
-![Eaton M22-PVL60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Illuminated with LED element, Pull-to-release function, Red, yellow: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-152861/native-1dce18e89d8fe0b5924aca0e-dwg?asset=1dce18e89d8fe0b5924aca0e1c3c4bcdb7c2f142c0087474880e307a64839e7a)
+![Eaton M22-PVL60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Illuminated with LED element, Pull-to-release function, Red, yellow: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ea/ea80bf02db9b27c8bf1211b2d9de65e54df0f9b29e5492d399a67a46bc7541a3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-152861). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - not\_aus\_60.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-cam-switches-mcad-drawings-not-aus-60.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

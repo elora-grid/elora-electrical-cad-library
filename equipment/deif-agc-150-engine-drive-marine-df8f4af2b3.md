@@ -31,36 +31,40 @@ Manufacturer reference ie-150-agc-150-engine-communication-4189341302-uk.pdf; ag
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: ie-150-agc-150-engine-communication-4189341302-uk.pdf; agc-150-2d-cad-drawing.dwg; agc-150-3d-step-file.zip; agc-150-2d-pdf.pdf ([source](https://www.deif.com/documentation/agc-150-engine-drive-marine/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the AGC 150 Engine drive Marine reference
+## What the equipment does
 
-DEIF AGC 150 Engine drive Marine: drive or power-quality reference for drive and power-quality equipment arrangement. Manufacturer reference ie-150-agc-150-engine-communication-4189341302-uk.pdf; agc-150-2d-cad-drawing.dwg; agc-150-3d-step-file.zip.
+A power-quality meter measures the electrical supply and records characteristics such as voltage, current and disturbances, according to the selected device's functions.
 
-Use ie-150-agc-150-engine-communication-4189341302-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 42 for the dimension or mounting references identified in the document.
+Use ie-150-agc-150-engine-communication-4189341302-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use ie-150-agc-150-engine-communication-4189341302-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 42 for the dimension or mounting references identified in the document. Use agc-150-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. agc-150-3d-step-file.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use agc-150-2d-pdf.pdf to read the original manufacturer sheet and its annotations.
+Use ie-150-agc-150-engine-communication-4189341302-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use agc-150-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. agc-150-3d-step-file.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to AGC 150 Engine drive Marine before placing it. Use agc-150-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named frame and cooling arrangement. The equipment envelope does not include project-specific ventilation space or the dimensions of a surrounding drive panel.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the AGC 150 Engine drive Marine reference for?
+- Match DEIF AGC 150 Engine drive Marine and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this drive or power-quality reference for drive and power-quality equipment arrangement. Check the named frame and cooling arrangement. The equipment envelope does not include project-specific ventilation space or the dimensions of a surrounding drive panel.
+### Which original files are supplied for AGC 150 Engine drive Marine?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF AGC 150 Engine drive Marine: ie-150-agc-150-engine-communication-4189341302-uk.pdf (PDF); agc-150-2d-cad-drawing.dwg (DWG); agc-150-3d-step-file.zip (ZIP); agc-150-2d-pdf.pdf (PDF).
 
-DEIF reference ie-150-agc-150-engine-communication-4189341302-uk.pdf; agc-150-2d-cad-drawing.dwg; agc-150-3d-step-file.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/agc-150-engine-drive-marine/)
+DEIF supplied the original files through https://www.deif.com/documentation/agc-150-engine-drive-marine/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/agc-150-engine-drive-marine/)
 
 ## Choosing a file
 
-Use ie-150-agc-150-engine-communication-4189341302-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 42 for the dimension or mounting references identified in the document. Use agc-150-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. agc-150-3d-step-file.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use agc-150-2d-pdf.pdf to read the original manufacturer sheet and its annotations.
+Use ie-150-agc-150-engine-communication-4189341302-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use agc-150-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. agc-150-3d-step-file.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to AGC 150 Engine drive Marine before placing it. Use agc-150-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - agc-150-2d-cad-drawing.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - agc-150-3d-step-file.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - agc-150-2d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

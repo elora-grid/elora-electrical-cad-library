@@ -1,0 +1,142 @@
+# Schneider Electric — XUB1BPANM12 — Schneider Electric retroreflective photoelectric sensor
+
+Schneider Electric XUB1BPANM12 — Schneider Electric retroreflective photoelectric sensor. Photoelectric sensor XUB, metal, reflex, Sn 4 m, 12...24 VDC, M12, NO. Manufacturer datasheet, equipment manual and CAD files for retroreflective photoelectric sensor selection and layout, identified by part number XUB1BPANM12.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub1bpanm12) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub1bpanm12.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xub1bpanm12.json) · [Official manufacturer source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12)
+
+- Category: Automation & controls
+- Entry type: product
+- Part number: XUB1BPANM12
+- Formats: DWG, PDF, STEP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-30
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: XUB1BPANM12 — Schneider Electric retroreflective photoelectric sensor
+- Manufacturer: Schneider Electric
+- Resource type: Product
+- Part number: XUB1BPANM12
+- Manufacturer reference: XUB1BPANM12
+- Material: Metal
+- Nominal sensing distance: 4 m
+- Rated supply voltage: 12...24 V DC
+- Electrical connection: M12
+- Output function: NO
+- Available files: DWG / PDF / STEP
+- Listed file formats: DWG, PDF, STEP
+- Listed files: 2
+- Available previews: 1 interactive model variants
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-30
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: XUB1BPANM12 ([source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12))
+- Material: Metal ([source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12))
+- Nominal sensing distance: 4 m ([source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12))
+- Rated supply voltage: 12...24 V DC ([source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12))
+- Electrical connection: M12 ([source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12))
+- Output function: NO ([source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12))
+- Available files: DWG / PDF / STEP ([source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12))
+
+## What the equipment does
+
+A proximity sensor detects a nearby target without needing that target to press a conventional switch. The sensing method determines which targets it can detect.
+
+Use OsiSense XU cylindrical M18 axial CAD to place the original solid geometry in your 3D assembly.
+
+Use OsiSense XU cylindrical M18 axial CAD to place the original solid geometry in your 3D assembly. Use OsiSense XU cylindrical M18 axial DWG to insert the supplied editable drawing into your layout.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric XUB1BPANM12 and the exact source filename shown above.
+- Electrical connection: M12
+- The source was checked on 2026-11-30. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XUB1BPANM12 — Schneider Electric retroreflective photoelectric sensor?
+
+2 inspected originals for Schneider Electric XUB1BPANM12 — Schneider Electric retroreflective photoelectric sensor: OsiSense XU cylindrical M18 axial CAD (STEP); OsiSense XU cylindrical M18 axial DWG (DWG).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Schneider Electric official source](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12)
+
+## Choosing a file
+
+Use OsiSense XU cylindrical M18 axial CAD to place the original solid geometry in your 3D assembly. Use OsiSense XU cylindrical M18 axial DWG to insert the supplied editable drawing into your layout.
+
+## Preview
+
+![Schneider Electric XUB1BPANM12 — Schneider Electric retroreflective photoelectric sensor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-xub1bpanm12/native-9524d1d109d489d5a7d1d9fa-step?asset=9524d1d109d489d5a7d1d9fa2ef99a9758b75d5c2aedd3e0d454ed7fa9af7179&view=thumb&v=08279dbae86e02f1)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xub1bpanm12). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [PLC CPU module](https://eloragrid.ai/objects/ga-plc-cpu-module)
+- [HMI touchscreen](https://eloragrid.ai/objects/ga-hmi-touchscreen)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-xub1bpanm12)
+
+- OsiSense XU cylindrical M18 axial CAD: public (public\_original); delivered format STEP, contained formats STEP.
+- OsiSense XU cylindrical M18 axial DWG: public (public\_original); delivered format DWG, contained formats DWG.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### OsiSense XU cylindrical M18 axial CAD
+
+- Format: STEP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0004120_3D-CAD?dl=true)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xub1bpanm12/native-9524d1d109d489d5a7d1d9fa-step)
+- Redistribution: unknown
+- Original SHA-256: 9524d1d109d489d5a7d1d9fa2ef99a9758b75d5c2aedd3e0d454ed7fa9af7179
+- Original bytes: 252299
+- Revision: Not recorded
+- Retrieved: 2026-11-30T09:40:13.106Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-12-01T19:56:45.803Z
+- Hosting attribution: Schneider Electric
+- [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0004120_3D-CAD?dl=true)
+- [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12)
+- Delivery: original; STEP; 252299 bytes
+- Delivery SHA-256: 9524d1d109d489d5a7d1d9fa2ef99a9758b75d5c2aedd3e0d454ed7fa9af7179
+
+### OsiSense XU cylindrical M18 axial DWG
+
+- Format: DWG
+- Purpose: Manufacturer native CAD file
+- [Official source](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0004120_3D-CAD_10?dl=true)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-xub1bpanm12/native-a0750b206c3c33c57450ff4c-dwg)
+- Redistribution: unknown
+- Original SHA-256: a0750b206c3c33c57450ff4ce31cd9d6afdbf2313d90212d77f165a8665e3246
+- Original bytes: 20218
+- Revision: Not recorded
+- Retrieved: 2026-11-30T09:40:13.652Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-12-01T19:56:45.803Z
+- Hosting attribution: Schneider Electric
+- [Hosting evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://dam.telemecaniquesensors.com/addon/tmss/MCADID0004120_3D-CAD_10?dl=true)
+- [Rights evidence](https://telemecaniquesensors.com/global/en/product/reference/XUB1BPANM12)
+- Delivery: original; DWG; 20218 bytes
+- Delivery SHA-256: a0750b206c3c33c57450ff4ce31cd9d6afdbf2313d90212d77f165a8665e3246
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

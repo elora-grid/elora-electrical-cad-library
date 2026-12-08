@@ -32,7 +32,7 @@ Use the manufacturer configuration named GF10SD10S Footswitch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-GF10SD10S-Footswitch-STEP-3D-CAD-Block.zip is the original NHP Electrical
 
 ## Preview
 
-![Steute GF10SD10S Footswitch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-gf10sd10s-footswitch-5bffede82d/nhp-185999?asset=4c267ac1843c0dca802e895534b4ed2c9ce045fec0e4c670691d34a930e7442e&view=thumb&v=8b847c8cd1130675)
+![Steute GF10SD10S Footswitch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0cd96fbe507f02bc617125815d8d77d01ef7534e6c06231e31eaa875839922d3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-gf10sd10s-footswitch-5bffede82d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-gf10sd10s-footswitch-5bffede82d)
 
 - Steute-GF10SD10S-Footswitch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “T2, 3 Pole plugin 
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106103A4773 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4773&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4773&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the T2, 3 Pole plugin front terminals. reference
+## What the equipment does
 
-ABB T2, 3 Pole plugin front terminals.: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK106103A4773.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use T2\_3Pole\_plugin\_front\_terminals.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use T2\_3Pole\_plugin\_front\_terminals.dwg (revision -) to insert the supplied editable drawing into your layout.
 
-Use T2\_3Pole\_plugin\_front\_terminals.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use T2\_3Pole\_plugin\_front\_terminals.dwg (revision -) to insert the supplied editable drawing into your layout. Use T2\_3Pole\_plugin\_front\_terminals.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “T2, 3 Pole plugin front terminals”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “T2, 3 Pole plugin front terminals”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the T2, 3 Pole plugin front terminals. reference for?
+- Match ABB T2, 3 Pole plugin front terminals. and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: T2\_3Pole\_plugin\_front\_terminals.dwg — -; T2\_3Pole\_plugin\_front\_terminals.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “T2, 3 Pole plugin front terminals”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for T2, 3 Pole plugin front terminals.?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB T2, 3 Pole plugin front terminals.: T2\_3Pole\_plugin\_front\_terminals.dwg (DWG); T2\_3Pole\_plugin\_front\_terminals.dxf (DXF).
 
-ABB reference 9AKK106103A4773. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4773&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4773&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A4773&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use T2\_3Pole\_plugin\_front\_terminals.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use T2\_3Pole\_plugin\_front\_terminals.dwg (revision -) to insert the supplied editable drawing into your layout. Use T2\_3Pole\_plugin\_front\_terminals.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB T2, 3 Pole plugin front terminals.: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t2-3-pole-plugin-front-terminals-d3b537eadc/cb0ec6839bdad777d42c?asset=cb0ec6839bdad777d42c600ac4bbd1af361454054f6b670c7e7d42b7af0f9b79)
+![ABB T2, 3 Pole plugin front terminals.: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0ea4910ae705490878ee7e1203398fb3d304889b2b1a570b0782d47332cefe94.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t2-3-pole-plugin-front-terminals-d3b537eadc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - T2\_3Pole\_plugin\_front\_terminals.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - T2\_3Pole\_plugin\_front\_terminals.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

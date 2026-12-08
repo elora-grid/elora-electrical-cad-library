@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+2635550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2635550000\_back.DXF, 2635550000\_bottom.DXF, 2635550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2635550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2635550000\_back.DXF, 2635550000\_bottom.DXF, 2635550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow before placing it. Use 2635550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2635550000.stp. 2635550000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2635550000\_back.DWG, 2635550000\_bottom.DWG, 2635550000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2635550000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow?
+
+3 inspected originals for Weidmüller AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow: 2635550000\_DXF.zip (ZIP); 2635550000.stp (STEP); 2635550000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/aam-2-5-ye-flash/p/2635550000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/aam-2-5-ye-flash/p/2635550000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2635550000. The files above belong to Weidmüller's AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2635550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2635550000\_back.DXF, 2635550000\_bottom.DXF, 2635550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow before placing it. Use 2635550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2635550000.stp. 2635550000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2635550000\_back.DWG, 2635550000\_bottom.DWG, 2635550000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow before placing it.
 
 ## Preview
 
-![Weidmüller AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2635550000/native-103d01aa1c10fd8b86982e72-zip?asset=c32aee4395a1a588f43b6198f96b5a1b2c4cad35acc2d8ebcd1929b5fe7bdfb5)
+![Weidmüller AAM 2.5 YE FLASH — Labeling for terminal block / Terminal marking, Pitch in mm: 5.00, Printed characters: Flash, yellow: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4d/4d208de5c092c35c2e2ac6641854f8dac08384bd5ecf2d3d9c3e8815c6fc5227.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2635550000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2635550000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2635550000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2635550000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

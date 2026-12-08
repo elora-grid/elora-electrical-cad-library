@@ -32,7 +32,7 @@ Use the manufacturer configuration named In-Room Door Lock Gateway 3D.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use SXWHIRDLG10001\_2D-front.dxf (revision 1) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric In-Room Door Lock Gateway 3D: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f/se-b1f9751b76293228541d?asset=882a9ea57d2fd75131cee05cc5af9f61c6cabb326156c0e42602a3116f102f3f&view=thumb&v=92e4f3f2735d5e93)
+![Schneider Electric In-Room Door Lock Gateway 3D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/be/be4cb4cded47abb1f147a2b4428eb6c18f17426820215044001cb5d291e6c5b6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-in-room-door-lock-gateway-3d-1e4ebad73f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SXWHIRDLG10001\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SXWHIRDLG10001\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

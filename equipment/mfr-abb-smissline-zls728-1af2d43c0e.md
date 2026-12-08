@@ -32,7 +32,7 @@ Use the manufacturer configuration named SMISSLINE ZLS728.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use SMISSLINE TP\_ZLS728\_2D.dxf (revision A) to insert the supplied editable dr
 
 ## Preview
 
-![ABB SMISSLINE ZLS728: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-zls728-1af2d43c0e/abb-6e9e07c5b16535c038e0?asset=6e72a0408974e07d34f1e56e88354913d0515dd29caa740d6b9a5da79c2aa2c6&view=thumb&v=f5e48c0564ba8afa)
+![ABB SMISSLINE ZLS728: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b6/b6ee987f8b43d1953d7111b232999897227595d5cf8557762a9753d3cc538f27.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-zls728-1af2d43c0e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SMISSLINE TP\_ZLS728\_2D.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - SMISSLINE ZLS728.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

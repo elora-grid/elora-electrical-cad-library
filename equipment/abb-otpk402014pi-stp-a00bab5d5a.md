@@ -33,7 +33,7 @@ The supplied configuration is “OTPK402014PI”. Keep those frame, mounting and
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,35 +41,37 @@ The supplied configuration is “OTPK402014PI”. Keep those frame, mounting and
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PI.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OTPK402014PI.stp: 200 × 406.5 × 185.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PI.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTPK402014PI reference
+## What the equipment does
 
-ABB OTPK402014PI: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTPK402014PI.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OTPK402014PI.stp revision A for the supplied solid assembly in your 3D layout. Match the OTPK402014PI.stp configuration named by ABB.
+Use OTPK402014PI.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OTPK402014PI.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTPK402014PI.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTPK402014PI”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OTPK402014PI.stp has approximate model bounds of 200 × 406.5 × 185.9 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTPK402014PI reference for?
+- Match ABB 1SCA022371R3040, 1SCA022401R2710, 1SCA022401R6610, 1SCA022401R7510, 1SCA022430R2380, 1SCA022430R2540, 1SCA022485R6280, 1SCA022485R6440, 1SCA022494R6270, 1SCA022506R4120, 1SCA022506R4210, 1SCA022536R1680, 1SCA022536R1760, 1SCA022615R0500, 1SCA022652R3890, 1SCA022652R3970, 1SCA022652R4010, 1SCA164249R1001, 1SCA164250R1001, 1SCA164254R1001, 1SCA164255R1001, 1SCA164256R1001, 1SCA164258R1001, 1SCA164268R1001, 1SCA164269R1001, 1SCA164270R1001, 1SCA164271R1001, 1SCA164272R1001, 1SCA164273R1001, 1SCA164274R1001, 1SCA164275R1001, 1SCA164282R1001, 1SCA164283R1001, 1SCA164284R1001, 1SCA164285R1001, 1SCA164294R1001, 1SCA164295R1001, 1SCA164296R1001, 1SCA164297R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTPK402014PI.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTPK402014PI”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTPK402014PI?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTPK402014PI: OTPK402014PI.stp (STEP).
 
-ABB reference OTPK402014PI.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PI.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PI.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTPK402014PI.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OTPK402014PI.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTPK402014PI.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTPK402014PI: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otpk402014pi-stp-a00bab5d5a/ee2ad06d1381a00a8cf5?asset=ee2ad06d1381a00a8cf59f8244f220579e7d624bb8013ecf84acdc845e52d264&view=thumb&v=61e3e0922d6ac40a)
+![ABB OTPK402014PI: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e0/e0765e33768eaf9fe6f33a59b2f1733c3ee8c6634fd658bccd8b06bf4ef26579.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otpk402014pi-stp-a00bab5d5a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otpk402014pi-stp-a00bab5d5a)
 
 - OTPK402014PI.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

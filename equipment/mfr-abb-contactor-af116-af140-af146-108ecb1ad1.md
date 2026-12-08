@@ -29,7 +29,7 @@ Use the manufacturer configuration named Contactor, AF116, AF140, AF146.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1SFB535001G1121.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB Contactor, AF116, AF140, AF146: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-contactor-af116-af140-af146-108ecb1ad1/abb-39f415856728fd082470?asset=be265b237ff036adcc3da50a99d7e95833f17bbd65c990911299759dca94cda4)
+![ABB Contactor, AF116, AF140, AF146: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/92/922d205b0e637f7a4d832f1f935c8e64f465dd504697886a0a8a5b2e13591ad8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-contactor-af116-af140-af146-108ecb1ad1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-contactor-af116-af140-af146-108ecb1ad1)
 
 - 1SFB535001G1121.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

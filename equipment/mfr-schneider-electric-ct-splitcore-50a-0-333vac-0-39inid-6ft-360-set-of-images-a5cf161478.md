@@ -31,7 +31,7 @@ Use the manufacturer configuration named CT, SplitCore, 50A:0.333VAC, 0.39inID, 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use LVCT00050S\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric CT, SplitCore, 50A:0.333VAC, 0.39inID, 6ft - 360 Set of Images: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478/se-d813b0f3d7bff36371c2?asset=06b9d5641b6349269f7a7aba4ed8dc5ed08f5316535e49a2b02e72c5b2f5ac43&view=thumb&v=6e0f34679baefe65)
+![Schneider Electric CT, SplitCore, 50A:0.333VAC, 0.39inID, 6ft - 360 Set of Images: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/10/10bd9b31bbf57683b83ccf7f52c6cd6e34ad65809a39bb46a3f6237fbb892d58.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-ct-splitcore-50a-0-333vac-0-39inid-6ft-360-set-of-images-a5cf161478). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LVCT00050S\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LVCT00050S\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

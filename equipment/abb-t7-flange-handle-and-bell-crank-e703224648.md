@@ -31,7 +31,7 @@ The supplied configuration is “T7 Flange Handle and Bell Crank”. Keep those 
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “T7 Flange Handle and Bell Crank”. Keep those 
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TSE730003P1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: 2tse730003p1101\_REV\_A.stp: 49.3 × 230.1 × 402.4 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TSE730003P1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the T7 Flange Handle and Bell Crank reference
+## What the equipment does
 
-ABB T7 Flange Handle and Bell Crank: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2TSE730003P1101.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2tse730003p1101\_REV\_A.stp revision - for the supplied solid assembly in your 3D layout. Match the T7 Flange Handle and Bell Crank configuration named by ABB.
+Use 2tse730003p1101\_REV\_A.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use 2tse730003p1101\_REV\_A.stp revision - for the supplied solid assembly in your 3D layout.
+Use 2tse730003p1101\_REV\_A.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “T7 Flange Handle and Bell Crank”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 2tse730003p1101\_REV\_A.stp has approximate model bounds of 49.3 × 230.1 × 402.4 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the T7 Flange Handle and Bell Crank reference for?
+- Match ABB T7 Flange Handle and Bell Crank and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2tse730003p1101\_REV\_A.stp — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “T7 Flange Handle and Bell Crank”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for T7 Flange Handle and Bell Crank?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB T7 Flange Handle and Bell Crank: 2tse730003p1101\_REV\_A.stp (STEP).
 
-ABB reference 2TSE730003P1101. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2TSE730003P1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2TSE730003P1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2TSE730003P1101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 2tse730003p1101\_REV\_A.stp revision - for the supplied solid assembly in your 3D layout.
+Use 2tse730003p1101\_REV\_A.stp (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB T7 Flange Handle and Bell Crank: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-t7-flange-handle-and-bell-crank-e703224648/be2eb7ce57d03823d670?asset=be2eb7ce57d03823d670205baa224e080697da375f80c9a9c4a1526255756477&view=thumb&v=5964aa6b51eb84e2)
+![ABB T7 Flange Handle and Bell Crank: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b1/b1e68572a48fb2d3cee1f9fd17df13874de9a2e1ff053aed6ec15ba01a252d1c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t7-flange-handle-and-bell-crank-e703224648). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t7-flange-handle-and-bell-crank-e703224648)
 
 - 2tse730003p1101\_REV\_A.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC912979D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912979D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912979D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the Wiring Diagram, 2S1W, 309, W/O CPT (55-540001) reference
+## What the equipment does
 
-ABB Wiring Diagram, 2S1W, 309, W/O CPT (55-540001): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use 1SQC912979D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC912979D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC912979D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC912979D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Wiring Diagram, 2S1W, 309, W/O CPT (55-540001) reference for?
+- Match ABB Wiring Diagram, 2S1W, 309, W/O CPT (55-540001) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC912979D0201.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Wiring Diagram, 2S1W, 309, W/O CPT (55-540001)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Wiring Diagram, 2S1W, 309, W/O CPT (55-540001): 1SQC912979D0201.pdf (PDF).
 
-ABB reference 1SQC912979D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912979D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC912979D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912979D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SQC912979D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC912979D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Wiring Diagram, 2S1W, 309, W/O CPT (55-540001): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-2s1w-309-w-o-cpt-55-540001-pdf-fb1d10690d/dae7d1696938880a2cfa?asset=effd2f10dfa1c58e2722df99fbabbe1308370d91dc6941f6da37f4fe5942bf39)
+![ABB Wiring Diagram, 2S1W, 309, W/O CPT (55-540001): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7e/7eba130df88877b995a9dadec09925445d50717261e19a19b00940e0b39eb6bd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-2s1w-309-w-o-cpt-55-540001-pdf-fb1d10690d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-wiring-diagram-2s1w-309-w-o-cpt-55-540001-pdf-fb1d10690d)
 
 - 1SQC912979D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

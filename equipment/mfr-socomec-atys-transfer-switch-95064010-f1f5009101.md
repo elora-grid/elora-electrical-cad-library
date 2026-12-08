@@ -31,7 +31,7 @@ Use the manufacturer configuration named ATyS Transfer Switch 95064010.
 - Available previews: 8 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Socomec-ATyS-Transfer-Switch-95064010-2D-CAD-Block.zip is the original NHP Elect
 
 ## Preview
 
-![Socomec ATyS Transfer Switch 95064010: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-socomec-atys-transfer-switch-95064010-f1f5009101/nhp-171016?asset=1c8f3557f4abcf39543de1121ecfcfff1eda415b4072b4349edc978b12d8887b&view=thumb&v=9b315145a21ab3d0)
+![Socomec ATyS Transfer Switch 95064010: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d8/d841710eb3cdb6240270dd63c979cdc0303e6221817bd706527f4f2320a492bf.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-socomec-atys-transfer-switch-95064010-f1f5009101). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Socomec-ATyS-Transfer-Switch-95064010-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Socomec-ATyS-Transfer-Switch-95064010-STEP-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

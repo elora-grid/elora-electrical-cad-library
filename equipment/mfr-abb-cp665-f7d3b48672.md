@@ -29,7 +29,7 @@ Use the manufacturer configuration named CP665.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,7 +42,7 @@ An enclosure houses equipment and its connections. Its construction provides the
 
 Use CP665-DIS4363-20141216.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP665-DIS4363-20141216.dwg.
 
-Use CP665-DIS4363-20141216.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP665-DIS4363-20141216.dwg.
+Use CP665-DIS4363-20141216.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP665-DIS4363-20141216.dwg. Use CP665-DIS4363-20141216.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -52,7 +52,7 @@ Use CP665-DIS4363-20141216.dwg to insert the supplied editable drawing into your
 
 ### Which original files are supplied for CP665?
 
-1 inspected original for ABB CP665: CP665-DIS4363-20141216.dwg (DWG).
+2 inspected originals for ABB CP665: CP665-DIS4363-20141216.dwg (DWG); CP665-DIS4363-20141216.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -62,11 +62,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use CP665-DIS4363-20141216.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP665-DIS4363-20141216.dwg.
+Use CP665-DIS4363-20141216.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified CP665-DIS4363-20141216.dwg. Use CP665-DIS4363-20141216.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB CP665: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-cp665-f7d3b48672/abb-34a71c43da0c2618073a?asset=61512d5bbfb1cb2221157246972fd49f70d1a6129caef78954ea7306e67b2973)
+![ABB CP665: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/3783d86cd3d4024c6ead504fc103a4b12c909bae252518619348b676abed5b8b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp665-f7d3b48672). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - CP665-DIS4363-20141216.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - CP665-DIS4363-20141216.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

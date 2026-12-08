@@ -31,40 +31,44 @@ Manufacturer reference 1SAX711001R0001; 1SAX711001F1101 identifies this protecti
 - Available previews: 2 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SAX711001R0001; 1SAX711001F1101 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX711001R0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX711001R0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Dimension Drawing - E500DU Electronic Overload Relay (.dxf) reference
+## What the equipment does
 
-ABB Dimension Drawing - E500DU Electronic Overload Relay (.dxf): protection or metering reference for protection-panel and metering arrangement. Manufacturer reference 1SAX711001R0001; 1SAX711001F1101.
+Overload protection responds when a motor is carrying excessive current for too long or heating beyond its configured limit. It can request that the motor is stopped.
 
-Use 1SAX711001R0001.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SAX711001R0001.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-Use 1SAX711001R0001.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SAX711001F1101.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 1SAX711001R0001.dxf (revision -) to insert the supplied editable drawing into your layout. Use 1SAX711001F1101.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension Drawing - E500DU Electronic Overload Relay (.dxf) reference for?
+- Match ABB Dimension Drawing - E500DU Electronic Overload Relay (.dxf) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SAX711001R0001.dxf — -; 1SAX711001F1101.pdf — -. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for Dimension Drawing - E500DU Electronic Overload Relay (.dxf)?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Dimension Drawing - E500DU Electronic Overload Relay (.dxf): 1SAX711001R0001.dxf (DXF); 1SAX711001F1101.pdf (PDF).
 
-ABB reference 1SAX711001R0001; 1SAX711001F1101. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX711001R0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SAX711001R0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX711001R0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SAX711001R0001.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SAX711001F1101.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 1SAX711001R0001.dxf (revision -) to insert the supplied editable drawing into your layout. Use 1SAX711001F1101.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension Drawing - E500DU Electronic Overload Relay (.dxf): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-e500du-electronic-overload-relay-dxf-ba0e2dbac5/d0bea423c93329c67a24?asset=11f6583b3d3554a7b10318232337de5a038d027cdd210f025a366cc84274c3a5)
+![ABB Dimension Drawing - E500DU Electronic Overload Relay (.dxf): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/46/4665e98d61eb925fb02d1ce6c1904c395b0eefdf8386e8f8599cb91d763eaee9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-e500du-electronic-overload-relay-dxf-ba0e2dbac5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SAX711001R0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 1SAX711001F1101.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

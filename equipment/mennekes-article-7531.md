@@ -38,7 +38,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -58,23 +58,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+STEP model 7531 is the original MENNEKES archive. Open 7531.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+STEP model 7531 is the original MENNEKES archive. Open 7531.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 7531 and the exact source filename shown above.
+- Poles: 3 p
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Panel mounted socket 7531?
+
+1 inspected original for MENNEKES Panel mounted socket 7531: STEP model 7531 (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.co.uk/product-details/7531/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.co.uk/product-details/7531/)
 
 ## Choosing a file
 
-Start with 7531. The files above belong to MENNEKES's Panel mounted socket 7531 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is STEP model 7531.
+STEP model 7531 is the original MENNEKES archive. Open 7531.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MENNEKES Panel mounted socket 7531: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-7531/native-b4c0a093f5b6b8f6963a251b-zip?asset=837c2344b25709253c85de2a3c4f226618a9dd9109d11faee8579f3802df88d2&view=thumb&v=595eff574363c77a)
+![MENNEKES Panel mounted socket 7531: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a5/a5c61ebe478dac8657472ca8fbe1ec2b182cf89f1ff740ed1477f36b93def01b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-7531). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +102,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-7531)
 
 - STEP model 7531: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

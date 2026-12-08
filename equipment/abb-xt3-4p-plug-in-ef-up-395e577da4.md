@@ -31,7 +31,7 @@ The supplied configuration is “XT3 4p PLUG-IN EF UP”. Keep those frame, moun
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT3 4p PLUG-IN EF UP”. Keep those frame, moun
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0521&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp: 122.5 × 7.9 × 54 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0521&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT3 4p PLUG-IN EF UP reference
+## What the equipment does
 
-ABB XT3 4p PLUG-IN EF UP: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001295R0521.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp revision A for the supplied solid assembly in your 3D layout. Match the XT3 4p PLUG-IN EF UP configuration named by ABB.
+Use 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT3 4p PLUG-IN EF UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp has approximate model bounds of 122.5 × 7.9 × 54 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT3 4p PLUG-IN EF UP reference for?
+- Match ABB XT3 4p PLUG-IN EF UP and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp — A; 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT3 4p PLUG-IN EF UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT3 4p PLUG-IN EF UP?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT3 4p PLUG-IN EF UP: 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp (STEP); 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.dxf (DXF).
 
-ABB reference 1SDH001295R0521. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0521&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0521&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0521&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT3 4p PLUG-IN EF UP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt3-4p-plug-in-ef-up-395e577da4/b841e6c646c8241107ce?asset=b841e6c646c8241107ceb4dd76fd56ea2b122dfa04b6d4b0552e4c4891a5cc38&view=thumb&v=a798e59c2b9787b1)
+![ABB XT3 4p PLUG-IN EF UP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c29e528998c5f4217f0fe1d8a659ba46032f79e195a94ca350f51fb0e3188130.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt3-4p-plug-in-ef-up-395e577da4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0521\_1PA\_001\_00\_XT3\_4P\_PLUG\_IN\_EF\_SUP.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ The supplied configuration is “XT7-XT7M 3p 4p Fixed IP30 Flange”. Keep those
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT7-XT7M 3p 4p Fixed IP30 Flange”. Keep those
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp: 254 × 16.1 × 268 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT7-XT7M 3p 4p Fixed IP30 Flange reference
+## What the equipment does
 
-ABB XT7-XT7M 3p 4p Fixed IP30 Flange: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1582.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp revision A for the supplied solid assembly in your 3D layout. Match the XT7-XT7M 3p 4p Fixed IP30 Flange configuration named by ABB.
+Use 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT7-XT7M 3p 4p Fixed IP30 Flange”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp has approximate model bounds of 254 × 16.1 × 268 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT7-XT7M 3p 4p Fixed IP30 Flange reference for?
+- Match ABB XT7-XT7M 3p 4p Fixed IP30 Flange and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp — A; 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT7-XT7M 3p 4p Fixed IP30 Flange”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT7-XT7M 3p 4p Fixed IP30 Flange?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT7-XT7M 3p 4p Fixed IP30 Flange: 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp (STEP); 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.dxf (DXF).
 
-ABB reference 1SDH002065A1582. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT7-XT7M 3p 4p Fixed IP30 Flange: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt7-xt7m-3p-4p-fixed-ip30-flange-a813e5cbf5/212c4e213f858879e679?asset=212c4e213f858879e67976379f93d2ecc8be91ae8eea0690b7543d870cfed125&view=thumb&v=97750e3d5ecf9561)
+![ABB XT7-XT7M 3p 4p Fixed IP30 Flange: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2d283489488f733fb996ad591db3f4a6254e75e91bcb4e165c4d38c28e9c7a75.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-xt7m-3p-4p-fixed-ip30-flange-a813e5cbf5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1582\_XT7\_XT7M\_3p\_4p\_Fixed\_IP30\_Flange.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

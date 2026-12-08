@@ -4,6 +4,204 @@
   "page": 5,
   "entries": [
     {
+      "id": "drawing-hfwnsp2424c-45d5185326a5",
+      "name": "HFWNSP2424C swing-out mounting panel drawing",
+      "manufacturer": "AutomationDirect",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-hfwnsp2424c-45d5185326a5",
+      "recordPath": "equipment/drawing-hfwnsp2424c-45d5185326a5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-hfwnsp2424c-45d5185326a5.json"
+    },
+    {
+      "id": "legrand-article-0-203-94",
+      "name": "0 203 94 — Plastron plein isolant 1/4 tour pour coffrets et armoires XL³400 - hauteur 300mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-203-94",
+      "recordPath": "equipment/legrand-article-0-203-94.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-203-94.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0705021r5-8fb6656398",
+      "name": "MAS0705021R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0705021r5-8fb6656398",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0705021r5-8fb6656398.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0705021r5-8fb6656398.json"
+    },
+    {
+      "id": "drawing-hfwnsp3020c-08911c31db26",
+      "name": "HFWNSP3020C swing-out mounting panel drawing",
+      "manufacturer": "AutomationDirect",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-hfwnsp3020c-08911c31db26",
+      "recordPath": "equipment/drawing-hfwnsp3020c-08911c31db26.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-hfwnsp3020c-08911c31db26.json"
+    },
+    {
+      "id": "legrand-article-337256",
+      "name": "337256 — Porte blanc pour XL3 S 160 - 6x24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337256",
+      "recordPath": "equipment/legrand-article-337256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337256.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0705026r5-1a70db97ed",
+      "name": "MAS0705026R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0705026r5-1a70db97ed",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0705026r5-1a70db97ed.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0705026r5-1a70db97ed.json"
+    },
+    {
+      "id": "drawing-hfwnsp3024c-ea5f2997ec4e",
+      "name": "HFWNSP3024C swing-out mounting panel drawing",
+      "manufacturer": "AutomationDirect",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-hfwnsp3024c-ea5f2997ec4e",
+      "recordPath": "equipment/drawing-hfwnsp3024c-ea5f2997ec4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-hfwnsp3024c-ea5f2997ec4e.json"
+    },
+    {
+      "id": "legrand-article-337258",
+      "name": "337258 — Porte blanc pour XL3 S 160 - 8x24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337258",
+      "recordPath": "equipment/legrand-article-337258.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337258.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0804030r5-0681b3c1eb",
+      "name": "MAS0804030R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0804030r5-0681b3c1eb",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0804030r5-0681b3c1eb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0804030r5-0681b3c1eb.json"
+    },
+    {
+      "id": "legrand-article-337266",
+      "name": "337266 — Porte blanc pour XL3 S 160 - 6x36 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337266",
+      "recordPath": "equipment/legrand-article-337266.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337266.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0806021r5-e20e289462",
+      "name": "MAS0806021R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0806021r5-e20e289462",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0806021r5-e20e289462.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0806021r5-e20e289462.json"
+    },
+    {
+      "id": "legrand-article-337208",
+      "name": "337208 — Coffret XL3 S 160 - 8x24 modules - métal",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337208",
+      "recordPath": "equipment/legrand-article-337208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337208.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0806026r5-f3a741101f",
+      "name": "MAS0806026R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0806026r5-f3a741101f",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0806026r5-f3a741101f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0806026r5-f3a741101f.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0806030r5-04f3d2e473",
+      "name": "MAS0806030R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0806030r5-04f3d2e473",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0806030r5-04f3d2e473.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0806030r5-04f3d2e473.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0806040r5-f8a5f93d51",
+      "name": "MAS0806040R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0806040r5-f8a5f93d51",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0806040r5-f8a5f93d51.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0806040r5-f8a5f93d51.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0808021r5-0229cd3537",
+      "name": "MAS0808021R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0808021r5-0229cd3537",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0808021r5-0229cd3537.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0808021r5-0229cd3537.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0808030r5-48465955f5",
+      "name": "MAS0808030R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0808030r5-48465955f5",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0808030r5-48465955f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0808030r5-48465955f5.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0808040r5-b0a14c09b2",
+      "name": "MAS0808040R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0808040r5-b0a14c09b2",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0808040r5-b0a14c09b2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0808040r5-b0a14c09b2.json"
+    },
+    {
       "id": "mfr-nvent-hoffman-mas1006026r5-9376083898",
       "name": "MAS1006026R5",
       "manufacturer": "nVent HOFFMAN",
@@ -13,17 +211,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas1006026r5-9376083898",
       "recordPath": "equipment/mfr-nvent-hoffman-mas1006026r5-9376083898.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1006026r5-9376083898.json"
-    },
-    {
-      "id": "mfr-abb-next-front-40w-std-175-ft40s0v175-58796117be",
-      "name": "NEXT FRONT 40W STD 175 - FT40S0V175",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-front-40w-std-175-ft40s0v175-58796117be",
-      "recordPath": "equipment/mfr-abb-next-front-40w-std-175-ft40s0v175-58796117be.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-front-40w-std-175-ft40s0v175-58796117be.json"
     },
     {
       "id": "mfr-nvent-hoffman-mas1006030r5-47329a24bf",
@@ -37,17 +224,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1006030r5-47329a24bf.json"
     },
     {
-      "id": "mfr-abb-next-front-40w-std-185-ft40s0v185-ddeccb03bf",
-      "name": "NEXT FRONT 40W STD 185 - FT40S0V185",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-front-40w-std-185-ft40s0v185-ddeccb03bf",
-      "recordPath": "equipment/mfr-abb-next-front-40w-std-185-ft40s0v185-ddeccb03bf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-front-40w-std-185-ft40s0v185-ddeccb03bf.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mas1008026r5-cd9c5f6662",
       "name": "MAS1008026R5",
       "manufacturer": "nVent HOFFMAN",
@@ -57,17 +233,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas1008026r5-cd9c5f6662",
       "recordPath": "equipment/mfr-nvent-hoffman-mas1008026r5-cd9c5f6662.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1008026r5-cd9c5f6662.json"
-    },
-    {
-      "id": "mfr-abb-next-front-40w-std-195-ft40s0v195-1679b1c4cf",
-      "name": "NEXT FRONT 40W STD 195 - FT40S0V195",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-front-40w-std-195-ft40s0v195-1679b1c4cf",
-      "recordPath": "equipment/mfr-abb-next-front-40w-std-195-ft40s0v195-1679b1c4cf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-front-40w-std-195-ft40s0v195-1679b1c4cf.json"
     },
     {
       "id": "mfr-nvent-hoffman-mas1008030r5-0c661efa71",
@@ -81,15 +246,16 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1008030r5-0c661efa71.json"
     },
     {
-      "id": "mfr-abb-next-front-40w-std-215-ft40s0v215-417f2caeaf",
-      "name": "NEXT FRONT 40W STD 215 - FT40S0V215",
-      "manufacturer": "ABB",
+      "id": "mfr-schneider-electric-fixed-fr-plate-sup-frame-w650-1b551e9eef",
+      "name": "FIXED FR.PLATE SUP.FRAME W650",
+      "manufacturer": "Schneider Electric",
       "formats": [
+        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-front-40w-std-215-ft40s0v215-417f2caeaf",
-      "recordPath": "equipment/mfr-abb-next-front-40w-std-215-ft40s0v215-417f2caeaf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-front-40w-std-215-ft40s0v215-417f2caeaf.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-fixed-fr-plate-sup-frame-w650-1b551e9eef",
+      "recordPath": "equipment/mfr-schneider-electric-fixed-fr-plate-sup-frame-w650-1b551e9eef.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-fixed-fr-plate-sup-frame-w650-1b551e9eef.json"
     },
     {
       "id": "mfr-nvent-hoffman-mas1008040r5-d5301a45bd",
@@ -103,17 +269,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1008040r5-d5301a45bd.json"
     },
     {
-      "id": "mfr-abb-next-front-40w-std-225-ft40s0v225-583c917fd9",
-      "name": "NEXT FRONT 40W STD 225 - FT40S0V225",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-front-40w-std-225-ft40s0v225-583c917fd9",
-      "recordPath": "equipment/mfr-abb-next-front-40w-std-225-ft40s0v225-583c917fd9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-front-40w-std-225-ft40s0v225-583c917fd9.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mas1206030r5-bbbd4616ec",
       "name": "MAS1206030R5",
       "manufacturer": "nVent HOFFMAN",
@@ -123,17 +278,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas1206030r5-bbbd4616ec",
       "recordPath": "equipment/mfr-nvent-hoffman-mas1206030r5-bbbd4616ec.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1206030r5-bbbd4616ec.json"
-    },
-    {
-      "id": "mfr-abb-next-ground-bonded-10-al-next-ground-bonded-61e8914a75",
-      "name": "NEXT GROUND BONDED 10 AL - NeXT Ground Bonded",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-ground-bonded-10-al-next-ground-bonded-61e8914a75",
-      "recordPath": "equipment/mfr-abb-next-ground-bonded-10-al-next-ground-bonded-61e8914a75.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-ground-bonded-10-al-next-ground-bonded-61e8914a75.json"
     },
     {
       "id": "mfr-nvent-hoffman-mas1208030r5-6841c25e56",
@@ -147,17 +291,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1208030r5-6841c25e56.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-16-bf-gc30c16bfa-8e9d91a36f",
-      "name": "NEXT GTR CVR 30W CTR 16 BF - GC30C16BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-bf-gc30c16bfa-8e9d91a36f",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-bf-gc30c16bfa-8e9d91a36f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-16-bf-gc30c16bfa-8e9d91a36f.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mas1208040r5-8937e75d0f",
       "name": "MAS1208040R5",
       "manufacturer": "nVent HOFFMAN",
@@ -169,15 +302,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1208040r5-8937e75d0f.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-16-bf-std-lk-gc30c16bfs-7ec094ce45",
-      "name": "NEXT GTR CVR 30W CTR 16 BF STD LK - GC30C16BFS",
-      "manufacturer": "ABB",
+      "id": "drawing-hw-carryinghandle-783508fded2e",
+      "name": "HW-CARRYINGHANDLE enclosure handle",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-bf-std-lk-gc30c16bfs-7ec094ce45",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-bf-std-lk-gc30c16bfs-7ec094ce45.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-16-bf-std-lk-gc30c16bfs-7ec094ce45.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-hw-carryinghandle-783508fded2e",
+      "recordPath": "equipment/drawing-hw-carryinghandle-783508fded2e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-hw-carryinghandle-783508fded2e.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcd18085r5-1ce910b888",
@@ -191,17 +324,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd18085r5-1ce910b888.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-16-bl-gc30c16bla-97fcab04ad",
-      "name": "NEXT GTR CVR 30W CTR 16 BL - GC30C16BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-bl-gc30c16bla-97fcab04ad",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-bl-gc30c16bla-97fcab04ad.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-16-bl-gc30c16bla-97fcab04ad.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcd18105r5-4df63ebf35",
       "name": "MCD18105R5",
       "manufacturer": "nVent HOFFMAN",
@@ -211,17 +333,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcd18105r5-4df63ebf35",
       "recordPath": "equipment/mfr-nvent-hoffman-mcd18105r5-4df63ebf35.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd18105r5-4df63ebf35.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-16-nn-gc30c16nna-515dba7981",
-      "name": "NEXT GTR CVR 30W CTR 16 NN - GC30C16NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-nn-gc30c16nna-515dba7981",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-nn-gc30c16nna-515dba7981.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-16-nn-gc30c16nna-515dba7981.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcd18124r5-abfd172fcc",
@@ -235,17 +346,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd18124r5-abfd172fcc.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-16-nn-std-lk-gc30c16nns-5dbfe12565",
-      "name": "NEXT GTR CVR 30W CTR 16 NN STD LK - GC30C16NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-nn-std-lk-gc30c16nns-5dbfe12565",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-16-nn-std-lk-gc30c16nns-5dbfe12565.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-16-nn-std-lk-gc30c16nns-5dbfe12565.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcd18125r5-20fd5b8fe5",
       "name": "MCD18125R5",
       "manufacturer": "nVent HOFFMAN",
@@ -255,17 +355,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcd18125r5-20fd5b8fe5",
       "recordPath": "equipment/mfr-nvent-hoffman-mcd18125r5-20fd5b8fe5.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd18125r5-20fd5b8fe5.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-24-bf-gc30c24bfa-7b39121d7c",
-      "name": "NEXT GTR CVR 30W CTR 24 BF - GC30C24BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-bf-gc30c24bfa-7b39121d7c",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-bf-gc30c24bfa-7b39121d7c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-24-bf-gc30c24bfa-7b39121d7c.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcd18126r5-a60138ccf0",
@@ -279,17 +368,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd18126r5-a60138ccf0.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-24-bf-std-lk-gc30c24bfs-282eadb71e",
-      "name": "NEXT GTR CVR 30W CTR 24 BF STD LK - GC30C24BFS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-bf-std-lk-gc30c24bfs-282eadb71e",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-bf-std-lk-gc30c24bfs-282eadb71e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-24-bf-std-lk-gc30c24bfs-282eadb71e.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcd18164r5-7b8755a0f7",
       "name": "MCD18164R5",
       "manufacturer": "nVent HOFFMAN",
@@ -299,17 +377,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcd18164r5-7b8755a0f7",
       "recordPath": "equipment/mfr-nvent-hoffman-mcd18164r5-7b8755a0f7.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd18164r5-7b8755a0f7.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-24-bl-gc30c24bla-5837b30028",
-      "name": "NEXT GTR CVR 30W CTR 24 BL - GC30C24BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-bl-gc30c24bla-5837b30028",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-bl-gc30c24bla-5837b30028.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-24-bl-gc30c24bla-5837b30028.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcd20085r5-ce3003ebfc",
@@ -323,17 +390,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd20085r5-ce3003ebfc.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-24-nn-gc30c24nna-24c26f4a57",
-      "name": "NEXT GTR CVR 30W CTR 24 NN - GC30C24NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-gc30c24nna-24c26f4a57",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-gc30c24nna-24c26f4a57.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-gc30c24nna-24c26f4a57.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcd20124r5-25c3caf016",
       "name": "MCD20124R5",
       "manufacturer": "nVent HOFFMAN",
@@ -343,17 +399,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcd20124r5-25c3caf016",
       "recordPath": "equipment/mfr-nvent-hoffman-mcd20124r5-25c3caf016.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd20124r5-25c3caf016.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b",
-      "name": "NEXT GTR CVR 30W CTR 24 NN STD LK - GC30C24NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-24-nn-std-lk-gc30c24nns-a40aa16f4b.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcd20125r5-11ddc4800c",
@@ -367,17 +412,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd20125r5-11ddc4800c.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-32-bf-gc30c32bfa-b202356e29",
-      "name": "NEXT GTR CVR 30W CTR 32 BF - GC30C32BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-bf-gc30c32bfa-b202356e29",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-bf-gc30c32bfa-b202356e29.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-32-bf-gc30c32bfa-b202356e29.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcd20126r5-8061b05375",
       "name": "MCD20126R5",
       "manufacturer": "nVent HOFFMAN",
@@ -387,17 +421,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcd20126r5-8061b05375",
       "recordPath": "equipment/mfr-nvent-hoffman-mcd20126r5-8061b05375.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd20126r5-8061b05375.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-32-bl-gc30c32bla-c509c44268",
-      "name": "NEXT GTR CVR 30W CTR 32 BL - GC30C32BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-bl-gc30c32bla-c509c44268",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-bl-gc30c32bla-c509c44268.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-32-bl-gc30c32bla-c509c44268.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcd20128r5-29cd15267a",
@@ -411,17 +434,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd20128r5-29cd15267a.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-32-bl-std-lk-gc30c32bls-5ee64a8ac8",
-      "name": "NEXT GTR CVR 30W CTR 32 BL STD LK - GC30C32BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-bl-std-lk-gc30c32bls-5ee64a8ac8",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-bl-std-lk-gc30c32bls-5ee64a8ac8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-32-bl-std-lk-gc30c32bls-5ee64a8ac8.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcd20164r5-68967a21ab",
       "name": "MCD20164R5",
       "manufacturer": "nVent HOFFMAN",
@@ -431,17 +443,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcd20164r5-68967a21ab",
       "recordPath": "equipment/mfr-nvent-hoffman-mcd20164r5-68967a21ab.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcd20164r5-68967a21ab.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-32-nn-gc30c32nna-8d85e50a18",
-      "name": "NEXT GTR CVR 30W CTR 32 NN - GC30C32NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-gc30c32nna-8d85e50a18",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-gc30c32nna-8d85e50a18.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-gc30c32nna-8d85e50a18.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs18045r5-9d37c4bf3e",
@@ -455,17 +456,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs18045r5-9d37c4bf3e.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-32-nn-std-lk-gc30c32nns-d1f175836c",
-      "name": "NEXT GTR CVR 30W CTR 32 NN STD LK - GC30C32NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-std-lk-gc30c32nns-d1f175836c",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-std-lk-gc30c32nns-d1f175836c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-std-lk-gc30c32nns-d1f175836c.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs18064r5-38aa9474ae",
       "name": "MCS18064R5",
       "manufacturer": "nVent HOFFMAN",
@@ -475,17 +465,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs18064r5-38aa9474ae",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs18064r5-38aa9474ae.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs18064r5-38aa9474ae.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-40-bf-gc30c40bfa-9e57006b2c",
-      "name": "NEXT GTR CVR 30W CTR 40 BF - GC30C40BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-bf-gc30c40bfa-9e57006b2c",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-bf-gc30c40bfa-9e57006b2c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-40-bf-gc30c40bfa-9e57006b2c.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs18065r5-940230db1d",
@@ -499,17 +478,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs18065r5-940230db1d.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-40-bf-std-lk-gc30c40bfs-f330aa71d7",
-      "name": "NEXT GTR CVR 30W CTR 40 BF STD LK - GC30C40BFS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-bf-std-lk-gc30c40bfs-f330aa71d7",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-bf-std-lk-gc30c40bfs-f330aa71d7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-40-bf-std-lk-gc30c40bfs-f330aa71d7.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs18084r5-86f9f314bc",
       "name": "MCS18084R5",
       "manufacturer": "nVent HOFFMAN",
@@ -519,17 +487,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs18084r5-86f9f314bc",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs18084r5-86f9f314bc.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs18084r5-86f9f314bc.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-40-bl-gc30c40bla-6d4d18eec9",
-      "name": "NEXT GTR CVR 30W CTR 40 BL - GC30C40BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-bl-gc30c40bla-6d4d18eec9",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-bl-gc30c40bla-6d4d18eec9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-40-bl-gc30c40bla-6d4d18eec9.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs18085r5-a9e9358dac",
@@ -543,17 +500,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs18085r5-a9e9358dac.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-40-bl-std-lk-gc30c40bls-1650adf1e3",
-      "name": "NEXT GTR CVR 30W CTR 40 BL STD LK - GC30C40BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-bl-std-lk-gc30c40bls-1650adf1e3",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-bl-std-lk-gc30c40bls-1650adf1e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-40-bl-std-lk-gc30c40bls-1650adf1e3.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs18104r5-a9cd0798c6",
       "name": "MCS18104R5",
       "manufacturer": "nVent HOFFMAN",
@@ -563,17 +509,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs18104r5-a9cd0798c6",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs18104r5-a9cd0798c6.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs18104r5-a9cd0798c6.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-40-nn-gc30c40nna-df22c26aae",
-      "name": "NEXT GTR CVR 30W CTR 40 NN - GC30C40NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-nn-gc30c40nna-df22c26aae",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-nn-gc30c40nna-df22c26aae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-40-nn-gc30c40nna-df22c26aae.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs18105r5-b2a9c48085",
@@ -587,17 +522,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs18105r5-b2a9c48085.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-30w-ctr-40-nn-std-lk-gc30c40nns-a6475ee135",
-      "name": "NEXT GTR CVR 30W CTR 40 NN STD LK - GC30C40NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-nn-std-lk-gc30c40nns-a6475ee135",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-30w-ctr-40-nn-std-lk-gc30c40nns-a6475ee135.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-30w-ctr-40-nn-std-lk-gc30c40nns-a6475ee135.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs20044r5-c25476475a",
       "name": "MCS20044R5",
       "manufacturer": "nVent HOFFMAN",
@@ -607,17 +531,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs20044r5-c25476475a",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs20044r5-c25476475a.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20044r5-c25476475a.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-16-bf-gc40f16bfa-9e489bbda9",
-      "name": "NEXT GTR CVR 40W OFF 16 BF - GC40F16BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-16-bf-gc40f16bfa-9e489bbda9",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-16-bf-gc40f16bfa-9e489bbda9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-16-bf-gc40f16bfa-9e489bbda9.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs20045r5-7582510b61",
@@ -631,17 +544,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20045r5-7582510b61.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-16-bl-gc40f16bla-88d225b57b",
-      "name": "NEXT GTR CVR 40W OFF 16 BL - GC40F16BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-16-bl-gc40f16bla-88d225b57b",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-16-bl-gc40f16bla-88d225b57b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-16-bl-gc40f16bla-88d225b57b.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs20064r5-4d941014eb",
       "name": "MCS20064R5",
       "manufacturer": "nVent HOFFMAN",
@@ -651,17 +553,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs20064r5-4d941014eb",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs20064r5-4d941014eb.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20064r5-4d941014eb.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-16-nn-gc40f16nna-515c08e6c1",
-      "name": "NEXT GTR CVR 40W OFF 16 NN - GC40F16NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-16-nn-gc40f16nna-515c08e6c1",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-16-nn-gc40f16nna-515c08e6c1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-16-nn-gc40f16nna-515c08e6c1.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs20065r5-fc6ca491dc",
@@ -675,17 +566,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20065r5-fc6ca491dc.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-24-bf-gc40f24bfa-5c558eb77c",
-      "name": "NEXT GTR CVR 40W OFF 24 BF - GC40F24BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-24-bf-gc40f24bfa-5c558eb77c",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-24-bf-gc40f24bfa-5c558eb77c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-24-bf-gc40f24bfa-5c558eb77c.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs20066r5-1342a3c195",
       "name": "MCS20066R5",
       "manufacturer": "nVent HOFFMAN",
@@ -695,17 +575,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs20066r5-1342a3c195",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs20066r5-1342a3c195.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20066r5-1342a3c195.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-24-bl-gc40f24bla-bf109cd985",
-      "name": "NEXT GTR CVR 40W OFF 24 BL - GC40F24BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-24-bl-gc40f24bla-bf109cd985",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-24-bl-gc40f24bla-bf109cd985.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-24-bl-gc40f24bla-bf109cd985.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs20068r5-592841475d",
@@ -719,17 +588,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20068r5-592841475d.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-24-bl-std-lk-gc40f24bls-e98736bb8b",
-      "name": "NEXT GTR CVR 40W OFF 24 BL STD LK - GC40F24BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-24-bl-std-lk-gc40f24bls-e98736bb8b",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-24-bl-std-lk-gc40f24bls-e98736bb8b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-24-bl-std-lk-gc40f24bls-e98736bb8b.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs20084r5-27868525fd",
       "name": "MCS20084R5",
       "manufacturer": "nVent HOFFMAN",
@@ -739,17 +597,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs20084r5-27868525fd",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs20084r5-27868525fd.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20084r5-27868525fd.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-24-nn-gc40f24nna-1cb6aa145e",
-      "name": "NEXT GTR CVR 40W OFF 24 NN - GC40F24NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-24-nn-gc40f24nna-1cb6aa145e",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-24-nn-gc40f24nna-1cb6aa145e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-24-nn-gc40f24nna-1cb6aa145e.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs20085r5-beee6dc617",
@@ -763,17 +610,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20085r5-beee6dc617.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-24-nn-std-lk-gc40f24nns-026a86ece1",
-      "name": "NEXT GTR CVR 40W OFF 24 NN STD LK - GC40F24NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-24-nn-std-lk-gc40f24nns-026a86ece1",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-24-nn-std-lk-gc40f24nns-026a86ece1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-24-nn-std-lk-gc40f24nns-026a86ece1.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs20086r5-a912a48528",
       "name": "MCS20086R5",
       "manufacturer": "nVent HOFFMAN",
@@ -783,17 +619,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs20086r5-a912a48528",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs20086r5-a912a48528.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20086r5-a912a48528.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-32-bf-gc40f32bfa-6d2e61c133",
-      "name": "NEXT GTR CVR 40W OFF 32 BF - GC40F32BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-32-bf-gc40f32bfa-6d2e61c133",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-32-bf-gc40f32bfa-6d2e61c133.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-32-bf-gc40f32bfa-6d2e61c133.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs20088r5-61fbb537cd",
@@ -807,17 +632,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20088r5-61fbb537cd.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-32-bf-std-lk-gc40f32bfs-94c57bd530",
-      "name": "NEXT GTR CVR 40W OFF 32 BF STD LK - GC40F32BFS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-32-bf-std-lk-gc40f32bfs-94c57bd530",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-32-bf-std-lk-gc40f32bfs-94c57bd530.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-32-bf-std-lk-gc40f32bfs-94c57bd530.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs20104r5-ab1beedc03",
       "name": "MCS20104R5",
       "manufacturer": "nVent HOFFMAN",
@@ -827,17 +641,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs20104r5-ab1beedc03",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs20104r5-ab1beedc03.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20104r5-ab1beedc03.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-32-bl-gc40f32bla-769ddd9edc",
-      "name": "NEXT GTR CVR 40W OFF 32 BL - GC40F32BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-32-bl-gc40f32bla-769ddd9edc",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-32-bl-gc40f32bla-769ddd9edc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-32-bl-gc40f32bla-769ddd9edc.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs20105r5-f15acb1116",
@@ -851,17 +654,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20105r5-f15acb1116.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-32-bl-std-lk-gc40f32bls-2e39e95723",
-      "name": "NEXT GTR CVR 40W OFF 32 BL STD LK - GC40F32BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-32-bl-std-lk-gc40f32bls-2e39e95723",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-32-bl-std-lk-gc40f32bls-2e39e95723.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-32-bl-std-lk-gc40f32bls-2e39e95723.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs20106r5-6db5b5e04f",
       "name": "MCS20106R5",
       "manufacturer": "nVent HOFFMAN",
@@ -871,17 +663,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs20106r5-6db5b5e04f",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs20106r5-6db5b5e04f.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20106r5-6db5b5e04f.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-32-nn-gc40f32nna-788d114018",
-      "name": "NEXT GTR CVR 40W OFF 32 NN - GC40F32NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-32-nn-gc40f32nna-788d114018",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-32-nn-gc40f32nna-788d114018.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-32-nn-gc40f32nna-788d114018.json"
     },
     {
       "id": "mfr-nvent-hoffman-mcs20108r5-bd253df7b8",
@@ -895,17 +676,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs20108r5-bd253df7b8.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-32-nn-std-lk-gc40f32nns-42f0b9936c",
-      "name": "NEXT GTR CVR 40W OFF 32 NN STD LK - GC40F32NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-32-nn-std-lk-gc40f32nns-42f0b9936c",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-32-nn-std-lk-gc40f32nns-42f0b9936c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-32-nn-std-lk-gc40f32nns-42f0b9936c.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mcs22086r5-6382c93660",
       "name": "MCS22086R5",
       "manufacturer": "nVent HOFFMAN",
@@ -915,17 +685,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcs22086r5-6382c93660",
       "recordPath": "equipment/mfr-nvent-hoffman-mcs22086r5-6382c93660.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcs22086r5-6382c93660.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-40-bf-gc40f40bfa-7e1388634f",
-      "name": "NEXT GTR CVR 40W OFF 40 BF - GC40F40BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-40-bf-gc40f40bfa-7e1388634f",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-40-bf-gc40f40bfa-7e1388634f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-40-bf-gc40f40bfa-7e1388634f.json"
     },
     {
       "id": "mfr-nvent-hoffman-mkd12124r5-4963763fe0",
@@ -939,17 +698,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mkd12124r5-4963763fe0.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-40-bf-std-lk-gc40f40bfs-b61d736244",
-      "name": "NEXT GTR CVR 40W OFF 40 BF STD LK - GC40F40BFS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-40-bf-std-lk-gc40f40bfs-b61d736244",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-40-bf-std-lk-gc40f40bfs-b61d736244.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-40-bf-std-lk-gc40f40bfs-b61d736244.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mkd16124r5-ad10d49f12",
       "name": "MKD16124R5",
       "manufacturer": "nVent HOFFMAN",
@@ -959,17 +707,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mkd16124r5-ad10d49f12",
       "recordPath": "equipment/mfr-nvent-hoffman-mkd16124r5-ad10d49f12.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mkd16124r5-ad10d49f12.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-40-bl-gc40f40bla-8b397d6d54",
-      "name": "NEXT GTR CVR 40W OFF 40 BL - GC40F40BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-40-bl-gc40f40bla-8b397d6d54",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-40-bl-gc40f40bla-8b397d6d54.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-40-bl-gc40f40bla-8b397d6d54.json"
     },
     {
       "id": "mfr-nvent-hoffman-mkd18124r5-eb5ceaded3",
@@ -983,17 +720,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mkd18124r5-eb5ceaded3.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-40-bl-std-lk-gc40f40bls-362cd1e4d4",
-      "name": "NEXT GTR CVR 40W OFF 40 BL STD LK - GC40F40BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-40-bl-std-lk-gc40f40bls-362cd1e4d4",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-40-bl-std-lk-gc40f40bls-362cd1e4d4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-40-bl-std-lk-gc40f40bls-362cd1e4d4.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mkd18164r5-8427377a3a",
       "name": "MKD18164R5",
       "manufacturer": "nVent HOFFMAN",
@@ -1003,17 +729,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mkd18164r5-8427377a3a",
       "recordPath": "equipment/mfr-nvent-hoffman-mkd18164r5-8427377a3a.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mkd18164r5-8427377a3a.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-40-nn-gc40f40nna-2621ee9717",
-      "name": "NEXT GTR CVR 40W OFF 40 NN - GC40F40NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-40-nn-gc40f40nna-2621ee9717",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-40-nn-gc40f40nna-2621ee9717.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-40-nn-gc40f40nna-2621ee9717.json"
     },
     {
       "id": "mfr-nvent-hoffman-mkd20124r5-4829b3c809",
@@ -1027,17 +742,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mkd20124r5-4829b3c809.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-40w-off-40-nn-std-lk-gc40f40nns-a56f7bf7ec",
-      "name": "NEXT GTR CVR 40W OFF 40 NN STD LK - GC40F40NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-40w-off-40-nn-std-lk-gc40f40nns-a56f7bf7ec",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-40w-off-40-nn-std-lk-gc40f40nns-a56f7bf7ec.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-40w-off-40-nn-std-lk-gc40f40nns-a56f7bf7ec.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mkd20164r5-190dfd486b",
       "name": "MKD20164R5",
       "manufacturer": "nVent HOFFMAN",
@@ -1049,15 +753,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mkd20164r5-190dfd486b.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-16-bf-gc45c16bfa-947762cf4b",
-      "name": "NEXT GTR CVR 45W CTR 16 BF - GC45C16BFA",
-      "manufacturer": "ABB",
+      "id": "lovato-order-4125df4537f87e87b2d8d3ba",
+      "name": "SM1Z1701P — Surface mount enclosure, IP65, 80mm for SM1P...",
+      "manufacturer": "LOVATO Electric",
       "formats": [
+        "DWG",
+        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-16-bf-gc45c16bfa-947762cf4b",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-16-bf-gc45c16bfa-947762cf4b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-16-bf-gc45c16bfa-947762cf4b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4125df4537f87e87b2d8d3ba",
+      "recordPath": "equipment/lovato-order-4125df4537f87e87b2d8d3ba.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4125df4537f87e87b2d8d3ba.json"
     },
     {
       "id": "mfr-nvent-hoffman-mks12084r5-8a55f729a4",
@@ -1071,17 +777,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks12084r5-8a55f729a4.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-16-bl-gc45c16bla-eb42209c48",
-      "name": "NEXT GTR CVR 45W CTR 16 BL - GC45C16BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-16-bl-gc45c16bla-eb42209c48",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-16-bl-gc45c16bla-eb42209c48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-16-bl-gc45c16bla-eb42209c48.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mks14084r5-afa1fb727a",
       "name": "MKS14084R5",
       "manufacturer": "nVent HOFFMAN",
@@ -1091,17 +786,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mks14084r5-afa1fb727a",
       "recordPath": "equipment/mfr-nvent-hoffman-mks14084r5-afa1fb727a.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks14084r5-afa1fb727a.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-16-nn-gc45c16nna-0d812b1b48",
-      "name": "NEXT GTR CVR 45W CTR 16 NN - GC45C16NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-16-nn-gc45c16nna-0d812b1b48",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-16-nn-gc45c16nna-0d812b1b48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-16-nn-gc45c16nna-0d812b1b48.json"
     },
     {
       "id": "mfr-nvent-hoffman-mks16064r5-f17ee3258b",
@@ -1115,17 +799,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks16064r5-f17ee3258b.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-16-nn-std-lk-gc45c16nns-f2486a6dec",
-      "name": "NEXT GTR CVR 45W CTR 16 NN STD LK - GC45C16NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-16-nn-std-lk-gc45c16nns-f2486a6dec",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-16-nn-std-lk-gc45c16nns-f2486a6dec.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-16-nn-std-lk-gc45c16nns-f2486a6dec.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mks16084r5-8e360d9478",
       "name": "MKS16084R5",
       "manufacturer": "nVent HOFFMAN",
@@ -1135,17 +808,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mks16084r5-8e360d9478",
       "recordPath": "equipment/mfr-nvent-hoffman-mks16084r5-8e360d9478.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks16084r5-8e360d9478.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-24-bf-gc45c24bfa-3cd2c1ac93",
-      "name": "NEXT GTR CVR 45W CTR 24 BF - GC45C24BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-bf-gc45c24bfa-3cd2c1ac93",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-bf-gc45c24bfa-3cd2c1ac93.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-24-bf-gc45c24bfa-3cd2c1ac93.json"
     },
     {
       "id": "mfr-nvent-hoffman-mks16104r5-df8e839460",
@@ -1159,17 +821,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks16104r5-df8e839460.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-24-bf-std-lk-gc45c24bfs-350e5dce30",
-      "name": "NEXT GTR CVR 45W CTR 24 BF STD LK - GC45C24BFS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-bf-std-lk-gc45c24bfs-350e5dce30",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-bf-std-lk-gc45c24bfs-350e5dce30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-24-bf-std-lk-gc45c24bfs-350e5dce30.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mks18064r5-7fe44ba0f9",
       "name": "MKS18064R5",
       "manufacturer": "nVent HOFFMAN",
@@ -1179,17 +830,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mks18064r5-7fe44ba0f9",
       "recordPath": "equipment/mfr-nvent-hoffman-mks18064r5-7fe44ba0f9.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks18064r5-7fe44ba0f9.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-24-bl-gc45c24bla-7b6e94b25b",
-      "name": "NEXT GTR CVR 45W CTR 24 BL - GC45C24BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-gc45c24bla-7b6e94b25b",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-gc45c24bla-7b6e94b25b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-gc45c24bla-7b6e94b25b.json"
     },
     {
       "id": "mfr-nvent-hoffman-mks18084r5-6fa8968689",
@@ -1203,17 +843,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks18084r5-6fa8968689.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55",
-      "name": "NEXT GTR CVR 45W CTR 24 BL STD LK - GC45C24BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-24-bl-std-lk-gc45c24bls-0248f35b55.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mks18104r5-1cd28a5ece",
       "name": "MKS18104R5",
       "manufacturer": "nVent HOFFMAN",
@@ -1223,17 +852,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mks18104r5-1cd28a5ece",
       "recordPath": "equipment/mfr-nvent-hoffman-mks18104r5-1cd28a5ece.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks18104r5-1cd28a5ece.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-24-nn-gc45c24nna-95b122960d",
-      "name": "NEXT GTR CVR 45W CTR 24 NN - GC45C24NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-nn-gc45c24nna-95b122960d",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-nn-gc45c24nna-95b122960d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-24-nn-gc45c24nna-95b122960d.json"
     },
     {
       "id": "mfr-nvent-hoffman-mks20064r5-b66364206c",
@@ -1247,17 +865,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks20064r5-b66364206c.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-24-nn-std-lk-gc45c24nns-96f08232f0",
-      "name": "NEXT GTR CVR 45W CTR 24 NN STD LK - GC45C24NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-nn-std-lk-gc45c24nns-96f08232f0",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-24-nn-std-lk-gc45c24nns-96f08232f0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-24-nn-std-lk-gc45c24nns-96f08232f0.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mks20084r5-abd67e48c6",
       "name": "MKS20084R5",
       "manufacturer": "nVent HOFFMAN",
@@ -1267,17 +874,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mks20084r5-abd67e48c6",
       "recordPath": "equipment/mfr-nvent-hoffman-mks20084r5-abd67e48c6.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks20084r5-abd67e48c6.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-32-bf-gc45c32bfa-f680d63e1c",
-      "name": "NEXT GTR CVR 45W CTR 32 BF - GC45C32BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-bf-gc45c32bfa-f680d63e1c",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-bf-gc45c32bfa-f680d63e1c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-32-bf-gc45c32bfa-f680d63e1c.json"
     },
     {
       "id": "mfr-nvent-hoffman-mks20104r5-08e943d6fb",
@@ -1291,17 +887,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mks20104r5-08e943d6fb.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-32-bf-std-lk-gc45c32bfs-52e4abec4c",
-      "name": "NEXT GTR CVR 45W CTR 32 BF STD LK - GC45C32BFS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-bf-std-lk-gc45c32bfs-52e4abec4c",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-bf-std-lk-gc45c32bfs-52e4abec4c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-32-bf-std-lk-gc45c32bfs-52e4abec4c.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mmdp040-013131b462",
       "name": "MMDP040",
       "manufacturer": "nVent HOFFMAN",
@@ -1311,17 +896,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mmdp040-013131b462",
       "recordPath": "equipment/mfr-nvent-hoffman-mmdp040-013131b462.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmdp040-013131b462.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-32-bl-gc45c32bla-d5ed03cca8",
-      "name": "NEXT GTR CVR 45W CTR 32 BL - GC45C32BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-bl-gc45c32bla-d5ed03cca8",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-bl-gc45c32bla-d5ed03cca8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-32-bl-gc45c32bla-d5ed03cca8.json"
     },
     {
       "id": "mfr-nvent-hoffman-mmdp050-b1c747272e",
@@ -1335,17 +909,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmdp050-b1c747272e.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-32-bl-std-lk-gc45c32bls-54fc789901",
-      "name": "NEXT GTR CVR 45W CTR 32 BL STD LK - GC45C32BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-bl-std-lk-gc45c32bls-54fc789901",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-bl-std-lk-gc45c32bls-54fc789901.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-32-bl-std-lk-gc45c32bls-54fc789901.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mmdp060-4eaf6d754d",
       "name": "MMDP060",
       "manufacturer": "nVent HOFFMAN",
@@ -1355,17 +918,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mmdp060-4eaf6d754d",
       "recordPath": "equipment/mfr-nvent-hoffman-mmdp060-4eaf6d754d.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmdp060-4eaf6d754d.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-32-nn-gc45c32nna-1fed6d8cb1",
-      "name": "NEXT GTR CVR 45W CTR 32 NN - GC45C32NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-nn-gc45c32nna-1fed6d8cb1",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-nn-gc45c32nna-1fed6d8cb1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-32-nn-gc45c32nna-1fed6d8cb1.json"
     },
     {
       "id": "mfr-nvent-hoffman-mmdp070-967ebcfe99",
@@ -1379,17 +931,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmdp070-967ebcfe99.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-32-nn-std-lk-gc45c32nns-93bdd756cc",
-      "name": "NEXT GTR CVR 45W CTR 32 NN STD LK - GC45C32NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-nn-std-lk-gc45c32nns-93bdd756cc",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-32-nn-std-lk-gc45c32nns-93bdd756cc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-32-nn-std-lk-gc45c32nns-93bdd756cc.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mmdp080-a9373f5c7a",
       "name": "MMDP080",
       "manufacturer": "nVent HOFFMAN",
@@ -1399,17 +940,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mmdp080-a9373f5c7a",
       "recordPath": "equipment/mfr-nvent-hoffman-mmdp080-a9373f5c7a.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmdp080-a9373f5c7a.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-40-bf-gc45c40bfa-58b5ffa918",
-      "name": "NEXT GTR CVR 45W CTR 40 BF - GC45C40BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-bf-gc45c40bfa-58b5ffa918",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-bf-gc45c40bfa-58b5ffa918.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-40-bf-gc45c40bfa-58b5ffa918.json"
     },
     {
       "id": "mfr-nvent-hoffman-mmdp100-e7df1b9c98",
@@ -1423,17 +953,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmdp100-e7df1b9c98.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-40-bf-std-lk-gc45c40bfs-9a760ef7c1",
-      "name": "NEXT GTR CVR 45W CTR 40 BF STD LK - GC45C40BFS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-bf-std-lk-gc45c40bfs-9a760ef7c1",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-bf-std-lk-gc45c40bfs-9a760ef7c1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-40-bf-std-lk-gc45c40bfs-9a760ef7c1.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mmdp120-ff9e234d2d",
       "name": "MMDP120",
       "manufacturer": "nVent HOFFMAN",
@@ -1443,17 +962,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mmdp120-ff9e234d2d",
       "recordPath": "equipment/mfr-nvent-hoffman-mmdp120-ff9e234d2d.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmdp120-ff9e234d2d.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-40-bl-gc45c40bla-b95ac75ed0",
-      "name": "NEXT GTR CVR 45W CTR 40 BL - GC45C40BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-bl-gc45c40bla-b95ac75ed0",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-bl-gc45c40bla-b95ac75ed0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-40-bl-gc45c40bla-b95ac75ed0.json"
     },
     {
       "id": "mfr-nvent-hoffman-mmdp140-a47b664141",
@@ -1467,17 +975,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmdp140-a47b664141.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-40-bl-std-lk-gc45c40bls-69761eee7a",
-      "name": "NEXT GTR CVR 45W CTR 40 BL STD LK - GC45C40BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-bl-std-lk-gc45c40bls-69761eee7a",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-bl-std-lk-gc45c40bls-69761eee7a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-40-bl-std-lk-gc45c40bls-69761eee7a.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mmh02-2e46556d8b",
       "name": "MMH02",
       "manufacturer": "nVent HOFFMAN",
@@ -1487,17 +984,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mmh02-2e46556d8b",
       "recordPath": "equipment/mfr-nvent-hoffman-mmh02-2e46556d8b.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmh02-2e46556d8b.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-ctr-40-nn-gc45c40nna-6bedd30fcd",
-      "name": "NEXT GTR CVR 45W CTR 40 NN - GC45C40NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-nn-gc45c40nna-6bedd30fcd",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-ctr-40-nn-gc45c40nna-6bedd30fcd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-ctr-40-nn-gc45c40nna-6bedd30fcd.json"
     },
     {
       "id": "mfr-nvent-hoffman-mmh03-9d77aa1011",
@@ -1511,17 +997,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmh03-9d77aa1011.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-16-bf-gc45f16bfa-f3ad61bc67",
-      "name": "NEXT GTR CVR 45W OFF 16 BF - GC45F16BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-16-bf-gc45f16bfa-f3ad61bc67",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-16-bf-gc45f16bfa-f3ad61bc67.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-16-bf-gc45f16bfa-f3ad61bc67.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mmhs02-e971d29dec",
       "name": "MMHS02",
       "manufacturer": "nVent HOFFMAN",
@@ -1531,17 +1006,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mmhs02-e971d29dec",
       "recordPath": "equipment/mfr-nvent-hoffman-mmhs02-e971d29dec.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mmhs02-e971d29dec.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-16-bl-gc45f16bla-54897d86df",
-      "name": "NEXT GTR CVR 45W OFF 16 BL - GC45F16BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-16-bl-gc45f16bla-54897d86df",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-16-bl-gc45f16bla-54897d86df.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-16-bl-gc45f16bla-54897d86df.json"
     },
     {
       "id": "mfr-nvent-hoffman-mp1606-656e1dfaad",
@@ -1555,17 +1019,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp1606-656e1dfaad.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-16-nn-gc45f16nna-d2e2ea120a",
-      "name": "NEXT GTR CVR 45W OFF 16 NN - GC45F16NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-16-nn-gc45f16nna-d2e2ea120a",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-16-nn-gc45f16nna-d2e2ea120a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-16-nn-gc45f16nna-d2e2ea120a.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mp1608-3a5171083e",
       "name": "MP1608",
       "manufacturer": "nVent HOFFMAN",
@@ -1575,17 +1028,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mp1608-3a5171083e",
       "recordPath": "equipment/mfr-nvent-hoffman-mp1608-3a5171083e.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp1608-3a5171083e.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-16-nn-std-lk-gc45f16nns-e9e47e959a",
-      "name": "NEXT GTR CVR 45W OFF 16 NN STD LK - GC45F16NNS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-16-nn-std-lk-gc45f16nns-e9e47e959a",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-16-nn-std-lk-gc45f16nns-e9e47e959a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-16-nn-std-lk-gc45f16nns-e9e47e959a.json"
     },
     {
       "id": "mfr-nvent-hoffman-mp1610-eec884e7e3",
@@ -1599,17 +1041,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp1610-eec884e7e3.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-24-bf-gc45f24bfa-466749a9e7",
-      "name": "NEXT GTR CVR 45W OFF 24 BF - GC45F24BFA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-24-bf-gc45f24bfa-466749a9e7",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-24-bf-gc45f24bfa-466749a9e7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-24-bf-gc45f24bfa-466749a9e7.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mp1612-3a6c224b8a",
       "name": "MP1612",
       "manufacturer": "nVent HOFFMAN",
@@ -1619,17 +1050,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mp1612-3a6c224b8a",
       "recordPath": "equipment/mfr-nvent-hoffman-mp1612-3a6c224b8a.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp1612-3a6c224b8a.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-24-bf-std-lk-gc45f24bfs-4220ccc478",
-      "name": "NEXT GTR CVR 45W OFF 24 BF STD LK - GC45F24BFS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-24-bf-std-lk-gc45f24bfs-4220ccc478",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-24-bf-std-lk-gc45f24bfs-4220ccc478.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-24-bf-std-lk-gc45f24bfs-4220ccc478.json"
     },
     {
       "id": "mfr-nvent-hoffman-mp1806-214bb597a0",
@@ -1643,17 +1063,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp1806-214bb597a0.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-24-bl-gc45f24bla-e7124f977f",
-      "name": "NEXT GTR CVR 45W OFF 24 BL - GC45F24BLA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-24-bl-gc45f24bla-e7124f977f",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-24-bl-gc45f24bla-e7124f977f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-24-bl-gc45f24bla-e7124f977f.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mp1808-93dcdc48a5",
       "name": "MP1808",
       "manufacturer": "nVent HOFFMAN",
@@ -1663,17 +1072,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mp1808-93dcdc48a5",
       "recordPath": "equipment/mfr-nvent-hoffman-mp1808-93dcdc48a5.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp1808-93dcdc48a5.json"
-    },
-    {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-24-bl-std-lk-gc45f24bls-922096c6cd",
-      "name": "NEXT GTR CVR 45W OFF 24 BL STD LK - GC45F24BLS",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-24-bl-std-lk-gc45f24bls-922096c6cd",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-24-bl-std-lk-gc45f24bls-922096c6cd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-24-bl-std-lk-gc45f24bls-922096c6cd.json"
     },
     {
       "id": "mfr-nvent-hoffman-mp1810-241797cd0c",
@@ -1687,17 +1085,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp1810-241797cd0c.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-24-nn-gc45f24nna-e288b62433",
-      "name": "NEXT GTR CVR 45W OFF 24 NN - GC45F24NNA",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-24-nn-gc45f24nna-e288b62433",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-24-nn-gc45f24nna-e288b62433.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-24-nn-gc45f24nna-e288b62433.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mp1812-2194abeba3",
       "name": "MP1812",
       "manufacturer": "nVent HOFFMAN",
@@ -1709,15 +1096,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp1812-2194abeba3.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-24-nn-std-lk-gc45f24nns-00b1264d35",
-      "name": "NEXT GTR CVR 45W OFF 24 NN STD LK - GC45F24NNS",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p0606-66bbe7c32664",
+      "name": "N1P0606 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-24-nn-std-lk-gc45f24nns-00b1264d35",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-24-nn-std-lk-gc45f24nns-00b1264d35.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-24-nn-std-lk-gc45f24nns-00b1264d35.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p0606-66bbe7c32664",
+      "recordPath": "equipment/drawing-n1p0606-66bbe7c32664.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p0606-66bbe7c32664.json"
     },
     {
       "id": "mfr-nvent-hoffman-mp2006-e5f18a1c84",
@@ -1731,15 +1118,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp2006-e5f18a1c84.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-32-bf-gc45f32bfa-2a17809cce",
-      "name": "NEXT GTR CVR 45W OFF 32 BF - GC45F32BFA",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p0608-c4f37f9a7b47",
+      "name": "N1P0608 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-32-bf-gc45f32bfa-2a17809cce",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-32-bf-gc45f32bfa-2a17809cce.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-32-bf-gc45f32bfa-2a17809cce.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p0608-c4f37f9a7b47",
+      "recordPath": "equipment/drawing-n1p0608-c4f37f9a7b47.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p0608-c4f37f9a7b47.json"
     },
     {
       "id": "mfr-nvent-hoffman-mp2008-68e5ee5a9a",
@@ -1753,15 +1140,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp2008-68e5ee5a9a.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-32-bf-std-lk-gc45f32bfs-a89412ad3b",
-      "name": "NEXT GTR CVR 45W OFF 32 BF STD LK - GC45F32BFS",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p0808-186a7954fd9c",
+      "name": "N1P0808 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-32-bf-std-lk-gc45f32bfs-a89412ad3b",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-32-bf-std-lk-gc45f32bfs-a89412ad3b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-32-bf-std-lk-gc45f32bfs-a89412ad3b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p0808-186a7954fd9c",
+      "recordPath": "equipment/drawing-n1p0808-186a7954fd9c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p0808-186a7954fd9c.json"
     },
     {
       "id": "mfr-nvent-hoffman-mp2010-05ebc7b630",
@@ -1775,15 +1162,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp2010-05ebc7b630.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-32-bl-gc45f32bla-27132e6851",
-      "name": "NEXT GTR CVR 45W OFF 32 BL - GC45F32BLA",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p0810-e5913d594811",
+      "name": "N1P0810 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-32-bl-gc45f32bla-27132e6851",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-32-bl-gc45f32bla-27132e6851.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-32-bl-gc45f32bla-27132e6851.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p0810-e5913d594811",
+      "recordPath": "equipment/drawing-n1p0810-e5913d594811.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p0810-e5913d594811.json"
     },
     {
       "id": "mfr-nvent-hoffman-mp2012-54eb09be11",
@@ -1797,15 +1184,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mp2012-54eb09be11.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-32-bl-std-lk-gc45f32bls-e090ffcecb",
-      "name": "NEXT GTR CVR 45W OFF 32 BL STD LK - GC45F32BLS",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1010-b6c3165244f5",
+      "name": "N1P1010 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-32-bl-std-lk-gc45f32bls-e090ffcecb",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-32-bl-std-lk-gc45f32bls-e090ffcecb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-32-bl-std-lk-gc45f32bls-e090ffcecb.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1010-b6c3165244f5",
+      "recordPath": "equipment/drawing-n1p1010-b6c3165244f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1010-b6c3165244f5.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpa06-121d331787",
@@ -1819,15 +1206,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpa06-121d331787.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-32-nn-gc45f32nna-9674ab41d1",
-      "name": "NEXT GTR CVR 45W OFF 32 NN - GC45F32NNA",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1012-94265da2410e",
+      "name": "N1P1012 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-32-nn-gc45f32nna-9674ab41d1",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-32-nn-gc45f32nna-9674ab41d1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-32-nn-gc45f32nna-9674ab41d1.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1012-94265da2410e",
+      "recordPath": "equipment/drawing-n1p1012-94265da2410e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1012-94265da2410e.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpc083r5-c47a9772c3",
@@ -1841,15 +1228,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpc083r5-c47a9772c3.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-32-nn-std-lk-gc45f32nns-81e4b32692",
-      "name": "NEXT GTR CVR 45W OFF 32 NN STD LK - GC45F32NNS",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1212-4166a262151a",
+      "name": "N1P1212 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-32-nn-std-lk-gc45f32nns-81e4b32692",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-32-nn-std-lk-gc45f32nns-81e4b32692.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-32-nn-std-lk-gc45f32nns-81e4b32692.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1212-4166a262151a",
+      "recordPath": "equipment/drawing-n1p1212-4166a262151a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1212-4166a262151a.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpc123r5-372669562e",
@@ -1863,15 +1250,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpc123r5-372669562e.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-40-bf-gc45f40bfa-2fbbff2db0",
-      "name": "NEXT GTR CVR 45W OFF 40 BF - GC45F40BFA",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1214-09dbcaf22850",
+      "name": "N1P1214 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-40-bf-gc45f40bfa-2fbbff2db0",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-40-bf-gc45f40bfa-2fbbff2db0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-40-bf-gc45f40bfa-2fbbff2db0.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1214-09dbcaf22850",
+      "recordPath": "equipment/drawing-n1p1214-09dbcaf22850.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1214-09dbcaf22850.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpc163r5-988b6d22ef",
@@ -1885,15 +1272,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpc163r5-988b6d22ef.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-40-bf-std-lk-gc45f40bfs-252a9971ee",
-      "name": "NEXT GTR CVR 45W OFF 40 BF STD LK - GC45F40BFS",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1216-7edbca60df56",
+      "name": "N1P1216 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-40-bf-std-lk-gc45f40bfs-252a9971ee",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-40-bf-std-lk-gc45f40bfs-252a9971ee.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-40-bf-std-lk-gc45f40bfs-252a9971ee.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1216-7edbca60df56",
+      "recordPath": "equipment/drawing-n1p1216-7edbca60df56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1216-7edbca60df56.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpd02-3d32748b03",
@@ -1907,15 +1294,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpd02-3d32748b03.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-40-bl-gc45f40bla-6834cf7150",
-      "name": "NEXT GTR CVR 45W OFF 40 BL - GC45F40BLA",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1216l-4078c3b1954e",
+      "name": "N1P1216L enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-40-bl-gc45f40bla-6834cf7150",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-40-bl-gc45f40bla-6834cf7150.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-40-bl-gc45f40bla-6834cf7150.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1216l-4078c3b1954e",
+      "recordPath": "equipment/drawing-n1p1216l-4078c3b1954e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1216l-4078c3b1954e.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpef10-cceaad62ee",
@@ -1929,15 +1316,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpef10-cceaad62ee.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-40-bl-std-lk-gc45f40bls-efb69ee167",
-      "name": "NEXT GTR CVR 45W OFF 40 BL STD LK - GC45F40BLS",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1220-05e83621ec18",
+      "name": "N1P1220 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-40-bl-std-lk-gc45f40bls-efb69ee167",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-40-bl-std-lk-gc45f40bls-efb69ee167.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-40-bl-std-lk-gc45f40bls-efb69ee167.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1220-05e83621ec18",
+      "recordPath": "equipment/drawing-n1p1220-05e83621ec18.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1220-05e83621ec18.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpf1800-a76f0ee71e",
@@ -1951,15 +1338,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpf1800-a76f0ee71e.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-40-nn-gc45f40nna-4c26de105b",
-      "name": "NEXT GTR CVR 45W OFF 40 NN - GC45F40NNA",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1616-5ff9a7f72017",
+      "name": "N1P1616 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-40-nn-gc45f40nna-4c26de105b",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-40-nn-gc45f40nna-4c26de105b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-40-nn-gc45f40nna-4c26de105b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1616-5ff9a7f72017",
+      "recordPath": "equipment/drawing-n1p1616-5ff9a7f72017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1616-5ff9a7f72017.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpf2000-73e2230fc3",
@@ -1973,15 +1360,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpf2000-73e2230fc3.json"
     },
     {
-      "id": "mfr-abb-next-gtr-cvr-45w-off-40-nn-std-lk-gc45f40nns-bf4d9adc66",
-      "name": "NEXT GTR CVR 45W OFF 40 NN STD LK - GC45F40NNS",
-      "manufacturer": "ABB",
+      "id": "drawing-n1p1620-6b667ac0ffb1",
+      "name": "N1P1620 enclosure mounting panel drawing",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-45w-off-40-nn-std-lk-gc45f40nns-bf4d9adc66",
-      "recordPath": "equipment/mfr-abb-next-gtr-cvr-45w-off-40-nn-std-lk-gc45f40nns-bf4d9adc66.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-gtr-cvr-45w-off-40-nn-std-lk-gc45f40nns-bf4d9adc66.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-n1p1620-6b667ac0ffb1",
+      "recordPath": "equipment/drawing-n1p1620-6b667ac0ffb1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-n1p1620-6b667ac0ffb1.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpg06r5-8367a8bb3c",
@@ -2017,17 +1404,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpg10r5-dc88aca848.json"
     },
     {
-      "id": "mfr-abb-next-lugs-neutrals-1-0-lgn010-724f05638f",
-      "name": "NEXT LUGS NEUTRALS 1/0 - LGN010",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-1-0-lgn010-724f05638f",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-1-0-lgn010-724f05638f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-1-0-lgn010-724f05638f.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mpg12r5-64be75d4bb",
       "name": "MPG12R5",
       "manufacturer": "nVent HOFFMAN",
@@ -2039,15 +1415,16 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpg12r5-64be75d4bb.json"
     },
     {
-      "id": "mfr-abb-next-lugs-neutrals-2-0-lgn020-1f0c71d12e",
-      "name": "NEXT LUGS NEUTRALS 2/0 - LGN020",
-      "manufacturer": "ABB",
+      "id": "mennekes-article-18503ag",
+      "name": "Energiepoller Leergehäuse 18503AG",
+      "manufacturer": "MENNEKES",
       "formats": [
-        "STEP"
+        "PDF",
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-2-0-lgn020-1f0c71d12e",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-2-0-lgn020-1f0c71d12e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-2-0-lgn020-1f0c71d12e.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18503ag",
+      "recordPath": "equipment/mennekes-article-18503ag.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18503ag.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpgda01-965b91ed70",
@@ -2061,17 +1438,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpgda01-965b91ed70.json"
     },
     {
-      "id": "mfr-abb-next-lugs-neutrals-250-mcm-lgn250-e312f46ebd",
-      "name": "NEXT LUGS NEUTRALS 250 MCM - LGN250",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-250-mcm-lgn250-e312f46ebd",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-250-mcm-lgn250-e312f46ebd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-250-mcm-lgn250-e312f46ebd.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mpgs08-271db03ee7",
       "name": "MPGS08",
       "manufacturer": "nVent HOFFMAN",
@@ -2081,17 +1447,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mpgs08-271db03ee7",
       "recordPath": "equipment/mfr-nvent-hoffman-mpgs08-271db03ee7.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpgs08-271db03ee7.json"
-    },
-    {
-      "id": "mfr-abb-next-lugs-neutrals-3-0-lgn030-63d2c8c017",
-      "name": "NEXT LUGS NEUTRALS 3/0 - LGN030",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-3-0-lgn030-63d2c8c017",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-3-0-lgn030-63d2c8c017.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-3-0-lgn030-63d2c8c017.json"
     },
     {
       "id": "mfr-nvent-hoffman-mpw2010-5b76d09c87",
@@ -2105,17 +1460,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpw2010-5b76d09c87.json"
     },
     {
-      "id": "mfr-abb-next-lugs-neutrals-300-mcm-lgn300-5c1cc47480",
-      "name": "NEXT LUGS NEUTRALS 300 MCM - LGN300",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-300-mcm-lgn300-5c1cc47480",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-300-mcm-lgn300-5c1cc47480.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-300-mcm-lgn300-5c1cc47480.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-mpw2012-9619578f56",
       "name": "MPW2012",
       "manufacturer": "nVent HOFFMAN",
@@ -2125,17 +1469,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mpw2012-9619578f56",
       "recordPath": "equipment/mfr-nvent-hoffman-mpw2012-9619578f56.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mpw2012-9619578f56.json"
-    },
-    {
-      "id": "mfr-abb-next-lugs-neutrals-350-mcm-lgn350-a3af0cbcb1",
-      "name": "NEXT LUGS NEUTRALS 350 MCM - LGN350",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-350-mcm-lgn350-a3af0cbcb1",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-350-mcm-lgn350-a3af0cbcb1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-350-mcm-lgn350-a3af0cbcb1.json"
     },
     {
       "id": "mfr-nvent-hoffman-p1040-fdd510ecff",
@@ -2149,17 +1482,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-p1040-fdd510ecff.json"
     },
     {
-      "id": "mfr-abb-next-lugs-neutrals-4-0-lgn040-8be9acee1d",
-      "name": "NEXT LUGS NEUTRALS 4/0 - LGN040",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-4-0-lgn040-8be9acee1d",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-4-0-lgn040-8be9acee1d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-4-0-lgn040-8be9acee1d.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-p1060-d0921d628d",
       "name": "P1060",
       "manufacturer": "nVent HOFFMAN",
@@ -2169,17 +1491,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-p1060-d0921d628d",
       "recordPath": "equipment/mfr-nvent-hoffman-p1060-d0921d628d.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-p1060-d0921d628d.json"
-    },
-    {
-      "id": "mfr-abb-next-lugs-neutrals-400-mcm-lgn400-c6af8a32c9",
-      "name": "NEXT LUGS NEUTRALS 400 MCM - LGN400",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-400-mcm-lgn400-c6af8a32c9",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-400-mcm-lgn400-c6af8a32c9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-400-mcm-lgn400-c6af8a32c9.json"
     },
     {
       "id": "mfr-nvent-hoffman-p1080-25011bb582",
@@ -2193,17 +1504,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-p1080-25011bb582.json"
     },
     {
-      "id": "mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d",
-      "name": "NEXT LUGS NEUTRALS 500 MCM - LGN500",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-500-mcm-lgn500-349427225d.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-p1100-2289fafecd",
       "name": "P1100",
       "manufacturer": "nVent HOFFMAN",
@@ -2213,17 +1513,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-p1100-2289fafecd",
       "recordPath": "equipment/mfr-nvent-hoffman-p1100-2289fafecd.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-p1100-2289fafecd.json"
-    },
-    {
-      "id": "mfr-abb-next-lugs-neutrals-600-mcm-lgn600-46da4d414a",
-      "name": "NEXT LUGS NEUTRALS 600 MCM - LGN600",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-600-mcm-lgn600-46da4d414a",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-600-mcm-lgn600-46da4d414a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-600-mcm-lgn600-46da4d414a.json"
     },
     {
       "id": "mfr-nvent-hoffman-p1120-826c96fa67",
@@ -2237,17 +1526,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-p1120-826c96fa67.json"
     },
     {
-      "id": "mfr-abb-next-lugs-neutrals-750-mcm-lgn750-4ea8a56ef9",
-      "name": "NEXT LUGS NEUTRALS 750 MCM - LGN750",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-750-mcm-lgn750-4ea8a56ef9",
-      "recordPath": "equipment/mfr-abb-next-lugs-neutrals-750-mcm-lgn750-4ea8a56ef9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-lugs-neutrals-750-mcm-lgn750-4ea8a56ef9.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-p2080-ae95cc389c",
       "name": "P2080",
       "manufacturer": "nVent HOFFMAN",
@@ -2257,17 +1535,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-p2080-ae95cc389c",
       "recordPath": "equipment/mfr-nvent-hoffman-p2080-ae95cc389c.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-p2080-ae95cc389c.json"
-    },
-    {
-      "id": "mfr-abb-next-main-lg-2-500-mcm-no-ft-lgml25-185f229568",
-      "name": "NEXT MAIN LG (2) 500 mcm NO FT - LGML25",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-2-500-mcm-no-ft-lgml25-185f229568",
-      "recordPath": "equipment/mfr-abb-next-main-lg-2-500-mcm-no-ft-lgml25-185f229568.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-2-500-mcm-no-ft-lgml25-185f229568.json"
     },
     {
       "id": "mfr-nvent-hoffman-pa1030-5cd644b30a",
@@ -2281,17 +1548,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pa1030-5cd644b30a.json"
     },
     {
-      "id": "mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5",
-      "name": "NEXT MAIN LG (2) 500 mcmW FT - LGFL25",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5",
-      "recordPath": "equipment/mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-2-500-mcmw-ft-lgfl25-ad93593ba5.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-pa1040-89930ae898",
       "name": "PA1040",
       "manufacturer": "nVent HOFFMAN",
@@ -2301,17 +1557,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pa1040-89930ae898",
       "recordPath": "equipment/mfr-nvent-hoffman-pa1040-89930ae898.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pa1040-89930ae898.json"
-    },
-    {
-      "id": "mfr-abb-next-main-lg-2-600-mcm-no-ft-lgml26-18b70165fd",
-      "name": "NEXT MAIN LG (2) 600 mcm NO FT - LGML26",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-2-600-mcm-no-ft-lgml26-18b70165fd",
-      "recordPath": "equipment/mfr-abb-next-main-lg-2-600-mcm-no-ft-lgml26-18b70165fd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-2-600-mcm-no-ft-lgml26-18b70165fd.json"
     },
     {
       "id": "mfr-nvent-hoffman-pa2030-dbd58fe11e",
@@ -2325,17 +1570,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pa2030-dbd58fe11e.json"
     },
     {
-      "id": "mfr-abb-next-main-lg-2-600-mcmw-ft-lgfl26-df10bee568",
-      "name": "NEXT MAIN LG (2) 600 mcmW FT - LGFL26",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-2-600-mcmw-ft-lgfl26-df10bee568",
-      "recordPath": "equipment/mfr-abb-next-main-lg-2-600-mcmw-ft-lgfl26-df10bee568.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-2-600-mcmw-ft-lgfl26-df10bee568.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-pcp04-7ad793ce03",
       "name": "PCP04",
       "manufacturer": "nVent HOFFMAN",
@@ -2345,17 +1579,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pcp04-7ad793ce03",
       "recordPath": "equipment/mfr-nvent-hoffman-pcp04-7ad793ce03.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pcp04-7ad793ce03.json"
-    },
-    {
-      "id": "mfr-abb-next-main-lg-2-750-mcmw-ft-lgfl27-96381a8431",
-      "name": "NEXT MAIN LG (2) 750 mcmW FT - LGFL27",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-2-750-mcmw-ft-lgfl27-96381a8431",
-      "recordPath": "equipment/mfr-abb-next-main-lg-2-750-mcmw-ft-lgfl27-96381a8431.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-2-750-mcmw-ft-lgfl27-96381a8431.json"
     },
     {
       "id": "mfr-nvent-hoffman-pcp05-ae5085f9b9",
@@ -2369,17 +1592,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pcp05-ae5085f9b9.json"
     },
     {
-      "id": "mfr-abb-next-main-lg-2-750-mcmw-ft-lgml27-7bea0a2ff8",
-      "name": "NEXT MAIN LG (2) 750 mcmW FT - LGML27",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-2-750-mcmw-ft-lgml27-7bea0a2ff8",
-      "recordPath": "equipment/mfr-abb-next-main-lg-2-750-mcmw-ft-lgml27-7bea0a2ff8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-2-750-mcmw-ft-lgml27-7bea0a2ff8.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-pcp06-6254ac49a3",
       "name": "PCP06",
       "manufacturer": "nVent HOFFMAN",
@@ -2389,17 +1601,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pcp06-6254ac49a3",
       "recordPath": "equipment/mfr-nvent-hoffman-pcp06-6254ac49a3.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pcp06-6254ac49a3.json"
-    },
-    {
-      "id": "mfr-abb-next-main-lg-4-500-mcm-no-ft-lgml45-98742a734a",
-      "name": "NEXT MAIN LG (4) 500 mcm NO FT - LGML45",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-4-500-mcm-no-ft-lgml45-98742a734a",
-      "recordPath": "equipment/mfr-abb-next-main-lg-4-500-mcm-no-ft-lgml45-98742a734a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-4-500-mcm-no-ft-lgml45-98742a734a.json"
     },
     {
       "id": "mfr-nvent-hoffman-pf1040-52336f9da9",
@@ -2413,17 +1614,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf1040-52336f9da9.json"
     },
     {
-      "id": "mfr-abb-next-main-lg-4-500-mcmw-ft-lgfl45-e276071209",
-      "name": "NEXT MAIN LG (4) 500 mcmW FT - LGFL45",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-4-500-mcmw-ft-lgfl45-e276071209",
-      "recordPath": "equipment/mfr-abb-next-main-lg-4-500-mcmw-ft-lgfl45-e276071209.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-4-500-mcmw-ft-lgfl45-e276071209.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-pf1060-13212ef235",
       "name": "PF1060",
       "manufacturer": "nVent HOFFMAN",
@@ -2433,17 +1623,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pf1060-13212ef235",
       "recordPath": "equipment/mfr-nvent-hoffman-pf1060-13212ef235.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf1060-13212ef235.json"
-    },
-    {
-      "id": "mfr-abb-next-main-lg-4-750-mcm-no-ft-lgml47-d816785608",
-      "name": "NEXT MAIN LG (4) 750 mcm NO FT - LGML47",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-4-750-mcm-no-ft-lgml47-d816785608",
-      "recordPath": "equipment/mfr-abb-next-main-lg-4-750-mcm-no-ft-lgml47-d816785608.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-4-750-mcm-no-ft-lgml47-d816785608.json"
     },
     {
       "id": "mfr-nvent-hoffman-pf1080-5fba6b9ad8",
@@ -2457,17 +1636,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf1080-5fba6b9ad8.json"
     },
     {
-      "id": "mfr-abb-next-main-lg-4-750-mcmw-ft-lgfl47-5fd060cd44",
-      "name": "NEXT MAIN LG (4) 750 mcmW FT - LGFL47",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-main-lg-4-750-mcmw-ft-lgfl47-5fd060cd44",
-      "recordPath": "equipment/mfr-abb-next-main-lg-4-750-mcmw-ft-lgfl47-5fd060cd44.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-main-lg-4-750-mcmw-ft-lgfl47-5fd060cd44.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-pf1100-991a2555b5",
       "name": "PF1100",
       "manufacturer": "nVent HOFFMAN",
@@ -2479,15 +1647,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf1100-991a2555b5.json"
     },
     {
-      "id": "mfr-abb-next-neut-1200a-nl12i0nd5x7al-0e8bf3d39e",
-      "name": "NEXT NEUT 1200A - NL12I0ND5X7AL",
-      "manufacturer": "ABB",
+      "id": "lovato-order-276c8c07594af6b318ac17a7",
+      "name": "GEX67N — Door coupling handle, padlockable, IP65, red/yellow",
+      "manufacturer": "LOVATO Electric",
       "formats": [
+        "DWG",
+        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-1200a-nl12i0nd5x7al-0e8bf3d39e",
-      "recordPath": "equipment/mfr-abb-next-neut-1200a-nl12i0nd5x7al-0e8bf3d39e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-neut-1200a-nl12i0nd5x7al-0e8bf3d39e.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-276c8c07594af6b318ac17a7",
+      "recordPath": "equipment/lovato-order-276c8c07594af6b318ac17a7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-276c8c07594af6b318ac17a7.json"
     },
     {
       "id": "mfr-nvent-hoffman-pf1120-43ec014aab",
@@ -2501,17 +1671,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf1120-43ec014aab.json"
     },
     {
-      "id": "mfr-abb-next-neut-1200a-compression-al-nl12i0ncompal-3fd5bc7712",
-      "name": "NEXT NEUT 1200A COMPRESSION AL - NL12I0NCOMPAL",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-1200a-compression-al-nl12i0ncompal-3fd5bc7712",
-      "recordPath": "equipment/mfr-abb-next-neut-1200a-compression-al-nl12i0ncompal-3fd5bc7712.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-neut-1200a-compression-al-nl12i0ncompal-3fd5bc7712.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-pf2060-1b179dba53",
       "name": "PF2060",
       "manufacturer": "nVent HOFFMAN",
@@ -2521,17 +1680,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pf2060-1b179dba53",
       "recordPath": "equipment/mfr-nvent-hoffman-pf2060-1b179dba53.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf2060-1b179dba53.json"
-    },
-    {
-      "id": "mfr-abb-next-neut-1200a-du-mn-compression-al-nl12i0ndcomal-0164c9ff2b",
-      "name": "NEXT NEUT 1200A DU MN COMPRESSION AL - NL12I0NDCOMAL",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-1200a-du-mn-compression-al-nl12i0ndcomal-0164c9ff2b",
-      "recordPath": "equipment/mfr-abb-next-neut-1200a-du-mn-compression-al-nl12i0ndcomal-0164c9ff2b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-neut-1200a-du-mn-compression-al-nl12i0ndcomal-0164c9ff2b.json"
     },
     {
       "id": "mfr-nvent-hoffman-pf2080-449b347ee6",
@@ -2545,17 +1693,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf2080-449b347ee6.json"
     },
     {
-      "id": "mfr-abb-next-neut-1200a-standard-al-next-1200a-standard-neutral-bd8562fae5",
-      "name": "NEXT NEUT 1200A STANDARD AL - neXT 1200A Standard Neutral",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-1200a-standard-al-next-1200a-standard-neutral-bd8562fae5",
-      "recordPath": "equipment/mfr-abb-next-neut-1200a-standard-al-next-1200a-standard-neutral-bd8562fae5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-neut-1200a-standard-al-next-1200a-standard-neutral-bd8562fae5.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-pf2100-445c78751d",
       "name": "PF2100",
       "manufacturer": "nVent HOFFMAN",
@@ -2567,17 +1704,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf2100-445c78751d.json"
     },
     {
-      "id": "mfr-abb-next-neut-1200a-vert-mn-bot-fed-al-nl12i0nv47bal-bfc95d9dad",
-      "name": "NEXT NEUT 1200A VERT MN BOT FED AL - NL12I0NV47BAL",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-1200a-vert-mn-bot-fed-al-nl12i0nv47bal-bfc95d9dad",
-      "recordPath": "equipment/mfr-abb-next-neut-1200a-vert-mn-bot-fed-al-nl12i0nv47bal-bfc95d9dad.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-neut-1200a-vert-mn-bot-fed-al-nl12i0nv47bal-bfc95d9dad.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-pf2120-2b542b1d01",
       "name": "PF2120",
       "manufacturer": "nVent HOFFMAN",
@@ -2587,17 +1713,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pf2120-2b542b1d01",
       "recordPath": "equipment/mfr-nvent-hoffman-pf2120-2b542b1d01.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pf2120-2b542b1d01.json"
-    },
-    {
-      "id": "mfr-abb-next-neut-1200a-vert-mn-top-fed-al-nl12i0nv47tal-5de331ad59",
-      "name": "NEXT NEUT 1200A VERT MN TOP FED AL - NL12I0NV47TAL",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-1200a-vert-mn-top-fed-al-nl12i0nv47tal-5de331ad59",
-      "recordPath": "equipment/mfr-abb-next-neut-1200a-vert-mn-top-fed-al-nl12i0nv47tal-5de331ad59.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-neut-1200a-vert-mn-top-fed-al-nl12i0nv47tal-5de331ad59.json"
     },
     {
       "id": "mfr-nvent-hoffman-pff330r5-2155b36e27",
@@ -2688,17 +1803,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ps2040-8325763456.json"
     },
     {
-      "id": "mfr-abb-next-neut-400a-standard-al-next-400a-standard-neutral-bef023121d",
-      "name": "NEXT NEUT 400A STANDARD AL - neXT 400A Standard Neutral",
-      "manufacturer": "ABB",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-400a-standard-al-next-400a-standard-neutral-bef023121d",
-      "recordPath": "equipment/mfr-abb-next-neut-400a-standard-al-next-400a-standard-neutral-bef023121d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-neut-400a-standard-al-next-400a-standard-neutral-bef023121d.json"
-    },
-    {
       "id": "mfr-nvent-hoffman-ps2050-cdcbd84ae4",
       "name": "PS2050",
       "manufacturer": "nVent HOFFMAN",
@@ -2752,6 +1856,927 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pst1050-543ca8d93d",
       "recordPath": "equipment/mfr-nvent-hoffman-pst1050-543ca8d93d.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pst1050-543ca8d93d.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-pst2040-e13aef29eb",
+      "name": "PST2040",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pst2040-e13aef29eb",
+      "recordPath": "equipment/mfr-nvent-hoffman-pst2040-e13aef29eb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pst2040-e13aef29eb.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-pst2050-01e92ab04b",
+      "name": "PST2050",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pst2050-01e92ab04b",
+      "recordPath": "equipment/mfr-nvent-hoffman-pst2050-01e92ab04b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pst2050-01e92ab04b.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-pv1040-a0d76fef8c",
+      "name": "PV1040",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1040-a0d76fef8c",
+      "recordPath": "equipment/mfr-nvent-hoffman-pv1040-a0d76fef8c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1040-a0d76fef8c.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-pv1060-7a4d8e346c",
+      "name": "PV1060",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1060-7a4d8e346c",
+      "recordPath": "equipment/mfr-nvent-hoffman-pv1060-7a4d8e346c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1060-7a4d8e346c.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-pv1080-b0c429c791",
+      "name": "PV1080",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1080-b0c429c791",
+      "recordPath": "equipment/mfr-nvent-hoffman-pv1080-b0c429c791.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1080-b0c429c791.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-pv1100-cb421ea1d7",
+      "name": "PV1100",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1100-cb421ea1d7",
+      "recordPath": "equipment/mfr-nvent-hoffman-pv1100-cb421ea1d7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1100-cb421ea1d7.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-pv1120-17764941a0",
+      "name": "PV1120",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1120-17764941a0",
+      "recordPath": "equipment/mfr-nvent-hoffman-pv1120-17764941a0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1120-17764941a0.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spd1804-502f55af58",
+      "name": "SPD1804",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd1804-502f55af58",
+      "recordPath": "equipment/mfr-nvent-hoffman-spd1804-502f55af58.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd1804-502f55af58.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spd1805-985be41532",
+      "name": "SPD1805",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd1805-985be41532",
+      "recordPath": "equipment/mfr-nvent-hoffman-spd1805-985be41532.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd1805-985be41532.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spd2004-0c975ea290",
+      "name": "SPD2004",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd2004-0c975ea290",
+      "recordPath": "equipment/mfr-nvent-hoffman-spd2004-0c975ea290.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd2004-0c975ea290.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spd2005-eaa5203304",
+      "name": "SPD2005",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd2005-eaa5203304",
+      "recordPath": "equipment/mfr-nvent-hoffman-spd2005-eaa5203304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd2005-eaa5203304.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spd2006-c174d0eecc",
+      "name": "SPD2006",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd2006-c174d0eecc",
+      "recordPath": "equipment/mfr-nvent-hoffman-spd2006-c174d0eecc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd2006-c174d0eecc.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spm1804r5-a96854b769",
+      "name": "SPM1804R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm1804r5-a96854b769",
+      "recordPath": "equipment/mfr-nvent-hoffman-spm1804r5-a96854b769.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm1804r5-a96854b769.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spm1805r5-46b7bf6090",
+      "name": "SPM1805R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm1805r5-46b7bf6090",
+      "recordPath": "equipment/mfr-nvent-hoffman-spm1805r5-46b7bf6090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm1805r5-46b7bf6090.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spm2004r5-6a34bc1a08",
+      "name": "SPM2004R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2004r5-6a34bc1a08",
+      "recordPath": "equipment/mfr-nvent-hoffman-spm2004r5-6a34bc1a08.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm2004r5-6a34bc1a08.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spm2005r5-e536b58653",
+      "name": "SPM2005R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2005r5-e536b58653",
+      "recordPath": "equipment/mfr-nvent-hoffman-spm2005r5-e536b58653.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm2005r5-e536b58653.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spm2006r5-c87af2e1ad",
+      "name": "SPM2006R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2006r5-c87af2e1ad",
+      "recordPath": "equipment/mfr-nvent-hoffman-spm2006r5-c87af2e1ad.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm2006r5-c87af2e1ad.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-spm2008r5-904c133f50",
+      "name": "SPM2008R5",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2008r5-904c133f50",
+      "recordPath": "equipment/mfr-nvent-hoffman-spm2008r5-904c133f50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm2008r5-904c133f50.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sre0302015316-7519e75c6b",
+      "name": "SRE0302015316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0302015316-7519e75c6b",
+      "recordPath": "equipment/mfr-nvent-hoffman-sre0302015316-7519e75c6b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0302015316-7519e75c6b.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sre0403021316-56705c8cf4",
+      "name": "SRE0403021316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0403021316-56705c8cf4",
+      "recordPath": "equipment/mfr-nvent-hoffman-sre0403021316-56705c8cf4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0403021316-56705c8cf4.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sre0604026316-151ad5d247",
+      "name": "SRE0604026316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0604026316-151ad5d247",
+      "recordPath": "equipment/mfr-nvent-hoffman-sre0604026316-151ad5d247.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0604026316-151ad5d247.json"
+    },
+    {
+      "id": "mfr-schneider-electric-mounting-plate-6760189251",
+      "name": "MOUNTING PLATE",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-mounting-plate-6760189251",
+      "recordPath": "equipment/mfr-schneider-electric-mounting-plate-6760189251.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-mounting-plate-6760189251.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sre0806030316-9508c516e4",
+      "name": "SRE0806030316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0806030316-9508c516e4",
+      "recordPath": "equipment/mfr-nvent-hoffman-sre0806030316-9508c516e4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0806030316-9508c516e4.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb151508316-28e094880b",
+      "name": "SSTB151508316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb151508316-28e094880b",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb151508316-28e094880b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb151508316-28e094880b.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb153008316-d0e8b2a6f1",
+      "name": "SSTB153008316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb153008316-d0e8b2a6f1",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb153008316-d0e8b2a6f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb153008316-d0e8b2a6f1.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb153012316-ed6e245366",
+      "name": "SSTB153012316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb153012316-ed6e245366",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb153012316-ed6e245366.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb153012316-ed6e245366.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb202008-77ab4afbc1",
+      "name": "SSTB202008",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb202008-77ab4afbc1",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb202008-77ab4afbc1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb202008-77ab4afbc1.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb202012316-a1ce11f7b9",
+      "name": "SSTB202012316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb202012316-a1ce11f7b9",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb202012316-a1ce11f7b9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb202012316-a1ce11f7b9.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb203008316-1aa4590f9e",
+      "name": "SSTB203008316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb203008316-1aa4590f9e",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb203008316-1aa4590f9e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb203008316-1aa4590f9e.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb203012316-25ff1cd2a7",
+      "name": "SSTB203012316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb203012316-25ff1cd2a7",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb203012316-25ff1cd2a7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb203012316-25ff1cd2a7.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb204012316-e65da747ec",
+      "name": "SSTB204012316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb204012316-e65da747ec",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb204012316-e65da747ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb204012316-e65da747ec.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb303012316-674e9d0396",
+      "name": "SSTB303012316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb303012316-674e9d0396",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb303012316-674e9d0396.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb303012316-674e9d0396.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb304012316-a1afa3df18",
+      "name": "SSTB304012316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb304012316-a1afa3df18",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb304012316-a1afa3df18.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb304012316-a1afa3df18.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb305012316-c13ef80da8",
+      "name": "SSTB305012316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb305012316-c13ef80da8",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb305012316-c13ef80da8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb305012316-c13ef80da8.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb404012316-464cb02935",
+      "name": "SSTB404012316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb404012316-464cb02935",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb404012316-464cb02935.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb404012316-464cb02935.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstbh02-3388453333",
+      "name": "SSTBH02",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstbh02-3388453333",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstbh02-3388453333.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstbh02-3388453333.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb151508-351bdfe069",
+      "name": "STB151508",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb151508-351bdfe069",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb151508-351bdfe069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb151508-351bdfe069.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb151512-8f4ff7d6f1",
+      "name": "STB151512",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb151512-8f4ff7d6f1",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb151512-8f4ff7d6f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb151512-8f4ff7d6f1.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb153012-b0f7b54e7c",
+      "name": "STB153012",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb153012-b0f7b54e7c",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb153012-b0f7b54e7c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb153012-b0f7b54e7c.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb202008-3c5cd5bb2e",
+      "name": "STB202008",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb202008-3c5cd5bb2e",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb202008-3c5cd5bb2e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb202008-3c5cd5bb2e.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb202012-72fe1afc63",
+      "name": "STB202012",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb202012-72fe1afc63",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb202012-72fe1afc63.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb202012-72fe1afc63.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb203008-2dc0eb1b6f",
+      "name": "STB203008",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb203008-2dc0eb1b6f",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb203008-2dc0eb1b6f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb203008-2dc0eb1b6f.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb203012-7aa9e040ba",
+      "name": "STB203012",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb203012-7aa9e040ba",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb203012-7aa9e040ba.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb203012-7aa9e040ba.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb204008-07d17c716d",
+      "name": "STB204008",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb204008-07d17c716d",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb204008-07d17c716d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb204008-07d17c716d.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb204012-ba1baffe63",
+      "name": "STB204012",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb204012-ba1baffe63",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb204012-ba1baffe63.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb204012-ba1baffe63.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb303012-3c3b029fb4",
+      "name": "STB303012",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb303012-3c3b029fb4",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb303012-3c3b029fb4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb303012-3c3b029fb4.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb304012-87003b5764",
+      "name": "STB304012",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb304012-87003b5764",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb304012-87003b5764.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb304012-87003b5764.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb305012-3460a2c6cd",
+      "name": "STB305012",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb305012-3460a2c6cd",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb305012-3460a2c6cd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb305012-3460a2c6cd.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-stb404012-871ea959b1",
+      "name": "STB404012",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb404012-871ea959b1",
+      "recordPath": "equipment/mfr-nvent-hoffman-stb404012-871ea959b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb404012-871ea959b1.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-tlcs01-1cbe477b33",
+      "name": "TLCS01",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-tlcs01-1cbe477b33",
+      "recordPath": "equipment/mfr-nvent-hoffman-tlcs01-1cbe477b33.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-tlcs01-1cbe477b33.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-asr0608030316-34e594c768",
+      "name": "ASR0608030316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-asr0608030316-34e594c768",
+      "recordPath": "equipment/mfr-nvent-hoffman-asr0608030316-34e594c768.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-asr0608030316-34e594c768.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-aws41316-4764489430",
+      "name": "AWS41316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-aws41316-4764489430",
+      "recordPath": "equipment/mfr-nvent-hoffman-aws41316-4764489430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-aws41316-4764489430.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-dnmks02-b189221041",
+      "name": "DNMKS02",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-dnmks02-b189221041",
+      "recordPath": "equipment/mfr-nvent-hoffman-dnmks02-b189221041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-dnmks02-b189221041.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekds161244x316-d9d84247d0",
+      "name": "EKDS161244X316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekds161244x316-d9d84247d0",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekds161244x316-d9d84247d0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekds161244x316-d9d84247d0.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekds18124316-56a5a4cade",
+      "name": "EKDS18124316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekds18124316-56a5a4cade",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekds18124316-56a5a4cade.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekds18124316-56a5a4cade.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekss16064316-7d5b297350",
+      "name": "EKSS16064316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekss16064316-7d5b297350",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekss16064316-7d5b297350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekss16064316-7d5b297350.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekss16084316-d720844ebe",
+      "name": "EKSS16084316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekss16084316-d720844ebe",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekss16084316-d720844ebe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekss16084316-d720844ebe.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekss16104316-315fc25c7a",
+      "name": "EKSS16104316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekss16104316-315fc25c7a",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekss16104316-315fc25c7a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekss16104316-315fc25c7a.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekss18064316-ead25cb4c0",
+      "name": "EKSS18064316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekss18064316-ead25cb4c0",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekss18064316-ead25cb4c0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekss18064316-ead25cb4c0.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekss18084316-2fb071aee8",
+      "name": "EKSS18084316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekss18084316-2fb071aee8",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekss18084316-2fb071aee8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekss18084316-2fb071aee8.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekss18104316-ace13e333d",
+      "name": "EKSS18104316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekss18104316-ace13e333d",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekss18104316-ace13e333d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekss18104316-ace13e333d.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-ekss20104316-2212a08924",
+      "name": "EKSS20104316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekss20104316-2212a08924",
+      "recordPath": "equipment/mfr-nvent-hoffman-ekss20104316-2212a08924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-ekss20104316-2212a08924.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0404021r5x15-4386ea9e8e",
+      "name": "MAS0404021R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0404021r5x15-4386ea9e8e",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0404021r5x15-4386ea9e8e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0404021r5x15-4386ea9e8e.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0604021r5x15-99ed74bb02",
+      "name": "MAS0604021R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0604021r5x15-99ed74bb02",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0604021r5x15-99ed74bb02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0604021r5x15-99ed74bb02.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0606021r5x15-f85bdb6890",
+      "name": "MAS0606021R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0606021r5x15-f85bdb6890",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0606021r5x15-f85bdb6890.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0606021r5x15-f85bdb6890.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0806021r5x15-a69be650be",
+      "name": "MAS0806021R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0806021r5x15-a69be650be",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0806021r5x15-a69be650be.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0806021r5x15-a69be650be.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas0806030r5x15-8c61b0897a",
+      "name": "MAS0806030R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas0806030r5x15-8c61b0897a",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas0806030r5x15-8c61b0897a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas0806030r5x15-8c61b0897a.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas1006030r5x15-a0b57e422a",
+      "name": "MAS1006030R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas1006030r5x15-a0b57e422a",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas1006030r5x15-a0b57e422a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1006030r5x15-a0b57e422a.json"
+    },
+    {
+      "id": "mennekes-article-18514",
+      "name": "18514 — Fundamentplatte Basic/Premium/Smart",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18514",
+      "recordPath": "equipment/mennekes-article-18514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18514.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas1008030r5x15-0f961cdf1d",
+      "name": "MAS1008030R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas1008030r5x15-0f961cdf1d",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas1008030r5x15-0f961cdf1d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1008030r5x15-0f961cdf1d.json"
+    },
+    {
+      "id": "mennekes-article-18515",
+      "name": "18515 — Fundamentplatte Smart (S)N",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18515",
+      "recordPath": "equipment/mennekes-article-18515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18515.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas1206030r5x15-01988819d0",
+      "name": "MAS1206030R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas1206030r5x15-01988819d0",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas1206030r5x15-01988819d0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1206030r5x15-01988819d0.json"
+    },
+    {
+      "id": "mennekes-article-18516",
+      "name": "18516 — Fundament-Bef.-Set Basic/Premium/Smart",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18516",
+      "recordPath": "equipment/mennekes-article-18516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18516.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mas1208030r5x15-1b10faade7",
+      "name": "MAS1208030R5X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mas1208030r5x15-1b10faade7",
+      "recordPath": "equipment/mfr-nvent-hoffman-mas1208030r5x15-1b10faade7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mas1208030r5x15-1b10faade7.json"
+    },
+    {
+      "id": "mennekes-article-18517",
+      "name": "18517 — Fundament-Bef.-Set",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18517",
+      "recordPath": "equipment/mennekes-article-18517.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18517.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mcds18105316-735a55f4a2",
+      "name": "MCDS18105316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcds18105316-735a55f4a2",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcds18105316-735a55f4a2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcds18105316-735a55f4a2.json"
+    },
+    {
+      "id": "mennekes-article-18567",
+      "name": "18567 — Fundamentplatte Smart T",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18567",
+      "recordPath": "equipment/mennekes-article-18567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18567.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mcds18125316-a947dde91d",
+      "name": "MCDS18125316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcds18125316-a947dde91d",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcds18125316-a947dde91d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcds18125316-a947dde91d.json"
+    },
+    {
+      "id": "mennekes-article-18590",
+      "name": "18590 — Fundamentplatte AMEDIO/Standfuß/Hecpay",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18590",
+      "recordPath": "equipment/mennekes-article-18590.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18590.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mcds20126316-f472b038b9",
+      "name": "MCDS20126316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcds20126316-f472b038b9",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcds20126316-f472b038b9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcds20126316-f472b038b9.json"
+    },
+    {
+      "id": "mennekes-article-18591",
+      "name": "18591 — Adapterplatte Edelstahlsäule",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18591",
+      "recordPath": "equipment/mennekes-article-18591.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18591.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mcss18065316-893e7d64f1",
+      "name": "MCSS18065316",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcss18065316-893e7d64f1",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcss18065316-893e7d64f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcss18065316-893e7d64f1.json"
     }
   ]
 }

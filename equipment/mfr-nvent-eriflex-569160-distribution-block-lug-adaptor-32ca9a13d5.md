@@ -32,7 +32,7 @@ Use the manufacturer configuration named 569160 Distribution Block Lug Adaptor.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,7 +46,7 @@ A busbar is a common electrical connection that distributes power to several cir
 
 Use 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 569160-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
+Use 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use 569160-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -58,7 +58,7 @@ Use 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg to insert the sup
 
 ### Which original files are supplied for 569160 Distribution Block Lug Adaptor?
 
-2 inspected originals for nVent ERIFLEX 569160 Distribution Block Lug Adaptor: 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg (DWG); 569160-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step (STEP).
+3 inspected originals for nVent ERIFLEX 569160 Distribution Block Lug Adaptor: 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg (DWG); 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dxf (DXF); 569160-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step (STEP).
 
 ### Where did these nVent ERIFLEX files come from?
 
@@ -68,11 +68,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 569160-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
+Use 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use 569160-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![nVent ERIFLEX 569160 Distribution Block Lug Adaptor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-eriflex-569160-distribution-block-lug-adaptor-32ca9a13d5/nhp-199217?asset=785fb081567145e8c46294ca7776ba01d7785cb94090738ac09342f121c1f806&view=thumb&v=1339764f3f060ae5)
+![nVent ERIFLEX 569160 Distribution Block Lug Adaptor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/17/17453320766d96a184841bbcbd3684aac93be9768a7bd3e6c9ffd240737e487d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-eriflex-569160-distribution-block-lug-adaptor-32ca9a13d5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 569160-Distribution-Block-Lug-Adaptor-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 569160-Distribution-Block-Lug-Adaptor-STEP-3D-CAD-Block.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

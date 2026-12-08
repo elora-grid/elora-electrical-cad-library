@@ -29,40 +29,39 @@ Original DWG drawing for REF615 ANSI 5.1 configuration L; ABB document 2RCA02532
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A relay uses an electrical input or measured condition to change its contacts or output. This lets one circuit pass a command or indication to another.
 
-When coordinating REF615 ANSI 5.1 configuration L in substations, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 2RCA025328\_REF615\_conf\_L.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 2RCA025328\_REF615\_conf\_L.dwg for REF615 ANSI 5.1 configuration L. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 2RCA025328\_REF615\_CONF\_L revision A when checking a replacement.
+Use 2RCA025328\_REF615\_conf\_L.dwg (revision A) to insert the supplied editable drawing into your layout. Use 2RCA025328\_REF615\_conf\_L.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “REF615 ANSI 5.1 configuration L”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 2RCA025328\_REF615\_CONF\_L, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 2RCA025328\_REF615\_conf\_L.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB REF615 ANSI 5.1 configuration L and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 2RCA025328\_REF615\_conf\_L.dwg — A; 2RCA025328\_REF615\_conf\_L.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies REF615 ANSI 5.1 configuration L?
+### Which original files are supplied for REF615 ANSI 5.1 configuration L?
 
-The acquired file is 2RCA025328\_REF615\_conf\_L.dwg, document 2RCA025328\_REF615\_CONF\_L, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB REF615 ANSI 5.1 configuration L: 2RCA025328\_REF615\_conf\_L.dwg (DWG); 2RCA025328\_REF615\_conf\_L.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for REF615 ANSI 5.1 configuration L and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2RCA025328\_REF615\_CONF\_L&LanguageCode=en&DocumentPartId=dwg&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2RCA025328_REF615_CONF_L&LanguageCode=en&DocumentPartId=dwg&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2RCA025328\_REF615\_conf\_L.dwg for REF615 ANSI 5.1 configuration L. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 2RCA025328\_REF615\_CONF\_L revision A when checking a replacement.
+Use 2RCA025328\_REF615\_conf\_L.dwg (revision A) to insert the supplied editable drawing into your layout. Use 2RCA025328\_REF615\_conf\_L.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB REF615 ANSI 5.1 configuration L: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-ref615-ansi-5-1-configuration-l-c4615a69/original?asset=507be788029bb6ba939dc71bc5a44de133829f70a43854b88d41ac6937616304)
+![ABB REF615 ANSI 5.1 configuration L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cf/cfe6ef308185c794efc4a79ca7136c6ebc04424810736682b27888bbf4b844fb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ref615-ansi-5-1-configuration-l-c4615a69). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2RCA025328\_REF615\_conf\_L.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 2RCA025328\_REF615\_conf\_L.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

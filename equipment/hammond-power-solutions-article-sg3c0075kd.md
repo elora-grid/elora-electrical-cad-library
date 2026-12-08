@@ -32,7 +32,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,23 +46,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-In a microgrid substation, a transformer can connect a lower-voltage generator or inverter system to a higher-voltage distribution network.
+Use SG3C0075KD 3D Model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use SG3C0075KD 3D Model to place the original solid geometry in your 3D assembly. SG3C0075KD 2D Drawing Archive is the original Hammond Power Solutions archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to SG3C0075KD — HPS Sentinel G before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Hammond Power Solutions SG3C0075KD and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SG3C0075KD — HPS Sentinel G?
+
+2 inspected originals for Hammond Power Solutions SG3C0075KD — HPS Sentinel G: SG3C0075KD 3D Model (STEP); SG3C0075KD 2D Drawing Archive (ZIP).
+
+### Where did these Hammond Power Solutions files come from?
+
+Hammond Power Solutions supplied the original files through https://americas.hammondpowersolutions.com/products/low-voltage-distribution/general-purpose-transformers. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hammond Power Solutions official source](https://americas.hammondpowersolutions.com/products/low-voltage-distribution/general-purpose-transformers)
 
 ## Choosing a file
 
-Start with SG3C0075KD. The files above belong to Hammond Power Solutions's SG3C0075KD — HPS Sentinel G resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use SG3C0075KD 3D Model to place the original solid geometry in your 3D assembly. SG3C0075KD 2D Drawing Archive is the original Hammond Power Solutions archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to SG3C0075KD — HPS Sentinel G before placing it.
 
 ## Preview
 
-![Hammond Power Solutions SG3C0075KD — HPS Sentinel G: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/hammond-power-solutions-article-sg3c0075kd/native-e6dfe163b50d5f7f3ea056d3-step?asset=e6dfe163b50d5f7f3ea056d3204ffa05d73f7937eb76bc255b0bb33f5ba2f7af&view=thumb&v=e38feb52118a25fb)
+![Hammond Power Solutions SG3C0075KD — HPS Sentinel G: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d2/d2568f9310ce8b80cd93b2fc420cd81e47c102f315c02f5f39097aee5d85830e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sg3c0075kd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SG3C0075KD 3D Model: public (public\_original); delivered format STEP, contained formats STEP.
 - SG3C0075KD 2D Drawing Archive: public (public\_original); delivered format ZIP, contained formats not recorded.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

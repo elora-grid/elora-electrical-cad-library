@@ -33,7 +33,7 @@ OS100GB12, OS100GB12P, OS125GB12, OS125GB12P, OS160GB12, OS160GB12P, OS200GB12, 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OS100-200GB12\_IGES.IGS.igs (revision A) to place the original solid geometr
 
 ## Preview
 
-![ABB OS100...200GB12: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os100-200gb12-c25fbe4c03/abb-ed3d5a89fff62e2306fb?asset=6e1f66e1105729381c5697f63128426b0d8cc7750a28e6a0807db5cd95c87790&view=thumb&v=1a7135a110ffac17)
+![ABB OS100...200GB12: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/02/02afbb9515d70f636b2c801d320d299eef3b933f3161c9e7b6712dabbf2a3c1c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os100-200gb12-c25fbe4c03). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os100-200gb12-c25fbe4c03)
 
 - OS100-200GB12\_IGES.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

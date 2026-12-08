@@ -31,7 +31,7 @@ Use the manufacturer configuration named Bellow seal, silicone, yellow, for emer
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use zbz58-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Bellow seal, silicone, yellow, for emergency stop/switching off function, for harsh environments: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292/se-746bfa8d97d5fe0579fa?asset=79ed764df1f08da6b94f34957d027d12dc73cbfd2d5d2ffeebda7d6c7671a7ff&view=thumb&v=83171c7d7a3254cf)
+![Schneider Electric Bellow seal, silicone, yellow, for emergency stop/switching off function, for harsh environments: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/71/712e8c5f6e7a25d9728b2d223c26e6c751fc9f037fa313535686132e05899c37.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-bellow-seal-silicone-yellow-for-emergency-stop-switching-off-function-for-harsh-enviro-43432f4292). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - zbz58-3d\_2D-front.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - zbz58-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

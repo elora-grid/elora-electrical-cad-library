@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use joystick\_4\_fach.stp to place the original solid geometry in your 3D assemb
 
 ## Preview
 
-![Eaton M22-WJS4 — Joystick, with one operating point per operating direction, with metal shaft, 4 positions, Bezel: titanium, momentary, in every position: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-178568/native-e704d74a2bca1a7a44dd934b-dwg?asset=e704d74a2bca1a7a44dd934be88ff3f6694aa050a201a5295e79f28ca82b204f)
+![Eaton M22-WJS4 — Joystick, with one operating point per operating direction, with metal shaft, 4 positions, Bezel: titanium, momentary, in every position: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f2/f25e4ed8d744d4808d02a258dd03e27c762f37c80d0ace8ffacc5d7501680db9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178568). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - joystick\_4\_fach.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - joystick\_4\_fach.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use MCADID0001998\_2D-front.dxf to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric Lexium P, Delta 3 robots, P0 compact, fixed axis, 400 mm work envelope: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168/native-ce32dc0a890cb40fe032aae7-dxf?asset=ce32dc0a890cb40fe032aae7b0e2f5e08e693ae3c4ff8c00125614b32b35b73d)
+![Schneider Electric Lexium P, Delta 3 robots, P0 compact, fixed axis, 400 mm work envelope: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a6/a6f8ec0c1138b2744a11c2e1601472cd2456e5f8f268dccada1666fe8b65aa03.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-lexium-p-delta-3-robots-p0-compact-fixed-axis-400-mm-work-envelope-e1dbc95168). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001998\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADID0001998\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E2 four poles with
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH001292R0080 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the E2 four poles withdrawable UL horiz terminals reference
+## What the equipment does
 
-ABB E2 four poles withdrawable UL horiz terminals: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001292R0080.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-1SDH001292R0080.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0080.zip (revision -) is the original ABB archive. Open E2 four poles withdrawable UL horiz terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
-1SDH001292R0080.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0080.zip (revision -) is the original ABB archive. Open E2 four poles withdrawable UL horiz terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
-- This reference covers the connection or accessory named in “E2 four poles withdrawable UL horiz terminals”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E2 four poles withdrawable UL horiz terminals”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E2 four poles withdrawable UL horiz terminals reference for?
+- Match ABB E2 four poles withdrawable UL horiz terminals and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH001292R0080.zip — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E2 four poles withdrawable UL horiz terminals”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E2 four poles withdrawable UL horiz terminals?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB E2 four poles withdrawable UL horiz terminals: 1SDH001292R0080.zip (ZIP).
 
-ABB reference 1SDH001292R0080. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0080&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-1SDH001292R0080.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0080.zip (revision -) is the original ABB archive. Open E2 four poles withdrawable UL horiz terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB E2 four poles withdrawable UL horiz terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e2-four-poles-withdrawable-ul-horiz-terminals-0cbd22dca9/2df9a28113a328a65e48?asset=fd620621ffb7ef1180b766e81a49b50d5ddfa17374fd3e4fb949308156a9a557&view=thumb&v=a7c4a59e4ae51e0c)
+![ABB E2 four poles withdrawable UL horiz terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ad/ad4dd3ef754320074d10c1e8b14254a089106c7517272370cc638d72b300713c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e2-four-poles-withdrawable-ul-horiz-terminals-0cbd22dca9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e2-four-poles-withdrawable-ul-horiz-terminals-0cbd22dca9)
 
 - 1SDH001292R0080.zip: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

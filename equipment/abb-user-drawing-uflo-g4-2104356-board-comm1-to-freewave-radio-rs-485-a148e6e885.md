@@ -30,40 +30,44 @@ Manufacturer reference UD/2104571 identifies this communications-equipment refer
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104571 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104571&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104571&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485) reference
+## What the equipment does
 
-ABB User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485): communications-equipment reference for network-panel arrangement. Manufacturer reference UD/2104571.
+A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-Use UD/2104571.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2104571.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104571.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2104571.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the enclosure, mounting option and connector side. Device dimensions do not describe the project network topology or cable bending allowance.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485) reference for?
+- Match ABB User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104571.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this communications-equipment reference for network-panel arrangement. Check the enclosure, mounting option and connector side. Device dimensions do not describe the project network topology or cable bending allowance.
+### Which original files are supplied for User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485): UD/2104571.pdf (PDF).
 
-ABB reference UD/2104571. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104571&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104571&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104571&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use UD/2104571.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2104571.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-485-a148e6e885/4c72f0ef3ec8fdc71549?asset=8b07b023276daf060e79cba5ba976f43557acbc465da2568b54f53d3028643e0)
+![ABB User drawing -UFLO G4 (2104356) BOARD COMM1 TO FREEWAVE RADIO (RS-485): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a6/a6c17e209169b07fd4406338d22afa3b35ded792273cc69d04e1719a5ca468b8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-485-a148e6e885). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-uflo-g4-2104356-board-comm1-to-freewave-radio-rs-485-a148e6e885)
 
 - UD/2104571.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

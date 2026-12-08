@@ -31,7 +31,7 @@ The supplied configuration is “XR1 185mm 4pol”. Keep those frame, mounting a
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XR1 185mm 4pol”. Keep those frame, mounting a
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A0386&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Model envelope: XR1\_185mm\_4pol.stp: 683 × 149 × 318.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A0386&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the XR1 185mm 4pol reference
+## What the equipment does
 
-ABB XR1 185mm 4pol: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK107680A0386.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use XR1\_185mm\_4pol.stp revision B for the supplied solid assembly in your 3D layout. Match the XR1 185mm 4pol STP configuration named by ABB.
+Use XR1\_185mm\_4pol.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-Use XR1\_185mm\_4pol.stp revision B for the supplied solid assembly in your 3D layout.
+Use XR1\_185mm\_4pol.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “XR1 185mm 4pol”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- XR1\_185mm\_4pol.stp has approximate model bounds of 683 × 149 × 318.8 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XR1 185mm 4pol reference for?
+- Match ABB XR1 185mm 4pol and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: XR1\_185mm\_4pol.stp — B. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “XR1 185mm 4pol”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XR1 185mm 4pol?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XR1 185mm 4pol: XR1\_185mm\_4pol.stp (STEP).
 
-ABB reference 9AKK107680A0386. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A0386&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A0386&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A0386&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use XR1\_185mm\_4pol.stp revision B for the supplied solid assembly in your 3D layout.
+Use XR1\_185mm\_4pol.stp (revision B) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB XR1 185mm 4pol: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xr1-185mm-4pol-stp-00efa59dec/8c605090746c05e3e70a?asset=8c605090746c05e3e70a993661c40aa997fc2ee9daa52d9cc014b1c26ed04b84&view=thumb&v=31a1eaac4cfadcfb)
+![ABB XR1 185mm 4pol: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e5/e5247095ab83025617ffcdb59c50e423c5e375fb5561a0c98d1b08d768083469.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xr1-185mm-4pol-stp-00efa59dec). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xr1-185mm-4pol-stp-00efa59dec)
 
 - XR1\_185mm\_4pol.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

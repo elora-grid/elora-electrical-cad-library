@@ -32,7 +32,7 @@ Use the manufacturer configuration named Contactor TeSysG630 3P Adv 48-130V ACDC
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use LC1G630LSEA\_2D-front.dxf (revision 01) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Contactor TeSysG630 3P Adv 48-130V ACDC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-contactor-tesysg630-3p-adv-48-130v-acdc-028ed8cc02/se-251b21a47fb91653ddd3?asset=2300f6ed0b1fab4b7af14c5c1fe0507a7d95e3892bfe3d11946c02d08eed6c82&view=thumb&v=63b416433a7478bb)
+![Schneider Electric Contactor TeSysG630 3P Adv 48-130V ACDC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/23/2345289ad255b5b5260cdf446a093b6be8eeb2b1d7ef1dcede3594a72f265dfe.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-contactor-tesysg630-3p-adv-48-130v-acdc-028ed8cc02). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1G630LSEA\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LC1G630EHEA\_simplified\_00.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

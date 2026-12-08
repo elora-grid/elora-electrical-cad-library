@@ -27,29 +27,39 @@ The manufacturer index maps drawing group PSP\_480Sxx to PSP-480S24, PSP-480S48.
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+Use PSP\_480Sxx.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use PSP\_480Sxx.stp to place the original solid geometry in your 3D assembly. Use PSP\_480Sxx\_D.dwg to insert the supplied editable drawing into your layout. Use PSP\_480Sxx\_D.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Altech PSP-480S24, PSP-480S48 and the exact source filename shown above.
+- The source was checked on 2026-10-29. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PSP-480Sxx industrial power supply CAD?
+
+3 inspected originals for Altech PSP-480Sxx industrial power supply CAD: PSP\_480Sxx.stp (STEP); PSP\_480Sxx\_D.dwg (DWG); PSP\_480Sxx\_D.dxf (DXF).
+
+### Where did these Altech files come from?
+
+Altech Corporation supplied the original files through https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Altech official source](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
 
 ## Choosing a file
 
-Start with PSP-480S24, PSP-480S48. The files above belong to Altech's PSP-480Sxx industrial power supply CAD resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG, DXF. The individual filenames above distinguish the supplied variants.
+Use PSP\_480Sxx.stp to place the original solid geometry in your 3D assembly. Use PSP\_480Sxx\_D.dwg to insert the supplied editable drawing into your layout. Use PSP\_480Sxx\_D.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Altech PSP-480Sxx industrial power supply CAD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/altech-psp-480sxx/altech-psp-480sxx-step?asset=451612f7be94ccdbd5bcf1ffd0d0fd633be9ba10b4e119455ff2e6b042afa640&view=thumb&v=ff46f0d80726b2c3)
+![Altech PSP-480Sxx industrial power supply CAD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e7754fd7dfaf553294e6293ccad1f18307514d622034a3dcac39070f2c14388.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/altech-psp-480sxx). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 - PSP\_480Sxx.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - PSP\_480Sxx\_D.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - PSP\_480Sxx\_D.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

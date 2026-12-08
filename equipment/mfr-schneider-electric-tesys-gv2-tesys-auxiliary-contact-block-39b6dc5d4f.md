@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GV2 - TeSys\_Auxiliary contact bl
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004085\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GV2 - TeSys\_Auxiliary contact block: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f/se-4b082796aaa9f83991f2?asset=79bc79b15182655f7b9085d59602cc56e2162edf59803aa95dc26e86bb019d55&view=thumb&v=7391a63d4f5c5260)
+![Schneider Electric TeSys GV2 - TeSys\_Auxiliary contact block: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cf/cfd1b35614a0702a8b87863b6ffd7b1232ad3d7822b35b43009c3429a361c5fa.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gv2-tesys-auxiliary-contact-block-39b6dc5d4f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004085\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004085\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

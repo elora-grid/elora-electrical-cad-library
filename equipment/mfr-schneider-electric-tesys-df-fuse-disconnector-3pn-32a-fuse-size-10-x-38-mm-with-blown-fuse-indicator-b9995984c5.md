@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys DF fuse-disconnector 3PN 32A - fu
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPP0003417\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys DF fuse-disconnector 3PN 32A - fuse size 10 x 38 mm with blown fuse indicator: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-df-fuse-disconnector-3pn-32a-fuse-size-10-x-38-mm-with-blown-fuse-indicator-b9995984c5/se-3c2fd8d577c358f53ba6?asset=bb7e87378e27db136eb3d2c63994a4e40e20018f8bd0326ee428364831b0735c&view=thumb&v=39a23d31d497de5b)
+![Schneider Electric TeSys DF fuse-disconnector 3PN 32A - fuse size 10 x 38 mm with blown fuse indicator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0c9f89e0cbec2e7647d41bc4bec2fa87110bcfaaf64a021890607792b9c0f09a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-df-fuse-disconnector-3pn-32a-fuse-size-10-x-38-mm-with-blown-fuse-indicator-b9995984c5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0003417\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPP0003417\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

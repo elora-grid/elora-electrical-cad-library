@@ -33,7 +33,7 @@ The supplied configuration is “OT1600E03N3P”. Keep those frame, mounting and
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,35 +41,37 @@ The supplied configuration is “OT1600E03N3P”. Keep those frame, mounting and
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT1600E03N3P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: ot1600e03n3p.stp: 372 × 314.5 × 334.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT1600E03N3P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT1600E03N3P reference
+## What the equipment does
 
-ABB OT1600E03N3P: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT1600E03N3P.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use ot1600e03n3p.stp revision A for the supplied solid assembly in your 3D layout. Match the OT1600E03N3P configuration named by ABB.
+Use ot1600e03n3p.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use ot1600e03n3p.stp revision A for the supplied solid assembly in your 3D layout.
+Use ot1600e03n3p.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT1600E03N3P”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- ot1600e03n3p.stp has approximate model bounds of 372 × 314.5 × 334.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT1600E03N3P reference for?
+- Match ABB 1SCA022865R6920 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: ot1600e03n3p.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT1600E03N3P”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT1600E03N3P?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT1600E03N3P: ot1600e03n3p.stp (STEP).
 
-ABB reference OT1600E03N3P.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT1600E03N3P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT1600E03N3P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT1600E03N3P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use ot1600e03n3p.stp revision A for the supplied solid assembly in your 3D layout.
+Use ot1600e03n3p.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT1600E03N3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot1600e03n3p-bdaf696bf9/99b8c55075a149ec229a?asset=99b8c55075a149ec229aa83169a99b045488c22f85c4601b19eda7a46593f47b&view=thumb&v=851cd259d13d5ab4)
+![ABB OT1600E03N3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e7ce678595a79060b97f3ebe2969ae1af1747545d6df6349bc5a8151c379461.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot1600e03n3p-bdaf696bf9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot1600e03n3p-bdaf696bf9)
 
 - ot1600e03n3p.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

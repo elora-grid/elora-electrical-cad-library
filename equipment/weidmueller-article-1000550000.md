@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An input/output assembly connects field devices to a controller. Inputs report measurements or status; outputs pass the controller's commands to equipment.
 
-In a switchroom, a remote I/O station can collect fan-status contacts and send ventilation-control commands without every signal returning to the main controller rack.
+1000550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1000550000\_back.DXF, 1000550000\_bottom.DXF, 1000550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1000550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1000550000\_back.DXF, 1000550000\_bottom.DXF, 1000550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection before placing it. Use 1000550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1000550000.stp. 1000550000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1000550000\_back.DWG, 1000550000\_bottom.DWG, 1000550000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1000550000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection?
+
+3 inspected originals for Weidmüller BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection: 1000550000\_DXF.zip (ZIP); 1000550000.stp (STEP); 1000550000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/bl-io-3-5030lr-sn-bk-bx/p/1000550000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/bl-io-3-5030lr-sn-bk-bx/p/1000550000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1000550000. The files above belong to Weidmüller's BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1000550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1000550000\_back.DXF, 1000550000\_bottom.DXF, 1000550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection before placing it. Use 1000550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1000550000.stp. 1000550000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1000550000\_back.DWG, 1000550000\_bottom.DWG, 1000550000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection before placing it.
 
 ## Preview
 
-![Weidmüller BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1000550000/native-28b264e87fbb95a4ac7ccd4f-zip?asset=5da861a7d049a17c466e3ad75e220757a9f42504caf7920461feaa4d7bb64efb)
+![Weidmüller BL-I/O 3.50/30LR SN BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 3.50 mm, Number of poles: 30, PUSH IN, Tension-clamp connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d4/d4ebc5a80379cf1b7b9979a93a486a14b203fb9c37782c845038a18c517eebc2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1000550000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1000550000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1000550000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1000550000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

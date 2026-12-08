@@ -4,625 +4,340 @@
   "page": 6,
   "entries": [
     {
-      "id": "mfr-nvent-hoffman-pst2040-e13aef29eb",
-      "name": "PST2040",
+      "id": "mfr-nvent-hoffman-mcss18085316-d76e396f8b",
+      "name": "MCSS18085316",
       "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pst2040-e13aef29eb",
-      "recordPath": "equipment/mfr-nvent-hoffman-pst2040-e13aef29eb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pst2040-e13aef29eb.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-pst2050-01e92ab04b",
-      "name": "PST2050",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pst2050-01e92ab04b",
-      "recordPath": "equipment/mfr-nvent-hoffman-pst2050-01e92ab04b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pst2050-01e92ab04b.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-pv1040-a0d76fef8c",
-      "name": "PV1040",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1040-a0d76fef8c",
-      "recordPath": "equipment/mfr-nvent-hoffman-pv1040-a0d76fef8c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1040-a0d76fef8c.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-pv1060-7a4d8e346c",
-      "name": "PV1060",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1060-7a4d8e346c",
-      "recordPath": "equipment/mfr-nvent-hoffman-pv1060-7a4d8e346c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1060-7a4d8e346c.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-pv1080-b0c429c791",
-      "name": "PV1080",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1080-b0c429c791",
-      "recordPath": "equipment/mfr-nvent-hoffman-pv1080-b0c429c791.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1080-b0c429c791.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-pv1100-cb421ea1d7",
-      "name": "PV1100",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1100-cb421ea1d7",
-      "recordPath": "equipment/mfr-nvent-hoffman-pv1100-cb421ea1d7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1100-cb421ea1d7.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-pv1120-17764941a0",
-      "name": "PV1120",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-pv1120-17764941a0",
-      "recordPath": "equipment/mfr-nvent-hoffman-pv1120-17764941a0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-pv1120-17764941a0.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spd1804-502f55af58",
-      "name": "SPD1804",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd1804-502f55af58",
-      "recordPath": "equipment/mfr-nvent-hoffman-spd1804-502f55af58.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd1804-502f55af58.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spd1805-985be41532",
-      "name": "SPD1805",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd1805-985be41532",
-      "recordPath": "equipment/mfr-nvent-hoffman-spd1805-985be41532.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd1805-985be41532.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spd2004-0c975ea290",
-      "name": "SPD2004",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd2004-0c975ea290",
-      "recordPath": "equipment/mfr-nvent-hoffman-spd2004-0c975ea290.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd2004-0c975ea290.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spd2005-eaa5203304",
-      "name": "SPD2005",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd2005-eaa5203304",
-      "recordPath": "equipment/mfr-nvent-hoffman-spd2005-eaa5203304.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd2005-eaa5203304.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spd2006-c174d0eecc",
-      "name": "SPD2006",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd2006-c174d0eecc",
-      "recordPath": "equipment/mfr-nvent-hoffman-spd2006-c174d0eecc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spd2006-c174d0eecc.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spm1804r5-a96854b769",
-      "name": "SPM1804R5",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm1804r5-a96854b769",
-      "recordPath": "equipment/mfr-nvent-hoffman-spm1804r5-a96854b769.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm1804r5-a96854b769.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spm1805r5-46b7bf6090",
-      "name": "SPM1805R5",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm1805r5-46b7bf6090",
-      "recordPath": "equipment/mfr-nvent-hoffman-spm1805r5-46b7bf6090.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm1805r5-46b7bf6090.json"
-    },
-    {
-      "id": "mfr-schneider-electric-mounting-plate-6760189251",
-      "name": "MOUNTING PLATE",
-      "manufacturer": "Schneider Electric",
       "formats": [
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-mounting-plate-6760189251",
-      "recordPath": "equipment/mfr-schneider-electric-mounting-plate-6760189251.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-mounting-plate-6760189251.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcss18085316-d76e396f8b",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcss18085316-d76e396f8b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcss18085316-d76e396f8b.json"
     },
     {
-      "id": "mfr-nvent-hoffman-spm2004r5-6a34bc1a08",
-      "name": "SPM2004R5",
+      "id": "mfr-nvent-hoffman-mcss18105316-c5ddc3aee5",
+      "name": "MCSS18105316",
       "manufacturer": "nVent HOFFMAN",
       "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2004r5-6a34bc1a08",
-      "recordPath": "equipment/mfr-nvent-hoffman-spm2004r5-6a34bc1a08.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm2004r5-6a34bc1a08.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spm2005r5-e536b58653",
-      "name": "SPM2005R5",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2005r5-e536b58653",
-      "recordPath": "equipment/mfr-nvent-hoffman-spm2005r5-e536b58653.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm2005r5-e536b58653.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spm2006r5-c87af2e1ad",
-      "name": "SPM2006R5",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2006r5-c87af2e1ad",
-      "recordPath": "equipment/mfr-nvent-hoffman-spm2006r5-c87af2e1ad.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm2006r5-c87af2e1ad.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-spm2008r5-904c133f50",
-      "name": "SPM2008R5",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spm2008r5-904c133f50",
-      "recordPath": "equipment/mfr-nvent-hoffman-spm2008r5-904c133f50.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-spm2008r5-904c133f50.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-sre0302015316-7519e75c6b",
-      "name": "SRE0302015316",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0302015316-7519e75c6b",
-      "recordPath": "equipment/mfr-nvent-hoffman-sre0302015316-7519e75c6b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0302015316-7519e75c6b.json"
-    },
-    {
-      "id": "mfr-abb-next-ground-bonded-47-14d1f6f0eb",
-      "name": "NeXT Ground Bonded 47",
-      "manufacturer": "ABB",
-      "formats": [
+        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-ground-bonded-47-14d1f6f0eb",
-      "recordPath": "equipment/mfr-abb-next-ground-bonded-47-14d1f6f0eb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-ground-bonded-47-14d1f6f0eb.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcss18105316-c5ddc3aee5",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcss18105316-c5ddc3aee5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcss18105316-c5ddc3aee5.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sre0403021316-56705c8cf4",
-      "name": "SRE0403021316",
+      "id": "mfr-nvent-hoffman-mcss20066316-95e34e12d5",
+      "name": "MCSS20066316",
       "manufacturer": "nVent HOFFMAN",
       "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0403021316-56705c8cf4",
-      "recordPath": "equipment/mfr-nvent-hoffman-sre0403021316-56705c8cf4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0403021316-56705c8cf4.json"
-    },
-    {
-      "id": "mfr-abb-next-ground-isolated-47-e17e481d2d",
-      "name": "NeXT Ground Isolated 47",
-      "manufacturer": "ABB",
-      "formats": [
+        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-ground-isolated-47-e17e481d2d",
-      "recordPath": "equipment/mfr-abb-next-ground-isolated-47-e17e481d2d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-next-ground-isolated-47-e17e481d2d.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcss20066316-95e34e12d5",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcss20066316-95e34e12d5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcss20066316-95e34e12d5.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sre0604026316-151ad5d247",
-      "name": "SRE0604026316",
+      "id": "mfr-nvent-hoffman-mcss20086-c702a62ef8",
+      "name": "MCSS20086",
       "manufacturer": "nVent HOFFMAN",
       "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0604026316-151ad5d247",
-      "recordPath": "equipment/mfr-nvent-hoffman-sre0604026316-151ad5d247.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0604026316-151ad5d247.json"
-    },
-    {
-      "id": "mfr-abb-oem-lighting-panelboard-42-ckt-al-neutral-assembly-2b6977c146",
-      "name": "OEM Lighting Panelboard 42 CKT AL Neutral Assembly",
-      "manufacturer": "ABB",
-      "formats": [
+        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oem-lighting-panelboard-42-ckt-al-neutral-assembly-2b6977c146",
-      "recordPath": "equipment/mfr-abb-oem-lighting-panelboard-42-ckt-al-neutral-assembly-2b6977c146.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-oem-lighting-panelboard-42-ckt-al-neutral-assembly-2b6977c146.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcss20086-c702a62ef8",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcss20086-c702a62ef8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcss20086-c702a62ef8.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sre0806030316-9508c516e4",
-      "name": "SRE0806030316",
+      "id": "mennekes-article-18641",
+      "name": "18641 — Front Cover 4Y/4B stone grey",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18641",
+      "recordPath": "equipment/mennekes-article-18641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18641.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mcss20086316-5dc36d9350",
+      "name": "MCSS20086316",
       "manufacturer": "nVent HOFFMAN",
       "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0806030316-9508c516e4",
-      "recordPath": "equipment/mfr-nvent-hoffman-sre0806030316-9508c516e4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0806030316-9508c516e4.json"
-    },
-    {
-      "id": "mfr-abb-oem-lighting-panelboard-42-ckt-cu-neutral-assembly-bff0b9c55e",
-      "name": "OEM Lighting Panelboard 42 CKT CU Neutral Assembly",
-      "manufacturer": "ABB",
-      "formats": [
+        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oem-lighting-panelboard-42-ckt-cu-neutral-assembly-bff0b9c55e",
-      "recordPath": "equipment/mfr-abb-oem-lighting-panelboard-42-ckt-cu-neutral-assembly-bff0b9c55e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-oem-lighting-panelboard-42-ckt-cu-neutral-assembly-bff0b9c55e.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcss20086316-5dc36d9350",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcss20086316-5dc36d9350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcss20086316-5dc36d9350.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb151508316-28e094880b",
-      "name": "SSTB151508316",
+      "id": "mennekes-article-18646",
+      "name": "18646 — Front Cover 4Y/4B lemon green",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18646",
+      "recordPath": "equipment/mennekes-article-18646.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18646.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-mcss20106316-c0ecbe7046",
+      "name": "MCSS20106316",
       "manufacturer": "nVent HOFFMAN",
       "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb151508316-28e094880b",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb151508316-28e094880b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb151508316-28e094880b.json"
-    },
-    {
-      "id": "mfr-abb-oem-lighting-panelboard-84-ckt-al-neutral-assembly-2062719b0f",
-      "name": "OEM Lighting Panelboard 84 CKT AL Neutral Assembly",
-      "manufacturer": "ABB",
-      "formats": [
+        "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oem-lighting-panelboard-84-ckt-al-neutral-assembly-2062719b0f",
-      "recordPath": "equipment/mfr-abb-oem-lighting-panelboard-84-ckt-al-neutral-assembly-2062719b0f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-oem-lighting-panelboard-84-ckt-al-neutral-assembly-2062719b0f.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-mcss20106316-c0ecbe7046",
+      "recordPath": "equipment/mfr-nvent-hoffman-mcss20106316-c0ecbe7046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-mcss20106316-c0ecbe7046.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb153008316-d0e8b2a6f1",
-      "name": "SSTB153008316",
+      "id": "mennekes-article-18647",
+      "name": "18647 — Front Cover 4Y/4B ocean blue",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18647",
+      "recordPath": "equipment/mennekes-article-18647.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18647.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sre0302015316x15-bc240e612b",
+      "name": "SRE0302015316X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0302015316x15-bc240e612b",
+      "recordPath": "equipment/mfr-nvent-hoffman-sre0302015316x15-bc240e612b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0302015316x15-bc240e612b.json"
+    },
+    {
+      "id": "mennekes-article-18648",
+      "name": "18648 — Front Cover 4Y/4B sapphire blue",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18648",
+      "recordPath": "equipment/mennekes-article-18648.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18648.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sre0403021316x15-817300e11f",
+      "name": "SRE0403021316X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0403021316x15-817300e11f",
+      "recordPath": "equipment/mfr-nvent-hoffman-sre0403021316x15-817300e11f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0403021316x15-817300e11f.json"
+    },
+    {
+      "id": "mennekes-article-18649",
+      "name": "18649 — Front Cover 4Y/4B cherry red",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18649",
+      "recordPath": "equipment/mennekes-article-18649.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18649.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sre0604026316x15-0fac1b3451",
+      "name": "SRE0604026316X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0604026316x15-0fac1b3451",
+      "recordPath": "equipment/mfr-nvent-hoffman-sre0604026316x15-0fac1b3451.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0604026316x15-0fac1b3451.json"
+    },
+    {
+      "id": "mennekes-article-18650",
+      "name": "18650 — Front Cover 4Y/4B ice blue",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18650",
+      "recordPath": "equipment/mennekes-article-18650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18650.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sre0806030316x15-182f4c10a0",
+      "name": "SRE0806030316X15",
+      "manufacturer": "nVent HOFFMAN",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sre0806030316x15-182f4c10a0",
+      "recordPath": "equipment/mfr-nvent-hoffman-sre0806030316x15-182f4c10a0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sre0806030316x15-182f4c10a0.json"
+    },
+    {
+      "id": "mfr-nvent-hoffman-sstb202008316-f36740121a",
+      "name": "SSTB202008316",
       "manufacturer": "nVent HOFFMAN",
       "formats": [
         "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb153008316-d0e8b2a6f1",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb153008316-d0e8b2a6f1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb153008316-d0e8b2a6f1.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb202008316-f36740121a",
+      "recordPath": "equipment/mfr-nvent-hoffman-sstb202008316-f36740121a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb202008316-f36740121a.json"
     },
     {
-      "id": "mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a",
-      "name": "OEM Lighting Panelboard 84 CKT CU Neutral Assembly",
-      "manufacturer": "ABB",
+      "id": "mennekes-article-18666",
+      "name": "18666 — Schutzdach AMTRON® 4Y/4B T2",
+      "manufacturer": "MENNEKES",
       "formats": [
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a",
-      "recordPath": "equipment/mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-oem-lighting-panelboard-84-ckt-cu-neutral-assembly-e3b5718d0a.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18666",
+      "recordPath": "equipment/mennekes-article-18666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18666.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb153012316-ed6e245366",
-      "name": "SSTB153012316",
+      "id": "mfr-nvent-hoffman-stbh02-cf1008d521",
+      "name": "STBH02",
       "manufacturer": "nVent HOFFMAN",
       "formats": [
         "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb153012316-ed6e245366",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb153012316-ed6e245366.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb153012316-ed6e245366.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stbh02-cf1008d521",
+      "recordPath": "equipment/mfr-nvent-hoffman-stbh02-cf1008d521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stbh02-cf1008d521.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb202008-77ab4afbc1",
-      "name": "SSTB202008",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wa7230sof19-1451a1fc11ae",
+      "name": "WA7230SOF19 swing-out enclosure accessory",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb202008-77ab4afbc1",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb202008-77ab4afbc1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb202008-77ab4afbc1.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wa7230sof19-1451a1fc11ae",
+      "recordPath": "equipment/drawing-wa7230sof19-1451a1fc11ae.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wa7230sof19-1451a1fc11ae.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb202012316-a1ce11f7b9",
-      "name": "SSTB202012316",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wa7236sof19-5a93eb981e23",
+      "name": "WA7236SOF19 swing-out enclosure accessory",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb202012316-a1ce11f7b9",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb202012316-a1ce11f7b9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb202012316-a1ce11f7b9.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wa7236sof19-5a93eb981e23",
+      "recordPath": "equipment/drawing-wa7236sof19-5a93eb981e23.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wa7236sof19-5a93eb981e23.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb203008316-1aa4590f9e",
-      "name": "SSTB203008316",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wa9036sof19-40a4749a8f69",
+      "name": "WA9036SOF19 swing-out enclosure accessory",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb203008316-1aa4590f9e",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb203008316-1aa4590f9e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb203008316-1aa4590f9e.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wa9036sof19-40a4749a8f69",
+      "recordPath": "equipment/drawing-wa9036sof19-40a4749a8f69.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wa9036sof19-40a4749a8f69.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb203012316-25ff1cd2a7",
-      "name": "SSTB203012316",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wacshelf12-227ce9527211",
+      "name": "WACSHELF12 enclosure shelf",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb203012316-25ff1cd2a7",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb203012316-25ff1cd2a7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb203012316-25ff1cd2a7.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wacshelf12-227ce9527211",
+      "recordPath": "equipment/drawing-wacshelf12-227ce9527211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wacshelf12-227ce9527211.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb204012316-e65da747ec",
-      "name": "SSTB204012316",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wacshelf18-b8f976259f21",
+      "name": "WACSHELF18 enclosure shelf",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb204012316-e65da747ec",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb204012316-e65da747ec.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb204012316-e65da747ec.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wacshelf18-b8f976259f21",
+      "recordPath": "equipment/drawing-wacshelf18-b8f976259f21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wacshelf18-b8f976259f21.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb303012316-674e9d0396",
-      "name": "SSTB303012316",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wal3a-9fcf4cc34002",
+      "name": "WAL3A enclosure handle",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb303012316-674e9d0396",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb303012316-674e9d0396.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb303012316-674e9d0396.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wal3a-9fcf4cc34002",
+      "recordPath": "equipment/drawing-wal3a-9fcf4cc34002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wal3a-9fcf4cc34002.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb304012316-a1afa3df18",
-      "name": "SSTB304012316",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wal3ass-a076664a7da9",
+      "name": "WAL3ASS enclosure handle",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb304012316-a1afa3df18",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb304012316-a1afa3df18.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb304012316-a1afa3df18.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wal3ass-a076664a7da9",
+      "recordPath": "equipment/drawing-wal3ass-a076664a7da9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wal3ass-a076664a7da9.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb305012316-c13ef80da8",
-      "name": "SSTB305012316",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wal3b-cdc8b9c5fed6",
+      "name": "WAL3B enclosure handle",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb305012316-c13ef80da8",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb305012316-c13ef80da8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb305012316-c13ef80da8.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wal3b-cdc8b9c5fed6",
+      "recordPath": "equipment/drawing-wal3b-cdc8b9c5fed6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wal3b-cdc8b9c5fed6.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstb404012316-464cb02935",
-      "name": "SSTB404012316",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wapwk0503nf-ab961198a7aa",
+      "name": "WAPWK0503NF enclosure viewing accessory",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstb404012316-464cb02935",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstb404012316-464cb02935.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstb404012316-464cb02935.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wapwk0503nf-ab961198a7aa",
+      "recordPath": "equipment/drawing-wapwk0503nf-ab961198a7aa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wapwk0503nf-ab961198a7aa.json"
     },
     {
-      "id": "mfr-nvent-hoffman-sstbh02-3388453333",
-      "name": "SSTBH02",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wapwk0905nf-d747379927b0",
+      "name": "WAPWK0905NF enclosure viewing accessory",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-sstbh02-3388453333",
-      "recordPath": "equipment/mfr-nvent-hoffman-sstbh02-3388453333.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-sstbh02-3388453333.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wapwk0905nf-d747379927b0",
+      "recordPath": "equipment/drawing-wapwk0905nf-d747379927b0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wapwk0905nf-d747379927b0.json"
     },
     {
-      "id": "mfr-nvent-hoffman-stb151508-351bdfe069",
-      "name": "STB151508",
-      "manufacturer": "nVent HOFFMAN",
+      "id": "drawing-wapwk0905ss-696f6c421f02",
+      "name": "WAPWK0905SS enclosure viewing accessory",
+      "manufacturer": "AutomationDirect",
       "formats": [
-        "DXF"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb151508-351bdfe069",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb151508-351bdfe069.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb151508-351bdfe069.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb151512-8f4ff7d6f1",
-      "name": "STB151512",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb151512-8f4ff7d6f1",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb151512-8f4ff7d6f1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb151512-8f4ff7d6f1.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb153012-b0f7b54e7c",
-      "name": "STB153012",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb153012-b0f7b54e7c",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb153012-b0f7b54e7c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb153012-b0f7b54e7c.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb202008-3c5cd5bb2e",
-      "name": "STB202008",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb202008-3c5cd5bb2e",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb202008-3c5cd5bb2e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb202008-3c5cd5bb2e.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb202012-72fe1afc63",
-      "name": "STB202012",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb202012-72fe1afc63",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb202012-72fe1afc63.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb202012-72fe1afc63.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb203008-2dc0eb1b6f",
-      "name": "STB203008",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb203008-2dc0eb1b6f",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb203008-2dc0eb1b6f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb203008-2dc0eb1b6f.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb203012-7aa9e040ba",
-      "name": "STB203012",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb203012-7aa9e040ba",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb203012-7aa9e040ba.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb203012-7aa9e040ba.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb204008-07d17c716d",
-      "name": "STB204008",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb204008-07d17c716d",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb204008-07d17c716d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb204008-07d17c716d.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb204012-ba1baffe63",
-      "name": "STB204012",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb204012-ba1baffe63",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb204012-ba1baffe63.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb204012-ba1baffe63.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb303012-3c3b029fb4",
-      "name": "STB303012",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb303012-3c3b029fb4",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb303012-3c3b029fb4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb303012-3c3b029fb4.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb304012-87003b5764",
-      "name": "STB304012",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb304012-87003b5764",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb304012-87003b5764.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb304012-87003b5764.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb305012-3460a2c6cd",
-      "name": "STB305012",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb305012-3460a2c6cd",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb305012-3460a2c6cd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb305012-3460a2c6cd.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-stb404012-871ea959b1",
-      "name": "STB404012",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb404012-871ea959b1",
-      "recordPath": "equipment/mfr-nvent-hoffman-stb404012-871ea959b1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-stb404012-871ea959b1.json"
-    },
-    {
-      "id": "mfr-nvent-hoffman-tlcs01-1cbe477b33",
-      "name": "TLCS01",
-      "manufacturer": "nVent HOFFMAN",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-tlcs01-1cbe477b33",
-      "recordPath": "equipment/mfr-nvent-hoffman-tlcs01-1cbe477b33.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-nvent-hoffman-tlcs01-1cbe477b33.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-wapwk0905ss-696f6c421f02",
+      "recordPath": "equipment/drawing-wapwk0905ss-696f6c421f02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-wapwk0905ss-696f6c421f02.json"
     },
     {
       "id": "mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb",
@@ -635,6 +350,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb",
       "recordPath": "equipment/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-mounting-plate-rp-c-expansion-modules-1dd1537ffb.json"
+    },
+    {
+      "id": "eaton-article-266618",
+      "name": "NZM4-XTVDVR — Door coupling rotary handle, red-yellow, lockable, for emergency switching off",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266618",
+      "recordPath": "equipment/eaton-article-266618.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266618.json"
     },
     {
       "id": "mfr-schneider-electric-mounting-plate-rp-c-pro-plus-4297d1a733",
@@ -671,6 +398,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-mounting-plate-150x800-mm-3m-9803fe3d4c",
       "recordPath": "equipment/mfr-schneider-electric-mounting-plate-150x800-mm-3m-9803fe3d4c.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-mounting-plate-150x800-mm-3m-9803fe3d4c.json"
+    },
+    {
+      "id": "eaton-article-266642",
+      "name": "NZM2-XS-L — Main switch assembly kit, left, frame size 2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266642",
+      "recordPath": "equipment/eaton-article-266642.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266642.json"
     },
     {
       "id": "mfr-schneider-electric-mounting-plate-200x600-mm-4m-a1d884b3bb",
@@ -793,6 +532,126 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-mounting-plate-450x800-mm-9m-d8b4347795.json"
     },
     {
+      "id": "eaton-article-266643",
+      "name": "NZM3-XS-L — Main switch assembly kit, left, frame size 3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266643",
+      "recordPath": "equipment/eaton-article-266643.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266643.json"
+    },
+    {
+      "id": "eaton-article-266641",
+      "name": "NZM1-XS-L — Main switch assembly kit, left, frame size 1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266641",
+      "recordPath": "equipment/eaton-article-266641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266641.json"
+    },
+    {
+      "id": "eaton-article-266614",
+      "name": "NZM4-XTVD — Door coupling rotary handle, lockable",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266614",
+      "recordPath": "equipment/eaton-article-266614.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266614.json"
+    },
+    {
+      "id": "eaton-article-266645",
+      "name": "NZM2-XS-R — Main switch assembly kit, right, frame size 2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266645",
+      "recordPath": "equipment/eaton-article-266645.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266645.json"
+    },
+    {
+      "id": "eaton-article-266644",
+      "name": "NZM1-XS-R — Main switch assembly kit, right, frame size 1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266644",
+      "recordPath": "equipment/eaton-article-266644.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266644.json"
+    },
+    {
+      "id": "eaton-article-266664",
+      "name": "NZM2-XSM-L — Main switch assembly kit, left, frame size 2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266664",
+      "recordPath": "equipment/eaton-article-266664.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266664.json"
+    },
+    {
+      "id": "eaton-article-266646",
+      "name": "NZM3-XS-R — Main switch assembly kit, right, frame size 3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266646",
+      "recordPath": "equipment/eaton-article-266646.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266646.json"
+    },
+    {
+      "id": "eaton-article-266666",
+      "name": "NZM2-XSM-R — Main switch assembly kit, right, frame size 2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266666",
+      "recordPath": "equipment/eaton-article-266666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266666.json"
+    },
+    {
+      "id": "eaton-article-266616",
+      "name": "NZM4-XTVDV — Door coupling rotary handle, lockable on the handle+switch",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266616",
+      "recordPath": "equipment/eaton-article-266616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266616.json"
+    },
+    {
+      "id": "eaton-article-266663",
+      "name": "NZM1-XSM-L — Main switch assembly kit, left, frame size 1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266663",
+      "recordPath": "equipment/eaton-article-266663.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266663.json"
+    },
+    {
       "id": "mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad",
       "name": "PanelSeT CRN - 1000x1000x300 glazed door",
       "manufacturer": "Schneider Electric",
@@ -839,6 +698,18 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-crn-1200x600x300-glazed-door-f764ade658",
       "recordPath": "equipment/mfr-schneider-electric-panelset-crn-1200x600x300-glazed-door-f764ade658.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-crn-1200x600x300-glazed-door-f764ade658.json"
+    },
+    {
+      "id": "eaton-article-266665",
+      "name": "NZM1-XSM-R — Main switch assembly kit, right, frame size 1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266665",
+      "recordPath": "equipment/eaton-article-266665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266665.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-crn-1200x600x300-one-plain-door-ca52f7f7e1",
@@ -1297,6 +1168,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-h600xw400xd250-one-plain-door-372e3dc5bc.json"
     },
     {
+      "id": "mfr-allen-bradley-1715a2a-2d839c422c",
+      "name": "1715A2A",
+      "manufacturer": "Allen-Bradley",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715a2a-2d839c422c",
+      "recordPath": "equipment/mfr-allen-bradley-1715a2a-2d839c422c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715a2a-2d839c422c.json"
+    },
+    {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3215-s3d-h300xw200xd150-one-plain-door-83234742df",
       "name": "PanelSeT S3D - NSYS3D3215 - S3D H300xW200xD150 one plain door",
       "manufacturer": "Schneider Electric",
@@ -1307,6 +1189,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d3215-s3d-h300xw200xd150-one-plain-door-83234742df",
       "recordPath": "equipment/mfr-schneider-electric-panelset-s3d-nsys3d3215-s3d-h300xw200xd150-one-plain-door-83234742df.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3215-s3d-h300xw200xd150-one-plain-door-83234742df.json"
+    },
+    {
+      "id": "mfr-allen-bradley-1715ib16d-a28dd38f8e",
+      "name": "1715IB16D",
+      "manufacturer": "Allen-Bradley",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715ib16d-a28dd38f8e",
+      "recordPath": "equipment/mfr-allen-bradley-1715ib16d-a28dd38f8e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715ib16d-a28dd38f8e.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d32515-s3d-h300xw250xd150-one-plain-door-1fde92764c",
@@ -1321,6 +1214,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d32515-s3d-h300xw250xd150-one-plain-door-1fde92764c.json"
     },
     {
+      "id": "mfr-allen-bradley-1715if16-fbcf615e4c",
+      "name": "1715IF16",
+      "manufacturer": "Allen-Bradley",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715if16-fbcf615e4c",
+      "recordPath": "equipment/mfr-allen-bradley-1715if16-fbcf615e4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715if16-fbcf615e4c.json"
+    },
+    {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3",
       "name": "PanelSeT S3D - NSYS3D32515T - S3D glazed door.H300xW250xD150",
       "manufacturer": "Schneider Electric",
@@ -1331,6 +1235,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3",
       "recordPath": "equipment/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d32515t-s3d-glazed-door-h300xw250xd150-d041e0e5e3.json"
+    },
+    {
+      "id": "mfr-allen-bradley-1715n2s-45d14b68d1",
+      "name": "1715N2S",
+      "manufacturer": "Allen-Bradley",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715n2s-45d14b68d1",
+      "recordPath": "equipment/mfr-allen-bradley-1715n2s-45d14b68d1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715n2s-45d14b68d1.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3315-s3d-h300xw300xd150-one-plain-door-6ba6af83c5",
@@ -1345,6 +1260,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3315-s3d-h300xw300xd150-one-plain-door-6ba6af83c5.json"
     },
     {
+      "id": "mfr-allen-bradley-1715ob8de-7a36b19dbc",
+      "name": "1715OB8DE",
+      "manufacturer": "Allen-Bradley",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715ob8de-7a36b19dbc",
+      "recordPath": "equipment/mfr-allen-bradley-1715ob8de-7a36b19dbc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715ob8de-7a36b19dbc.json"
+    },
+    {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3315t-s3d-glazed-door-h300xw300xd150-e8744261df",
       "name": "PanelSeT S3D - NSYS3D3315T - S3D glazed door.H300xW300xD150",
       "manufacturer": "Schneider Electric",
@@ -1355,6 +1281,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d3315t-s3d-glazed-door-h300xw300xd150-e8744261df",
       "recordPath": "equipment/mfr-schneider-electric-panelset-s3d-nsys3d3315t-s3d-glazed-door-h300xw300xd150-e8744261df.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3315t-s3d-glazed-door-h300xw300xd150-e8744261df.json"
+    },
+    {
+      "id": "mfr-allen-bradley-1715of8i-874dcb1dae",
+      "name": "1715OF8I",
+      "manufacturer": "Allen-Bradley",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715of8i-874dcb1dae",
+      "recordPath": "equipment/mfr-allen-bradley-1715of8i-874dcb1dae.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715of8i-874dcb1dae.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3320-s3d-h300xw300xd200-one-plain-door-d4086cb7b3",
@@ -1369,15 +1306,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3320-s3d-h300xw300xd200-one-plain-door-d4086cb7b3.json"
     },
     {
-      "id": "mfr-allen-bradley-1715a2a-2d839c422c",
-      "name": "1715A2A",
+      "id": "mfr-allen-bradley-1715tadib16d-60becc85fd",
+      "name": "1715TADIB16D",
       "manufacturer": "Allen-Bradley",
       "formats": [
         "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715a2a-2d839c422c",
-      "recordPath": "equipment/mfr-allen-bradley-1715a2a-2d839c422c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715a2a-2d839c422c.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715tadib16d-60becc85fd",
+      "recordPath": "equipment/mfr-allen-bradley-1715tadib16d-60becc85fd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715tadib16d-60becc85fd.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3320t-s3d-glazed-door-h300xw300xd200-877922e391",
@@ -1392,15 +1329,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3320t-s3d-glazed-door-h300xw300xd200-877922e391.json"
     },
     {
-      "id": "mfr-allen-bradley-1715ib16d-a28dd38f8e",
-      "name": "1715IB16D",
+      "id": "mfr-allen-bradley-1715tadif16-16be5d4e68",
+      "name": "1715TADIF16",
       "manufacturer": "Allen-Bradley",
       "formats": [
         "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715ib16d-a28dd38f8e",
-      "recordPath": "equipment/mfr-allen-bradley-1715ib16d-a28dd38f8e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715ib16d-a28dd38f8e.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715tadif16-16be5d4e68",
+      "recordPath": "equipment/mfr-allen-bradley-1715tadif16-16be5d4e68.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715tadif16-16be5d4e68.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3415-s3d-h300xw400xd150-one-plain-door-396c5ccdd3",
@@ -1415,15 +1352,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3415-s3d-h300xw400xd150-one-plain-door-396c5ccdd3.json"
     },
     {
-      "id": "mfr-allen-bradley-1715if16-fbcf615e4c",
-      "name": "1715IF16",
+      "id": "mfr-allen-bradley-1715tadob8de-87f2c5b627",
+      "name": "1715TADOB8DE",
       "manufacturer": "Allen-Bradley",
       "formats": [
         "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715if16-fbcf615e4c",
-      "recordPath": "equipment/mfr-allen-bradley-1715if16-fbcf615e4c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715if16-fbcf615e4c.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715tadob8de-87f2c5b627",
+      "recordPath": "equipment/mfr-allen-bradley-1715tadob8de-87f2c5b627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715tadob8de-87f2c5b627.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3415t-s3d-glazed-door-h300xw400xd150-d672c689aa",
@@ -1438,15 +1375,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3415t-s3d-glazed-door-h300xw400xd150-d672c689aa.json"
     },
     {
-      "id": "mfr-allen-bradley-1715n2s-45d14b68d1",
-      "name": "1715N2S",
+      "id": "mfr-allen-bradley-1715tadof8-9b2ed67d4b",
+      "name": "1715TADOF8",
       "manufacturer": "Allen-Bradley",
       "formats": [
         "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715n2s-45d14b68d1",
-      "recordPath": "equipment/mfr-allen-bradley-1715n2s-45d14b68d1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715n2s-45d14b68d1.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715tadof8-9b2ed67d4b",
+      "recordPath": "equipment/mfr-allen-bradley-1715tadof8-9b2ed67d4b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715tadof8-9b2ed67d4b.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3420-s3d-h300xw400xd200-one-plain-door-4d9dff9d28",
@@ -1461,17 +1398,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3420-s3d-h300xw400xd200-one-plain-door-4d9dff9d28.json"
     },
     {
-      "id": "mfr-allen-bradley-1715ob8de-7a36b19dbc",
-      "name": "1715OB8DE",
-      "manufacturer": "Allen-Bradley",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715ob8de-7a36b19dbc",
-      "recordPath": "equipment/mfr-allen-bradley-1715ob8de-7a36b19dbc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715ob8de-7a36b19dbc.json"
-    },
-    {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d3420t-s3d-glazed-door-h300xw400xd200-b9ac58efb6",
       "name": "PanelSeT S3D - NSYS3D3420T - S3D glazed door.H300xW400xD200",
       "manufacturer": "Schneider Electric",
@@ -1482,17 +1408,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d3420t-s3d-glazed-door-h300xw400xd200-b9ac58efb6",
       "recordPath": "equipment/mfr-schneider-electric-panelset-s3d-nsys3d3420t-s3d-glazed-door-h300xw400xd200-b9ac58efb6.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d3420t-s3d-glazed-door-h300xw400xd200-b9ac58efb6.json"
-    },
-    {
-      "id": "mfr-allen-bradley-1715of8i-874dcb1dae",
-      "name": "1715OF8I",
-      "manufacturer": "Allen-Bradley",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715of8i-874dcb1dae",
-      "recordPath": "equipment/mfr-allen-bradley-1715of8i-874dcb1dae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715of8i-874dcb1dae.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d4315t-s3d-glazed-door-h400xw300xd150-a0acfad4ac",
@@ -1507,17 +1422,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d4315t-s3d-glazed-door-h400xw300xd150-a0acfad4ac.json"
     },
     {
-      "id": "mfr-allen-bradley-1715tadib16d-60becc85fd",
-      "name": "1715TADIB16D",
-      "manufacturer": "Allen-Bradley",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715tadib16d-60becc85fd",
-      "recordPath": "equipment/mfr-allen-bradley-1715tadib16d-60becc85fd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715tadib16d-60becc85fd.json"
-    },
-    {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d4320-s3d-h400xw300xd200-one-plain-door-9b72bb5252",
       "name": "PanelSeT S3D - NSYS3D4320 - S3D H400xW300xD200 one plain door",
       "manufacturer": "Schneider Electric",
@@ -1528,17 +1432,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d4320-s3d-h400xw300xd200-one-plain-door-9b72bb5252",
       "recordPath": "equipment/mfr-schneider-electric-panelset-s3d-nsys3d4320-s3d-h400xw300xd200-one-plain-door-9b72bb5252.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d4320-s3d-h400xw300xd200-one-plain-door-9b72bb5252.json"
-    },
-    {
-      "id": "mfr-allen-bradley-1715tadif16-16be5d4e68",
-      "name": "1715TADIF16",
-      "manufacturer": "Allen-Bradley",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715tadif16-16be5d4e68",
-      "recordPath": "equipment/mfr-allen-bradley-1715tadif16-16be5d4e68.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715tadif16-16be5d4e68.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d4320t-s3d-glazed-door-h400xw300xd200-6f8064bc0b",
@@ -1553,17 +1446,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d4320t-s3d-glazed-door-h400xw300xd200-6f8064bc0b.json"
     },
     {
-      "id": "mfr-allen-bradley-1715tadob8de-87f2c5b627",
-      "name": "1715TADOB8DE",
-      "manufacturer": "Allen-Bradley",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715tadob8de-87f2c5b627",
-      "recordPath": "equipment/mfr-allen-bradley-1715tadob8de-87f2c5b627.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715tadob8de-87f2c5b627.json"
-    },
-    {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43",
       "name": "PanelSeT S3D - NSYS3D4420 - S3D H400xW400xD200 one plain door",
       "manufacturer": "Schneider Electric",
@@ -1574,17 +1456,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43",
       "recordPath": "equipment/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-s3d-nsys3d4420-s3d-h400xw400xd200-one-plain-door-14e46a7d43.json"
-    },
-    {
-      "id": "mfr-allen-bradley-1715tadof8-9b2ed67d4b",
-      "name": "1715TADOF8",
-      "manufacturer": "Allen-Bradley",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1715tadof8-9b2ed67d4b",
-      "recordPath": "equipment/mfr-allen-bradley-1715tadof8-9b2ed67d4b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-allen-bradley-1715tadof8-9b2ed67d4b.json"
     },
     {
       "id": "mfr-schneider-electric-panelset-s3d-nsys3d4420t-s3d-glazed-door-h400xw400xd200-88e880d9a1",
@@ -2847,6 +2718,19 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1200x800-dac0dca983.json"
     },
     {
+      "id": "lovato-order-4c2609dd3dc55ab56b93626b",
+      "name": "GAX61B — Black door coupling handle. Padlockable, IP65, for GA...A, GA...C and GA...D, screw fixing, o5mm",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4c2609dd3dc55ab56b93626b",
+      "recordPath": "equipment/lovato-order-4c2609dd3dc55ab56b93626b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4c2609dd3dc55ab56b93626b.json"
+    },
+    {
       "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-1400x600-0a473fc981",
       "name": "PanelSeT SFN and Spacial SM Glazed door 1400x600",
       "manufacturer": "Schneider Electric",
@@ -2941,6 +2825,150 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x1000-4dc73c14ee",
       "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x1000-4dc73c14ee.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x1000-4dc73c14ee.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x600-b6518c1891",
+      "name": "PanelSeT SFN and Spacial SM Glazed door 2000x600",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x600-b6518c1891",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x600-b6518c1891.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x600-b6518c1891.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x800-2a5e4f792c",
+      "name": "PanelSeT SFN and Spacial SM Glazed door 2000x800",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x800-2a5e4f792c",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x800-2a5e4f792c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-glazed-door-2000x800-2a5e4f792c.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1200x600-c88d23e2c0",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1200x600",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1200x600-c88d23e2c0",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1200x600-c88d23e2c0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1200x600-c88d23e2c0.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1200x800-21d8440c4e",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1200x800",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1200x800-21d8440c4e",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1200x800-21d8440c4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1200x800-21d8440c4e.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1400x800-4c9fe626d3",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1400x800",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1400x800-4c9fe626d3",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1400x800-4c9fe626d3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1400x800-4c9fe626d3.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1600x600",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x600-f82d45c10b.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x800-4d03c3fda8",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1600x800",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x800-4d03c3fda8",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x800-4d03c3fda8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x800-4d03c3fda8.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x1000-b1c16e4d92",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1800x1000",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x1000-b1c16e4d92",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x1000-b1c16e4d92.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x1000-b1c16e4d92.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x400-dbb381dec4",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1800x400",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x400-dbb381dec4",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x400-dbb381dec4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x400-dbb381dec4.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x500-867cca228a",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1800x500",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x500-867cca228a",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x500-867cca228a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x500-867cca228a.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x600-ff55500851",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1800x600",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x600-ff55500851",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x600-ff55500851.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x600-ff55500851.json"
+    },
+    {
+      "id": "mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x800-1a4cf7cccd",
+      "name": "PanelSeT SFN and Spacial SM Plain door 1800x800",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x800-1a4cf7cccd",
+      "recordPath": "equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x800-1a4cf7cccd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1800x800-1a4cf7cccd.json"
     }
   ]
 }

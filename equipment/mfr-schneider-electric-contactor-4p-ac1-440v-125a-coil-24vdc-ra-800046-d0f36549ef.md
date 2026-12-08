@@ -33,7 +33,7 @@ CONTACTOR 4P AC1 440V 125A COIL 24VDC RA 800046 EN
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 00
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -78,7 +78,7 @@ Use LC1D800046BWS207\_2D-front.dxf (revision 00) to insert the supplied editable
 
 ## Preview
 
-![Schneider Electric CONTACTOR 4P AC1 440V 125A COIL 24VDC RA 800046: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef/se-a740d9858b78d245fcc4?asset=894b9fe246d83707504e24884dd73cfe3aeed01b7759ce5a1256725ff918b64f&view=thumb&v=29e46aa71dc1231b)
+![Schneider Electric CONTACTOR 4P AC1 440V 125A COIL 24VDC RA 800046: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1d/1df55910778608ac694892623ebcd7ef3f3153bb9dac3ba2c31208081ce88056.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-contactor-4p-ac1-440v-125a-coil-24vdc-ra-800046-d0f36549ef). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1D800046BWS207\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LC1D800046BWS207\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

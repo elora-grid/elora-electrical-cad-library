@@ -33,7 +33,7 @@ Use the manufacturer configuration named TeSys G - Terminal Shrouds 4P G630-800 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -78,7 +78,7 @@ Use MCADPD0004298\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys G - Terminal Shrouds 4P G630-800 IP20: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-g-terminal-shrouds-4p-g630-800-ip20-78b858077f/se-d1546bb618640761e094?asset=09f0a92a8c0157511c25cac2aedf1ddb804380ddc086a39d5f4730293a230a6c&view=thumb&v=b8d7f4a728fa9f49)
+![Schneider Electric TeSys G - Terminal Shrouds 4P G630-800 IP20: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9a/9ab2d06762ce0af95748bc671df8781382e73e91dc5e8418eebd435b0a4e72d7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-g-terminal-shrouds-4p-g630-800-ip20-78b858077f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004298\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004298\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

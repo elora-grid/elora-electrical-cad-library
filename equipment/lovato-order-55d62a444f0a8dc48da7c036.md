@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_ROZI\_031A.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![LOVATO Electric GE0125FT4 — Four pole switch disconnector with NFC fuse holder, to complete with extension shaft and handle, 125A (Ith/AC21A), 125A (Ie/AC23A 500V): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-55d62a444f0a8dc48da7c036/native-6d04c7f9a918a3b76c5dec6a-dxf?asset=6d04c7f9a918a3b76c5dec6aff624a4673da72f06ca09ec2c3f9204e55679ebe)
+![LOVATO Electric GE0125FT4 — Four pole switch disconnector with NFC fuse holder, to complete with extension shaft and handle, 125A (Ith/AC21A), 125A (Ie/AC23A 500V): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0fac74ee4d5265190a9fbc7972bb91806485075d0797a8c20d6e287e1658f8af.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-55d62a444f0a8dc48da7c036). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-55d62a444f0a8dc48da7c036)
 
 - 2D\_ROZI\_031A.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ OS630D03, OS630D03P, OS800D03, OS800D03P, OS600J03, OS600J03P, OS800L03, OS800L0
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use 1SCC318065F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OS600-800D J L03: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os600-800d-j-l03-dd4109d0f1/abb-8307106e6eabac440574?asset=c5ebe5cd47176450eebf7855b3df901f8f3f469e971d15f5c4990b98e4efeae3&view=thumb&v=dc3d898a0299f51d)
+![ABB OS600-800D J L03: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d8/d8590200bd0b3e6fd697abaf71d289243e679a63ec2254738af26a2e8bbafb23.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os600-800d-j-l03-dd4109d0f1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os600-800d-j-l03-dd4109d0f1)
 
 - 1SCC318065F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ ISCC311726F0001, OS630DS40K, OS800DS40K, OS630BS40K, OS800BS40K, OS600JS40K, OS8
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use ISCC311726F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS630DS40K OS800DS40K OS630BS40K OS800BS40K OS600JS40K OS800LS40K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os630ds40k-os800ds40k-os630bs40k-os800bs40k-os600js40k-os800ls40k-9f3267bfbb/abb-ed4730d96946cb1dc612?asset=8e8f959e0e6cbbc5715e85ee8f825e9b8bf0df1a7918e0b50e7651638ba79ea7&view=thumb&v=e7e4b5560cdd869c)
+![ABB OS630DS40K OS800DS40K OS630BS40K OS800BS40K OS600JS40K OS800LS40K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/39ece4b3f3ffd9435109b97c912c86f170151c924440ab4679ae4b1fae88a478.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os630ds40k-os800ds40k-os630bs40k-os800bs40k-os600js40k-os800ls40k-9f3267bfbb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os630ds40k-os800ds40k-os630bs40k-os800bs40k-os600js40k-os800ls40k-9f3267bfbb)
 
 - ISCC311726F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

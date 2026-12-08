@@ -29,40 +29,39 @@ Original DXF drawing for SMISSLINE Incoming terminal Block N 200A ZLS250; ABB do
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating SMISSLINE Incoming terminal Block N 200A ZLS250 in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use SMISSLINE\_TP\_ZLS250\_2D.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use SMISSLINE\_TP\_ZLS250\_2D.dxf for SMISSLINE Incoming terminal Block N 200A ZLS250. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document SMISSLINE TP\_ZLS250\_2D revision A when checking a replacement.
+Use SMISSLINE\_TP\_ZLS250\_2D.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “SMISSLINE Incoming terminal Block N 200A ZLS250”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document SMISSLINE TP\_ZLS250\_2D, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in SMISSLINE\_TP\_ZLS250\_2D.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB SMISSLINE Incoming terminal Block N 200A ZLS250 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: SMISSLINE\_TP\_ZLS250\_2D.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies SMISSLINE Incoming terminal Block N 200A ZLS250?
+### Which original files are supplied for SMISSLINE Incoming terminal Block N 200A ZLS250?
 
-The acquired file is SMISSLINE\_TP\_ZLS250\_2D.dxf, document SMISSLINE TP\_ZLS250\_2D, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB SMISSLINE Incoming terminal Block N 200A ZLS250: SMISSLINE\_TP\_ZLS250\_2D.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for SMISSLINE Incoming terminal Block N 200A ZLS250 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP\_ZLS250\_2D&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20TP_ZLS250_2D&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use SMISSLINE\_TP\_ZLS250\_2D.dxf for SMISSLINE Incoming terminal Block N 200A ZLS250. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document SMISSLINE TP\_ZLS250\_2D revision A when checking a replacement.
+Use SMISSLINE\_TP\_ZLS250\_2D.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB SMISSLINE Incoming terminal Block N 200A ZLS250: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-smissline-incoming-terminal-block-n-200a-zls250-064d2280/original?asset=838151c0dd0dc70606169b4a8e7ed6a98042199ad2b88c8af743d713df91c09d)
+![ABB SMISSLINE Incoming terminal Block N 200A ZLS250: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/91/916a3de74ecb75f6e2ddefc1fc644ff2b3d5d7242aeb88d3c1afb55821672ddd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-smissline-incoming-terminal-block-n-200a-zls250-064d2280). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-smissline-incoming-terminal-block-n-200a-zls250-064d2280)
 
 - SMISSLINE\_TP\_ZLS250\_2D.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

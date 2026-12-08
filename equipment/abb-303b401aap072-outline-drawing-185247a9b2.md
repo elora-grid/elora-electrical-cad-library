@@ -34,7 +34,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: 2 drawing previews
 - Recorded revisions: I
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,35 +45,37 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Drawing units (303B401AAP072.pdf, page 2): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B401AAP072&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=I))
 - Drawing views (303B401AAP072.pdf, page 2): bottom view, front view, isometric view, side view ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B401AAP072&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=I))
 
-## Using the 303B401AAP072 Outline Drawing reference
+## What the equipment does
 
-ABB 303B401AAP072 Outline Drawing: substation-equipment reference for substation equipment arrangement. Manufacturer reference 303B401AAP072.
+A source, load or station reference represents a part of the overall power system. It shows where power comes from, where it goes or which installation a connection belongs to.
 
-Use 303B401AAP072.pdf revision I to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 303B401AAP072.pdf (revision I) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 303B401AAP072.pdf revision I to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 303B401AAP072.pdf (revision I) to read the original sheet, including its annotations and any marked dimensions.
 
-- 303B401AAP072.pdf, page 1, includes bottom view, front view, isometric view, side view. Select the view matching your GA orientation.
-- The unit note on 303B401AAP072.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Check the named apparatus and its fixing interfaces. A component outline does not establish project-specific electrical clearances or the complete substation arrangement.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 303B401AAP072 Outline Drawing reference for?
+- Match ABB 303B401AAP072 Outline Drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 303B401AAP072.pdf — I. Use Documentation & sources to check for a newer issue.
 
-Use this substation-equipment reference for substation equipment arrangement. 303B401AAP072.pdf, page 1, includes bottom view, front view, isometric view, side view. Select the view matching your GA orientation.
+### Which original files are supplied for 303B401AAP072 Outline Drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 303B401AAP072 Outline Drawing: 303B401AAP072.pdf (PDF).
 
-ABB reference 303B401AAP072. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=303B401AAP072&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=I)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=303B401AAP072&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=I. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=303B401AAP072&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=I)
 
 ## Choosing a file
 
-Use 303B401AAP072.pdf revision I to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 303B401AAP072.pdf (revision I) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 303B401AAP072 Outline Drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-303b401aap072-outline-drawing-185247a9b2/bc7d4c4118bb1e67b99e?asset=6ec34fde7a9671e84bbd6b1a81241e49a1e88d88fc7be224c983ca243fe6c6ef)
+![ABB 303B401AAP072 Outline Drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f99862c792418428db7fc88121514fca747a866314f70a51f683d9483eca2a87.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-303b401aap072-outline-drawing-185247a9b2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-303b401aap072-outline-drawing-185247a9b2)
 
 - 303B401AAP072.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

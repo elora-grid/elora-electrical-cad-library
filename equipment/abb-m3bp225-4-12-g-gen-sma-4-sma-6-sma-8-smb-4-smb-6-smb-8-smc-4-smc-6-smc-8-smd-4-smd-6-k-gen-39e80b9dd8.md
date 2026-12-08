@@ -32,7 +32,7 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BP225 4
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BP225 4
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500022-829&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Manufacturer configuration: M3BP225 4-12 (G-gen) SMA 4,SMA 6,SMA 8;SMB 4,SMB 6,SMB 8;SMC 4,SMC 6,SMC 8;SMD 4,SMD 6;(K-gen) SMA 4,SMA 6,SMB 4;(L-gen) SMA 4,SMA 6,SMB 4,SMB 6,SMC 4;(M-gen) SMA 4,SMB 4,SMA 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;418 Sep auxil tbox ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500022-829&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the M3BP225 motor outline, drawing 3GZF500022-829 reference
+## What the equipment does
 
-ABB M3BP225 motor outline, drawing 3GZF500022-829: motor configuration or accessory outline for motor footprint and drive-end arrangement. Manufacturer reference 3GZF500022-829.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 3GZF500022-829.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 3GZF500022-829.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500022-829.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 3GZF500022-829.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the terminal-box side, mounting code and accessories stated in “M3BP225 4-12 (G-gen) SMA 4,SMA 6,SMA 8;SMB 4,SMB 6,SMB 8;SMC 4,SMC 6,SMC 8;SMD 4,SMD 6;(K-gen) SMA 4,SMA 6,SMB 4;(L-gen) SMA 4,SMA 6,SMB 4,SMB 6,SMC 4;(M-gen) SMA 4,SMB 4,SMA 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;418 Sep auxil tbox” with this outline. Another arrangement of the same motor frame may occupy different space.
-- Drawing 3GZF500022-829 covers the full manufacturer configuration listed in the equipment facts. Mounting codes: IMB35, IM2001, IMV15, IM2011, IMV35, IM2031. Named arrangements: 021 Terminal box LHS; 418 Sep auxil tbox.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3BP225 motor outline, drawing 3GZF500022-829 reference for?
+- Match the recorded manufacturer configuration: M3BP225 4-12 (G-gen) SMA 4,SMA 6,SMA 8;SMB 4,SMB 6,SMB 8;SMC 4,SMC 6,SMC 8;SMD 4,SMD 6;(K-gen) SMA 4,SMA 6,SMB 4;(L-gen) SMA 4,SMA 6,SMB 4,SMB 6,SMC 4;(M-gen) SMA 4,SMB 4,SMA 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;418 Sep auxil tbox
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500022-829.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor configuration or accessory outline for motor footprint and drive-end arrangement. Keep the terminal-box side, mounting code and accessories stated in “M3BP225 4-12 (G-gen) SMA 4,SMA 6,SMA 8;SMB 4,SMB 6,SMB 8;SMC 4,SMC 6,SMC 8;SMD 4,SMD 6;(K-gen) SMA 4,SMA 6,SMB 4;(L-gen) SMA 4,SMA 6,SMB 4,SMB 6,SMC 4;(M-gen) SMA 4,SMB 4,SMA 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;418 Sep auxil tbox” with this outline. Another arrangement of the same motor frame may occupy different space.
+### Which original files are supplied for M3BP225 motor outline, drawing 3GZF500022-829?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3BP225 motor outline, drawing 3GZF500022-829: 3GZF500022-829.pdf (PDF). The manufacturer describes this configuration as M3BP225 4-12 (G-gen) SMA 4,SMA 6,SMA 8;SMB 4,SMB 6,SMB 8;SMC 4,SMC 6,SMC 8;SMD 4,SMD 6;(K-gen) SMA 4,SMA 6,SMB 4;(L-gen) SMA 4,SMA 6,SMB 4,SMB 6,SMC 4;(M-gen) SMA 4,SMB 4,SMA 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;418 Sep auxil tbox.
 
-ABB reference 3GZF500022-829. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500022-829&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500022-829&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500022-829&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 3GZF500022-829.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 3GZF500022-829.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M3BP225 motor outline, drawing 3GZF500022-829: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-39e80b9dd8/0614aaff55c04c52e254?asset=54c135c076b69f6e02c2d21e074c911330b5c8028547c9c3ecdfc25b67ae55c9)
+![ABB M3BP225 motor outline, drawing 3GZF500022-829: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b9/b913bac9a3d8f06f8d4feb5be3e13ab5a55d9857fae658503385c13dd2a38993.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-39e80b9dd8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-39e80b9dd8)
 
 - 3GZF500022-829.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

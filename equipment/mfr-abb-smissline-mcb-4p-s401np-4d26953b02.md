@@ -30,7 +30,7 @@ Use the manufacturer configuration named SMISSLINE MCB 4P S401NP.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use SMISSLINE TP\_S401NP\_2D.dxf (revision A) to insert the supplied editable dr
 
 ## Preview
 
-![ABB SMISSLINE MCB 4P S401NP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-smissline-mcb-4p-s401np-4d26953b02/abb-042b562b831c3f804670?asset=892c5a10c7b2b25073748fe01eb4f30c0a6b081ad746828e01b17f0fd38d29db)
+![ABB SMISSLINE MCB 4P S401NP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/68/681eb0d76ab057e7fa5a1f03e81e46ffd268d8d1dc621f9d7a154906d65edc83.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-mcb-4p-s401np-4d26953b02). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-smissline-mcb-4p-s401np-4d26953b02)
 
 - SMISSLINE TP\_S401NP\_2D.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

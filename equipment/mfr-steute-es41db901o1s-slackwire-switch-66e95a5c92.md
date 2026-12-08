@@ -32,7 +32,7 @@ Use the manufacturer configuration named ES41DB901O1S Slackwire Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-ES41DB901O1S-Slackwire-Switch-STEP-3D-CAD-Block.zip is the original NHP E
 
 ## Preview
 
-![Steute ES41DB901O1S Slackwire Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-es41db901o1s-slackwire-switch-66e95a5c92/nhp-186151?asset=fe93702dc762bf21b722dea515778fff5fe3f415c7dab5eea7cda428a4b16f06&view=thumb&v=7f25b8c0df1ff5b2)
+![Steute ES41DB901O1S Slackwire Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/43/43b6f059648fb385e1c62d181356414623deb49a673ec06358ce9d3c9f2be0fa.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-es41db901o1s-slackwire-switch-66e95a5c92). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-es41db901o1s-slackwire-switch-66e95a5c92)
 
 - Steute-ES41DB901O1S-Slackwire-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named SMISSLINE 250A System bolt on incoming 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK107991A2396.step (revision A) to place the original solid geometry in yo
 
 ## Preview
 
-![ABB SMISSLINE 250A System bolt on incoming ZLSP934-3LN: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-250a-system-bolt-on-incoming-zlsp934-3ln-2741fdc69f/abb-d97eefeb03d788c3a5dd?asset=14631a04d49531f609ed67950390d400d55ec74ae758d9dd1f18625b295bcf57&view=thumb&v=af69ef136429db1b)
+![ABB SMISSLINE 250A System bolt on incoming ZLSP934-3LN: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/27/2768ccf1258c04db1ca8d8074d7969cea79da7baa4a079e48c2126b7924b0dcb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-250a-system-bolt-on-incoming-zlsp934-3ln-2741fdc69f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-smissline-250a-system-bolt-on-incoming-zlsp934-3ln-2741fdc69f)
 
 - 9AKK107991A2396.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

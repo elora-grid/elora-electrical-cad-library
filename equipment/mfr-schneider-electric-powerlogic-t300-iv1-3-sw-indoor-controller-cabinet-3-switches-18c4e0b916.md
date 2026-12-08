@@ -29,7 +29,7 @@ Use the manufacturer configuration named PowerLogic T300-IV1-3 SW: indoor contro
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use EMS59452\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric PowerLogic T300-IV1-3 SW: indoor controller cabinet 3 switches: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-powerlogic-t300-iv1-3-sw-indoor-controller-cabinet-3-switches-18c4e0b916/se-6da5992fde9eeadb5528?asset=8117a7ea6220705e1e263e1444ea94e1775ff1037e4d7c6e7a45e089e306cb04)
+![Schneider Electric PowerLogic T300-IV1-3 SW: indoor controller cabinet 3 switches: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6e/6ef1e3e12c91f6c76b5b0c7b5ff24741feb571ee1cf621f611e7a1c28d9d8cd4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-powerlogic-t300-iv1-3-sw-indoor-controller-cabinet-3-switches-18c4e0b916). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-powerlogic-t300-iv1-3-sw-indoor-controller-cabinet-3-switches-18c4e0b916)
 
 - EMS59452\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -26,43 +26,35 @@ The verified native member is GS10A-N1A3.DWG. Its signature, byte count and SHA-
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A variable-speed drive changes the electrical supply to a motor so its speed can be controlled.
 
-When arranging GS10A-N1A3 in the cable-entry area of the selected drive, place the native component outline in its intended orientation beside the actual adjoining equipment. Check the box-to-drive attachment, entry orientation and access for conduit connections against the actual drive installation. A conduit-box outline does not identify the complete drive envelope or establish an enclosure protection rating for the finished installation.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS10A-N1A3.DWG inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is GS10A-N1A3.DWG. Its signature, byte count and SHA-256 identify the original drawing inspected. A conduit-box outline does not identify the complete drive envelope or establish an enclosure protection rating for the finished installation. Confirm units and revision in the original before measuring or transferring geometry.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS10A-N1A3.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that GS10A-N1A3 is the intended drive conduit box.
-- Check the original file units and revision before importing it into the project.
-- Check the box-to-drive attachment, entry orientation and access for conduit connections against the actual drive installation.
-- Include separately selected adjoining equipment and required installation hardware in the coordination review.
-- A conduit-box outline does not identify the complete drive envelope or establish an enclosure protection rating for the finished installation.
+- Match AutomationDirect GS10A-N1A3 drive conduit box CAD drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the GS10A-N1A3 reference verify?
+### Which original files are supplied for GS10A-N1A3 drive conduit box CAD drawing?
 
-It verifies the named native drive conduit box drawing in its official source archive. It does not replace the current manufacturer installation instructions.
+1 inspected original for AutomationDirect GS10A-N1A3 drive conduit box CAD drawing: gs\_durapulse.zip (ZIP).
 
-### Does this outline describe the complete installation?
+### Where did these AutomationDirect files come from?
 
-A conduit-box outline does not identify the complete drive envelope or establish an enclosure protection rating for the finished installation. Check the box-to-drive attachment, entry orientation and access for conduit connections against the actual drive installation.
-
-### Which original should I use?
-
-Download the official source archive, locate GS10A-N1A3.DWG, and check its units and revision before project use. Publisher access and reproduction terms remain applicable.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
-- [Manufacturer drive conduit box evidence](https://cdn.automationdirect.com/static/specs/gs10conduit.pdf)
 
 ## Choosing a file
 
-The verified native member is GS10A-N1A3.DWG. Its signature, byte count and SHA-256 identify the original drawing inspected. A conduit-box outline does not identify the complete drive envelope or establish an enclosure protection rating for the finished installation. Confirm units and revision in the original before measuring or transferring geometry.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS10A-N1A3.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -78,22 +70,12 @@ The verified native member is GS10A-N1A3.DWG. Its signature, byte count and SHA-
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### GS10A-N1A3.DWG
-
-- Format: DWG
-- Original bytes: 5578716
-- Original SHA-256: 2c655b6124ec2fc98302fd0d54eb1fc22f0c797150338a1fbacd8c8362212b57
-- Containing archive SHA-256: bab65575c25677bed58e5d10ed54bf32fd38aa9dd8a586d18f7ea488a9bac31a
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/gs_durapulse.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-gs10a-n1a3-091a571d633b)
 
 - gs\_durapulse.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

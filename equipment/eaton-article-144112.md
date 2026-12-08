@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use nzm1\_xkam.stp to place the original solid geometry in your 3D assembly. The
 
 ## Preview
 
-![Eaton NZM1-XKAM — Tunnel terminal, 3p, 6x16mm², +cover: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-144112/native-c96e240982c66b8abda27d94-dwg?asset=c96e240982c66b8abda27d94521a3601a6da4a90abd6861ff29ba125ded74d08)
+![Eaton NZM1-XKAM — Tunnel terminal, 3p, 6x16mm², +cover: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/af6311c19b5235a208159b5a76a8f9908432d95061e165733c92cf54be760b52.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-144112). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - nzm1\_xkam.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-mccb-terminals-mcad-drawings-nzm1-xkam.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

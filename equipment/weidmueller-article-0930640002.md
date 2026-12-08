@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+0930640002\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0930640002\_back.DXF, 0930640002\_bottom.DXF, 0930640002\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+0930640002\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0930640002\_back.DXF, 0930640002\_bottom.DXF, 0930640002\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass before placing it. Use 0930640002.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0930640002.stp. 0930640002\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0930640002\_back.DWG, 0930640002\_bottom.DWG, 0930640002\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 0930640002 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass?
+
+3 inspected originals for Weidmüller SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass: 0930640002\_DXF.zip (ZIP); 0930640002.stp (STEP); 0930640002\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/skmu-m20-ms-sc/p/0930640002/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/skmu-m20-ms-sc/p/0930640002/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 0930640002. The files above belong to Weidmüller's SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+0930640002\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0930640002\_back.DXF, 0930640002\_bottom.DXF, 0930640002\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass before placing it. Use 0930640002.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0930640002.stp. 0930640002\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0930640002\_back.DWG, 0930640002\_bottom.DWG, 0930640002\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass before placing it.
 
 ## Preview
 
-![Weidmüller SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-0930640002/native-2be2baac0cfb3dab915e6791-zip?asset=5646104cf1eb26a46f7b16f3185ceae014fbdaa6d65a101e19c98449628d3fa0)
+![Weidmüller SKMU M20 MS SC — Closure element cable gland / Locknut for cable gland (metal) SKMU MS (brass locknut) M 20, 4 mm, Brass: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/795b026edeaea2c913bdc6a01c10ec426ef6fe590d1ab3defd454b47f2a90709.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0930640002). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 0930640002\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 0930640002.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 0930640002\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

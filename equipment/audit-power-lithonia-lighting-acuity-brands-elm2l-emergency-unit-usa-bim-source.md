@@ -27,25 +27,31 @@ Use exact hardware/configuration/revision. Regional voltage alone does not estab
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A luminaire is a complete light fitting. Emergency versions provide the lighting behaviour specified for a loss of normal supply.
 
-In a switchroom, an emergency luminaire can illuminate a planned exit route when its normal lighting supply fails.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Official USA product page lists ELM2L BIM content and several voltage options. Shell retrieval returned HTTP 403, while primary web page was readable. Actual BIM file/access is not verified; do not call this an account barrier.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match Lithonia Lighting / Acuity Brands ELM2L and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ELM2L emergency-unit USA BIM source?
+
+0 inspected originals for Lithonia Lighting / Acuity Brands ELM2L emergency-unit USA BIM source: .
+
+### Where did these Lithonia Lighting / Acuity Brands files come from?
+
+Lithonia Lighting / Acuity Brands supplied the original files through https://www.acuitybrands.com/products/detail/2131890/lithonia-lighting/elm2l-emergency-unit/quantumr-thermoplastic-emergency-unit-with-adjustable-optics-220-lumens. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [Lithonia Lighting / Acuity Brands official source](https://www.acuitybrands.com/products/detail/2131890/lithonia-lighting/elm2l-emergency-unit/quantumr-thermoplastic-emergency-unit-with-adjustable-optics-220-lumens)
 
 ## Choosing a file
-
-Start with ELM2L. The files above belong to Lithonia Lighting / Acuity Brands's ELM2L emergency-unit USA BIM source resource; match any model or option suffix in the filename to your selected unit.
-No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
 
 ## Equipment references and drawing guides
 
@@ -59,7 +65,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/audit-power-lithonia-lighting-acuity-brands-elm2l-emergency-unit-usa-bim-source)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

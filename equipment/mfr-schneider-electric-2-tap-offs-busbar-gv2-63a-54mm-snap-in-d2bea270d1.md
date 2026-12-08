@@ -31,7 +31,7 @@ Use the manufacturer configuration named 2 TAP OFFS BUSBAR GV2 63A 54MM Snap-in.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use GV2G254A\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric 2 TAP OFFS BUSBAR GV2 63A 54MM Snap-in: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-2-tap-offs-busbar-gv2-63a-54mm-snap-in-d2bea270d1/se-e5293d6310e7c572a573?asset=3e6533973bf73100ba5b47ae6c30d816b6931e7696d8b469d028259648744690&view=thumb&v=65f10ebc690a3724)
+![Schneider Electric 2 TAP OFFS BUSBAR GV2 63A 54MM Snap-in: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/30/30d10660503f4f3e27d943e737534a7def6c980ac40dc9fd9aa8f74067a6ec6d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-2-tap-offs-busbar-gv2-63a-54mm-snap-in-d2bea270d1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - GV2G254A\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - GV2G254A\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

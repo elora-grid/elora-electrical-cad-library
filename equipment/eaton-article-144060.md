@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An input module brings measurements or on/off signals from equipment into a controller so its program can respond.
 
-In a substation control panel, an input module can report whether a breaker is open or closed.
+Use eaton-eu5e\_swd\_4dx-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-eu5e\_swd\_4dx-3d-model.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-eu5e\_swd\_4dx-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-eu5e\_swd\_4dx-3d-model.stp. Use eaton-module-mcad-drawings-eu5e-swd-4dx.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-module-mcad-drawings-eu5e-swd-4dx.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 144060 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EU5E-SWD-4DX — SWD input card, 24 V DC, 4 digital inputs with 24 V power supply, 0.5A, 3 conductor connection?
+
+2 inspected originals for Eaton EU5E-SWD-4DX — SWD input card, 24 V DC, 4 digital inputs with 24 V power supply, 0.5A, 3 conductor connection: eaton-eu5e\_swd\_4dx-3d-model.stp (STEP); eaton-module-mcad-drawings-eu5e-swd-4dx.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/2fe8902c-a4a5-4172-9f02-0e03dc9ade19/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/2fe8902c-a4a5-4172-9f02-0e03dc9ade19/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 144060. The files above belong to Eaton's EU5E-SWD-4DX — SWD input card, 24 V DC, 4 digital inputs with 24 V power supply, 0.5A, 3 conductor connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-eu5e\_swd\_4dx-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-eu5e\_swd\_4dx-3d-model.stp. Use eaton-module-mcad-drawings-eu5e-swd-4dx.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-module-mcad-drawings-eu5e-swd-4dx.dwg.
 
 ## Preview
 
-![Eaton EU5E-SWD-4DX — SWD input card, 24 V DC, 4 digital inputs with 24 V power supply, 0.5A, 3 conductor connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-144060/native-dd569c89a8dba149d6dc9444-dwg?asset=dd569c89a8dba149d6dc94444e060fc526e79759e2b77e5dfc91d7591e6bf44c)
+![Eaton EU5E-SWD-4DX — SWD input card, 24 V DC, 4 digital inputs with 24 V power supply, 0.5A, 3 conductor connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bcef7a3839821d953133687cd5ce2d48f830a9594b545e545aca91540f9886ba.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-144060). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-eu5e\_swd\_4dx-3d-model.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-module-mcad-drawings-eu5e-swd-4dx.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -33,7 +33,7 @@ Tesys D Contactor D115 3P Without Front Cover With Aux EN
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use horus\_3p\_wo\_cover\_w\_aux.stp (revision 01) to place the original solid g
 
 ## Preview
 
-![Schneider Electric Tesys D Contactor D115 3P Without Front Cover With Aux: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-contactor-d115-3p-without-front-cover-with-aux-19ac223ca1/se-c2b895b89eb8f5cfbca4?asset=e06f445a9b3b2237e00d5ac69df734686044e59b7b84c296b28930cfbed8dfcf&view=thumb&v=523ea5e0e20d6d09)
+![Schneider Electric Tesys D Contactor D115 3P Without Front Cover With Aux: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/84/84ccd6bd9c15acdbc7ff127b563a3111e0efd96c91c6d269ed53ac0f858ef543.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-contactor-d115-3p-without-front-cover-with-aux-19ac223ca1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-tesys-d-contactor-d115-3p-without-front-cover-with-aux-19ac223ca1)
 
 - horus\_3p\_wo\_cover\_w\_aux.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

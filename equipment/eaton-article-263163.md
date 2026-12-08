@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use faz\_pn\_1pn.stp to place the original solid geometry in your 3D assembly. T
 
 ## Preview
 
-![Eaton PLN6-B13/1N-MW — Miniature circuit breaker (MCB), 13 A, 1p+N, characteristic: B: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-263163/native-d62cab16f094baf2714c8e3f-dwg?asset=d62cab16f094baf2714c8e3f81e624c20ad93677c244f3a4438a7b91b48cc939)
+![Eaton PLN6-B13/1N-MW — Miniature circuit breaker (MCB), 13 A, 1p+N, characteristic: B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/98/9820687d997579c191a0da588f33912e6accb6d83628ca4807f11d34e4b38c98.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-263163). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - faz\_pn\_1pn.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-non-selective-mcb-mcad-drawings-faz-pn-1pn.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

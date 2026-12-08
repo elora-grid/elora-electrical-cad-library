@@ -31,7 +31,7 @@ Use the manufacturer configuration named Green illuminated Selector switch head 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0005583\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Green illuminated Selector switch head Ã˜22 3-position stay put: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-green-illuminated-selector-switch-head-22-3-position-stay-put-c580dd63e6/se-35e50af44a44a0a84992?asset=a745ef1d595dc2480e5281b14e5342c28427b9a29184a3c03e6f0b235b138bdd&view=thumb&v=bb4e33ced73b81ee)
+![Schneider Electric Green illuminated Selector switch head Ã˜22 3-position stay put: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ae/ae6593f34d9f39e0b0a8bf4f3acdb742a2d7e2f13889f2b85771e20cb3c693ca.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-green-illuminated-selector-switch-head-22-3-position-stay-put-c580dd63e6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0005583\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005583\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

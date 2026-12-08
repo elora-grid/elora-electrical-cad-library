@@ -30,38 +30,40 @@ This reference covers the connection or accessory named in “E6.2 withdrawable 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: D
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH001060R0110 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001060R0110&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001060R0110&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the E6.2 withdrawable flat terminals 6300A FL reference
+## What the equipment does
 
-ABB E6.2 withdrawable flat terminals 6300A FL: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001060R0110.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001060R0110.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH001060R0110.dwg (revision D) to insert the supplied editable drawing into your layout.
 
-Use 1SDH001060R0110.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH001060R0110.dwg (revision D) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E6.2 withdrawable flat terminals 6300A FL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E6.2 withdrawable flat terminals 6300A FL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E6.2 withdrawable flat terminals 6300A FL reference for?
+- Match ABB E6.2 withdrawable flat terminals 6300A FL and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001060R0110.dwg — D. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E6.2 withdrawable flat terminals 6300A FL”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E6.2 withdrawable flat terminals 6300A FL?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB E6.2 withdrawable flat terminals 6300A FL: 1SDH001060R0110.dwg (DWG).
 
-ABB reference 1SDH001060R0110. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001060R0110&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001060R0110&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001060R0110&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 1SDH001060R0110.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH001060R0110.dwg (revision D) to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -76,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e6-2-withdrawable-flat-terminals-6300a-fl-9fb6558f3d)
 
 - 1SDH001060R0110.dwg: public (official\_source); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

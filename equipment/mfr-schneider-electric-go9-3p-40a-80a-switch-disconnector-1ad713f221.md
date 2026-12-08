@@ -32,7 +32,7 @@ Use the manufacturer configuration named Go9 3P 40A-80A Switch Disconnector.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use SB115469\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Go9 3P 40A-80A Switch Disconnector: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-go9-3p-40a-80a-switch-disconnector-1ad713f221/se-f6dfa3cb8b5264927fae?asset=7603d33e0c81b3ca1abf8c19f67a3b6a4251e58ce967d59c7dfa0ad5d4075226&view=thumb&v=7efd0cf268fec943)
+![Schneider Electric Go9 3P 40A-80A Switch Disconnector: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f75f125b848d6f30dd9acb60849b8786ca3c97bb3af92e649406c64fe979759c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-go9-3p-40a-80a-switch-disconnector-1ad713f221). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115469\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115469\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

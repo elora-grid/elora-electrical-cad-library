@@ -32,7 +32,7 @@ Use the manufacturer configuration named TeSys D contactor - 4P(4 NO) - AC-1 - \
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use LC1DT203FL\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric TeSys D contactor - 4P(4 NO) - AC-1 - \<= 440 V 20 A - 110 V DC low cons coil: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf/se-4361ed71285591be4038?asset=1b237076e6727c13a3e161f649f7a73548c8e7b2efb68b8119089243b117b470&view=thumb&v=aa20d8521c3449cc)
+![Schneider Electric TeSys D contactor - 4P(4 NO) - AC-1 - \<= 440 V 20 A - 110 V DC low cons coil: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c5/c500c4c50814647463376e8ed0aa1cd87b1a7a18a5ee85403cc6ecb78ac2f016.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-20-a-110-v-dc-low-cons-coil-872dedadcf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1DT203FL\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LC1DT203FL\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

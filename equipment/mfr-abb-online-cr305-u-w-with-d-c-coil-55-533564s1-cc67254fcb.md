@@ -29,7 +29,7 @@ Use the manufacturer configuration named ONLINE CR305 U&W WITH D.C COIL(55-53356
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1SQC913512D0201.pdf (revision C) to read the original sheet, including its a
 
 ## Preview
 
-![ABB ONLINE CR305 U&W WITH D.C COIL(55-533564S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-online-cr305-u-w-with-d-c-coil-55-533564s1-cc67254fcb/abb-73c4d706aa70fd78be56?asset=e64b2cdf80106d76af8c39c51cfd67a6a2e4aa90f179519770fd59dc49fd7b5b)
+![ABB ONLINE CR305 U&W WITH D.C COIL(55-533564S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fc/fc6550e461a6d377209bb500830e28e1a530a7c5a6581d3a751a63aee674d53b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-online-cr305-u-w-with-d-c-coil-55-533564s1-cc67254fcb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-online-cr305-u-w-with-d-c-coil-55-533564s1-cc67254fcb)
 
 - 1SQC913512D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

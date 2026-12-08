@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1783 LMS5.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ Communication equipment carries measurements, status and commands between device
 
 Use Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1783\_LMS5.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1783\_LMS5.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg to insert the supplied editable
 
 ### Which original files are supplied for 1783 LMS5?
 
-2 inspected originals for Allen-Bradley 1783 LMS5: Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip (ZIP).
+3 inspected originals for Allen-Bradley 1783 LMS5: Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dxf (DXF); Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip (ZIP).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1783\_LMS5.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1783\_LMS5.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Allen-Bradley 1783 LMS5: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1783-lms5-35fd779a8f/nhp-204239?asset=8267619a721ff8a2c7ebaa699d4eec0c245fe7dc6a2c974046e4acf1d4e3d56a&view=thumb&v=9a30287a3ca65299)
+![Allen-Bradley 1783 LMS5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3d/3dbca85268f0ef2f57b0909e7b9d7c07399a1b32f5a720b764a5d14a69432e00.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1783-lms5-35fd779a8f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Allen-Bradley-1783-LMS5-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - Allen-Bradley-1783-LMS5-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

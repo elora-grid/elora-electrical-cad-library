@@ -32,7 +32,7 @@ Use the manufacturer configuration named RF96STSW915VCC Wireless Universal Trans
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-RF96STSW915VCC-Wireless-Universal-Transmitter-STEP-3D-CAD-Block.zip is th
 
 ## Preview
 
-![Steute RF96STSW915VCC Wireless Universal Transmitter: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-rf96stsw915vcc-wireless-universal-transmitter-c0900f7370/nhp-186061?asset=a5a509f07ef97f87a9ab141ed6a04409b3bb33cf7ea799fca4b62b0892b724d3&view=thumb&v=3d0f540ef0327b2f)
+![Steute RF96STSW915VCC Wireless Universal Transmitter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bf/bf8ac2e53cf10d02319cb3a8611a4f65df9bcfc02053be295d1cfca6bbcfa093.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-rf96stsw915vcc-wireless-universal-transmitter-c0900f7370). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-rf96stsw915vcc-wireless-universal-transmitter-c0900f7370)
 
 - Steute-RF96STSW915VCC-Wireless-Universal-Transmitter-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

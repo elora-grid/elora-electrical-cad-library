@@ -31,7 +31,7 @@ The supplied configuration is “09LYJ371: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: M
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “09LYJ371: Dimension Sheet”. Keep those frame,
 - Document revision: M ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYJ371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M))
 - Motor drawing designation: HORZ TEFC 254-6T ECP W/309 BRGS, PLS GREASING ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYJ371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M))
 
-## Using the 09LYJ371 motor dimension drawing reference
+## What the equipment does
 
-ABB 09LYJ371 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 09LYJ371.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 09LYJ371.pdf revision M to read the original manufacturer sheet and its annotations.
+Use 09LYJ371.pdf (revision M) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 09LYJ371.pdf revision M to read the original manufacturer sheet and its annotations.
+Use 09LYJ371.pdf (revision M) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “09LYJ371: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 254-6T ECP W/309 BRGS, PLS GREASING.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 09LYJ371 motor dimension drawing reference for?
+- Match ABB 09LYJ371 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 09LYJ371.pdf — M. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “09LYJ371: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 09LYJ371 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 09LYJ371 motor dimension drawing: 09LYJ371.pdf (PDF).
 
-ABB reference 09LYJ371. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=09LYJ371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=09LYJ371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYJ371&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M)
 
 ## Choosing a file
 
-Use 09LYJ371.pdf revision M to read the original manufacturer sheet and its annotations.
+Use 09LYJ371.pdf (revision M) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 09LYJ371 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-09lyj371-dimension-sheet-8ac4fddacb/c42f18f416e220eb55a5?asset=5d19845af29f884bea056f206718b1c25a7d6833b8e25cb6ee38df75415c8478)
+![ABB 09LYJ371 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/76/76281f9f8a4c4485538a82032ab3b5d5adeabef0a75688428738e4ab49e73c72.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-09lyj371-dimension-sheet-8ac4fddacb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-09lyj371-dimension-sheet-8ac4fddacb)
 
 - 09LYJ371.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

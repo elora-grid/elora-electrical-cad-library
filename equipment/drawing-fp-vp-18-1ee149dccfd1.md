@@ -26,42 +26,35 @@ The acquired source archive contains ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp, 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For example, in an enclosure configuration with a separately selected closure part, use the FP\_VP\_18 reference to coordinate plate fixing, sealing interface and removal access. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+ENYSTAR\_gesamt.ZIP is the original Hensel archive. Open ENYSTAR\_Verschlussplatten.zip!/ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp inside it to place the original solid geometry in your 3D assembly.
 
-The acquired source archive contains ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp, a 209,891-byte STP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space. Additional verified grouped archive paths: ENYSTAR\_Verschlussplatten.zip!/ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp. These paths retain their own archive and native checksums in the file evidence.
+ENYSTAR\_gesamt.ZIP is the original Hensel archive. Open ENYSTAR\_Verschlussplatten.zip!/ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp inside it to place the original solid geometry in your 3D assembly. ENYSTAR\_Verschlussplatten.zip is the original Hensel archive. Open ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that FP\_VP\_18 is the intended drawing identity for the selected enclosure closing plate.
-- Check native drawing units and import scale before taking any dimensions.
-- Check attachment, opening and service access against surrounding panels and the intended mounting surface.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match Hensel FP\_VP\_18 enclosure closing plate and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### What does the FP\_VP\_18 file identify?
+### Which original files are supplied for FP\_VP\_18 enclosure closing plate?
 
-It identifies the named enclosure closing plate drawing in the official ENYSTAR enclosure and distribution-system STEP archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+2 inspected originals for Hensel FP\_VP\_18 enclosure closing plate: ENYSTAR\_gesamt.ZIP (ZIP); ENYSTAR\_Verschlussplatten.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these Hensel files come from?
 
-An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+Hensel supplied the original files through https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hensel official source](https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php)
 
 ## Choosing a file
 
-The acquired source archive contains ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp, a 209,891-byte STP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space. Additional verified grouped archive paths: ENYSTAR\_Verschlussplatten.zip!/ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp. These paths retain their own archive and native checksums in the file evidence.
+ENYSTAR\_gesamt.ZIP is the original Hensel archive. Open ENYSTAR\_Verschlussplatten.zip!/ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp inside it to place the original solid geometry in your 3D assembly. ENYSTAR\_Verschlussplatten.zip is the original Hensel archive. Open ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -80,31 +73,13 @@ The acquired source archive contains ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp, 
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp
-
-- Format: STP
-- Original bytes: 209891
-- Original SHA-256: 088526f82e8589c2cbfc5b877f0f0a925122db7c2b9797bd468080deeb15f56b
-- Containing archive SHA-256: 886154247a716257d4b2ca28d03257a7b6c88bc3e8fcd2051a5f61092627075a
-- [Original publisher source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_Verschlussplatten.zip)
-
-### ENYSTAR\_Verschlussplatten.zip!/ENYSTAR\_Verschlussplatten/FP\_VP\_18.stp
-
-- Format: STP
-- Original bytes: 209891
-- Original SHA-256: 088526f82e8589c2cbfc5b877f0f0a925122db7c2b9797bd468080deeb15f56b
-- Containing archive SHA-256: 121a049909039cf740e36fdefaffeeb50804718738ebbdc8430e7a9e42b2a836
-- [Original publisher source](https://www.hensel-electric.de/media/docs/allgemein/3d-step-dateien/ENYSTAR_gesamt.ZIP)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-fp-vp-18-1ee149dccfd1)
 
 - ENYSTAR\_gesamt.ZIP: public (official\_source); delivered format ZIP, contained formats STEP.
 - ENYSTAR\_Verschlussplatten.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

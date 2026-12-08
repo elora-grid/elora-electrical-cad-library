@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,19 +42,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Overload protection responds when a motor is carrying excessive current for too long or heating beyond its configured limit. It can request that the motor is stopped.
 
-In a switchroom ventilation starter, it can stop a fan motor that is overloaded rather than allowing it to keep overheating.
+Use z5\_100\_ff225a.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified z5\_100\_ff225a.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use z5\_100\_ff225a.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified z5\_100\_ff225a.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 139577 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Z5-250/FF225A — Overload relay, Ir= 200 - 250 A, 1 N/O, 1 N/C, For use with: DILM185A, DILM225A?
+
+1 inspected original for Eaton Z5-250/FF225A — Overload relay, Ir= 200 - 250 A, 1 N/O, 1 N/C, For use with: DILM185A, DILM225A: z5\_100\_ff225a.stp (STEP).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 139577. The files above belong to Eaton's Z5-250/FF225A — Overload relay, Ir= 200 - 250 A, 1 N/O, 1 N/C, For use with: DILM185A, DILM225A resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is z5\_100\_ff225a.stp.
+Use z5\_100\_ff225a.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified z5\_100\_ff225a.stp.
 
 ## Equipment references and drawing guides
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/eaton-article-139577)
 
 - z5\_100\_ff225a.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

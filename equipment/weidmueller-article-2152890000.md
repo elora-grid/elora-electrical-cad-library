@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An LED produces light when operated with the appropriate electrical current. It is commonly used to indicate an electronic device's state.
 
-On a switchgear control module, an LED can show that an input is active or that the module has power.
+2152890000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2152890000\_back.DWG, 2152890000\_bottom.DWG, 2152890000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2152890000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2152890000\_back.DWG, 2152890000\_bottom.DWG, 2152890000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No before placing it. 2152890000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2152890000\_back.DXF, 2152890000\_bottom.DXF, 2152890000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No before placing it. Use 2152890000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2152890000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2152890000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No?
+
+3 inspected originals for Weidmüller TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No: 2152890000\_DWG.zip (ZIP); 2152890000\_DXF.zip (ZIP); 2152890000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/trz-12vdc-1co-agsno/p/2152890000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/trz-12vdc-1co-agsno/p/2152890000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2152890000. The files above belong to Weidmüller's TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2152890000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2152890000\_back.DWG, 2152890000\_bottom.DWG, 2152890000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No before placing it. 2152890000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2152890000\_back.DXF, 2152890000\_bottom.DXF, 2152890000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No before placing it. Use 2152890000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2152890000.stp.
 
 ## Preview
 
-![Weidmüller TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2152890000/native-19589399fbbd267b5d9c4f28-zip?asset=b454ff7cdd4289008a8b5d710f943bb00b7c7c5307df46faac3651f0ee1ec610)
+![Weidmüller TRZ 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 CO contact (AgSnO) , 250 V AC, 6 A, Tension-clamp connection, Test button available: No: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e5/e57d988c61c136b822ca2b121407e547ec4c4e77819494cdd360cb7de352e17c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2152890000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2152890000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2152890000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2152890000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ A lamp provides illumination or a visible indication. An indicator lamp shows a 
 
 Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp.
 
-Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp. Use eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg.
+Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp. Use eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg. Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.3mf to open the manufacturer package and select its exact named drawing. Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.igs to place the original solid geometry in your 3D assembly. Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp to place the original 
 
 ### Which original files are supplied for Z-TC/AO-2P — Clamp cover, 2 p?
 
-2 inspected originals for Eaton Z-TC/AO-2P — Clamp cover, 2 p: eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp (STEP); eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg (DWG).
+5 inspected originals for Eaton Z-TC/AO-2P — Clamp cover, 2 p: eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp (STEP); eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg (DWG); eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.3mf (3MF); eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.igs (IGES); eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stl (STL).
 
 ### Where did these Eaton files come from?
 
@@ -64,11 +64,11 @@ Eaton supplied the original files through https://ecat.eaton.com/downloads/c48be
 
 ## Choosing a file
 
-Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp. Use eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg.
+Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stp. Use eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-insulation-shield-mcad-drawings-z-tc-ao-2p.dwg. Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.3mf to open the manufacturer package and select its exact named drawing. Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.igs to place the original solid geometry in your 3D assembly. Use eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stl to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Eaton Z-TC/AO-2P — Clamp cover, 2 p: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-178097/native-83a02d10e4790a43edd1b752-dwg?asset=83a02d10e4790a43edd1b7525a1d38daf0be18475d925fb8954fa3695e9f1802)
+![Eaton Z-TC/AO-2P — Clamp cover, 2 p: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/3996c09707b0cf580517eb0c81563465492481cc851d76e80791819604f8d189.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178097). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 - eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - eaton-insulation-shield-mcad-3d-models-z-tc-ao-2p.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

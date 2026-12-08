@@ -33,7 +33,7 @@ OTLK251611SBB.stp OTL36T3BLU1 1SCA128746R1001
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OTLK251611SBB.STP.stp (revision D) to place the original solid geometry in y
 
 ## Preview
 
-![ABB OTLK251611SBB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otlk251611sbb-5a150d6225/abb-eee2086ef0fdda0c3c5b?asset=1d60f756fe159fa47288f9c5260530a98786c342e7147c132f4555d9868beb6d&view=thumb&v=2a73d95c72c161fd)
+![ABB OTLK251611SBB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/4400a37f733725ba0ea1f7bc8804172eb2bdb1e5b956ca644df1815d77d66554.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otlk251611sbb-5a150d6225). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otlk251611sbb-5a150d6225)
 
 - OTLK251611SBB.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

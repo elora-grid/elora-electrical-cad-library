@@ -31,7 +31,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,23 +44,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A cable support carries and organises cables along a route. Trays, ladders, baskets and wiring ducts suit different cable sizes and locations.
 
-In a switchroom, a cable ladder can carry power cables above the switchgear while smaller wiring ducts organise wires inside the panels.
+Use NDX\_RLVC\_60-300\_MED\_214.step to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use NDX\_RLVC\_60-300\_MED\_214.step to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Niedax RLVC 60.300 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RLVC 60.300 — Niedax cable tray?
+
+1 inspected original for Niedax RLVC 60.300 — Niedax cable tray: NDX\_RLVC\_60-300\_MED\_214.step (STEP).
+
+### Where did these Niedax files come from?
+
+Niedax supplied the original files through https://products.niedax.de/niedax\_en/rlvc-60-300.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Niedax official source](https://products.niedax.de/niedax_en/rlvc-60-300.html)
 
 ## Choosing a file
 
-Start with RLVC 60.300. The files above belong to Niedax's RLVC 60.300 — Niedax cable tray resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is NDX\_RLVC\_60-300\_MED\_214.step.
+Use NDX\_RLVC\_60-300\_MED\_214.step to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Niedax RLVC 60.300 — Niedax cable tray: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/niedax-article-rlvc-60-300/native-be68cfda1b64fe539a15faf8-step?asset=be68cfda1b64fe539a15faf838ed0a243256e9ae68280297b557aa8e65506eaf&view=thumb&v=0a0203442e44c900)
+![Niedax RLVC 60.300 — Niedax cable tray: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0e9353b0785e1eceb620ebff87668aa5fde8d7862faad1dd5c6307ee3e663f99.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/niedax-article-rlvc-60-300). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/niedax-article-rlvc-60-300)
 
 - NDX\_RLVC\_60-300\_MED\_214.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

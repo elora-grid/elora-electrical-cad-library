@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use eaton-iec-contactors-mcad-3d-models-dil-m8-38-pi.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-iec-contactors-mcad-3d-models-dil-m8-38-pi.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-iec-contactors-mcad-3d-models-dil-m8-38-pi.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-iec-contactors-mcad-3d-models-dil-m8-38-pi.stp. Use eaton-iec-contactors-mcad-drawings-dil-m8-38-pi.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m8-38-pi.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 199671 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DILM32-11(220V50/60HZ)-PI — Contactor, 3 pole, 380 V 400 V 15 kW, 1 N/O, 1 NC, 220 V 50/60 Hz, AC operation, Push in terminals?
+
+2 inspected originals for Eaton DILM32-11(220V50/60HZ)-PI — Contactor, 3 pole, 380 V 400 V 15 kW, 1 N/O, 1 NC, 220 V 50/60 Hz, AC operation, Push in terminals: eaton-iec-contactors-mcad-3d-models-dil-m8-38-pi.stp (STEP); eaton-iec-contactors-mcad-drawings-dil-m8-38-pi.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/c7f94d2d-b125-445d-a8b3-ccdebfccbd91/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/c7f94d2d-b125-445d-a8b3-ccdebfccbd91/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 199671. The files above belong to Eaton's DILM32-11(220V50/60HZ)-PI — Contactor, 3 pole, 380 V 400 V 15 kW, 1 N/O, 1 NC, 220 V 50/60 Hz, AC operation, Push in terminals resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-iec-contactors-mcad-3d-models-dil-m8-38-pi.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-iec-contactors-mcad-3d-models-dil-m8-38-pi.stp. Use eaton-iec-contactors-mcad-drawings-dil-m8-38-pi.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m8-38-pi.dwg.
 
 ## Preview
 
-![Eaton DILM32-11(220V50/60HZ)-PI — Contactor, 3 pole, 380 V 400 V 15 kW, 1 N/O, 1 NC, 220 V 50/60 Hz, AC operation, Push in terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-199671/native-a52660532477a1eb86331a00-dwg?asset=a52660532477a1eb86331a007484cfe3e8f7fad8906b64371cfe7fd5693d1b4c)
+![Eaton DILM32-11(220V50/60HZ)-PI — Contactor, 3 pole, 380 V 400 V 15 kW, 1 N/O, 1 NC, 220 V 50/60 Hz, AC operation, Push in terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f5/f5eea4d47ebb4db0cc4a37c687ef418b241ca002927908388ee5c61438d43295.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199671). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-iec-contactors-mcad-3d-models-dil-m8-38-pi.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-iec-contactors-mcad-drawings-dil-m8-38-pi.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

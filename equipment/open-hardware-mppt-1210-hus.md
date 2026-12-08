@@ -26,29 +26,39 @@ Native project CAD can depend on symbols and footprints in the official reposito
 - Available previews: 1 drawing previews
 - Recorded revisions: a0c386ace7ce
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A solar charge controller controls power flowing from solar panels into a battery. Maximum power point tracking, or MPPT, adjusts the operating point to collect available solar power.
 
-In a microgrid, an MPPT controller charges a DC battery from a solar array as sunlight changes during the day.
+Use dcdc.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use dcdc.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing. Use mcu.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing. Use mppt-1210-hus.kicad\_pcb (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing. Use mppt-1210-hus.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing. Use power\_supply.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Libre Solar MPPT 1210 HUS solar controller hardware and the exact source filename shown above.
+- The source was checked on 2026-10-14; recorded file revisions: dcdc.sch — a0c386ace7ce; mcu.sch — a0c386ace7ce; mppt-1210-hus.kicad\_pcb — a0c386ace7ce; mppt-1210-hus.sch — a0c386ace7ce; power\_supply.sch — a0c386ace7ce. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for MPPT 1210 HUS solar controller hardware?
+
+5 inspected originals for Libre Solar MPPT 1210 HUS solar controller hardware: dcdc.sch (SCH); mcu.sch (SCH); mppt-1210-hus.kicad\_pcb (KICAD\_PCB); mppt-1210-hus.sch (SCH); power\_supply.sch (SCH).
+
+### Where did these Libre Solar files come from?
+
+Libre Solar supplied the original files through https://github.com/LibreSolar/mppt-1210-hus. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Libre Solar official source](https://github.com/LibreSolar/mppt-1210-hus)
 
 ## Choosing a file
 
-This is Libre Solar's MPPT 1210 HUS solar controller hardware collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: SCH, KICAD\_PCB. The individual filenames above distinguish the supplied variants.
+Use dcdc.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing. Use mcu.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing. Use mppt-1210-hus.kicad\_pcb (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing. Use mppt-1210-hus.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing. Use power\_supply.sch (revision a0c386ace7ce) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Libre Solar MPPT 1210 HUS solar controller hardware: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/open-hardware-mppt-1210-hus/open-hardware-mppt-1210-hus-ea0ad8785c71?asset=1804304f68d5fe7f57b351e57465771fccc4fdb30b734f8b321d2b65753e1dd3)
+![Libre Solar MPPT 1210 HUS solar controller hardware: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2a/2a7652785935694847f6d532861155f7dec731113641171a97e8e06eede03839.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/open-hardware-mppt-1210-hus). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -70,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 - mppt-1210-hus.kicad\_pcb: public (public\_original); delivered format ZIP, contained formats KICAD\_PCB.
 - mppt-1210-hus.sch: public (public\_original); delivered format ZIP, contained formats SCH.
 - power\_supply.sch: public (public\_original); delivered format ZIP, contained formats SCH.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

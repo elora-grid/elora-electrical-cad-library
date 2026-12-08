@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1964310150\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1964310150\_back.DXF, 1964310150\_bottom.DXF, 1964310150\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1964310150\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1964310150\_back.DXF, 1964310150\_bottom.DXF, 1964310150\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black before placing it. 1964310150\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1964310150\_back.DWG, 1964310150\_bottom.DWG, 1964310150\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black before placing it. Use 1964310300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1964310300.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1964310150 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black?
+
+3 inspected originals for Weidmüller SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black: 1964310150\_DXF.zip (ZIP); 1964310150\_DWG.zip (ZIP); 1964310300.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sail-zw-3-1-5u/p/1964310150/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sail-zw-3-1-5u/p/1964310150/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1964310150. The files above belong to Weidmüller's SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1964310150\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1964310150\_back.DXF, 1964310150\_bottom.DXF, 1964310150\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black before placing it. 1964310150\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1964310150\_back.DWG, 1964310150\_bottom.DWG, 1964310150\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black before placing it. Use 1964310300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1964310300.stp.
 
 ## Preview
 
-![Weidmüller SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1964310150/native-007f7f107848f1c661cc5d88-zip?asset=7a2f8fe6f8cfade66124c6332f5453a7b13596754072c287b69eab8d74f4797c)
+![Weidmüller SAIL-ZW-3-1.5U — Sensor-actuator adaptor cable (assembled) / Sensor-actuator adaptor cable (assembled), One end without connector, M12, 3, 1.5 m, Twin cabling, pin, straight, black: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f8/f826243e25672583b82bea1351b02db8ae179e8a4abb2ff9cce9b20ecb0dc0ac.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1964310150). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1964310150\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1964310150\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1964310300.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

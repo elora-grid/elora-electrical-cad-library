@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104567 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104567&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104567&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the User drawing -UFLO G4 (2104356) BOARD WIRING W/RS-232, 485 AND 422 FOR COMM1 reference
+## What the equipment does
 
-ABB User drawing -UFLO G4 (2104356) BOARD WIRING W/RS-232, 485 AND 422 FOR COMM1: electrical connection diagram for instrument and control-system connections. Use this sheet for circuit connections rather than a physical GA footprint.
+A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-Use UD/2104567.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104567.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104567.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104567.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing -UFLO G4 (2104356) BOARD WIRING W/RS-232, 485 AND 422 FOR COMM1 reference for?
+- Match ABB User drawing -UFLO G4 (2104356) BOARD WIRING W/RS-232, 485 AND 422 FOR COMM1 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104567.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for instrument and control-system connections. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for User drawing -UFLO G4 (2104356) BOARD WIRING W/RS-232, 485 AND 422 FOR COMM1?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing -UFLO G4 (2104356) BOARD WIRING W/RS-232, 485 AND 422 FOR COMM1: UD/2104567.pdf (PDF).
 
-ABB reference UD/2104567. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104567&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104567&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104567&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2104567.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104567.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing -UFLO G4 (2104356) BOARD WIRING W/RS-232, 485 AND 422 FOR COMM1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-uflo-g4-2104356-board-wiring-w-rs-232-485-and-422-for-comm1-048363dae2/3b59fb4fbd2a5d99abc8?asset=74c05f99b6e6202c67e31217afeee02f84b2ee755850d344f3402cf51f65d52b)
+![ABB User drawing -UFLO G4 (2104356) BOARD WIRING W/RS-232, 485 AND 422 FOR COMM1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3b709dfc69b42180470365aa0fa8a8b0ca1708108c5853b6a346184b0fb16ba2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-uflo-g4-2104356-board-wiring-w-rs-232-485-and-422-for-comm1-048363dae2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-uflo-g4-2104356-board-wiring-w-rs-232-485-and-422-for-comm1-048363dae2)
 
 - UD/2104567.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Manufacturer reference eq48-2d-cad-drawing.dwg; eq48-2d-pdf.pdf; eq48-3d-step-fi
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,30 +40,33 @@ Manufacturer reference eq48-2d-cad-drawing.dwg; eq48-2d-pdf.pdf; eq48-3d-step-fi
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 - Model envelope: eq48-3d-step-file.stp: 53 × 61.4 × 48 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/u0hnuz0n/eq48-3d-step-file.stp?rnd=134115524434370000&v=9))
 
-## Using the EQ reference
+## What the equipment does
 
-DEIF EQ: control-equipment reference for control-panel arrangement. Manufacturer reference eq48-2d-cad-drawing.dwg; eq48-2d-pdf.pdf; eq48-3d-step-file.stp.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use eq48-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use eq48-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout.
 
-Use eq48-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use eq48-2d-pdf.pdf to read the original manufacturer sheet and its annotations. Use eq48-3d-step-file.stp for the supplied solid assembly in your 3D layout. eq48-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+Use eq48-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. Use eq48-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use eq48-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use eq48-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
-- eq48-3d-step-file.stp has approximate model bounds of 53 × 61.4 × 48 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the EQ reference for?
+- Match DEIF EQ and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for EQ?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF EQ: eq48-2d-cad-drawing.dwg (DWG); eq48-2d-pdf.pdf (PDF); eq48-3d-step-file.stp (STEP); eq48-3d-pdf.pdf (PDF).
 
-DEIF reference eq48-2d-cad-drawing.dwg; eq48-2d-pdf.pdf; eq48-3d-step-file.stp. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/eq/)
+DEIF supplied the original files through https://www.deif.com/documentation/eq/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/eq/)
 
 ## Choosing a file
 
-Use eq48-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use eq48-2d-pdf.pdf to read the original manufacturer sheet and its annotations. Use eq48-3d-step-file.stp for the supplied solid assembly in your 3D layout. eq48-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+Use eq48-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. Use eq48-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use eq48-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use eq48-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 - eq48-2d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - eq48-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - eq48-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

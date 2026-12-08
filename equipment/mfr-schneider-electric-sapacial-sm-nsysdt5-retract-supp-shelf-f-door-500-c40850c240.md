@@ -31,7 +31,7 @@ Use the manufacturer configuration named Sapacial SM - NSYSDT5 - Retract. supp. 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSDT5\_2D-front.dxf (revision 1.0) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric Sapacial SM - NSYSDT5 - Retract. supp. shelf f. door 500: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-sapacial-sm-nsysdt5-retract-supp-shelf-f-door-500-c40850c240/se-de05cb8b4e9b937cf683?asset=627fdaeab946e1d4d3ddb1e35dfc8b85736aa0af588d0ecab234f7c68c021697&view=thumb&v=f2e5706a11320555)
+![Schneider Electric Sapacial SM - NSYSDT5 - Retract. supp. shelf f. door 500: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b8/b841be6d9061b7d1db593ac8079059ad94761ffcef0a8e1cd7ad7e226a94c973.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-sapacial-sm-nsysdt5-retract-supp-shelf-f-door-500-c40850c240). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSDT5\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSDT5\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_LPXAU115.dwg to insert the supplied editable drawing into your layout. T
 
 ## Preview
 
-![LOVATO Electric LPXAU115 — Plastic disk for mushroom-head buttons, EMERGENCY-STOP, O60mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-5e6a52df34ecaba38417337d/native-8a58ae1ed721e735f10946cc-dxf?asset=8a58ae1ed721e735f10946cc52a1f9bcf1cf045913131bfb11479da13afb459d)
+![LOVATO Electric LPXAU115 — Plastic disk for mushroom-head buttons, EMERGENCY-STOP, O60mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/53/53be0882d2ebc1fe192e64722c50ee28d81d3e0610d558d80a7f7243e0d68780.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5e6a52df34ecaba38417337d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_LPXAU115.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_LPXAU115.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_APST\_061.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

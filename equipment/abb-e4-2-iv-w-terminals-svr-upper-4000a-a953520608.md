@@ -31,7 +31,7 @@ This reference covers the connection or accessory named in “E4.2 IV W TERMINAL
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,36 +39,37 @@ This reference covers the connection or accessory named in “E4.2 IV W TERMINAL
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0464&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0464.stp: 458 × 78.4 × 124 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0464&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E4.2 IV W TERMINALS SVR UPPER 4000A reference
+## What the equipment does
 
-ABB E4.2 IV W TERMINALS SVR UPPER 4000A: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0464.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0464.stp revision A for the supplied solid assembly in your 3D layout. Match the E4.2 IV W TERMINALS SVR UPPER 4000A configuration named by ABB.
+Use 1SDH001252R0464.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0464.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0464.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0464.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E4.2 IV W TERMINALS SVR UPPER 4000A”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E4.2 IV W TERMINALS SVR UPPER 4000A”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0464.stp has approximate model bounds of 458 × 78.4 × 124 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E4.2 IV W TERMINALS SVR UPPER 4000A reference for?
+- Match ABB E4.2 IV W TERMINALS SVR UPPER 4000A and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0464.stp — A; 1SDH001252R0464.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E4.2 IV W TERMINALS SVR UPPER 4000A”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E4.2 IV W TERMINALS SVR UPPER 4000A?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E4.2 IV W TERMINALS SVR UPPER 4000A: 1SDH001252R0464.stp (STEP); 1SDH001252R0464.dxf (DXF).
 
-ABB reference 1SDH001252R0464. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0464&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0464&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0464&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0464.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0464.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0464.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E4.2 IV W TERMINALS SVR UPPER 4000A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e4-2-iv-w-terminals-svr-upper-4000a-a953520608/4948dbb3ffed37bbf6bb?asset=4948dbb3ffed37bbf6bb370165d9372d0f47b60afb8aef9daeadbac6b38f10bb&view=thumb&v=eb1bf059884b1a08)
+![ABB E4.2 IV W TERMINALS SVR UPPER 4000A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/69/6929bf2ea8283a8939601f7694bed5a1bbd881d5f2ec31d228e7c073474d6df9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-iv-w-terminals-svr-upper-4000a-a953520608). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0464.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0464.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

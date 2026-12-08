@@ -30,7 +30,7 @@ Use the manufacturer configuration named 270A7255P1-PUMP PANEL (CR340, 341), STD
 - Available previews: 2 drawing previews
 - Recorded revisions: A, B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 1SQC912037D0201.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB 270A7255P1-PUMP PANEL (CR340, 341), STD WIDTH, NEMA SIZE 5, FUSIBLE/BREAKER: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846/abb-a5664e31bb9d3a308b17?asset=95c9193506399d817d46ba6d0113ff395cc8d67872b6a96274113a4ca22f0439)
+![ABB 270A7255P1-PUMP PANEL (CR340, 341), STD WIDTH, NEMA SIZE 5, FUSIBLE/BREAKER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/25/2576f7067c71a2f4adc16c283d8f8664da23f6a0a9256d4e6906de84ec737761.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-270a7255p1-pump-panel-cr340-341-std-width-nema-size-5-fusible-breaker-c0bbd4a846). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SQC912037D0201.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SQC912037D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

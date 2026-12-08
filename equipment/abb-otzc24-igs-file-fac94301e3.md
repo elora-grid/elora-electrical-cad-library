@@ -31,41 +31,44 @@ The supplied configuration is “OTZC24”. Keep those frame, mounting and acces
 - Available previews: 1 interactive model variants
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OTZC24 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the OTZC24 reference
+## What the equipment does
 
-ABB OTZC24: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTZC24.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OTZC24.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTZC24.igs (revision E) to place the original solid geometry in your 3D assembly.
 
-OTZC24.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTZC24.igs (revision E) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTZC24”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTZC24 reference for?
+- Match ABB 1SCA022767R7210 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTZC24.igs — E. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTZC24”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTZC24?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTZC24: OTZC24.igs (IGS).
 
-ABB reference OTZC24. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTZC24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTZC24&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-OTZC24.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTZC24.igs (revision E) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTZC24: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otzc24-igs-file-fac94301e3/1984124c6ecee56d06de?asset=1984124c6ecee56d06dedfae96246c11479bf229c58346b77dde1cd66059627c&view=thumb&v=fd90cdeef2ab1e8f)
+![ABB OTZC24: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c7/c7ac87edb542e760fd2ca365bbff771d03129a42e5db5eabf1b58937cda03448.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otzc24-igs-file-fac94301e3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otzc24-igs-file-fac94301e3)
 
 - OTZC24.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

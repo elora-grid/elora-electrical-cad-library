@@ -27,29 +27,39 @@ The manufacturer index maps drawing group PSH\_120xx to PSH-12024, PSH-12048. Vo
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+Use PSH\_120xx.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use PSH\_120xx.stp to place the original solid geometry in your 3D assembly. Use PSH\_120xx\_D.dwg to insert the supplied editable drawing into your layout. Use PSH\_120xx\_D.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Altech PSH-12024, PSH-12048 and the exact source filename shown above.
+- The source was checked on 2026-10-29. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PSH-120xx industrial power supply CAD?
+
+3 inspected originals for Altech PSH-120xx industrial power supply CAD: PSH\_120xx.stp (STEP); PSH\_120xx\_D.dwg (DWG); PSH\_120xx\_D.dxf (DXF).
+
+### Where did these Altech files come from?
+
+Altech Corporation supplied the original files through https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Altech official source](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
 
 ## Choosing a file
 
-Start with PSH-12024, PSH-12048. The files above belong to Altech's PSH-120xx industrial power supply CAD resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG, DXF. The individual filenames above distinguish the supplied variants.
+Use PSH\_120xx.stp to place the original solid geometry in your 3D assembly. Use PSH\_120xx\_D.dwg to insert the supplied editable drawing into your layout. Use PSH\_120xx\_D.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Altech PSH-120xx industrial power supply CAD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/altech-psh-120xx/altech-psh-120xx-step?asset=0e0f8d72762ed4b79522695566eb4cc1b5f3651c882a2fa6ecd8b269181b24b5&view=thumb&v=c76e6a1bb8ae4cd9)
+![Altech PSH-120xx industrial power supply CAD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7e/7ed076a426ad7226581e4fef4fc48f7b0e9244840f41a02a6f95dba37e1c33f9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/altech-psh-120xx). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 - PSH\_120xx.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - PSH\_120xx\_D.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - PSH\_120xx\_D.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

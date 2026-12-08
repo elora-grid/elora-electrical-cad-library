@@ -38,7 +38,7 @@ Use the 900 HTP column on PDF page 10. The download is the complete catalogue, n
 - Available previews: 1 catalogue page previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -56,36 +56,33 @@ Use the 900 HTP column on PDF page 10. The download is the complete catalogue, n
 
 A station-post insulator supports an energised conductor while separating it electrically from its grounded support. Its end fittings, height and mechanical strength determine how it can be mounted.
 
-When positioning 900 HTP on a substation support, use PDF page 10 to compare its mounting interfaces with the structure and conductor connection. The listed Height (in) is 80.
+Use PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 10.
 
-Download PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf and open PDF page 10. Find the 900 HTP column; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 10.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- For 900 HTP, the source records Height (in): 80. Match that value to the conductor-support arrangement.
-- Compare the 900 HTP column on PDF page 10 with the exact fixing or stud arrangement shown in the catalogue; use the dimensions for this exact reference.
-- The source also lists Top BCD (in): 5. Check the project requirement against the manufacturer’s specified units and conditions.
-- BCD or PCD is the diameter of the circle through the fixing-hole centres. Compare both top and bottom fixing patterns with the supporting structure and conductor fitting.
-- Leakage distance follows the insulating surface. It is different from the overall height; use the height value for the physical layout.
+- Match PPC Insulators 900 HTP and the exact source filename shown above.
+- The source was checked on 2026-11-03. Use Documentation & sources to check for a newer issue.
 
-### Where is the 900 HTP information in this download?
+### Which original files are supplied for 900 HTP ANSI porcelain station-post insulator?
 
-Open PDF page 10 of PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf and find the 900 HTP column. The page preview preserves the manufacturer table; the download contains the complete catalogue.
+1 inspected original for PPC Insulators 900 HTP ANSI porcelain station-post insulator: PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf (PDF).
 
-### Is an editable CAD model included for 900 HTP?
+### Where did these PPC Insulators files come from?
 
-This entry provides the manufacturer PDF reference and its model-specific values. A DWG, DXF or STEP model is not attached; request the exact model and preferred format here.
+PPC Insulators supplied the original files through https://ppcinsulators.com/download-area/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [PPC Insulators official source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_ANSI_Solid-Core_US-Letter-updated-LQ.pdf#page=10)
 
 ## Choosing a file
 
-Download PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf and open PDF page 10. Find the 900 HTP column; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 10.
 
 ## Preview
 
-![PPC Insulators 900 HTP ANSI porcelain station-post insulator: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/ppc-insulators-900-htp/catalogue?asset=e30f9a4a2cfac87ccb96708a22b805dd8828b867bd5328d698597b686cd7c16a)
+![PPC Insulators 900 HTP ANSI porcelain station-post insulator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8f/8f7dca4a86a50d0fb8163f7b06603c9805af87519ffdcc179066ef2bf19bad02.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/ppc-insulators-900-htp). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -103,7 +100,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/ppc-insulators-900-htp)
 
 - PPC\_ANSI\_Solid-Core\_US-Letter-updated-LQ.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

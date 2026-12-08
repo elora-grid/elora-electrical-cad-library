@@ -33,7 +33,7 @@ Manufacturer reference csq-3-rsq-3-2d-cad-drawing.dwg; csq-3-rsq-3-2d-pdf.pdf; c
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,31 +43,33 @@ Manufacturer reference csq-3-rsq-3-2d-cad-drawing.dwg; csq-3-rsq-3-2d-pdf.pdf; c
 - Model envelope: csq-3-rsq-3-3d-step-file.stp: 96 × 96 × 82.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/uffafpeh/csq-3-rsq-3-3d-step-file.stp?rnd=133626783584470000&v=9))
 - Manufacturer reference: csq-3-rsq-3-2d-cad-drawing.dwg; csq-3-rsq-3-2d-pdf.pdf; csq-3-rsq-3-3d-step-file.stp; csq-3-rsq-3-3d-pdf.pdf ([source](https://www.deif.com/documentation/rsq-3/))
 
-## Using the CSQ-3 reference
+## What the equipment does
 
-DEIF CSQ-3: control-equipment reference for control-panel arrangement. Manufacturer reference csq-3-rsq-3-2d-cad-drawing.dwg; csq-3-rsq-3-2d-pdf.pdf; csq-3-rsq-3-3d-step-file.stp.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use csq-3-rsq-3-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use csq-3-rsq-3-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout.
 
-Use csq-3-rsq-3-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use csq-3-rsq-3-2d-pdf.pdf to read the original manufacturer sheet and its annotations. Use csq-3-rsq-3-3d-step-file.stp for the supplied solid assembly in your 3D layout. csq-3-rsq-3-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use csq-3-rsq-3-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the RSQ-3 configuration named by DEIF.
+Use csq-3-rsq-3-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. Use csq-3-rsq-3-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use csq-3-rsq-3-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use csq-3-rsq-3-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
-- csq-3-rsq-3-3d-step-file.stp has approximate model bounds of 96 × 96 × 82.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the CSQ-3 reference for?
+- Match DEIF CSQ-3 and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for CSQ-3?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF CSQ-3: csq-3-rsq-3-2d-cad-drawing.dwg (DWG); csq-3-rsq-3-2d-pdf.pdf (PDF); csq-3-rsq-3-3d-step-file.stp (STEP); csq-3-rsq-3-3d-pdf.pdf (PDF).
 
-DEIF reference csq-3-rsq-3-2d-cad-drawing.dwg; csq-3-rsq-3-2d-pdf.pdf; csq-3-rsq-3-3d-step-file.stp. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/csq-3/)
+DEIF supplied the original files through https://www.deif.com/documentation/csq-3/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/csq-3/)
 
 ## Choosing a file
 
-Use csq-3-rsq-3-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use csq-3-rsq-3-2d-pdf.pdf to read the original manufacturer sheet and its annotations. Use csq-3-rsq-3-3d-step-file.stp for the supplied solid assembly in your 3D layout. csq-3-rsq-3-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use csq-3-rsq-3-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the RSQ-3 configuration named by DEIF.
+Use csq-3-rsq-3-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. Use csq-3-rsq-3-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use csq-3-rsq-3-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use csq-3-rsq-3-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - csq-3-rsq-3-2d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - csq-3-rsq-3-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - csq-3-rsq-3-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

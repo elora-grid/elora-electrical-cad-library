@@ -31,7 +31,7 @@ Use the manufacturer configuration named Mounting plate - 450x600 mm - 9M.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYMP9M6\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Mounting plate - 450x600 mm - 9M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592/se-26c7e7b1b9c196a48acb?asset=e5b8c073a64e3866b28efd62412511ca2dff42656a86d0c4028850da5f339bda&view=thumb&v=29754c14d52fd5f5)
+![Schneider Electric Mounting plate - 450x600 mm - 9M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0c046958314c29398a1817a5a91ce15e41d704847a7e050c0a25c670b8c7d591.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-mounting-plate-450x600-mm-9m-33e8dd7592). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYMP9M6\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYMP9M6\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

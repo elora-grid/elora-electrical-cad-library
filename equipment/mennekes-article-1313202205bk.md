@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+AMTRON 4You 300 STEP CAD is the original MENNEKES archive. Open amtron\_4you\_300.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+AMTRON 4You 300 STEP CAD is the original MENNEKES archive. Open amtron\_4you\_300.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 1313202205BK and the exact source filename shown above.
+- Connection: Single-phase or three-phase
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 1313202205BK — AMTRON® 4You 310 22 C2?
+
+1 inspected original for MENNEKES 1313202205BK — AMTRON® 4You 310 22 C2: AMTRON 4You 300 STEP CAD (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.ch/emobility/produkt-details/1313202205BK/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.ch/emobility/produkt-details/1313202205BK/)
 
 ## Choosing a file
 
-Start with 1313202205BK. The files above belong to MENNEKES's 1313202205BK — AMTRON® 4You 310 22 C2 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is AMTRON 4You 300 STEP CAD.
+AMTRON 4You 300 STEP CAD is the original MENNEKES archive. Open amtron\_4you\_300.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MENNEKES 1313202205BK — AMTRON® 4You 310 22 C2: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-1313202205bk/native-de80d5c0712a2b7681293404-zip?asset=a875f2335084c786118944774647eca08549d618ad8b2696e478aa0dff92e0e4&view=thumb&v=675ac6ce07d60e59)
+![MENNEKES 1313202205BK — AMTRON® 4You 310 22 C2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/34/346a886a64a12d9e5a34bfd41e3a20eeb07983b6dc509668b7c258ff7d45f2ad.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-1313202205bk). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-1313202205bk)
 
 - AMTRON 4You 300 STEP CAD: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

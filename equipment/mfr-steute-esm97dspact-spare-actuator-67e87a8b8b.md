@@ -31,7 +31,7 @@ Use the manufacturer configuration named ESM97DSPACT Spare Actuator.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-ESM97DSPACT-Spare-Actuator-STEP-3D-CAD-Block.zip is the original NHP Elec
 
 ## Preview
 
-![Steute ESM97DSPACT Spare Actuator: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-esm97dspact-spare-actuator-67e87a8b8b/nhp-185984?asset=fd6d426ba31ec1b35bb61287e8f399db02fb36382657163378d2710d1ed2b067&view=thumb&v=0fc14f167509ec6c)
+![Steute ESM97DSPACT Spare Actuator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c3/c3bd53dacae31d2bc3dc7f33d07d54ea36e572674e5fe17984cdf70644b7ec06.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-esm97dspact-spare-actuator-67e87a8b8b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-esm97dspact-spare-actuator-67e87a8b8b)
 
 - Steute-ESM97DSPACT-Spare-Actuator-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

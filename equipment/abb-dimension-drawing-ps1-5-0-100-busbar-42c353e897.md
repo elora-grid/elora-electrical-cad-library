@@ -30,40 +30,44 @@ Manufacturer reference 1SAM200453F0003 identifies this busbar-system reference.
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SAM200453F0003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200453F0003&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200453F0003&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the Dimension Drawing - PS1-5-0-100 Busbar reference
+## What the equipment does
 
-ABB Dimension Drawing - PS1-5-0-100 Busbar: busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 1SAM200453F0003.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Use 1SAM200453F0003.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SAM200453F0003.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SAM200453F0003.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SAM200453F0003.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension Drawing - PS1-5-0-100 Busbar reference for?
+- Match ABB Dimension Drawing - PS1-5-0-100 Busbar and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SAM200453F0003.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for Dimension Drawing - PS1-5-0-100 Busbar?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimension Drawing - PS1-5-0-100 Busbar: 1SAM200453F0003.pdf (PDF).
 
-ABB reference 1SAM200453F0003. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200453F0003&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SAM200453F0003&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAM200453F0003&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SAM200453F0003.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SAM200453F0003.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension Drawing - PS1-5-0-100 Busbar: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-ps1-5-0-100-busbar-42c353e897/b712544bcbeb9b2d7b83?asset=9543381e046c7837edfcdb10332d8028ad4f4369e59b2616c4e3317d6316c420)
+![ABB Dimension Drawing - PS1-5-0-100 Busbar: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d3/d31431350650bc04112171b22b7a0160ad16e26b59ee063784f8519cde006da1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-ps1-5-0-100-busbar-42c353e897). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimension-drawing-ps1-5-0-100-busbar-42c353e897)
 
 - 1SAM200453F0003.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

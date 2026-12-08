@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use eaton-non-selective-universal-mcb-3d-models-faz-na-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-non-selective-universal-mcb-3d-models-faz-na-3p.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-non-selective-universal-mcb-3d-models-faz-na-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-non-selective-universal-mcb-3d-models-faz-na-3p.stp. Use eaton-non-selective-universal-mcb-drawings-faz-na-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-non-selective-universal-mcb-drawings-faz-na-3p.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 132771 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for FAZ-B2/3-RT — Miniature circuit breaker (MCB), 2 A, 3p, characteristic: B?
+
+2 inspected originals for Eaton FAZ-B2/3-RT — Miniature circuit breaker (MCB), 2 A, 3p, characteristic: B: eaton-non-selective-universal-mcb-3d-models-faz-na-3p.stp (STEP); eaton-non-selective-universal-mcb-drawings-faz-na-3p.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/6a1b9504-69d4-4c90-9984-892fc90d2b2f/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 132771. The files above belong to Eaton's FAZ-B2/3-RT — Miniature circuit breaker (MCB), 2 A, 3p, characteristic: B resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-non-selective-universal-mcb-3d-models-faz-na-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-non-selective-universal-mcb-3d-models-faz-na-3p.stp. Use eaton-non-selective-universal-mcb-drawings-faz-na-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-non-selective-universal-mcb-drawings-faz-na-3p.dwg.
 
 ## Preview
 
-![Eaton FAZ-B2/3-RT — Miniature circuit breaker (MCB), 2 A, 3p, characteristic: B: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-132771/native-48418f7d8885a474af5c9d82-dwg?asset=48418f7d8885a474af5c9d829ecbe371151701c3505e88a85184e6c94ea8aa26)
+![Eaton FAZ-B2/3-RT — Miniature circuit breaker (MCB), 2 A, 3p, characteristic: B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/62ccccfb86224bafa2d9ddaf87804654e8a5f7c0351a476f0fd6f66451b182c7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132771). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-non-selective-universal-mcb-3d-models-faz-na-3p.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-non-selective-universal-mcb-drawings-faz-na-3p.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -26,42 +26,35 @@ The verified native member is Operator Interface/Cmore Micro Graphic/EA3-S3ML.dw
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An operator screen lets a person see equipment status, measurements and alarms, and use the controls provided by the system.
 
-For compact operator-panel coordination, place the EA3-S3ML outline alongside the actual enclosure and adjacent hardware. Coordinate the front-panel footprint with the rear connector approach and any accessory clearance shown by the drawing. Review that physical arrangement against the project connection drawing before construction issue.
+cmore\_micro.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Micro Graphic/EA3-S3ML.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Operator Interface/Cmore Micro Graphic/EA3-S3ML.dwg. Its identity was checked against the acquired manufacturer archive. Coordinate the front-panel footprint with the rear connector approach and any accessory clearance shown by the drawing. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+cmore\_micro.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Micro Graphic/EA3-S3ML.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for EA3-S3ML or an explicitly documented associated drawing identity.
-- Coordinate the front-panel footprint with the rear connector approach and any accessory clearance shown by the drawing.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Review the front-panel opening together with the rear housing, retainers and connector cable bend space.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect EA3-S3ML C-more Micro operator-panel hardware CAD drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the EA3-S3ML reference verify?
+### Which original files are supplied for EA3-S3ML C-more Micro operator-panel hardware CAD drawing?
 
-It verifies the acquired native drawing identity and its place in the official C-more Micro operator-panel hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect EA3-S3ML C-more Micro operator-panel hardware CAD drawing: cmore\_micro.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Operator Interface/Cmore Micro Graphic/EA3-S3ML.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Operator Interface/Cmore Micro Graphic/EA3-S3ML.dwg. Its identity was checked against the acquired manufacturer archive. Coordinate the front-panel footprint with the rear connector approach and any accessory clearance shown by the drawing. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+cmore\_micro.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Micro Graphic/EA3-S3ML.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -78,22 +71,12 @@ The verified native member is Operator Interface/Cmore Micro Graphic/EA3-S3ML.dw
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Operator Interface/Cmore Micro Graphic/EA3-S3ML.dwg
-
-- Format: DWG
-- Original bytes: 211015
-- Original SHA-256: a07002bb0c5312c29b3d83d40df6aa7cefa9cbae46fb0ad0a9a7677cd5710aa9
-- Containing archive SHA-256: 188e2ffbfe4636d266408b36fe3594903c6aca9d549185122aa4a6932b46c7ee
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/cmore_micro.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-ea3-s3ml-9c95c0383da8)
 
 - cmore\_micro.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

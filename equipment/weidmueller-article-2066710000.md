@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+2066710000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2066710000\_back.DWG, 2066710000\_bottom.DWG, 2066710000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2066710000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2066710000\_back.DWG, 2066710000\_bottom.DWG, 2066710000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone before placing it. Use 2066710000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2066710000.stp. 2066710000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2066710000\_back.DXF, 2066710000\_bottom.DXF, 2066710000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2066710000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone?
+
+3 inspected originals for Weidmüller VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone: 2066710000\_DWG.zip (ZIP); 2066710000.stp (STEP); 2066710000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vp-m12-ex-si-7j/p/2066710000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vp-m12-ex-si-7j/p/2066710000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2066710000. The files above belong to Weidmüller's VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2066710000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2066710000\_back.DWG, 2066710000\_bottom.DWG, 2066710000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone before placing it. Use 2066710000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2066710000.stp. 2066710000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2066710000\_back.DXF, 2066710000\_bottom.DXF, 2066710000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone before placing it.
 
 ## Preview
 
-![Weidmüller VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2066710000/native-f8b9d5a0beea90f045038602-zip?asset=7e8632472e16994660c609717973f29f166a7e1ee142b65fc2c4fdb310142c15)
+![Weidmüller VP M12 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 12, 10 mm, Polyamide 6, Silicone: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/92/928aed61bbe83907ba6f09978007dd090779e2f9f58c3b889764ac3a6b8ffd40.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2066710000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2066710000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2066710000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2066710000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

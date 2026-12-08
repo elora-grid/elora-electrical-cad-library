@@ -30,7 +30,7 @@ Use the manufacturer configuration named NHP MD6M MCB.
 - Available previews: 3 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ NHP-MD6M-MCB-2D-CAD-Block.zip is the original NHP Electrical Engineering Product
 
 ## Preview
 
-![NHP MOD6+ MD6M MCB: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nhp-mod6-nhp-md6m-mcb-693f295093/nhp-157732?asset=a468e58320ee94888a11665fb0c4b361dbb5efd92fea9950261b12f5c8f0e9ff)
+![NHP MOD6+ MD6M MCB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6d/6dc3145ce6a0d1b088be0818c660c56588fded58ab1f2f59f36b0805dbf5c5bb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-mod6-nhp-md6m-mcb-693f295093). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nhp-mod6-nhp-md6m-mcb-693f295093)
 
 - NHP-MD6M-MCB-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

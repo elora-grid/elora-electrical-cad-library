@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use MX9SB218S\_2D-front.dxf to insert the supplied editable drawing into your la
 
 ## Preview
 
-![Schneider Electric MAX9 Switchboard 2 row 36 Mod Surface: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-max9-switchboard-2-row-36-mod-surface-2edfff034d/native-3aa9f7a04aa005616c3e008f-dxf?asset=3aa9f7a04aa005616c3e008f1b7b0b38dbbf3c5ce0d7110353aad00ef757b882)
+![Schneider Electric MAX9 Switchboard 2 row 36 Mod Surface: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3d/3d921d766273ce9a5818e32c34eab31fad9d5a3af2392494ba5db266d2a4ef4a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-max9-switchboard-2-row-36-mod-surface-2edfff034d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MX9SB218S\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MX9SB218S\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

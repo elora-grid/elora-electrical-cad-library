@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1906631000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1906631000\_back.DWG, 1906631000\_bottom.DWG, 1906631000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1906631000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1906631000\_back.DWG, 1906631000\_bottom.DWG, 1906631000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled before placing it. Use 1906630150.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1906630150.stp. 1906631000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1906631000\_back.DXF, 1906631000\_bottom.DXF, 1906631000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1906631000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled?
+
+3 inspected originals for Weidmüller SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled: 1906631000\_DWG.zip (ZIP); 1906630150.stp (STEP); 1906631000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sail-m8bw-4s10u/p/1906631000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sail-m8bw-4s10u/p/1906631000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1906631000. The files above belong to Weidmüller's SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1906631000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1906631000\_back.DWG, 1906631000\_bottom.DWG, 1906631000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled before placing it. Use 1906630150.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1906630150.stp. 1906631000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1906631000\_back.DXF, 1906631000\_bottom.DXF, 1906631000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled before placing it.
 
 ## Preview
 
-![Weidmüller SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1906631000/native-58943d1180ac357c52f3c649-zip?asset=bf2723a95232db15f4a60cd230ba337e8722f8aa6086b36424422cfffb1389bb)
+![Weidmüller SAIL-M8BW-4S10U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 4, Cable length: 10 m, Socket, angled: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1a/1a61b8e3bc46c6c175804b023984b0c342cd105c94773021db9288b474f5cd73.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1906631000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1906631000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1906630150.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1906631000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

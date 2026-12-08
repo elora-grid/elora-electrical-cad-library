@@ -34,7 +34,7 @@ The supplied configuration is “42LY-000-037\_25.81”. Keep those frame, mount
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -57,38 +57,37 @@ The supplied configuration is “42LY-000-037\_25.81”. Keep those frame, mount
 - Manufacturer reference: 42LY-000-037\_27.81; 42LY-000-037 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-037_27.81&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-037_27.81&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=B))
 
-## Using the 42LY-000-037\_25.81 reference
+## What the equipment does
 
-ABB 42LY-000-037\_25.81: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 42LY-000-037\_25.81; 42LY-000-037.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 42LY\_000\_037\_25.81.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 42LY\_000\_037\_25.81.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 42LY\_000\_037\_25.81.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 42LY-000-037.pdf revision B to read the original manufacturer sheet and its annotations. Use 42LY\_000\_037\_25.81.step revision B for the supplied solid assembly in your 3D layout. Use 42LY\_000\_037\_27.81.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 42LY\_000\_037\_27.81.step revision B for the supplied solid assembly in your 3D layout. Match the 42LY-000-037\_27.81.DXF: 2D AutoCAD DXF \>=2000 configuration named by ABB. 42LY\_000\_037\_25.81.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 42LY\_000\_037\_25.81.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 42LY\_000\_037\_27.81.sat is the manufacturer’s ACIS SAT solid file for “42LY-000-037\_27.81”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 42LY\_000\_037\_27.81.step revision B for the supplied solid assembly in your 3D layout. Match the 42LY-000-037\_27.81.sat: 3D ACIS configuration named by ABB. 42LY\_000\_037\_27.81.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 42LY\_000\_037\_27.81.step revision B for the supplied solid assembly in your 3D layout. Match the 42LY-000-037\_27.81.SLDPRT: 3D SOLIDWORKS 2018 configuration named by ABB. Use 42LY\_000\_037\_27.81.step revision B for the supplied solid assembly in your 3D layout. Match the 42LY-000-037\_27.81.STEP: 3D STEP configuration named by ABB.
+Use 42LY\_000\_037\_25.81.dxf (revision B) to insert the supplied editable drawing into your layout. Use 42LY-000-037.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 42LY\_000\_037\_25.81.step (revision B) to place the original solid geometry in your 3D assembly. Use 42LY\_000\_037\_27.81.dxf (revision B) to insert the supplied editable drawing into your layout. Use 42LY\_000\_037\_27.81.step (revision B) to place the original solid geometry in your 3D assembly. Use 42LY\_000\_037\_25.81.igs (revision B) to place the original solid geometry in your 3D assembly. Use 42LY\_000\_037\_25.81.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 42LY\_000\_037\_27.81.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 42LY\_000\_037\_27.81.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “42LY-000-037\_25.81”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 42LY-000-037.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “42LY-000-037\_27.81”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “42LY-000-037: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 8 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 42LY-000-037\_25.81 reference for?
+- Match ABB 42LY-000-037\_25.81 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 42LY\_000\_037\_25.81.dxf — B; 42LY-000-037.pdf — B; 42LY\_000\_037\_25.81.step — B; 42LY\_000\_037\_27.81.dxf — B; 42LY\_000\_037\_27.81.step — B; 42LY\_000\_037\_25.81.igs — B; 42LY\_000\_037\_25.81.sldprt — B; 42LY\_000\_037\_27.81.sat — B; 42LY\_000\_037\_27.81.sldprt — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “42LY-000-037\_25.81”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 42LY-000-037\_25.81?
 
-### Which manufacturer reference identifies this drawing?
+9 inspected originals for ABB 42LY-000-037\_25.81: 42LY\_000\_037\_25.81.dxf (DXF); 42LY-000-037.pdf (PDF); 42LY\_000\_037\_25.81.step (STEP); 42LY\_000\_037\_27.81.dxf (DXF); 42LY\_000\_037\_27.81.step (STEP); 42LY\_000\_037\_25.81.igs (IGS); 42LY\_000\_037\_25.81.sldprt (SLDPRT); 42LY\_000\_037\_27.81.sat (SAT); 42LY\_000\_037\_27.81.sldprt (SLDPRT).
 
-ABB reference 42LY-000-037\_25.81; 42LY-000-037. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-037_25.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-037\_25.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=42LY-000-037_25.81&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 42LY\_000\_037\_25.81.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 42LY-000-037.pdf revision B to read the original manufacturer sheet and its annotations. Use 42LY\_000\_037\_25.81.step revision B for the supplied solid assembly in your 3D layout. Use 42LY\_000\_037\_27.81.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 42LY\_000\_037\_27.81.step revision B for the supplied solid assembly in your 3D layout. Match the 42LY-000-037\_27.81.DXF: 2D AutoCAD DXF \>=2000 configuration named by ABB. 42LY\_000\_037\_25.81.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 42LY\_000\_037\_25.81.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 42LY\_000\_037\_27.81.sat is the manufacturer’s ACIS SAT solid file for “42LY-000-037\_27.81”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 42LY\_000\_037\_27.81.step revision B for the supplied solid assembly in your 3D layout. Match the 42LY-000-037\_27.81.sat: 3D ACIS configuration named by ABB. 42LY\_000\_037\_27.81.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 42LY\_000\_037\_27.81.step revision B for the supplied solid assembly in your 3D layout. Match the 42LY-000-037\_27.81.SLDPRT: 3D SOLIDWORKS 2018 configuration named by ABB. Use 42LY\_000\_037\_27.81.step revision B for the supplied solid assembly in your 3D layout. Match the 42LY-000-037\_27.81.STEP: 3D STEP configuration named by ABB.
+Use 42LY\_000\_037\_25.81.dxf (revision B) to insert the supplied editable drawing into your layout. Use 42LY-000-037.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 42LY\_000\_037\_25.81.step (revision B) to place the original solid geometry in your 3D assembly. Use 42LY\_000\_037\_27.81.dxf (revision B) to insert the supplied editable drawing into your layout. Use 42LY\_000\_037\_27.81.step (revision B) to place the original solid geometry in your 3D assembly. Use 42LY\_000\_037\_25.81.igs (revision B) to place the original solid geometry in your 3D assembly. Use 42LY\_000\_037\_25.81.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 42LY\_000\_037\_27.81.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 42LY\_000\_037\_27.81.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 42LY-000-037\_25.81: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-42ly-000-037-25-81-dxf-2d-autocad-dxf-2000-efcb573ad0/87676663f938694a6587?asset=87676663f938694a6587113e2b00bb828618b019d4f813f461b5cd18ea06eb3d&view=thumb&v=a75cb7ea5b47dc2e)
+![ABB 42LY-000-037\_25.81: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/16/16c8c65198172cee7d5da1d45ddf34558f6e19926ff7f13e6620dc852043c77c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-42ly-000-037-25-81-dxf-2d-autocad-dxf-2000-efcb573ad0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -113,7 +112,7 @@ Related GA references provide equipment context; a related category does not est
 - 42LY\_000\_037\_25.81.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 42LY\_000\_037\_27.81.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 42LY\_000\_037\_27.81.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

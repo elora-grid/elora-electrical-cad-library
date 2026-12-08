@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use MCADID0001738\_2D-front.dxf to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric On/off-delay timing relay - 1 s..100 h 24..240V AC/DC AC- spring terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb/native-2c73c9bd9ce3d740558da008-dxf?asset=2c73c9bd9ce3d740558da008863b272d47ae8709e6ace3d562d6769da25c3423)
+![Schneider Electric On/off-delay timing relay - 1 s..100 h 24..240V AC/DC AC- spring terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/21/2141a41a24822d392144c2cd8a40d3be94ba0277c784b64a4adfa74946d1d8f7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-on-off-delay-timing-relay-1-s-100-h-24-240v-ac-dc-ac-spring-terminal-ed7cceddfb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001738\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADID0001738\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

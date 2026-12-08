@@ -32,7 +32,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,35 +41,37 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Drawing units (303B923AAP015.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B923AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Drawing views (303B923AAP015.pdf, page 1): bottom view, isometric view, rear view, side view ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B923AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the QMS 1-Phase Outline frame 19500 reference
+## What the equipment does
 
-ABB QMS 1-Phase Outline frame 19500: substation-equipment reference for substation equipment arrangement. Manufacturer reference 303B923AAP015.
+A source, load or station reference represents a part of the overall power system. It shows where power comes from, where it goes or which installation a connection belongs to.
 
-Use 303B923AAP015.pdf revision E to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B923AAP015.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 303B923AAP015.pdf revision E to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B923AAP015.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-- 303B923AAP015.pdf, page 1, includes bottom view, isometric view, rear view, side view. Select the view matching your GA orientation.
-- The unit note on 303B923AAP015.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Check the named apparatus and its fixing interfaces. A component outline does not establish project-specific electrical clearances or the complete substation arrangement.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the QMS 1-Phase Outline frame 19500 reference for?
+- Match ABB QMS 1-Phase Outline frame 19500 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 303B923AAP015.pdf — E. Use Documentation & sources to check for a newer issue.
 
-Use this substation-equipment reference for substation equipment arrangement. 303B923AAP015.pdf, page 1, includes bottom view, isometric view, rear view, side view. Select the view matching your GA orientation.
+### Which original files are supplied for QMS 1-Phase Outline frame 19500?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB QMS 1-Phase Outline frame 19500: 303B923AAP015.pdf (PDF).
 
-ABB reference 303B923AAP015. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=303B923AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=303B923AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=303B923AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 303B923AAP015.pdf revision E to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B923AAP015.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB QMS 1-Phase Outline frame 19500: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-qms-1-phase-outline-frame-19500-e166713c52/71e18f44c816705b0690?asset=7f8b82ca0e0fb83574a7f4303cba2d011e7f91e610219a87c0e3fda2740780c8)
+![ABB QMS 1-Phase Outline frame 19500: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bb/bb73f275598634c1b37b1e797e4e24e90992b1d9ee02f2845e993948034c9796.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-qms-1-phase-outline-frame-19500-e166713c52). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-qms-1-phase-outline-frame-19500-e166713c52)
 
 - 303B923AAP015.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

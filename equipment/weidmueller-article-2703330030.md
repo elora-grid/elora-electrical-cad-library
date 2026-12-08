@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use 2703330030.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2703330030.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2703330030.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2703330030.stp. 2703330030\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2703330030\_back.DWG, 2703330030\_bottom.DWG, 2703330030\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m before placing it. 2703330030\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2703330030\_back.DXF, 2703330030\_bottom.DXF, 2703330030\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2703330030 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m?
+
+3 inspected originals for Weidmüller IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m: 2703330030.stp (STEP); 2703330030\_DWG.zip (ZIP); 2703330030\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ie-c6fp8ld0030m40r40-d/p/2703330030/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ie-c6fp8ld0030m40r40-d/p/2703330030/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2703330030. The files above belong to Weidmüller's IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2703330030.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2703330030.stp. 2703330030\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2703330030\_back.DWG, 2703330030\_bottom.DWG, 2703330030\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m before placing it. 2703330030\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2703330030\_back.DXF, 2703330030\_bottom.DXF, 2703330030\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m before placing it.
 
 ## Preview
 
-![Weidmüller IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2703330030/native-8443198dbe7a2cb43cba127d-zip?asset=6d4367681c14972647bbe7d5d3c5d32e33a45b1ed74696c0d8afa55c6a67698c)
+![Weidmüller IE-C6FP8LD0030M40R40-D — Patch cord copper (data cable ) / Ethernet Patchcable, RJ45 IP 20, RJ45 IP 20, Angled 90° right, Number of poles: 8, 3 m: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/29/29ff7a0231e66949f85bd3d796f4c2cb62c7cec28fedab0c2e98d1813bac027f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2703330030). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2703330030.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2703330030\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2703330030\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

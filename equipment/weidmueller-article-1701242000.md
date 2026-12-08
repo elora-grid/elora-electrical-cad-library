@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
+1701242000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1701242000\_back.DWG, 1701242000\_bottom.DWG, 1701242000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1701242000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1701242000\_back.DWG, 1701242000\_bottom.DWG, 1701242000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it. 1701242000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1701242000\_back.DXF, 1701242000\_bottom.DXF, 1701242000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it. Use 1701242000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1701242000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1701242000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP?
+
+3 inspected originals for Weidmüller SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP: 1701242000\_DWG.zip (ZIP); 1701242000\_DXF.zip (ZIP); 1701242000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sai-6-mh-5p-m12/p/1701242000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sai-6-mh-5p-m12/p/1701242000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1701242000. The files above belong to Weidmüller's SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1701242000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1701242000\_back.DWG, 1701242000\_bottom.DWG, 1701242000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it. 1701242000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1701242000\_back.DXF, 1701242000\_bottom.DXF, 1701242000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP before placing it. Use 1701242000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1701242000.stp.
 
 ## Preview
 
-![Weidmüller SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1701242000/native-5cecbd9f869759f0f2b447cc-zip?asset=988799f20d747bb96c996e7d977614034e75cdcde4309c6e5a10ad59fb26779a)
+![Weidmüller SAI-6-MH-5P M12 — Passive sensor/actuator distributor (without cable) / Sensor-actuator passive distributor (without cable) Hood version with M20 outlet, M12, 30 V, A-coded, LED: Yes, LED initiator: Yes, Wiring type: PNP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/7976b5d7febf875f6971e4f6c8b82a5fb7018a3dc2e876baa0dc31f91a64af6c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1701242000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1701242000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1701242000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1701242000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

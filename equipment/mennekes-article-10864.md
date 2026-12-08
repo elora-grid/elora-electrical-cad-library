@@ -36,7 +36,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -54,23 +54,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+STEP CAD data – 10864 is the original MENNEKES archive. Open 10864.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+STEP CAD data – 10864 is the original MENNEKES archive. Open 10864.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 10864 and the exact source filename shown above.
+- Poles: 2 p+PE
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Gerätestecker SCHUKO® 10864?
+
+1 inspected original for MENNEKES Gerätestecker SCHUKO® 10864: STEP CAD data – 10864 (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.de/industry/produkt-details/10864/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.de/industry/produkt-details/10864/)
 
 ## Choosing a file
 
-Start with 10864. The files above belong to MENNEKES's Gerätestecker SCHUKO® 10864 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is STEP CAD data – 10864.
+STEP CAD data – 10864 is the original MENNEKES archive. Open 10864.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MENNEKES Gerätestecker SCHUKO® 10864: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-10864/native-b8a37395af9f10b4fcb32ebc-zip?asset=b6fc53ac65cac49f421fd71c4b6bfb61cbce6d05a341d65065f07a7cc1e213f3&view=thumb&v=d1673dc175b53067)
+![MENNEKES Gerätestecker SCHUKO® 10864: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8e/8e4a31cf6cdb4d3e7bd73bd89fa54151badc2a82292a64feb0f3d26bb8e1c5ac.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-10864). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-10864)
 
 - STEP CAD data – 10864: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

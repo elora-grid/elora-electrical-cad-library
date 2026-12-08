@@ -26,32 +26,35 @@ Import the exact 300A STEP model and confirm its identity against the selected S
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 00
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 The SmartShunt measures how much current flows into and out of a battery. This helps track charging and use, and estimate how much charge remains.
 
-A battery-system layout can use the model to check the shunt’s position and cable access before the wiring is designed from the selected installation manual.
+Use Dimension-Drawing-SmartShunt-300A-3D.STEP to place the original solid geometry in your 3D assembly.
 
-Import the exact 300A STEP model and confirm its identity against the selected SmartShunt. The 3D file supplies geometry, while the manual establishes measurement placement, wiring and operating requirements. A different enclosure variant must use its own model.
+Use Dimension-Drawing-SmartShunt-300A-3D.STEP to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the exact SmartShunt version.
-- Check cable routing and physical access.
-- Use the matching manual for the measured current path and signal wiring.
+- Match Victron Energy Victron SmartShunt 300A STEP model and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Can I substitute the IP65 model because the current label matches?
+### Which original files are supplied for Victron SmartShunt 300A STEP model?
 
-Do not assume the same geometry. The IP65 version has its own listed model and must be checked against the selected equipment.
+1 inspected original for Victron Energy Victron SmartShunt 300A STEP model: Dimension-Drawing-SmartShunt-300A-3D.STEP (STEP).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/battery-monitors/smart-battery-shunt. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
 
 ## Choosing a file
 
-Import the exact 300A STEP model and confirm its identity against the selected SmartShunt. The 3D file supplies geometry, while the manual establishes measurement placement, wiring and operating requirements. A different enclosure variant must use its own model.
+Use Dimension-Drawing-SmartShunt-300A-3D.STEP to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -61,7 +64,7 @@ Import the exact 300A STEP model and confirm its identity against the selected S
 
 ## Preview
 
-![Victron Energy Victron SmartShunt 300A STEP model: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-dimension-drawing-smartshunt-300a-3d-c40893683e23/cad-dimension-drawing-smartshunt-300a-3d-step-22004e3842c851?asset=d2977551c63f8341d0524bffaf5425549caa16f106c62e70a2083012d5b0f8ae&view=thumb&v=8ce05a1d6786dde3)
+![Victron Energy Victron SmartShunt 300A STEP model: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a1881b51d30a5c6a131dfcbbb12e104fd05bfce7828600ff2a32a750a7709000.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-dimension-drawing-smartshunt-300a-3d-c40893683e23). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-dimension-drawing-smartshunt-300a-3d-c40893683e23)
 
 - Dimension-Drawing-SmartShunt-300A-3D.STEP: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

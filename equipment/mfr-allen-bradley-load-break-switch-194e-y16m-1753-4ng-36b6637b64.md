@@ -28,7 +28,7 @@ Use the manufacturer configuration named Load Break Switch 194E Y16M 1753 4NG.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,7 +40,7 @@ A load-break switch can open and close the normal load current covered by its ra
 
 Use Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -50,7 +50,7 @@ Use Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg to i
 
 ### Which original files are supplied for Load Break Switch 194E Y16M 1753 4NG?
 
-1 inspected original for Allen-Bradley Load Break Switch 194E Y16M 1753 4NG: Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for Allen-Bradley Load Break Switch 194E Y16M 1753 4NG: Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -60,11 +60,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Allen-Bradley Load Break Switch 194E Y16M 1753 4NG: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-load-break-switch-194e-y16m-1753-4ng-36b6637b64/nhp-198312?asset=e698eed5468dd92304db379dce7fe3aa5426def642bc58ec41c3f0256f3f41b9&view=thumb&v=63e7719c295d6225)
+![Allen-Bradley Load Break Switch 194E Y16M 1753 4NG: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/95/9506d21d187728285588c4210ec489d0becefaec219278c5fd95623c43699c29.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-load-break-switch-194e-y16m-1753-4ng-36b6637b64). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Allen-Bradley-Load-Break-Switch-194E-Y16M-1753-4NG-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

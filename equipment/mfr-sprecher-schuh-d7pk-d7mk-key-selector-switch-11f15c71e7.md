@@ -30,7 +30,7 @@ Use the manufacturer configuration named D7PK/D7MK Key Selector Switch.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,7 +42,7 @@ A selector lets a person choose an operating mode or control position. Its conta
 
 Use Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -52,7 +52,7 @@ Use Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg to insert 
 
 ### Which original files are supplied for D7PK/D7MK Key Selector Switch?
 
-1 inspected original for Sprecher + Schuh D7PK/D7MK Key Selector Switch: Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for Sprecher + Schuh D7PK/D7MK Key Selector Switch: Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg (DWG); Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these Sprecher + Schuh files come from?
 
@@ -62,11 +62,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Sprecher + Schuh D7PK/D7MK Key Selector Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7/nhp-192466?asset=81c167deff9738216a7d50eb12b01c1f9e11163c99e8ebcd3d0ae221c3b12f29)
+![Sprecher + Schuh D7PK/D7MK Key Selector Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a1c3f1d4cb35a9532b503e2ae1ab9c14a17ceb717773e7fac468fd72b6f8b5af.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-d7pk-d7mk-key-selector-switch-11f15c71e7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Sprecher-Schuh-D7PK-D7MK-Key-Selector-Switch-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

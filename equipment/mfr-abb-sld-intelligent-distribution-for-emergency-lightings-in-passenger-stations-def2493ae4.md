@@ -29,7 +29,7 @@ Use the manufacturer configuration named SLD - Intelligent Distribution for Emer
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,17 +42,17 @@ A luminaire is a complete light fitting. Emergency versions provide the lighting
 
 Use 9AKK108468A2226.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 9AKK108468A2226.dwg (revision A) to insert the supplied editable drawing into your layout.
+Use 9AKK108468A2226.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108468A2226.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 9AKK108468A2226.dwg — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 9AKK108468A2226.dwg — A; 9AKK108468A2226.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations?
 
-1 inspected original for ABB SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations: 9AKK108468A2226.dwg (DWG).
+2 inspected originals for ABB SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations: 9AKK108468A2226.dwg (DWG); 9AKK108468A2226.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -62,11 +62,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 9AKK108468A2226.dwg (revision A) to insert the supplied editable drawing into your layout.
+Use 9AKK108468A2226.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108468A2226.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4/abb-2ba1ad7a258f985d635f?asset=6980e2c0542f283159e39b8c09ad0d3003aa228de9489e526741943d0b708a79)
+![ABB SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1a/1a0205a082a0af61b4a03087c0ec082fc7801d835719e5a014cf77abf60d373a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK108468A2226.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 9AKK108468A2226.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

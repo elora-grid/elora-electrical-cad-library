@@ -31,7 +31,7 @@ Fusible disconnect switch OS400J03N3
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use 1SCC311672F0002.dxf (revision B) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS400J03N3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os400j03n3-3b546ab36c/abb-0709ade78063d87b1d23?asset=20ed53c391ba61e4b0f2d7ad81cbe19b90d211c857c1e1de6b2777953163d672&view=thumb&v=1be3d4fc5ddb546f)
+![ABB OS400J03N3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/30/309f4269e11295e74c4f3de14284b89efb6cbcb1e5102362112fa93f4e0847f4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os400j03n3-3b546ab36c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os400j03n3-3b546ab36c)
 
 - 1SCC311672F0002.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

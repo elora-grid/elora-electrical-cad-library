@@ -26,29 +26,39 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: 3 drawing previews; 3 interactive model variants
 - Recorded revisions: 00, 02
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Mounting hardware holds equipment in its intended position. Rails, plates, adapters and supports each provide a particular attachment or support arrangement.
 
-In a switchroom control cabinet, a mounting plate and DIN rail can support terminals, relays and power supplies in an organised layout.
+Use DimensionDrawing-DIN-35-adapter-large-3D.STEP to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use DimensionDrawing-DIN-35-adapter-large-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-DIN-35-adapter-large.DWG to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-large.dxf to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-medium-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-DIN-35-adapter-medium.DWG to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-medium.dxf to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-small-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-DIN-35-adapter-small.DWG to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-small.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy DIN35 adapters and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DIN35 adapters?
+
+9 inspected originals for Victron Energy DIN35 adapters: DimensionDrawing-DIN-35-adapter-large-3D.STEP (STEP); DimensionDrawing-DIN-35-adapter-large.DWG (DWG); DimensionDrawing-DIN-35-adapter-large.dxf (DXF); DimensionDrawing-DIN-35-adapter-medium-3D.STEP (STEP); DimensionDrawing-DIN-35-adapter-medium.DWG (DWG); DimensionDrawing-DIN-35-adapter-medium.dxf (DXF); DimensionDrawing-DIN-35-adapter-small-3D.STEP (STEP); DimensionDrawing-DIN-35-adapter-small.DWG (DWG); DimensionDrawing-DIN-35-adapter-small.dxf (DXF).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/accessories/din35-adapter-small. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/accessories/din35-adapter-small)
 
 ## Choosing a file
 
-This is Victron Energy's DIN35 adapters collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: STEP, DWG, DXF. The individual filenames above distinguish the supplied variants.
+Use DimensionDrawing-DIN-35-adapter-large-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-DIN-35-adapter-large.DWG to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-large.dxf to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-medium-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-DIN-35-adapter-medium.DWG to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-medium.dxf to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-small-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-DIN-35-adapter-small.DWG to insert the supplied editable drawing into your layout. Use DimensionDrawing-DIN-35-adapter-small.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Victron Energy DIN35 adapters: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-din35-adapters/victron-energy-dimensiondrawing-din-35-adapter-medium-3d-step?asset=9e932b2fbcc879d872ee91814b9394bd213b5886d8a6d0bab57c2b48b4bc717b&view=thumb&v=c6e7ffa700d02927)
+![Victron Energy DIN35 adapters: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/da/da69a7495466a2d874ae3523aefea546fa4e6eddc2710eec62347dd3e408fd87.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-din35-adapters). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -74,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 - DimensionDrawing-DIN-35-adapter-small-3D.STEP: public (public\_original); delivered format STEP, contained formats STEP.
 - DimensionDrawing-DIN-35-adapter-small.DWG: public (public\_original); delivered format DWG, contained formats DWG.
 - DimensionDrawing-DIN-35-adapter-small.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

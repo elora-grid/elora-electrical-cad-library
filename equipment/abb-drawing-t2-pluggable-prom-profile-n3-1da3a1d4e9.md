@@ -30,41 +30,44 @@ The supplied configuration is “Drawing T2 Pluggable ProM Profile N3”. Keep t
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2CTC800020F0500 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F0500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F0500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing T2 Pluggable ProM Profile N3 reference
+## What the equipment does
 
-ABB Drawing T2 Pluggable ProM Profile N3: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2CTC800020F0500.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2CTC800020F0500.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800020F0500.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 2CTC800020F0500.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800020F0500.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing T2 Pluggable ProM Profile N3”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing T2 Pluggable ProM Profile N3 reference for?
+- Match ABB Drawing T2 Pluggable ProM Profile N3 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800020F0500.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing T2 Pluggable ProM Profile N3”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing T2 Pluggable ProM Profile N3?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing T2 Pluggable ProM Profile N3: 2CTC800020F0500.pdf (PDF).
 
-ABB reference 2CTC800020F0500. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F0500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F0500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F0500&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2CTC800020F0500.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800020F0500.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing T2 Pluggable ProM Profile N3: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-t2-pluggable-prom-profile-n3-1da3a1d4e9/ea562db18730a6f000dc?asset=6662aee52fbec66fb991b5bbd190604b22129ceaf217b2dc3fb8ba2df2aee9d7)
+![ABB Drawing T2 Pluggable ProM Profile N3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b30564e93786b67d8cc2d1527d9f0deb6e47f95cefbe776435024ed7d10d0628.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-t2-pluggable-prom-profile-n3-1da3a1d4e9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-t2-pluggable-prom-profile-n3-1da3a1d4e9)
 
 - 2CTC800020F0500.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

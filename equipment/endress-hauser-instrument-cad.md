@@ -26,32 +26,31 @@ Identify the product and complete configured order code. Use the official produc
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-27
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What this resource helps you do
 
 This manufacturer resource helps you find drawings or select versions of process instrumentation, pressure transmitters, level instruments. Use it to locate the matching equipment outline or model for your design.
 
-A vessel layout can need the selected level instrument’s process connection and housing orientation, while the electrical drawing needs its actual terminal and signal documents.
-
-Identify the product and complete configured order code. Use the official product/configuration download route to obtain the views and formats available for that selection. Keep process connections, housing and electrical interfaces in the request so the returned drawing represents the intended instrument.
+Process instruments measure conditions such as pressure, level, flow or temperature. Their bodies and connections can change with the chosen configuration, so a generic family drawing may not describe the instrument being ordered.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Provide product family and configured order code.
-- Specify process connection, housing and orientation.
-- Request mechanical geometry and electrical connection documents separately.
+- Match Endress+Hauser Endress+Hauser configured-instrument CAD guide and the exact source filename shown above.
+- The source was checked on 2026-10-27. Use Documentation & sources to check for a newer issue.
 
-### Why does the configured order code matter?
+### Which original files are supplied for Endress+Hauser configured-instrument CAD guide?
 
-Different connections, housings or options can change the instrument’s geometry and interfaces. The configuration identifies which manufacturer drawing is relevant.
+0 inspected originals for Endress+Hauser Endress+Hauser configured-instrument CAD guide: .
+
+### Where did these Endress+Hauser files come from?
+
+Endress+Hauser supplied the original files through https://www.endress.com/en/downloads. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Endress+Hauser official source](https://www.jp.endress.com/ja/endress-hauser-group/capabilities-efficient-safe-operations/scj-tutorials-jp/web-utilization-document-dl)
 
 ## Choosing a file
-
-Identify the product and complete configured order code. Use the official product/configuration download route to obtain the views and formats available for that selection. Keep process connections, housing and electrical interfaces in the request so the returned drawing represents the intended instrument.
 
 ## Equipment references and drawing guides
 
@@ -65,7 +64,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/endress-hauser-instrument-cad)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

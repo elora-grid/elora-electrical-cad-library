@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_HGR\_VR112NP.dxf to insert the supplied editable drawing into your layou
 
 ## Preview
 
-![Hager VR112NE — cosmos Rozdzielnica 1x12M p/t, IP30, bez drzwi: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hager-order-a4c2d7ee6043f0acbeb73567/native-cf3342512a3cd9450a3b3d54-dxf?asset=cf3342512a3cd9450a3b3d54d7964785433081cb4023967cfbd31cbf2997e98b)
+![Hager VR112NE — cosmos Rozdzielnica 1x12M p/t, IP30, bez drzwi: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/37b111fa5039178e19610ff955e89268efee2ccdb1d9c1872dfcd084705cdb15.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/hager-order-a4c2d7ee6043f0acbeb73567). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hager-order-a4c2d7ee6043f0acbeb73567)
 
 - 2D\_HGR\_VR112NP.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

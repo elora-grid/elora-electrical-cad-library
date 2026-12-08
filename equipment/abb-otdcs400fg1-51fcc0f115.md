@@ -30,41 +30,44 @@ The supplied configuration is “OTDCS400FG1”. Keep those frame, mounting and 
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OTDCS400FG1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDCS400FG1&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDCS400FG1&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTDCS400FG1 reference
+## What the equipment does
 
-ABB OTDCS400FG1: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTDCS400FG1.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OTDCS400FG1.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDCS400FG1.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OTDCS400FG1.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDCS400FG1.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTDCS400FG1”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTDCS400FG1 reference for?
+- Match ABB OTDCS400FG1 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTDCS400FG1.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTDCS400FG1”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTDCS400FG1?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTDCS400FG1: OTDCS400FG1.igs (IGS).
 
-ABB reference OTDCS400FG1. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTDCS400FG1&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTDCS400FG1&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDCS400FG1&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OTDCS400FG1.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDCS400FG1.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTDCS400FG1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otdcs400fg1-51fcc0f115/6a4132a5cb980585c621?asset=6a4132a5cb980585c621718c34c02f6b513eb6f3a5ed0051dd600815fb18b9ee&view=thumb&v=d504f67e85896e72)
+![ABB OTDCS400FG1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/51/51fd57ad713059505dc3c64dd820adc6a3da7ac574ae0f8cf41b84e088580438.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdcs400fg1-51fcc0f115). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otdcs400fg1-51fcc0f115)
 
 - OTDCS400FG1.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

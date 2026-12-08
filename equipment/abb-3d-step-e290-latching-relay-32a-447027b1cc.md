@@ -30,40 +30,44 @@ Manufacturer reference 9AKK107492A7126 identifies this protection or metering re
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK107492A7126 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the STEP E290 latching relay, 32A reference
+## What the equipment does
 
-ABB STEP E290 latching relay, 32A: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference 9AKK107492A7126.
+A relay uses an electrical input or measured condition to change its contacts or output. This lets one circuit pass a command or indication to another.
 
-Use E290\_32A.step revision A for the supplied solid assembly in your 3D layout. Match the 3D STEP E290 latching relay, 32A configuration named by ABB.
+Use E290\_32A.step (revision A) to place the original solid geometry in your 3D assembly.
 
-Use E290\_32A.step revision A for the supplied solid assembly in your 3D layout.
+Use E290\_32A.step (revision A) to place the original solid geometry in your 3D assembly.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the STEP E290 latching relay, 32A reference for?
+- Match ABB STEP E290 latching relay, 32A and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: E290\_32A.step — A. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for STEP E290 latching relay, 32A?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB STEP E290 latching relay, 32A: E290\_32A.step (STEP).
 
-ABB reference 9AKK107492A7126. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use E290\_32A.step revision A for the supplied solid assembly in your 3D layout.
+Use E290\_32A.step (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB STEP E290 latching relay, 32A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-step-e290-latching-relay-32a-447027b1cc/314df867b1a8f15f9557?asset=314df867b1a8f15f9557049fb8b78cd844cabc9ddd53c801eafba1c5e7f359a5&view=thumb&v=e11e1e8285b188bf)
+![ABB STEP E290 latching relay, 32A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4c/4ccfc97f6643d85f4ef0a163bfe304daa127d6ea3c58979ee54f4f6b74730b7e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-step-e290-latching-relay-32a-447027b1cc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-step-e290-latching-relay-32a-447027b1cc)
 
 - E290\_32A.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

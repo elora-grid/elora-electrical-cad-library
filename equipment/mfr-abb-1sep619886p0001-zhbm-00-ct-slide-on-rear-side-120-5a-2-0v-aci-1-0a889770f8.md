@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 9AKK108469A8404.step to place the original solid geometry in your 3D assembl
 
 ## Preview
 
-![ABB 1SEP619886P0001- ZHBM 00 CT Slide on rear side 120/5A 2,0V ACI.1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-1sep619886p0001-zhbm-00-ct-slide-on-rear-side-120-5a-2-0v-aci-1-0a889770f8/native-c7322e21b599573902679f2e-step?asset=c7322e21b599573902679f2ea496a714b36b4cbe310cd263a56f56e65978a36b&view=thumb&v=39ac98787d9b6416)
+![ABB 1SEP619886P0001- ZHBM 00 CT Slide on rear side 120/5A 2,0V ACI.1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8b/8b38d241cc259af63227ca09aefa2a8c80d4a1e991a4acb0d83ba317497340b4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep619886p0001-zhbm-00-ct-slide-on-rear-side-120-5a-2-0v-aci-1-0a889770f8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep619886p0001-zhbm-00-ct-slide-on-rear-side-120-5a-2-0v-aci-1-0a889770f8)
 
 - 9AKK108469A8404.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

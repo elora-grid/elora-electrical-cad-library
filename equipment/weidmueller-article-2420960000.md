@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A current transformer, or CT, produces a smaller measuring current related to the alternating current in a power conductor. Meters and protection relays use that signal to monitor the circuit.
 
-In a substation feeder, CT measurements let a protection relay detect excessive current and request the circuit breaker to open.
+2420960000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2420960000\_back.DWG, 2420960000\_bottom.DWG, 2420960000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2420960000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2420960000\_back.DWG, 2420960000\_bottom.DWG, 2420960000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer before placing it. Use 1482070000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1482070000.stp. 2420960000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2420960000\_back.DXF, 2420960000\_bottom.DXF, 2420960000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2420960000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer?
+
+3 inspected originals for Weidmüller CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer: 2420960000\_DWG.zip (ZIP); 1482070000.stp (STEP); 2420960000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/cma-31-150-5a-5va-1/p/2420960000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/cma-31-150-5a-5va-1/p/2420960000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2420960000. The files above belong to Weidmüller's CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2420960000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2420960000\_back.DWG, 2420960000\_bottom.DWG, 2420960000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer before placing it. Use 1482070000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1482070000.stp. 2420960000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2420960000\_back.DXF, 2420960000\_bottom.DXF, 2420960000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer before placing it.
 
 ## Preview
 
-![Weidmüller CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2420960000/native-773f8c482e43b0acc72982d2-zip?asset=99cbdd7d1481511f22b19ed37495cce64d969de340dcb95c4883cbf7cd935ff9)
+![Weidmüller CMA-31-150-5A-5VA-1 — Current transformer / Current transformer, closed current transformer: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f1/f17d3cd6b605790d4b6b9eac08feca9ef4695e59525230dbc503fc4217cee6aa.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2420960000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2420960000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1482070000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2420960000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

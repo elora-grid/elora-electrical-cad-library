@@ -32,7 +32,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB T5 3 poles Withdrawable Plug-in fixed part (left connectors): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-t5-3-poles-withdrawable-plug-in-fixed-part-left-connectors-21a46ac326/abb-8f8b159d73cc7edec702?asset=6ca418006a3f46d772926de8d4a2133e6de9fd32a2c50e9e1f0301cf352e399b&view=thumb&v=3311714c5fc5cc0b)
+![ABB T5 3 poles Withdrawable Plug-in fixed part (left connectors): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8b/8be0744d10b02b78bad83bcfe828ec55c506e453a3c565f6ff6f20be02d4a89d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-t5-3-poles-withdrawable-plug-in-fixed-part-left-connectors-21a46ac326). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-t5-3-poles-withdrawable-plug-in-fixed-part-left-connectors-21a46ac326)
 
 - 1SDH001291R0033.zip: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference UD/2105617 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: AA
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2105617 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105617&LanguageCode=en&DocumentPartId=2105617&Action=Launch&DocumentRevisionId=AA))
 - Document revision: AA ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105617&LanguageCode=en&DocumentPartId=2105617&Action=Launch&DocumentRevisionId=AA))
 
-## Using the Drawing - RMC-100 (2105350 BD) GENERIC PINOUT reference
+## What the equipment does
 
-ABB Drawing - RMC-100 (2105350 BD) GENERIC PINOUT: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2105617.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use UD/2105617.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2105617.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2105617.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2105617.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - RMC-100 (2105350 BD) GENERIC PINOUT reference for?
+- Match ABB Drawing - RMC-100 (2105350 BD) GENERIC PINOUT and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2105617.pdf — AA. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - RMC-100 (2105350 BD) GENERIC PINOUT?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - RMC-100 (2105350 BD) GENERIC PINOUT: UD/2105617.pdf (PDF).
 
-ABB reference UD/2105617. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105617&LanguageCode=en&DocumentPartId=2105617&Action=Launch&DocumentRevisionId=AA)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105617&LanguageCode=en&DocumentPartId=2105617&Action=Launch&DocumentRevisionId=AA. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2105617&LanguageCode=en&DocumentPartId=2105617&Action=Launch&DocumentRevisionId=AA)
 
 ## Choosing a file
 
-Use UD/2105617.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2105617.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - RMC-100 (2105350 BD) GENERIC PINOUT: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-rmc-100-2105350-bd-generic-pinout-34a63e3b85/52593fac7424508fa6f7?asset=33a7244c440c9763bb9aaaf76715f2c2f4aea6d243f6ae6a79cae5736850c225)
+![ABB Drawing - RMC-100 (2105350 BD) GENERIC PINOUT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/62af4c1af9816a275cbd66386dd0a99b2828dd9efbb88e82d6672dce0c94df96.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-rmc-100-2105350-bd-generic-pinout-34a63e3b85). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-rmc-100-2105350-bd-generic-pinout-34a63e3b85)
 
 - UD/2105617.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

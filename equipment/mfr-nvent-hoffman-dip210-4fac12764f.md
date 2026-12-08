@@ -29,7 +29,7 @@ Use the manufacturer configuration named DIP210.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-DIP210-2D-CAD-Block.dxf to insert the supplied editable drawing into y
 
 ## Preview
 
-![nVent HOFFMAN DIP210: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-dip210-4fac12764f/nhp-178817?asset=4f47fd941b549f8e2d5df958d112ec44736ee2d864d75b46f4b2d725109d57d0&view=thumb&v=fe3a3cc3b5db597b)
+![nVent HOFFMAN DIP210: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b2/b2f1ce5839b31b6b83227b810f0c8594fa0d8b5cd1d351d397909ccfc94972dc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-dip210-4fac12764f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-dip210-4fac12764f)
 
 - NVENT-DIP210-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

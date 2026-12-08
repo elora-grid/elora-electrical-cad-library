@@ -29,7 +29,7 @@ Use the manufacturer configuration named Diris Sensor TE 25.
 - Available previews: 7 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Socomec-Diris-Sensor-TE-25-2D-CAD-Block.zip is the original NHP Electrical Engin
 
 ## Preview
 
-![Socomec Diris Sensor TE 25: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-socomec-diris-sensor-te-25-b62e257d66/nhp-173079?asset=974f166a2b04320d64f37a244a247d0c77346a8089464ec6a3b0c4756653182e)
+![Socomec Diris Sensor TE 25: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5a05f2cf26318df80a6fcc7a00d9d05f4b916e9eadc2d74e2f051ec5a7d518f6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-socomec-diris-sensor-te-25-b62e257d66). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Socomec-Diris-Sensor-TE-25-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Socomec-Diris-Sensor-TE-25-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

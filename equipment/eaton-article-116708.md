@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Inside a switchgear lineup, the incoming breaker can feed busbars that supply the outgoing feeder breakers.
+Use eaton-bba0-32-2TS-C-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-bba0-32-2TS-C-3d-model.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-bba0-32-2TS-C-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-bba0-32-2TS-C-3d-model.stp. Use bba0-32\_2ts\_c.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified bba0-32\_2ts\_c.dwg. Use eaton-bba0-32-2TS-C-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-bba0-32-2TS-C-drawing.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 116708 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BBA0-32/2TS-C — Busbar adapter, 45 mm, 32 A, DIN rail: 2?
+
+3 inspected originals for Eaton BBA0-32/2TS-C — Busbar adapter, 45 mm, 32 A, DIN rail: 2: eaton-bba0-32-2TS-C-3d-model.stp (STEP); bba0-32\_2ts\_c.dwg (DWG); eaton-bba0-32-2TS-C-drawing.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/8c287450-9c17-4c65-b26e-40584602b711/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/8c287450-9c17-4c65-b26e-40584602b711/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 116708. The files above belong to Eaton's BBA0-32/2TS-C — Busbar adapter, 45 mm, 32 A, DIN rail: 2 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-bba0-32-2TS-C-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-bba0-32-2TS-C-3d-model.stp. Use bba0-32\_2ts\_c.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified bba0-32\_2ts\_c.dwg. Use eaton-bba0-32-2TS-C-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-bba0-32-2TS-C-drawing.dwg.
 
 ## Preview
 
-![Eaton BBA0-32/2TS-C — Busbar adapter, 45 mm, 32 A, DIN rail: 2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-116708/native-6334bbc15aa241ce5eb06d2a-dwg?asset=6334bbc15aa241ce5eb06d2a78ce9ffa70777b56bfb73a11af9a80653e07d130)
+![Eaton BBA0-32/2TS-C — Busbar adapter, 45 mm, 32 A, DIN rail: 2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e64d10c51321f153d22d4ab8a9d0864b3b1b027d55c1d5719621e2b0d791d630.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116708). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - eaton-bba0-32-2TS-C-3d-model.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - bba0-32\_2ts\_c.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-bba0-32-2TS-C-drawing.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

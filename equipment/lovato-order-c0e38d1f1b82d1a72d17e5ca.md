@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_P1X1011UH.dwg to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric P1X1011 — Auxiliary contact, side mount, 1 C/O: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-c0e38d1f1b82d1a72d17e5ca/native-ae8de3516dd879a902ea5c10-dxf?asset=ae8de3516dd879a902ea5c1092451c6eec7373d9bfb3d33e29ee845083bea658)
+![LOVATO Electric P1X1011 — Auxiliary contact, side mount, 1 C/O: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9e/9e77307ead9a23a55ec0c07ba664328ec6b57ed671b0e3706daf2dcbb60ad44d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c0e38d1f1b82d1a72d17e5ca). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_P1X1011UH.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_P1X1011UH.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_WYLN\_009.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

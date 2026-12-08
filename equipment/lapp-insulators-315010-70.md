@@ -34,7 +34,7 @@ Use the 315010-70 column on PDF page 6. The download is the complete catalogue, 
 - Available previews: 1 catalogue page previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -49,35 +49,33 @@ Use the 315010-70 column on PDF page 6. The download is the complete catalogue, 
 
 A station-post insulator supports an energised conductor while separating it electrically from its grounded support. Its end fittings, height and mechanical strength determine how it can be mounted.
 
-When positioning 315010-70 on a substation support, use PDF page 6 to compare its mounting interfaces with the structure and conductor connection. The listed Leakage Distance, Reference Standard, in. \[mm\] is 38 \[965\].
+Use Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 6.
 
-Download Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf and open PDF page 6. Find the 315010-70 column; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 6.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- For 315010-70, the source records Leakage Distance, Reference Standard, in. \[mm\]: 38 \[965\]. Match that value to the conductor-support arrangement.
-- Compare the 315010-70 column on PDF page 6 with the exact fixing or stud arrangement shown in the catalogue; use the dimensions for this exact reference.
-- The source also lists Cantilever Strength, Upright, lbs. \[kN\]: 2000 \[8.9\]. Check the project requirement against the manufacturer’s specified units and conditions.
-- Leakage distance follows the insulating surface. It is different from the overall height; use the height value for the physical layout.
+- Match LAPP Insulators 315010-70 and the exact source filename shown above.
+- The source was checked on 2026-11-03. Use Documentation & sources to check for a newer issue.
 
-### Where is the 315010-70 information in this download?
+### Which original files are supplied for 315010-70 cap-and-pin replacement insulator?
 
-Open PDF page 6 of Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf and find the 315010-70 column. The page preview preserves the manufacturer table; the download contains the complete catalogue.
+1 inspected original for LAPP Insulators 315010-70 cap-and-pin replacement insulator: Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf (PDF).
 
-### Is an editable CAD model included for 315010-70?
+### Where did these LAPP Insulators files come from?
 
-This entry provides the manufacturer PDF reference and its model-specific values. A DWG, DXF or STEP model is not attached; request the exact model and preferred format here.
+LAPP Insulators supplied the original files through https://us.lappinsulators.com/documentation/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [LAPP Insulators official source](https://us.lappinsulators.com/wp-content/uploads/2026/06/Lapp-North-America_Cap-and-Pin-Replacement-Catalog.pdf#page=6)
 
 ## Choosing a file
 
-Download Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf and open PDF page 6. Find the 315010-70 column; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 6.
 
 ## Preview
 
-![LAPP Insulators 315010-70 cap-and-pin replacement insulator: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lapp-insulators-315010-70/catalogue?asset=d67d538b22c4fc49b56f5224679c0a31a11b39b80025718ddbf9714350779243)
+![LAPP Insulators 315010-70 cap-and-pin replacement insulator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4f/4f4a0e1051f528ab38b326f0aa03b7d5698451995283e9b619c50b6238b90705.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lapp-insulators-315010-70). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lapp-insulators-315010-70)
 
 - Lapp-North-America\_Cap-and-Pin-Replacement-Catalog.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

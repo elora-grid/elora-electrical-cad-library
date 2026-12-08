@@ -31,7 +31,7 @@ Use the manufacturer configuration named ELECTR.RELAY.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use SB115828\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric ELECTR.RELAY: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-electr-relay-0002eb91d0/se-0ace4543c4586e9108c9?asset=a6cfc13e5ca30e65e51d37f7c3aa1595d8c3b8f8afc804fe758f3a381cf06afb&view=thumb&v=63819064bafbdd65)
+![Schneider Electric ELECTR.RELAY: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/71/71ddb54dfaafd9a0a6f96e48993e3d492f013430cebe41cf11ea996849c7a8ed.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-electr-relay-0002eb91d0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115828\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115828\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -34,7 +34,7 @@ The supplied configuration is “12LY-001-003\_29.001”. Keep those frame, moun
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,38 +52,37 @@ The supplied configuration is “12LY-001-003\_29.001”. Keep those frame, moun
 - Manufacturer reference: 12LY-001-003\_29.001; 12LY-001-003 ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
 
-## Using the 12LY-001-003\_29.001 reference
+## What the equipment does
 
-ABB 12LY-001-003\_29.001: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 12LY-001-003\_29.001; 12LY-001-003.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 12LY\_001\_003\_29.001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 12LY\_001\_003\_29.001.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 12LY\_001\_003\_29.001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 12LY-001-003.pdf revision A to read the original manufacturer sheet and its annotations. Use 12LY\_001\_003\_29.001.step revision A for the supplied solid assembly in your 3D layout. 12LY\_001\_003\_29.001.sat is the manufacturer’s ACIS SAT solid file for “12LY-001-003\_29.001”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 12LY\_001\_003\_29.001.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 12LY\_001\_003\_29.001.dwg (revision A) to insert the supplied editable drawing into your layout. Use 12LY\_001\_003\_29.001.dxf (revision A) to insert the supplied editable drawing into your layout. Use 12LY-001-003.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 12LY\_001\_003\_29.001.step (revision A) to place the original solid geometry in your 3D assembly. Use 12LY\_001\_003\_29.001.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 12LY\_001\_003\_29.001.sldprt (revision A) to open the manufacturer package and select its exact named drawing. Use 12LY-001-003\_29.001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “12LY-001-003\_29.001”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 12LY-001-003.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 324-6TSC W/INTERNAL SH GND, 2.50 LEAD HOLE.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “12LY-001-003: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 12LY-001-003\_29.001 reference for?
+- Match ABB 12LY-001-003\_29.001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 12LY\_001\_003\_29.001.dwg — A; 12LY\_001\_003\_29.001.dxf — A; 12LY-001-003.pdf — A; 12LY\_001\_003\_29.001.step — A; 12LY\_001\_003\_29.001.sat — A; 12LY\_001\_003\_29.001.sldprt — A; 12LY-001-003\_29.001.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “12LY-001-003\_29.001”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 12LY-001-003\_29.001?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 12LY-001-003\_29.001: 12LY\_001\_003\_29.001.dwg (DWG); 12LY\_001\_003\_29.001.dxf (DXF); 12LY-001-003.pdf (PDF); 12LY\_001\_003\_29.001.step (STEP); 12LY\_001\_003\_29.001.sat (SAT); 12LY\_001\_003\_29.001.sldprt (SLDPRT); 12LY-001-003\_29.001.dxf (DXF).
 
-ABB reference 12LY-001-003\_29.001; 12LY-001-003. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003\_29.001&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=12LY-001-003_29.001&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 12LY\_001\_003\_29.001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 12LY-001-003.pdf revision A to read the original manufacturer sheet and its annotations. Use 12LY\_001\_003\_29.001.step revision A for the supplied solid assembly in your 3D layout. 12LY\_001\_003\_29.001.sat is the manufacturer’s ACIS SAT solid file for “12LY-001-003\_29.001”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 12LY\_001\_003\_29.001.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 12LY\_001\_003\_29.001.dwg (revision A) to insert the supplied editable drawing into your layout. Use 12LY\_001\_003\_29.001.dxf (revision A) to insert the supplied editable drawing into your layout. Use 12LY-001-003.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 12LY\_001\_003\_29.001.step (revision A) to place the original solid geometry in your 3D assembly. Use 12LY\_001\_003\_29.001.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 12LY\_001\_003\_29.001.sldprt (revision A) to open the manufacturer package and select its exact named drawing. Use 12LY-001-003\_29.001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 12LY-001-003\_29.001: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a/0266c2a75054c9082591?asset=0266c2a75054c908259138f16d278141727476c1687477caca901830f3d0d50f&view=thumb&v=a85d86b38db48159)
+![ABB 12LY-001-003\_29.001: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d1/d1c06a375d50109bc81c76cc88dd6466a169e8b6cedf4b5bf0e6f34cb7c8fc59.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-12ly-001-003-29-001-dwg-2d-autocad-dwg-2000-c1fd72dc8a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -106,7 +105,7 @@ Related GA references provide equipment context; a related category does not est
 - 12LY\_001\_003\_29.001.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 12LY\_001\_003\_29.001.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 12LY-001-003\_29.001.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named CR309D REV. HORZ. INTERLOCK W/O OL (55-
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,17 +43,17 @@ An interlock prevents a specified action unless the required conditions are sati
 
 Use 1SQC912413D0201.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 1SQC912413D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC912413D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC912413D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC912413D0201.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SQC912413D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB CR309D REV. HORZ. INTERLOCK W/O OL (55-206749) and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 1SQC912413D0201.dwg — C; 1SQC912413D0201.pdf — C. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SQC912413D0201.dwg — C; 1SQC912413D0201.dxf — C; 1SQC912413D0201.pdf — C. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for CR309D REV. HORZ. INTERLOCK W/O OL (55-206749)?
 
-2 inspected originals for ABB CR309D REV. HORZ. INTERLOCK W/O OL (55-206749): 1SQC912413D0201.dwg (DWG); 1SQC912413D0201.pdf (PDF).
+3 inspected originals for ABB CR309D REV. HORZ. INTERLOCK W/O OL (55-206749): 1SQC912413D0201.dwg (DWG); 1SQC912413D0201.dxf (DXF); 1SQC912413D0201.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -63,11 +63,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SQC912413D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC912413D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC912413D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC912413D0201.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SQC912413D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB CR309D REV. HORZ. INTERLOCK W/O OL (55-206749): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f/abb-602482dc5341c247436c?asset=1db13dcd106485bd434b14bd0c1267c754f2958096de1fb03332774de70e45b1)
+![ABB CR309D REV. HORZ. INTERLOCK W/O OL (55-206749): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e3/e3c4747202ff3b567e6ca60fd26fd39b4524ac64e7b0b6f9b982f4cf2372f436.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cr309d-rev-horz-interlock-w-o-ol-55-206749-996ad1961f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SQC912413D0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SQC912413D0201.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 1SQC912413D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

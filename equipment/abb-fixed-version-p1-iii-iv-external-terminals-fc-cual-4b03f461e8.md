@@ -30,40 +30,44 @@ Manufacturer reference 1SDH002119A1126 identifies this connection-hardware refer
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002119A1126 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002119A1126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002119A1126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Fixed version P1 III-IV external terminals FC-CuAl reference
+## What the equipment does
 
-ABB Fixed version P1 III-IV external terminals FC-CuAl: connection-hardware reference for terminal and conductor routing. Manufacturer reference 1SDH002119A1126.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 1SDH002119A1126.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002119A1126.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SDH002119A1126.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002119A1126.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Fixed version P1 III-IV external terminals FC-CuAl reference for?
+- Match ABB Fixed version P1 III-IV external terminals FC-CuAl and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH002119A1126.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Fixed version P1 III-IV external terminals FC-CuAl?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Fixed version P1 III-IV external terminals FC-CuAl: 1SDH002119A1126.pdf (PDF).
 
-ABB reference 1SDH002119A1126. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002119A1126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002119A1126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002119A1126&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002119A1126.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002119A1126.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Fixed version P1 III-IV external terminals FC-CuAl: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-fixed-version-p1-iii-iv-external-terminals-fc-cual-4b03f461e8/5d23dabd474d02c7559f?asset=2fb2191fded94676b3bb76730a92b8e258d12d40d27d620572e2ecabcad1b391)
+![ABB Fixed version P1 III-IV external terminals FC-CuAl: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/63e0692cfce4a97027274e61b81ccd833bd084c8d5290dc10b4dcb5df90e2b45.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-fixed-version-p1-iii-iv-external-terminals-fc-cual-4b03f461e8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-fixed-version-p1-iii-iv-external-terminals-fc-cual-4b03f461e8)
 
 - 1SDH002119A1126.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,36 +31,40 @@ Manufacturer reference rmp-112d-data-sheet-4921240110-uk.pdf; rmp-112d-datenblat
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: rmp-112d-data-sheet-4921240110-uk.pdf; rmp-112d-datenblatt-4921240110-de.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip; rmp-112d-fiche-technique-4921240110-fr.pdf ([source](https://www.deif.com/documentation/rmp-112d/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the RMP-112D reference
+## What the equipment does
 
-DEIF RMP-112D: control-equipment reference for control-panel arrangement. Manufacturer reference rmp-112d-data-sheet-4921240110-uk.pdf; rmp-112d-datenblatt-4921240110-de.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use rmp-112d-data-sheet-4921240110-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document.
+Use rmp-112d-data-sheet-4921240110-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use rmp-112d-data-sheet-4921240110-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document. Use rmp-112d-datenblatt-4921240110-de.pdf to read the original manufacturer sheet and its annotations. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use rmp-112d-fiche-technique-4921240110-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document.
+Use rmp-112d-data-sheet-4921240110-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use rmp-112d-datenblatt-4921240110-de.pdf to read the original sheet, including its annotations and any marked dimensions. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to RMP-112D before placing it. Use rmp-112d-fiche-technique-4921240110-fr.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the RMP-112D reference for?
+- Match DEIF RMP-112D and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for RMP-112D?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF RMP-112D: rmp-112d-data-sheet-4921240110-uk.pdf (PDF); rmp-112d-datenblatt-4921240110-de.pdf (PDF); epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip (ZIP); rmp-112d-fiche-technique-4921240110-fr.pdf (PDF).
 
-DEIF reference rmp-112d-data-sheet-4921240110-uk.pdf; rmp-112d-datenblatt-4921240110-de.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/rmp-112d/)
+DEIF supplied the original files through https://www.deif.com/documentation/rmp-112d/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/rmp-112d/)
 
 ## Choosing a file
 
-Use rmp-112d-data-sheet-4921240110-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document. Use rmp-112d-datenblatt-4921240110-de.pdf to read the original manufacturer sheet and its annotations. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use rmp-112d-fiche-technique-4921240110-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document.
+Use rmp-112d-data-sheet-4921240110-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use rmp-112d-datenblatt-4921240110-de.pdf to read the original sheet, including its annotations and any marked dimensions. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to RMP-112D before placing it. Use rmp-112d-fiche-technique-4921240110-fr.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - rmp-112d-datenblatt-4921240110-de.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - rmp-112d-fiche-technique-4921240110-fr.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

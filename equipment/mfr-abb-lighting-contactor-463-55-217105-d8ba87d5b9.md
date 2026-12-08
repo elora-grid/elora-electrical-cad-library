@@ -29,7 +29,7 @@ Use the manufacturer configuration named Lighting Contactor 463 (55-217105).
 - Available previews: 2 drawing previews
 - Recorded revisions: F
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,17 +43,17 @@ A luminaire is a complete light fitting. Emergency versions provide the lighting
 
 Use 1SQC911030D0201.dwg (revision F) to insert the supplied editable drawing into your layout.
 
-Use 1SQC911030D0201.dwg (revision F) to insert the supplied editable drawing into your layout. Use 1SQC911030D0201.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC911030D0201.dwg (revision F) to insert the supplied editable drawing into your layout. Use 1SQC911030D0201.dxf (revision F) to insert the supplied editable drawing into your layout. Use 1SQC911030D0201.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB Lighting Contactor 463 (55-217105) and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 1SQC911030D0201.dwg — F; 1SQC911030D0201.pdf — F. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SQC911030D0201.dwg — F; 1SQC911030D0201.dxf — F; 1SQC911030D0201.pdf — F. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for Lighting Contactor 463 (55-217105)?
 
-2 inspected originals for ABB Lighting Contactor 463 (55-217105): 1SQC911030D0201.dwg (DWG); 1SQC911030D0201.pdf (PDF).
+3 inspected originals for ABB Lighting Contactor 463 (55-217105): 1SQC911030D0201.dwg (DWG); 1SQC911030D0201.dxf (DXF); 1SQC911030D0201.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -63,11 +63,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SQC911030D0201.dwg (revision F) to insert the supplied editable drawing into your layout. Use 1SQC911030D0201.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC911030D0201.dwg (revision F) to insert the supplied editable drawing into your layout. Use 1SQC911030D0201.dxf (revision F) to insert the supplied editable drawing into your layout. Use 1SQC911030D0201.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB Lighting Contactor 463 (55-217105): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-lighting-contactor-463-55-217105-d8ba87d5b9/abb-3cbd1d682b1b045c1017?asset=d6e9bb4e4820e0564a3d6e8597a4febf590bea361449e098bf622544367372f2)
+![ABB Lighting Contactor 463 (55-217105): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/95/952e09f6bf88ef7e8c55ad5f64e5fc7fbc880eb7dc4c51d2c4877bee321fc968.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-lighting-contactor-463-55-217105-d8ba87d5b9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SQC911030D0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SQC911030D0201.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 1SQC911030D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

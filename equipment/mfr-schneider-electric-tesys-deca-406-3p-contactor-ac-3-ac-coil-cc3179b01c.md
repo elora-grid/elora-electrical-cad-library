@@ -33,7 +33,7 @@ Use the manufacturer configuration named TeSys Deca 406 -3P contactor AC-3 AC Co
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 06
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use LC1D65M7\_3D-simplified.stp (revision 06) to place the original solid geomet
 
 ## Preview
 
-![Schneider Electric TeSys Deca 406 -3P contactor AC-3 AC Coil: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-deca-406-3p-contactor-ac-3-ac-coil-cc3179b01c/se-fd30631531827f92e0b4?asset=87aa063ec8d4ca8d78c4fa6c69f918021c0e0395121f5ebf8c1c0174547eb462&view=thumb&v=b4ac05ac5c97238f)
+![Schneider Electric TeSys Deca 406 -3P contactor AC-3 AC Coil: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/03/036f592704ce253e4da6c258a70d9929ec90aa0a1d7661344e43d45a73ec3087.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-deca-406-3p-contactor-ac-3-ac-coil-cc3179b01c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-tesys-deca-406-3p-contactor-ac-3-ac-coil-cc3179b01c)
 
 - LC1D65M7\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

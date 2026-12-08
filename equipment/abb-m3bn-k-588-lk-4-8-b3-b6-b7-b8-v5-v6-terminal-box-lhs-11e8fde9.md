@@ -29,40 +29,39 @@ Original PDF drawing for M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal bo
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 3GZF500096-14.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500096-14.pdf for M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 3GZF500096-14 revision B when checking a replacement.
+Use 3GZF500096-14.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 3GZF500096-14, revision B, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 3GZF500096-14.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 3GZF500096-14.pdf — B. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS?
+### Which original files are supplied for M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS?
 
-The acquired file is 3GZF500096-14.pdf, document 3GZF500096-14, revision B. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS: 3GZF500096-14.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-14&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500096-14&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 3GZF500096-14.pdf for M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 3GZF500096-14 revision B when checking a replacement.
+Use 3GZF500096-14.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m3bn-k-588-lk-4-8-b3-b6-b7-b8-v5-v6-terminal-box-lhs-11e8fde9/original?asset=032a61453fef80ee32cc58d320e358189d1dd9d7a7b5b158dc53fa1864cf6884)
+![ABB M3BN(K) 588 LK\_4-8 B3, B6, B7, B8, V5, V6, terminal box LHS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/41/412c82ede5d33dca93016c281c2274aa7844f5f60670ec2411c66302ab6c8f10.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m3bn-k-588-lk-4-8-b3-b6-b7-b8-v5-v6-terminal-box-lhs-11e8fde9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3bn-k-588-lk-4-8-b3-b6-b7-b8-v5-v6-terminal-box-lhs-11e8fde9)
 
 - 3GZF500096-14.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

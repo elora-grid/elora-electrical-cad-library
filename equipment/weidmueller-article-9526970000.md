@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+9526970000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9526970000\_back.DWG, 9526970000\_bottom.DWG, 9526970000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+9526970000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9526970000\_back.DWG, 9526970000\_bottom.DWG, 9526970000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot before placing it. Use 9526970000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9526970000.stp. 9526970000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9526970000\_back.DXF, 9526970000\_bottom.DXF, 9526970000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 9526970000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot?
+
+3 inspected originals for Weidmüller KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot: 9526970000\_DWG.zip (ZIP); 9526970000.stp (STEP); 9526970000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/klippon-k61-ex/p/9526970000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/klippon-k61-ex/p/9526970000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 9526970000. The files above belong to Weidmüller's KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+9526970000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9526970000\_back.DWG, 9526970000\_bottom.DWG, 9526970000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot before placing it. Use 9526970000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9526970000.stp. 9526970000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9526970000\_back.DXF, 9526970000\_bottom.DXF, 9526970000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot before placing it.
 
 ## Preview
 
-![Weidmüller KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-9526970000/native-25c1cb9c0ea7875c8cff46c2-zip?asset=912d0944a6556b55df974d919e996fa909eef93c201ae3961beba482f9b8bac7)
+![Weidmüller KLIPPON K61 EX — Ex metal housing / Ex metal housing, 260 x 160 x 91 mm, untreated, Flange plate: No, M6 torx stainless steel screws with slot: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8c/8cb04d1d91195c82344728f0b2c83ac90a1469d09861b21c2cb4a65df6f55b86.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-9526970000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 9526970000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 9526970000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 9526970000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

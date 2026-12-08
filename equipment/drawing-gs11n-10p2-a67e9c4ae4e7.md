@@ -26,42 +26,35 @@ The verified native member is GS11N-10P2.DWG. Its identity was checked against t
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A motor turns electrical energy into movement, usually rotation of a shaft.
 
-For drive cabinet coordination, place the GS11N-10P2 outline alongside the actual enclosure and adjacent hardware. Coordinate the drive or accessory outline with the power and control cable approaches and the manufacturer installation clearances. Review that physical arrangement against the project connection drawing before construction issue.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS11N-10P2.DWG inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is GS11N-10P2.DWG. Its identity was checked against the acquired manufacturer archive. Coordinate the drive or accessory outline with the power and control cable approaches and the manufacturer installation clearances. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS11N-10P2.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for GS11N-10P2 or an explicitly documented associated drawing identity.
-- Coordinate the drive or accessory outline with the power and control cable approaches and the manufacturer installation clearances.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Coordinate the mounting and connection faces with adjacent equipment, enclosure access and the cable route.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect GS11N-10P2 GS and DURApulse drive hardware CAD drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the GS11N-10P2 reference verify?
+### Which original files are supplied for GS11N-10P2 GS and DURApulse drive hardware CAD drawing?
 
-It verifies the acquired native drawing identity and its place in the official GS and DURApulse drive hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect GS11N-10P2 GS and DURApulse drive hardware CAD drawing: gs\_durapulse.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate GS11N-10P2.DWG. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is GS11N-10P2.DWG. Its identity was checked against the acquired manufacturer archive. Coordinate the drive or accessory outline with the power and control cable approaches and the manufacturer installation clearances. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS11N-10P2.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -77,22 +70,12 @@ The verified native member is GS11N-10P2.DWG. Its identity was checked against t
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### GS11N-10P2.DWG
-
-- Format: DWG
-- Original bytes: 6067985
-- Original SHA-256: 604cff17c22fed855d140550f2be889895a582e0808fb4489c9f6fb087989509
-- Containing archive SHA-256: bab65575c25677bed58e5d10ed54bf32fd38aa9dd8a586d18f7ea488a9bac31a
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/gs_durapulse.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-gs11n-10p2-a67e9c4ae4e7)
 
 - gs\_durapulse.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

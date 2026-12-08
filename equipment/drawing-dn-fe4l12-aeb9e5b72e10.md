@@ -26,43 +26,35 @@ The acquired source archive contains Other PLC Products/DINnectors/Circuit Prote
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When placing DN-FE4L12 in a terminal strip containing separately selected disconnect or protection elements, import the original file into the project model and establish the installation orientation before positioning adjacent equipment. Show the separately selected element with the socket and reserve insertion and removal space. Compare the selected item with its complete manufacturer assembly before issuing a fabrication layout.
+dinnectors.zip is the original AutomationDirect archive. Open Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L12.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L12.dwg, a 178,290-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. The socket drawing does not identify the selected disconnect or protector, or establish a protective function by itself. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+dinnectors.zip is the original AutomationDirect archive. Open Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L12.dwg inside it to insert the supplied editable drawing into your layout. dinnectors.zip is the original AutomationDirect archive. Open Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L24.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that DN-FE4L12 is the intended drawing identity for the selected terminal-block socket.
-- Check native drawing units and import scale before taking any dimensions.
-- Show the separately selected element with the socket and reserve insertion and removal space.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect DN-FE4L12 terminal-block socket drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the DN-FE4L12 file identify?
+### Which original files are supplied for DN-FE4L12 terminal-block socket drawing?
 
-It identifies the named terminal-block socket drawing in the official DINnectors and DIN Rail archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+2 inspected originals for AutomationDirect DN-FE4L12 terminal-block socket drawing: dinnectors.zip (ZIP); dinnectors.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-The socket drawing does not identify the selected disconnect or protector, or establish a protective function by itself. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
-- [Manufacturer terminal sockets and protector elements](https://cdn.automationdirect.com/static/specs/dinsuppprotector.pdf)
 
 ## Choosing a file
 
-The acquired source archive contains Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L12.dwg, a 178,290-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. The socket drawing does not identify the selected disconnect or protector, or establish a protective function by itself. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+dinnectors.zip is the original AutomationDirect archive. Open Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L12.dwg inside it to insert the supplied editable drawing into your layout. dinnectors.zip is the original AutomationDirect archive. Open Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L24.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -80,31 +72,13 @@ The acquired source archive contains Other PLC Products/DINnectors/Circuit Prote
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L12.dwg
-
-- Format: DWG
-- Original bytes: 178290
-- Original SHA-256: 5b2dcdce5f4c276e5076e2045720c39b7652c5674d13fd4aeada734c189be60f
-- Containing archive SHA-256: 62ffc8996c8e69ebf1afd779395e4eaa6b052597283c8b81899e693d1169f884
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
-
-### Other PLC Products/DINnectors/Circuit Protection Terminal Blocks/DN-FE4L24.dwg
-
-- Format: DWG
-- Original bytes: 178474
-- Original SHA-256: 6017fa054603de76903458073a944ca930dd793a5e565a183be1b36939692b31
-- Containing archive SHA-256: 62ffc8996c8e69ebf1afd779395e4eaa6b052597283c8b81899e693d1169f884
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-dn-fe4l12-aeb9e5b72e10)
 
 - dinnectors.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - dinnectors.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

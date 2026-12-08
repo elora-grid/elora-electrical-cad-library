@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys U - 130 KA LIMITER DISCONNECTOR.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004717\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys U - 130 KA LIMITER DISCONNECTOR: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153/se-0d37b70b9b31f2e9acca?asset=9f10a2df4b49a32b0045c84ca35ec7ba8db65844e8216abb1f586a9701e20ce5&view=thumb&v=67b8601411dc0c0b)
+![Schneider Electric TeSys U - 130 KA LIMITER DISCONNECTOR: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3b651001eaccab5fa8d027f7bd1c0e3133c26d56fbb7531b867ed0131537c927.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-u-130-ka-limiter-disconnector-c42874d153). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004717\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004717\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

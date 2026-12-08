@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An arithmetic or code-conversion function processes numerical values, for example by adding them or changing how they are represented.
 
-Inside a microgrid meter, numerical processing can combine measurements into a value used by the monitoring system.
+Use 2762600000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2762600000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2762600000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2762600000.stp. 2762600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2762600000\_back.DWG, 2762600000\_bottom.DWG, 2762600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal) before placing it. 2762600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2762600000\_back.DXF, 2762600000\_bottom.DXF, 2762600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal) before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2762600000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal)?
+
+3 inspected originals for Weidmüller LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal): 2762600000.stp (STEP); 2762600000\_DWG.zip (ZIP); 2762600000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ll-ttb-62-br/p/2762600000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ll-ttb-62-br/p/2762600000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2762600000. The files above belong to Weidmüller's LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal) resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2762600000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2762600000.stp. 2762600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2762600000\_back.DWG, 2762600000\_bottom.DWG, 2762600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal) before placing it. 2762600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2762600000\_back.DXF, 2762600000\_bottom.DXF, 2762600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal) before placing it.
 
 ## Preview
 
-![Weidmüller LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2762600000/native-e02ae0767d833af8889c6c9f-zip?asset=68f5d7bc0dd66f94da73562c9b7bd0f952e13e3197696484c1814655aa375dfa)
+![Weidmüller LL TTB 6/2 BR — Complementary products terminal blocks (unspecified) / Locking lever (terminal): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b3a74a0b603503ca0e3f3d20b0d00f9ac8b9c73f40a57826b0beb31ed763d588.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2762600000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2762600000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2762600000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2762600000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ CONNECTION BAR, OZXA39, 1SCA022790R3820, stp-file
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OZXA39.STP.stp (revision A) to place the original solid geometry in your 3D 
 
 ## Preview
 
-![ABB OZXA39: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ozxa39-531ef97eb9/abb-7f8de219e57e2e352ec1?asset=73e9b7e2b9cfcbf0ec4940462d9c0978a804c7526604c28023b0fbb3d281ba10&view=thumb&v=ac6860419082984f)
+![ABB OZXA39: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e2/e273126237586391d59eccacd25f0f182bf22988836e24eab3a691f602d4a87d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ozxa39-531ef97eb9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ozxa39-531ef97eb9)
 
 - OZXA39.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

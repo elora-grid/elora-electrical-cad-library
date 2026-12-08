@@ -32,7 +32,7 @@ Use the manufacturer configuration named Infraplus Small Office - NSYS3DB4815 - 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use NSYS3DB4815\_2D-front.dxf (revision V1) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Infraplus Small Office - NSYS3DB4815 - S3DB terminal enc. H400XW800XD150: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-infraplus-small-office-nsys3db4815-s3db-terminal-enc-h400xw800xd150-ccb6bd1baf/se-590ca860d4b86baf06ad?asset=c499909c152cb57ccbd85ce1e12df6c40b825bb571aeb890ff7a12ce4803be36&view=thumb&v=9314b6010007d7f2)
+![Schneider Electric Infraplus Small Office - NSYS3DB4815 - S3DB terminal enc. H400XW800XD150: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/ccb1d876bd31b8a3308f203f95777e52216d9e2adacd64de2e61d3c0bd1f6746.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-infraplus-small-office-nsys3db4815-s3db-terminal-enc-h400xw800xd150-ccb6bd1baf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYS3DB4815\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYS3DB4815\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

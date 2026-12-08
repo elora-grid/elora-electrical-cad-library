@@ -33,7 +33,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use 9AKK108469A8766.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB 1SEP622028R0002 ZLBM2-1P-BC-Right: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-1sep622028r0002-zlbm2-1p-bc-right-7831d22046/abb-eb8db17409b1bc31b4d4?asset=14bdf28af558639602c4818d456dc76d1f752d4af03412f0f91e9f12c16224a5&view=thumb&v=59b585d63245436d)
+![ABB 1SEP622028R0002 ZLBM2-1P-BC-Right: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/705f009ce3f5ce03f40ed3cb09c943ca9aaf0ef4364c1a509b3de173f205c9dd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep622028r0002-zlbm2-1p-bc-right-7831d22046). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep622028r0002-zlbm2-1p-bc-right-7831d22046)
 
 - 9AKK108469A8766.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named SMISSLINE 250A Direct Feed Heat Sink.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK108466A2711.step (revision A) to place the original solid geometry in yo
 
 ## Preview
 
-![ABB SMISSLINE 250A Direct Feed Heat Sink: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-250a-direct-feed-heat-sink-85d05d5bbe/abb-6d39e4392af532a7307e?asset=c19c0024b9da4c8e336e3c4158a627ac14d30305399c46c4b4d566955a3feda8&view=thumb&v=377bc9ccf8845ed1)
+![ABB SMISSLINE 250A Direct Feed Heat Sink: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c8/c82f776a0301090ad0167820c7e50fb2102988f1648e9a13a78864f84b81a7bd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-250a-direct-feed-heat-sink-85d05d5bbe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-smissline-250a-direct-feed-heat-sink-85d05d5bbe)
 
 - 9AKK108466A2711.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

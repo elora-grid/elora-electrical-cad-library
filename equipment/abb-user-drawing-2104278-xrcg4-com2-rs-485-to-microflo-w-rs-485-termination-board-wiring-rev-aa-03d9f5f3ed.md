@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104278 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104278&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104278&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the User drawing - 2104278 - XRCG4 Com2 (RS-485) to microFLO w/RS-485 termination board wiring (rev. AA) reference
+## What the equipment does
 
-ABB User drawing - 2104278 - XRCG4 Com2 (RS-485) to microFLO w/RS-485 termination board wiring (rev. AA): electrical connection diagram for instrument and control-system connections. Use this sheet for circuit connections rather than a physical GA footprint.
+A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-Use UD/2104278.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104278.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104278.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104278.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2104278 - XRCG4 Com2 (RS-485) to microFLO w/RS-485 termination board wiring (rev. AA) reference for?
+- Match ABB User drawing - 2104278 - XRCG4 Com2 (RS-485) to microFLO w/RS-485 termination board wiring (rev. AA) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104278.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for instrument and control-system connections. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for User drawing - 2104278 - XRCG4 Com2 (RS-485) to microFLO w/RS-485 termination board wiring (rev. AA)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2104278 - XRCG4 Com2 (RS-485) to microFLO w/RS-485 termination board wiring (rev. AA): UD/2104278.pdf (PDF).
 
-ABB reference UD/2104278. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104278&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104278&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104278&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2104278.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104278.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2104278 - XRCG4 Com2 (RS-485) to microFLO w/RS-485 termination board wiring (rev. AA): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2104278-xrcg4-com2-rs-485-to-microflo-w-rs-485-termination-board-wiring-rev-aa-03d9f5f3ed/2cd1b7ce79448cda396f?asset=430dd06448e693cbcb152bdaf797de0c711df2efa4c78ee2dbf2698e3f8b5ba3)
+![ABB User drawing - 2104278 - XRCG4 Com2 (RS-485) to microFLO w/RS-485 termination board wiring (rev. AA): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/65/659626e59f74adf16a144416c10176ce1559dd8fbd5f5df341b56757af2d406e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104278-xrcg4-com2-rs-485-to-microflo-w-rs-485-termination-board-wiring-rev-aa-03d9f5f3ed). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2104278-xrcg4-com2-rs-485-to-microflo-w-rs-485-termination-board-wiring-rev-aa-03d9f5f3ed)
 
 - UD/2104278.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

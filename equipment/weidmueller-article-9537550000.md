@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A fuse holder supports a replaceable fuse and connects it into the circuit. The fuse is the part designed to open under specified excessive-current conditions.
 
-In a switchgear control panel, a holder gives a fuse a defined mounting and connection point in the control supply.
+9537550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9537550000\_back.DXF, 9537550000\_bottom.DXF, 9537550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+9537550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9537550000\_back.DXF, 9537550000\_bottom.DXF, 9537550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable before placing it. Use 9537550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9537550000.stp. 9537550000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9537550000\_back.DWG, 9537550000\_bottom.DWG, 9537550000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 9537550000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable?
+
+3 inspected originals for Weidmüller SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable: 9537550000\_DXF.zip (ZIP); 9537550000.stp (STEP); 9537550000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/siha-1g20/p/9537550000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/siha-1g20/p/9537550000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 9537550000. The files above belong to Weidmüller's SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+9537550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9537550000\_back.DXF, 9537550000\_bottom.DXF, 9537550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable before placing it. Use 9537550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9537550000.stp. 9537550000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9537550000\_back.DWG, 9537550000\_bottom.DWG, 9537550000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable before placing it.
 
 ## Preview
 
-![Weidmüller SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-9537550000/native-a2d8623d6e6d1e6cbc4c70af-zip?asset=6c31e15ae7d8662ef9e2a7be974e5b43ac35f4c65d6d119022c9502ecfeacafa)
+![Weidmüller SIHA 1/G20 — Fuse holder for feed-through modular terminal / Fuse holder for feed-through modular terminal, pluggable: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/da/da89901fa34ab6f10fd5b9d9301387292a4ed1c8e595a874a84d0ac8e7e6f553.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-9537550000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 9537550000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 9537550000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 9537550000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

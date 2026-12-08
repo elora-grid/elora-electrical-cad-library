@@ -30,40 +30,44 @@ Manufacturer reference 9AKK108472A3443 identifies this storage or power-conversi
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108472A3443 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A3443&LanguageCode=de&DocumentPartId=_Drawing%206%20PDF&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A3443&LanguageCode=de&DocumentPartId=_Drawing%206%20PDF&Action=Launch&DocumentRevisionId=A))
 
-## Using the ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6 reference
+## What the equipment does
 
-ABB ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6: storage or power-conversion reference for battery and converter arrangement. Manufacturer reference 9AKK108472A3443.
+An electric-vehicle charging interface manages the connection and exchange of information or power between a vehicle and charging equipment. The named interface identifies which part of that job it performs.
 
-Use 9AKK108472A3443.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108472A3443.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108472A3443.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108472A3443.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check which cabinet or converter configuration the reference covers. The equipment outline does not include project-specific battery clearances or the complete energy-storage installation.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6 reference for?
+- Match ABB ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108472A3443.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this storage or power-conversion reference for battery and converter arrangement. Check which cabinet or converter configuration the reference covers. The equipment outline does not include project-specific battery clearances or the complete energy-storage installation.
+### Which original files are supplied for ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6: 9AKK108472A3443.pdf (PDF).
 
-ABB reference 9AKK108472A3443. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A3443&LanguageCode=de&DocumentPartId=_Drawing%206%20PDF&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A3443&LanguageCode=de&DocumentPartId=\_Drawing%206%20PDF&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A3443&LanguageCode=de&DocumentPartId=_Drawing%206%20PDF&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108472A3443.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108472A3443.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0/75f591ccd5ee09d179fa?asset=c0ab56cd19a2c78d340b262339ce0b53ad97d13bdc5fefa17ecd8c8aafb45f29)
+![ABB ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f7416de93264a7ee57fbf230817b2b54c6605014b7f77faa3ceb3faf9090cfca.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0)
 
 - 9AKK108472A3443.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

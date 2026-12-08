@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use pls\_3pn\_4p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified pls\_3pn\_4p.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use pls\_3pn\_4p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified pls\_3pn\_4p.stp. Use eaton-non-selective-universal-mcb-mcad-drawings-faz-pls-3pn-4p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-non-selective-universal-mcb-mcad-drawings-faz-pls-3pn-4p.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 243013 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PLS6-C8/3N-MW — Miniature circuit breaker (MCB), 8 A, 3p+N, characteristic: C?
+
+2 inspected originals for Eaton PLS6-C8/3N-MW — Miniature circuit breaker (MCB), 8 A, 3p+N, characteristic: C: pls\_3pn\_4p.stp (STEP); eaton-non-selective-universal-mcb-mcad-drawings-faz-pls-3pn-4p.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/ab4ce593-bca0-4e1c-86ee-be399a0a18ae/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/ab4ce593-bca0-4e1c-86ee-be399a0a18ae/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 243013. The files above belong to Eaton's PLS6-C8/3N-MW — Miniature circuit breaker (MCB), 8 A, 3p+N, characteristic: C resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use pls\_3pn\_4p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified pls\_3pn\_4p.stp. Use eaton-non-selective-universal-mcb-mcad-drawings-faz-pls-3pn-4p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-non-selective-universal-mcb-mcad-drawings-faz-pls-3pn-4p.dwg.
 
 ## Preview
 
-![Eaton PLS6-C8/3N-MW — Miniature circuit breaker (MCB), 8 A, 3p+N, characteristic: C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-243013/native-cd5faf59f99f293d91fda005-dwg?asset=cd5faf59f99f293d91fda0050f0849788b34983c4c7acfddfbe34e98883064c3)
+![Eaton PLS6-C8/3N-MW — Miniature circuit breaker (MCB), 8 A, 3p+N, characteristic: C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2e/2e8d52cb1b479e3ccb920d9d13856b3434264844ff0f9a124c0b1d47e5c5efb8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-243013). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - pls\_3pn\_4p.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-non-selective-universal-mcb-mcad-drawings-faz-pls-3pn-4p.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

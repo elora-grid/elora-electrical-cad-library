@@ -29,7 +29,7 @@ Use the manufacturer configuration named NEMA SIZE 3, 4, 5 POLE(55-194089S1).
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,17 +43,17 @@ A motor turns electrical energy into movement, usually rotation of a shaft.
 
 Use 1SQC913435D0201.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 1SQC913435D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913435D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC913435D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913435D0201.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913435D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB NEMA SIZE 3, 4, 5 POLE(55-194089S1) and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 1SQC913435D0201.dwg — C; 1SQC913435D0201.pdf — C. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SQC913435D0201.dwg — C; 1SQC913435D0201.dxf — C; 1SQC913435D0201.pdf — C. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for NEMA SIZE 3, 4, 5 POLE(55-194089S1)?
 
-2 inspected originals for ABB NEMA SIZE 3, 4, 5 POLE(55-194089S1): 1SQC913435D0201.dwg (DWG); 1SQC913435D0201.pdf (PDF).
+3 inspected originals for ABB NEMA SIZE 3, 4, 5 POLE(55-194089S1): 1SQC913435D0201.dwg (DWG); 1SQC913435D0201.dxf (DXF); 1SQC913435D0201.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -63,11 +63,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SQC913435D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913435D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC913435D0201.dwg (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913435D0201.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SQC913435D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB NEMA SIZE 3, 4, 5 POLE(55-194089S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc/abb-e13b46e2c24616eda202?asset=3741bea0f951bb4cf991d2e4943b90076db30ca1245ffcdff96f278851e99bf3)
+![ABB NEMA SIZE 3, 4, 5 POLE(55-194089S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b9/b984688e9537c578d55bf1398457696d32e25af662936883d5360b9179d896ab.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-nema-size-3-4-5-pole-55-194089s1-f95a5306dc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SQC913435D0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SQC913435D0201.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 1SQC913435D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_WYKR\_093.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric KSA4F — Plastic micro switch, M12 head, top push rod, Faston terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-c77dbbd0d080d361e24d8518/native-e36792deed98701b0c8f2690-dxf?asset=e36792deed98701b0c8f269068632c7f9cc6e3b98814e40b43d61b2bd8f3ec58)
+![LOVATO Electric KSA4F — Plastic micro switch, M12 head, top push rod, Faston terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/65/6594da2dcaed1e659fc2d4a05fc69f75bc4d409d7b28ce6d4fefde08a6b35361.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c77dbbd0d080d361e24d8518). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-c77dbbd0d080d361e24d8518)
 
 - 2D\_WYKR\_093.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

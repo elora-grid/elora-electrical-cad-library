@@ -30,40 +30,44 @@ Manufacturer reference WI/2101058 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: WI/2101058 ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the Drawing - WI - 2101058 - UCI2 TO uFLO6213 reference
+## What the equipment does
 
-ABB Drawing - WI - 2101058 - UCI2 TO uFLO6213: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference WI/2101058.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use WI/2101058.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2101058.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-Use WI/2101058.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2101058.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - WI - 2101058 - UCI2 TO uFLO6213 reference for?
+- Match ABB Drawing - WI - 2101058 - UCI2 TO uFLO6213 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: WI/2101058.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - WI - 2101058 - UCI2 TO uFLO6213?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - WI - 2101058 - UCI2 TO uFLO6213: WI/2101058.pdf (PDF).
 
-ABB reference WI/2101058. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2101058&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use WI/2101058.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2101058.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - WI - 2101058 - UCI2 TO uFLO6213: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-wi-2101058-uci2-to-uflo6213-71752a128f/39bb9bec4a5e624681d5?asset=cacd446ae35b96985f29d69df1299846c29713b03443127b583513dce1d6080a)
+![ABB Drawing - WI - 2101058 - UCI2 TO uFLO6213: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/81a7da8d76d51215f10d31f9d2cb01cd941f07a72514c3a5fc38afafd8ef0d14.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-wi-2101058-uci2-to-uflo6213-71752a128f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-wi-2101058-uci2-to-uflo6213-71752a128f)
 
 - WI/2101058.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

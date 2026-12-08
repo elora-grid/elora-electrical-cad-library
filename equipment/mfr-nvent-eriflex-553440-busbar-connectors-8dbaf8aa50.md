@@ -31,7 +31,7 @@ Use the manufacturer configuration named 553440 Busbar Connectors.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ A busbar is a common electrical connection that distributes power to several cir
 
 Use 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 553440-Busbar-Connectors-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 553440-Busbar-Connectors-STEP-3D-CAD-Block.step.
+Use 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 553440-Busbar-Connectors-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use 553440-Busbar-Connectors-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 553440-Busbar-Connectors-STEP-3D-CAD-Block.step.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg to insert the supplied editabl
 
 ### Which original files are supplied for 553440 Busbar Connectors?
 
-2 inspected originals for nVent ERIFLEX 553440 Busbar Connectors: 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg (DWG); 553440-Busbar-Connectors-STEP-3D-CAD-Block.step (STEP).
+3 inspected originals for nVent ERIFLEX 553440 Busbar Connectors: 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg (DWG); 553440-Busbar-Connectors-DWG-2D-CAD-Block.dxf (DXF); 553440-Busbar-Connectors-STEP-3D-CAD-Block.step (STEP).
 
 ### Where did these nVent ERIFLEX files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 553440-Busbar-Connectors-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 553440-Busbar-Connectors-STEP-3D-CAD-Block.step.
+Use 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 553440-Busbar-Connectors-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use 553440-Busbar-Connectors-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 553440-Busbar-Connectors-STEP-3D-CAD-Block.step.
 
 ## Preview
 
-![nVent ERIFLEX 553440 Busbar Connectors: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50/nhp-199194?asset=e3794677db4b4fd6868f8dfdece1d8ced3519eb3d535a9be614f7342e7ffd5df&view=thumb&v=9a6b55d16b886393)
+![nVent ERIFLEX 553440 Busbar Connectors: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b323a4a522cb30ee7eb77ffb4a0ea6020155ee69f75d998aa0362acd5b2b2b7d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-eriflex-553440-busbar-connectors-8dbaf8aa50). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - 553440-Busbar-Connectors-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 553440-Busbar-Connectors-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 553440-Busbar-Connectors-STEP-3D-CAD-Block.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

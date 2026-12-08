@@ -31,7 +31,7 @@ Use the manufacturer configuration named EasyPact CVS - DIN RAIL ADAPTER.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004136\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric EasyPact CVS - DIN RAIL ADAPTER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e/se-6b4bf5f4c441899243d8?asset=315df04796f9f0c0168c17ba09cf4ab68b251d71c121b1e3e1991c9cf2c0dc5b&view=thumb&v=bfb51ff207ab417f)
+![Schneider Electric EasyPact CVS - DIN RAIL ADAPTER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b1/b17ae519119ecaddf9fe6d1bbd6f7ea1dcdb8eb3b7ffd04dea685d86b7ef6b1c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-easypact-cvs-din-rail-adapter-5070ecc48e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004136\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004136\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

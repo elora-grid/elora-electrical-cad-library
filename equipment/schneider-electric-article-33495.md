@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,19 +50,27 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Schneider Electric 33495 — Switch disconnector, Compact NS1600 NA, fixed, manually operated, 1600 A, 4 poles, complete device. Complete Compact NS1600 NA switch-disconnector with fixed mounting and manual operation. Manufacturer datasheet and equipment manual for moulded case switch-disconnector selection and layout, identified by part number 33495.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match Schneider Electric 33495 and the exact source filename shown above.
+- Poles: 4
+- Mounting: Fixed
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 33495 — Switch disconnector, Compact NS1600 NA, fixed, manually operated, 1600 A, 4 poles, complete device?
+
+0 inspected originals for Schneider Electric 33495 — Switch disconnector, Compact NS1600 NA, fixed, manually operated, 1600 A, 4 poles, complete device: .
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/in/en/product/33495/switch-disconnector-compact-ns1600-na-fixed-manually-operated-1600-a-4-poles-complete-device/. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [Schneider Electric official source](https://www.se.com/in/en/product/33495/switch-disconnector-compact-ns1600-na-fixed-manually-operated-1600-a-4-poles-complete-device/)
 
 ## Choosing a file
-
-Start with 33495. The files above belong to Schneider Electric's 33495 — Switch disconnector, Compact NS1600 NA, fixed, manually operated, 1600 A, 4 poles, complete device resource; match any model or option suffix in the filename to your selected unit.
-No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
 
 ## Equipment references and drawing guides
 
@@ -77,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-33495)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

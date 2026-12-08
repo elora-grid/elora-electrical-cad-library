@@ -31,7 +31,7 @@ Use the manufacturer configuration named Black Selector switch head Ã˜22 3-pos
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0005577\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Black Selector switch head Ã˜22 3-position spring return: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab/se-a59b35739ee175e59e90?asset=a50f7960afdac36b8528fa340e45d43567d147d54d45001ef1305ae36bd2aa14&view=thumb&v=3209c7ad238aa770)
+![Schneider Electric Black Selector switch head Ã˜22 3-position spring return: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e3/e31e4b6e0dd491f4f50f5dcaa413d89991971a1b738faf6ed966a3cf920022b2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-black-selector-switch-head-22-3-position-spring-return-790bd877ab). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0005577\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005577\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

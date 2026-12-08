@@ -27,32 +27,35 @@ The EDZ contains MIO2.1 and MIO2.1\_3D macros and the named manufacturer part da
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A synchronising controller helps generators connect to an AC system and share the load. It checks and adjusts their electrical output before a permitted connection.
 
-An EPLAN user can add the module’s manufacturer part and macros to document its role alongside the selected controller.
+ie-250-eplan-drawings-7-10.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to DEIF MIO2.1 add-on module EPLAN package before placing it.
 
-The EDZ contains MIO2.1 and MIO2.1\_3D macros and the named manufacturer part data. Import it in a compatible EPLAN environment and verify the imported article. Follow the controller/module documentation for actual I/O and connection requirements.
+ie-250-eplan-drawings-7-10.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to DEIF MIO2.1 add-on module EPLAN package before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm MIO2.1 and part 2916990010.01.
-- Import the correct EDZ member and inspect its macros.
-- Reference the selected controller and module connection documents.
+- Match DEIF 2916990010.01 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Does EPLAN\_7 mean this package describes a seven-inch display?
+### Which original files are supplied for DEIF MIO2.1 add-on module EPLAN package?
 
-No. The internal manufacturer metadata identifies an MIO2.1 add-on module. The display is in the separately reviewed EPLAN\_10 package.
+1 inspected original for DEIF DEIF MIO2.1 add-on module EPLAN package: ie-250-eplan-drawings-7-10.zip (ZIP).
+
+### Where did these DEIF files come from?
+
+DEIF supplied the original files through https://www.deif.com/documentation/ie-250. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [DEIF official source](https://www.deif.com/documentation/ie-250)
 
 ## Choosing a file
 
-The EDZ contains MIO2.1 and MIO2.1\_3D macros and the named manufacturer part data. Import it in a compatible EPLAN environment and verify the imported article. Follow the controller/module documentation for actual I/O and connection requirements.
+ie-250-eplan-drawings-7-10.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to DEIF MIO2.1 add-on module EPLAN package before placing it.
 
 ## Drawing family
 
@@ -74,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-ie-250-eplan-7-e8e2b2985d1a)
 
 - ie-250-eplan-drawings-7-10.zip: public (official\_source); delivered format ZIP, contained formats EDZ.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

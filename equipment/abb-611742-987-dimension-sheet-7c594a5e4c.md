@@ -34,7 +34,7 @@ The supplied configuration is “611742-987: Dimension Sheet”. Keep those fram
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,36 +45,39 @@ The supplied configuration is “611742-987: Dimension Sheet”. Keep those fram
 - MOUNTING: FOOTLESS, F-1 ([source](https://search.abb.com/library/Download.aspx?DocumentID=611742-987&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Drawing units (611742-987.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=611742-987&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 611742-987 motor dimension drawing reference
+## What the equipment does
 
-ABB 611742-987 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 611742-987.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 611742-987.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 611742-987.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 611742-987.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 611742-987.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “611742-987: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The unit note on 611742-987.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- The manufacturer sheet identifies mounting: FOOTLESS, F-1 E364T/E365T COOLING: FAN COOLED F; enclosure: TOTALLY ENCLOSED; mounting: FOOTLESS, F-1.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 611742-987 motor dimension drawing reference for?
+- Match ABB 611742-987 motor dimension drawing and the exact source filename shown above.
+- MOUNTING: FOOTLESS, F-1 E364T/E365T COOLING: FAN COOLED F
+- MOUNTING: FOOTLESS, F-1
+- The source was checked on 2026-11-04; recorded file revisions: 611742-987.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “611742-987: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 611742-987 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 611742-987 motor dimension drawing: 611742-987.pdf (PDF).
 
-ABB reference 611742-987. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=611742-987&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=611742-987&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=611742-987&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 611742-987.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 611742-987.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 611742-987 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-611742-987-dimension-sheet-7c594a5e4c/f1b2543a9613d69a1b33?asset=07a874926f574005605a35a7de97651d30267c23971dafb433b7c5a055a1b105)
+![ABB 611742-987 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/55/5527b84d1f5993568eee3366ce6387f2ea19e8525d691c0c4c2d371a777923d9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-611742-987-dimension-sheet-7c594a5e4c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-611742-987-dimension-sheet-7c594a5e4c)
 
 - 611742-987.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

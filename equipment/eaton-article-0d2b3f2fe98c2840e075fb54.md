@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A variable-speed drive changes the electrical supply to a motor so its speed can be controlled.
 
-In a switchroom, a ventilation fan drive can increase airflow as the room's cooling demand rises.
+Use dg1\_fs2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dg1\_fs2.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use dg1\_fs2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dg1\_fs2.stp. Use eaton-general-purpose-drives-mcad-drawings-dg1-fs2.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-general-purpose-drives-mcad-drawings-dg1-fs2.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 9702-2105-00P and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DG1-34023FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 21.5 A, IP54, NEMA 12, FS2, Radio interference, Brake chopper?
+
+2 inspected originals for Eaton DG1-34023FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 21.5 A, IP54, NEMA 12, FS2, Radio interference, Brake chopper: dg1\_fs2.stp (STEP); eaton-general-purpose-drives-mcad-drawings-dg1-fs2.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/a53731cb-1115-417b-abce-8d1149b7c80d/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/a53731cb-1115-417b-abce-8d1149b7c80d/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 9702-2105-00P. The files above belong to Eaton's DG1-34023FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 21.5 A, IP54, NEMA 12, FS2, Radio interference, Brake chopper resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use dg1\_fs2.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dg1\_fs2.stp. Use eaton-general-purpose-drives-mcad-drawings-dg1-fs2.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-general-purpose-drives-mcad-drawings-dg1-fs2.dwg.
 
 ## Preview
 
-![Eaton DG1-34023FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 21.5 A, IP54, NEMA 12, FS2, Radio interference, Brake chopper: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-0d2b3f2fe98c2840e075fb54/native-223543175eecd7bf3c4605f3-dwg?asset=223543175eecd7bf3c4605f3d39d4c6c061e121aaf8bcb65e469c5de1732f5bb)
+![Eaton DG1-34023FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 21.5 A, IP54, NEMA 12, FS2, Radio interference, Brake chopper: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c4/c42b207951a800a9dd491d78ff5c9f4ca5261857c63d8dfce266e5b94ef24ff4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0d2b3f2fe98c2840e075fb54). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - dg1\_fs2.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-general-purpose-drives-mcad-drawings-dg1-fs2.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

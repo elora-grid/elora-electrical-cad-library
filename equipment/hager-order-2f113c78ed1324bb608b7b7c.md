@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_HGR\_1073.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![Hager SRF12505 — Przekladnik pradowy do systemu szyn zbiorczych 1250/5 15VA kl.1 nielegalizowany wielkosc BG1034: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hager-order-2f113c78ed1324bb608b7b7c/native-9adb488d42dcfb2097c4709b-dxf?asset=9adb488d42dcfb2097c4709b8484da8d1f7ecadad53f119199a89fefed347225)
+![Hager SRF12505 — Przekladnik pradowy do systemu szyn zbiorczych 1250/5 15VA kl.1 nielegalizowany wielkosc BG1034: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ce/ce8dcbb5bd3ab2c6596ff943bc298938ff7d22bd1e02996cffc86ec5f843ff4f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/hager-order-2f113c78ed1324bb608b7b7c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hager-order-2f113c78ed1324bb608b7b7c)
 
 - 2D\_HGR\_1073.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Automatic Transfer Switches TruONE, OX\_800U-1600E\_3S2\_B\_, stp-file, 3D
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OX\_800U-1600E\_3S2\_B\_.STP.stp (revision A) to place the original solid ge
 
 ## Preview
 
-![ABB OX 800U-1600E 3S2 B: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ox-800u-1600e-3s2-b-2afe4d07aa/abb-da701c02c6c9b5ec35a1?asset=76acec651e234abc6c0edb3bebb60fcf99db8cb1e3861c8f77cba12b383009af&view=thumb&v=affc0136c8dfba75)
+![ABB OX 800U-1600E 3S2 B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b1/b1a3ce4ecf071ea62b321d7188c621af2820da816c67844b56411a91b0751cf3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ox-800u-1600e-3s2-b-2afe4d07aa). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ox-800u-1600e-3s2-b-2afe4d07aa)
 
 - OX\_800U-1600E\_3S2\_B\_.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

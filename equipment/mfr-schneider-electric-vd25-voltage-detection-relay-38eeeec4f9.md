@@ -32,7 +32,7 @@ Use the manufacturer configuration named VD25 Voltage Detection relay.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use EMS58424\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric VD25 Voltage Detection relay: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9/se-19fa5a4861d194df9a77?asset=df27e28a3c1d443cef465eec000dd0e5ab26687a16ca2232c637b432a0fa08b5&view=thumb&v=3d1a6c7da3d53b30)
+![Schneider Electric VD25 Voltage Detection relay: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fe/fe20f114d30903f554b5197cd439fa6fb9bd32cfebec23f42626687404e221e5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-vd25-voltage-detection-relay-38eeeec4f9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - EMS58424\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - EMS58424\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

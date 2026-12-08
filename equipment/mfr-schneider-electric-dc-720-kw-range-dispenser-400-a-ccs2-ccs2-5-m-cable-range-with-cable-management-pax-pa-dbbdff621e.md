@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use SB115212\_2D-front.dxf to insert the supplied editable drawing into your lay
 
 ## Preview
 
-![Schneider Electric DC 720 kW range Dispenser, 400 A, CCS2 + CCS2, 5 m cable range with cable management, Pax payment terminal files: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-pax-pa-dbbdff621e/native-d0e1704efaf6acbc2fcaa55b-dxf?asset=d0e1704efaf6acbc2fcaa55bc2f77c6a454874fcbe6c1f21021688d6818bfa04)
+![Schneider Electric DC 720 kW range Dispenser, 400 A, CCS2 + CCS2, 5 m cable range with cable management, Pax payment terminal files: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f8/f8efddf1ebb9d8846198c26323a86ca35af2e6dfc9a2fd1ae07298db4cbde5e9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-dc-720-kw-range-dispenser-400-a-ccs2-ccs2-5-m-cable-range-with-cable-management-pax-pa-dbbdff621e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115212\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - SB115212\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

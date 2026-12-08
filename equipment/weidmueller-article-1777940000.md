@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+Use 1777940000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1777940000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1777940000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1777940000.stp. 1777940000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1777940000\_back.DWG, 1777940000\_bottom.DWG, 1777940000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene before placing it. 1777940000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1777940000\_back.DXF, 1777940000\_bottom.DXF, 1777940000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1777940000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene?
+
+3 inspected originals for Weidmüller GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene: 1777940000.stp (STEP); 1777940000\_DWG.zip (ZIP); 1777940000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/gwdr-m20-po/p/1777940000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/gwdr-m20-po/p/1777940000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1777940000. The files above belong to Weidmüller's GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1777940000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1777940000.stp. 1777940000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1777940000\_back.DWG, 1777940000\_bottom.DWG, 1777940000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene before placing it. 1777940000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1777940000\_back.DXF, 1777940000\_bottom.DXF, 1777940000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene before placing it.
 
 ## Preview
 
-![Weidmüller GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1777940000/native-ed924957aabe1b3a8fdf0b0c-zip?asset=0e64e1db17cd8681119967d712bb176feafd9a08f1f045f8c81b223d03957c67)
+![Weidmüller GWDR M20-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 20, Polyethylene: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/57/5740c9b990becae649464496a64914590df75c0032cc1052fb5c56f8d73d7e11.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1777940000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1777940000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1777940000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1777940000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

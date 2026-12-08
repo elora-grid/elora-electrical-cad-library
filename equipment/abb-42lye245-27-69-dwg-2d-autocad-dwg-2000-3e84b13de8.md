@@ -33,7 +33,7 @@ The supplied configuration is “42LYE245\_27.69”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “42LYE245\_27.69”. Keep those frame, mounting 
 - Manufacturer reference: 42LYE245\_27.69; 42LYE245 ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE245_27.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE245_27.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
 
-## Using the 42LYE245\_27.69 reference
+## What the equipment does
 
-ABB 42LYE245\_27.69: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 42LYE245\_27.69; 42LYE245.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 42LYE245\_27.69.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 42LYE245\_27.69.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 42LYE245\_27.69.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 42LYE245.pdf revision C to read the original manufacturer sheet and its annotations. 42LYE245\_27.69.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 42LYE245\_27.69.sat is the manufacturer’s ACIS SAT solid file for “42LYE245\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 42LYE245\_27.69.sldprt is the manufacturer’s SOLIDWORKS part file for “42LYE245\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 42LYE245\_27.69.dwg (revision C) to insert the supplied editable drawing into your layout. Use 42LYE245\_27.69.dxf (revision C) to insert the supplied editable drawing into your layout. Use 42LYE245.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 42LYE245\_27.69.igs (revision C) to place the original solid geometry in your 3D assembly. Use 42LYE245\_27.69.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 42LYE245\_27.69.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 42LYE245\_27.69.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “42LYE245\_27.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 42LYE245.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “42LYE245: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 42LYE245\_27.69 reference for?
+- Match ABB 42LYE245\_27.69 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 42LYE245\_27.69.dwg — C; 42LYE245\_27.69.dxf — C; 42LYE245.pdf — C; 42LYE245\_27.69.igs — C; 42LYE245\_27.69.sat — C; 42LYE245\_27.69.sldprt — C; 42LYE245\_27.69.dxf — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “42LYE245\_27.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 42LYE245\_27.69?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 42LYE245\_27.69: 42LYE245\_27.69.dwg (DWG); 42LYE245\_27.69.dxf (DXF); 42LYE245.pdf (PDF); 42LYE245\_27.69.igs (IGS); 42LYE245\_27.69.sat (SAT); 42LYE245\_27.69.sldprt (SLDPRT); 42LYE245\_27.69.dxf (DXF).
 
-ABB reference 42LYE245\_27.69; 42LYE245. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE245_27.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=42LYE245\_27.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=42LYE245_27.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 42LYE245\_27.69.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 42LYE245.pdf revision C to read the original manufacturer sheet and its annotations. 42LYE245\_27.69.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 42LYE245\_27.69.sat is the manufacturer’s ACIS SAT solid file for “42LYE245\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 42LYE245\_27.69.sldprt is the manufacturer’s SOLIDWORKS part file for “42LYE245\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 42LYE245\_27.69.dwg (revision C) to insert the supplied editable drawing into your layout. Use 42LYE245\_27.69.dxf (revision C) to insert the supplied editable drawing into your layout. Use 42LYE245.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 42LYE245\_27.69.igs (revision C) to place the original solid geometry in your 3D assembly. Use 42LYE245\_27.69.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 42LYE245\_27.69.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 42LYE245\_27.69.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 42LYE245\_27.69: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-42lye245-27-69-dwg-2d-autocad-dwg-2000-3e84b13de8/beffb0d459120fbf87a2?asset=beffb0d459120fbf87a2f63e789110703635ad7554d602cdcd45362c9a69ed9a&view=thumb&v=12859ef82fd0475b)
+![ABB 42LYE245\_27.69: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dd/ddb504ad59db466c23d9a4014997ec55fb5e368a1ff1b8c358b0bd50d2f3371b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-42lye245-27-69-dwg-2d-autocad-dwg-2000-3e84b13de8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -103,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 - 42LYE245\_27.69.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 42LYE245\_27.69.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 42LYE245\_27.69.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

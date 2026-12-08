@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_STY\_027.dxf to insert the supplied editable drawing into your layout. T
 
 ## Preview
 
-![LOVATO Electric BF26T0D012 — Contactor with 4NC poles, BF26 T0 D012, 45A AC1, coil DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-fd9fb2689cf6f6a59ca5da09/native-5f9b3239e7fb5094fe3fb5e6-dxf?asset=5f9b3239e7fb5094fe3fb5e620b48b80920e0b94f34248b6762fcc45d05479ca)
+![LOVATO Electric BF26T0D012 — Contactor with 4NC poles, BF26 T0 D012, 45A AC1, coil DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8ddee53990fc61eb09d5d07e48ae395fd760f20e247b909c372e84858919148d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fd9fb2689cf6f6a59ca5da09). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-fd9fb2689cf6f6a59ca5da09)
 
 - 2D\_STY\_027.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -34,7 +34,7 @@ The supplied configuration is “E2.2/E2.3 III W FLAT TERM 2500A LOWER”. Keep 
 - Available previews: 2 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,38 +46,37 @@ The supplied configuration is “E2.2/E2.3 III W FLAT TERM 2500A LOWER”. Keep 
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0437&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: 1SDH001252R0437.stp: 242.7 × 97.1 × 60 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0437&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the E2.2/E2.3 III W FLAT TERM 2500A LOWER reference
+## What the equipment does
 
-ABB E2.2/E2.3 III W FLAT TERM 2500A LOWER: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0438.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0438.stp revision - for the supplied solid assembly in your 3D layout. Match the E2.2/E2.3 III W FLAT TERM 2500A LOWER configuration named by ABB.
+Use 1SDH001252R0438.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0438.stp revision - for the supplied solid assembly in your 3D layout. Use 1SDH001252R0437.stp revision - for the supplied solid assembly in your 3D layout. Match the E2.2/E2.3 III W FLAT TERM 2500A UPPER configuration named by ABB.
+Use 1SDH001252R0438.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0438.dxf (revision -) to insert the supplied editable drawing into your layout. Use 1SDH001252R0437.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0437.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “E2.2/E2.3 III W FLAT TERM 2500A LOWER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0438.stp has approximate model bounds of 242.7 × 97.1 × 60 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “E2.2/E2.3 III W FLAT TERM 2500A UPPER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001252R0437.stp has approximate model bounds of 242.7 × 97.1 × 60 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E2.2/E2.3 III W FLAT TERM 2500A LOWER reference for?
+- Match ABB E2.2/E2.3 III W FLAT TERM 2500A LOWER and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0438.stp — -; 1SDH001252R0438.dxf — -; 1SDH001252R0437.stp — -; 1SDH001252R0437.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “E2.2/E2.3 III W FLAT TERM 2500A LOWER”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for E2.2/E2.3 III W FLAT TERM 2500A LOWER?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB E2.2/E2.3 III W FLAT TERM 2500A LOWER: 1SDH001252R0438.stp (STEP); 1SDH001252R0438.dxf (DXF); 1SDH001252R0437.stp (STEP); 1SDH001252R0437.dxf (DXF).
 
-ABB reference 1SDH001252R0438. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0438&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0438&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0438&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SDH001252R0438.stp revision - for the supplied solid assembly in your 3D layout. Use 1SDH001252R0437.stp revision - for the supplied solid assembly in your 3D layout. Match the E2.2/E2.3 III W FLAT TERM 2500A UPPER configuration named by ABB.
+Use 1SDH001252R0438.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0438.dxf (revision -) to insert the supplied editable drawing into your layout. Use 1SDH001252R0437.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0437.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E2.2/E2.3 III W FLAT TERM 2500A LOWER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e2-2-e2-3-iii-w-flat-term-2500a-lower-c1bcba4a8a/d4a79f8a2710c840bba9?asset=d4a79f8a2710c840bba9c47da289d2603edb6f20273b25dcc5a1866bba259c68&view=thumb&v=5a030a9de16bcecc)
+![ABB E2.2/E2.3 III W FLAT TERM 2500A LOWER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4b/4b65c1ce7551d646ad8c7432ad40fd497291f5f59656550ad8b553482fb07323.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e2-2-e2-3-iii-w-flat-term-2500a-lower-c1bcba4a8a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -97,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0438.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001252R0437.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0437.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

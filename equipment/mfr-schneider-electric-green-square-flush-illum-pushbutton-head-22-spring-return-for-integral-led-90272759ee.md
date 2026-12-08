@@ -31,7 +31,7 @@ Use the manufacturer configuration named green square flush illum pushbutton hea
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002766\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric green square flush illum pushbutton head Ø22 spring return for integral LED: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee/se-bf68fb1fa5d36bb298c4?asset=d4a2d3366409ff4930d6f6acef009576165db791ffb33459e29c6e48149d4fb8&view=thumb&v=fb1bf00777e6e60b)
+![Schneider Electric green square flush illum pushbutton head Ø22 spring return for integral LED: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/49cc978901122b41417a2fcbc72f327f6285fa23fae6bc2fad0dec873c453144.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-green-square-flush-illum-pushbutton-head-22-spring-return-for-integral-led-90272759ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002766\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002766\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

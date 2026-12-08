@@ -27,18 +27,29 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: 10 drawing previews; 8 interactive model variants
 - Recorded revisions: 00, 01, 05
 - Source checked: 2026-10-28
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 The SmartShunt measures how much current flows into and out of a battery. This helps track charging and use, and estimate how much charge remains.
 
-In a microgrid battery system, it can show whether the battery is charging from solar generation or supplying the site's loads.
+Use Dimension-Drawing-SmartShunt-300A-3D.STEP to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Dimension-Drawing-SmartShunt-300A-3D.STEP to place the original solid geometry in your 3D assembly. Use Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-SmartShunt-500A50mV-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-SmartShunt1000A50mV-IP65-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-SmartShunt2000A50mV-IP65-3D.STEP to place the original solid geometry in your 3D assembly. Use DimensionDrawing-SmartShunt500A50mV-IP65-3D.STEP to place the original solid geometry in your 3D assembly. Use SmartShunt-1000A50mV-(stp).STEP to place the original solid geometry in your 3D assembly. Use SmartShunt-2000A50mV-(stp).STEP to place the original solid geometry in your 3D assembly. Use Dimension-Drawing-SmartShunt-300A-IP65.pdf (revision 01) to read the original sheet, including its annotations and any marked dimensions. Use Dimension-Drawing-SmartShunt-300A.pdf (revision 00) to read the original sheet, including its annotations and any marked dimensions. Use DimensionDrawing-SmartShunt-500A50mV.pdf (revision 01) to read the original sheet, including its annotations and any marked dimensions. Use DimensionDrawing-SmartShunt1000A50mV-IP65.pdf (revision 05) to read the original sheet, including its annotations and any marked dimensions. Use DimensionDrawing-SmartShunt2000A50mV-IP65.pdf (revision 05) to read the original sheet, including its annotations and any marked dimensions. Use DimensionDrawing-SmartShunt500A50mV-IP65.pdf (revision 05) to read the original sheet, including its annotations and any marked dimensions. Use SmartShunt-1000A50mV.pdf (revision 01) to read the original sheet, including its annotations and any marked dimensions. Use SmartShunt-2000A50mV.pdf (revision 01) to read the original sheet, including its annotations and any marked dimensions. Use Dimension-Drawing-SmartShunt-300A-3D.dxf to insert the supplied editable drawing into your layout. Use Dimension-Drawing-SmartShunt-300A-IP65-3D.dxf to insert the supplied editable drawing into your layout. Use DimensionDrawing-SmartShunt-500A50mV-3D.dxf to insert the supplied editable drawing into your layout. Use DimensionDrawing-SmartShunt500A50mV-IP65-3D.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy SmartShunt and the exact source filename shown above.
+- The source was checked on 2026-10-28; recorded file revisions: Dimension-Drawing-SmartShunt-300A-IP65.pdf — 01; Dimension-Drawing-SmartShunt-300A.pdf — 00; DimensionDrawing-SmartShunt-500A50mV.pdf — 01; DimensionDrawing-SmartShunt1000A50mV-IP65.pdf — 05; DimensionDrawing-SmartShunt2000A50mV-IP65.pdf — 05; DimensionDrawing-SmartShunt500A50mV-IP65.pdf — 05; SmartShunt-1000A50mV.pdf — 01; SmartShunt-2000A50mV.pdf — 01. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SmartShunt?
+
+20 inspected originals for Victron Energy SmartShunt: Dimension-Drawing-SmartShunt-300A-3D.STEP (STEP); Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP (STEP); DimensionDrawing-SmartShunt-500A50mV-3D.STEP (STEP); DimensionDrawing-SmartShunt1000A50mV-IP65-3D.STEP (STEP); DimensionDrawing-SmartShunt2000A50mV-IP65-3D.STEP (STEP); DimensionDrawing-SmartShunt500A50mV-IP65-3D.STEP (STEP); SmartShunt-1000A50mV-(stp).STEP (STEP); SmartShunt-2000A50mV-(stp).STEP (STEP); Dimension-Drawing-SmartShunt-300A-IP65.pdf (PDF); Dimension-Drawing-SmartShunt-300A.pdf (PDF); DimensionDrawing-SmartShunt-500A50mV.pdf (PDF); DimensionDrawing-SmartShunt1000A50mV-IP65.pdf (PDF); DimensionDrawing-SmartShunt2000A50mV-IP65.pdf (PDF); DimensionDrawing-SmartShunt500A50mV-IP65.pdf (PDF); SmartShunt-1000A50mV.pdf (PDF); SmartShunt-2000A50mV.pdf (PDF); Dimension-Drawing-SmartShunt-300A-3D.dxf (DXF); Dimension-Drawing-SmartShunt-300A-IP65-3D.dxf (DXF); DimensionDrawing-SmartShunt-500A50mV-3D.dxf (DXF); DimensionDrawing-SmartShunt500A50mV-IP65-3D.dxf (DXF).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/battery-monitors/smart-battery-shunt. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
 
@@ -49,7 +60,7 @@ Choose IP21 for the standard unit in a dry location or IP65 for the sealed unit 
 
 ## Preview
 
-![Victron Energy SmartShunt: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-smartshunt/victron-energy-dimension-drawing-smartshunt-300a-3d-step?asset=d2977551c63f8341d0524bffaf5425549caa16f106c62e70a2083012d5b0f8ae&view=thumb&v=8ce05a1d6786dde3)
+![Victron Energy SmartShunt: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a1881b51d30a5c6a131dfcbbb12e104fd05bfce7828600ff2a32a750a7709000.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-smartshunt). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - Dimension-Drawing-SmartShunt-300A-IP65-3D.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - DimensionDrawing-SmartShunt-500A50mV-3D.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - DimensionDrawing-SmartShunt500A50mV-IP65-3D.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

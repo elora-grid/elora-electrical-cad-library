@@ -32,7 +32,7 @@ Use the manufacturer configuration named Terminal connection + cover -3P- 12x5 t
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPE0010901\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Terminal connection + cover -3P- 12x5 to 30x10 busbars - 80A max - 1.5 to 16 mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d/se-a6375d4c59afd3d7a961?asset=3e7664653e0ab3bbfe4cbe83cdee0c60db5fde6d9a35dc163df048ff58f6b064&view=thumb&v=a69634ca0cb9a7bc)
+![Schneider Electric Terminal connection + cover -3P- 12x5 to 30x10 busbars - 80A max - 1.5 to 16 mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/57/578f6187b5a255d3cb818217bca9af68676cfe73099915bd7a684948a8c67d68.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-terminal-connection-cover-3p-12x5-to-30x10-busbars-80a-max-1-5-to-16-mm-9af8b9792d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010901\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010901\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

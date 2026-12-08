@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GS - Fuse disconnect switch GS2QQ
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003941\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GS - Fuse disconnect switch GS2QQG3, 3 poles, left side external handle, NFC or DIN standard: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2qqg3-3-poles-left-side-external-handle-nfc-or-din-s-5d868cdb4c/se-c9f53f4f944b26f22a07?asset=3177aa292923f8396413b806009a525f214365fb3e35234bf3b99e401d54989f&view=thumb&v=63c240708e2b8a78)
+![Schneider Electric TeSys GS - Fuse disconnect switch GS2QQG3, 3 poles, left side external handle, NFC or DIN standard: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fa/fa4f94de865c7b0d8007fc7816fe9c82896d2688e9847b6bd56b0a32a523bf57.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gs-fuse-disconnect-switch-gs2qqg3-3-poles-left-side-external-handle-nfc-or-din-s-5d868cdb4c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003941\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003941\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

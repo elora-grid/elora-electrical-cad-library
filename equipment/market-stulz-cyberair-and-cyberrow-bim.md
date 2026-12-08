@@ -27,7 +27,7 @@ STULZ CyberAir and CyberRow BIM: use the manufacturer family or project route to
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -37,32 +37,25 @@ STULZ CyberAir and CyberRow BIM: use the manufacturer family or project route to
 
 Ventilation and cooling equipment manages heat around electrical equipment. Fans move air, while cooling units and heat exchangers remove heat by their selected methods.
 
-For STULZ CyberAir and CyberRow BIM, use this source to coordinate thermal equipment with the enclosure layout. Choose the exact model before transferring dimensions into the project layout.
-
-STULZ CyberAir and CyberRow BIM: check panel cutout and projection; airflow direction and required open space; service and replacement access. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Manufacturer evidence supports this family or project route. Verify exact geometry, interfaces, revision and access; request-only routes are not downloadable CAD.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact STULZ family, model and revision.
-- Check panel cutout and projection against the selected original.
-- Check airflow direction and required open space against the selected original.
-- Check service and replacement access against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match STULZ STULZ CyberAir and CyberRow BIM and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for STULZ CyberAir and CyberRow BIM?
 
-STULZ is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for STULZ STULZ CyberAir and CyberRow BIM: .
 
-### Does this cover every manufacturer model?
+### Where did these STULZ files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+STULZ supplied the original files through https://www.stulz.com/services/bim-models/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [STULZ official source](https://www.stulz.com/services/bim-models/)
 
 ## Choosing a file
-
-STULZ CyberAir and CyberRow BIM: check panel cutout and projection; airflow direction and required open space; service and replacement access. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -76,7 +69,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-stulz-cyberair-and-cyberrow-bim)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

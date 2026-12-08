@@ -31,7 +31,7 @@ Use the manufacturer configuration named 800H AR2D1.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-800H-AR2D1-STEP-3D-CAD-Block.zip is the original NHP Electrical En
 
 ## Preview
 
-![Allen-Bradley 800H AR2D1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-800h-ar2d1-0f855881b8/nhp-205203?asset=09db1ce3458207e1706b0e32ca1fb2c9034c9e6238fbe3aefc4567ca7ccac12e&view=thumb&v=7e44d3f12dbbddcb)
+![Allen-Bradley 800H AR2D1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e4/e4af5581195ab731f78b2460cb456385ff5e60723be643aa80848fb33f364ca2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-800h-ar2d1-0f855881b8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-800h-ar2d1-0f855881b8)
 
 - Allen-Bradley-800H-AR2D1-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

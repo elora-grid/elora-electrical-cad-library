@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_DMED110T1.dwg to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric DMED110T1 — Energy meter, single phase, 40A direct connection, 1U, digital meter, 1 programmable output, multi-measurements, 220...240VAC, sealable terminals included: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-584f9aaad4322a11ee344ffe/native-a08092a9229372500460fc05-dxf?asset=a08092a9229372500460fc05e4fbb22dd1cf2885ecc19bebc8938f23e4b6a407)
+![LOVATO Electric DMED110T1 — Energy meter, single phase, 40A direct connection, 1U, digital meter, 1 programmable output, multi-measurements, 220...240VAC, sealable terminals included: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b9/b955abb1e5c92e02d2b38cfc070ca972d4567f165f2ea66ab72de4367359be5b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-584f9aaad4322a11ee344ffe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_DMED110T1.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_DMED110T1.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_UPPP\_014B.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

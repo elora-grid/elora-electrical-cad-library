@@ -28,29 +28,39 @@ The native assembly identifies SDR-960. Plan routing and maintenance access arou
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+SDR-960-3D.zip is the original MEAN WELL archive. Open SDR-960.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+SDR-960-3D.zip is the original MEAN WELL archive. Open SDR-960.stp inside it to place the original solid geometry in your 3D assembly. Use SDR-960-2D-views.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MEAN WELL SDR-960-24, SDR-960-48 and the exact source filename shown above.
+- The source was checked on 2026-10-29. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SDR-960 DIN rail power supply?
+
+2 inspected originals for MEAN WELL SDR-960 DIN rail power supply: SDR-960-3D.zip (ZIP); SDR-960-2D-views.dxf (DXF).
+
+### Where did these MEAN WELL files come from?
+
+MEAN WELL supplied the original files through https://www.meanwell.com.cn/webapp/product/search.aspx?prod=SDR-960. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MEAN WELL official source](https://www.meanwell.com.cn/webapp/product/search.aspx?prod=SDR-960)
 
 ## Choosing a file
 
-Start with SDR-960-24, SDR-960-48. The files above belong to MEAN WELL's SDR-960 DIN rail power supply resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, DXF. The individual filenames above distinguish the supplied variants.
+SDR-960-3D.zip is the original MEAN WELL archive. Open SDR-960.stp inside it to place the original solid geometry in your 3D assembly. Use SDR-960-2D-views.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![MEAN WELL SDR-960 DIN rail power supply: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mean-well-sdr-960/mean-well-sdr-960-3d-zip?asset=332166c25bdb096e314e7e5299b7655cc72abda9d996b094e51fc43bb1c4ecbe&view=thumb&v=2dfbbf807a121422)
+![MEAN WELL SDR-960 DIN rail power supply: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/df/dfb4f8c439123e08952218b42e3b24a80d9e8f5071493e92b0f808fd2d14784d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mean-well-sdr-960). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SDR-960-3D.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - SDR-960-2D-views.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named SMISSLINE ZLS726.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use SMISSLINE ZLS726.step to place the original solid geometry in your 3D assemb
 
 ## Preview
 
-![ABB SMISSLINE ZLS726: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-zls726-e35c3bb2c0/abb-1cb2f2040c93f24728d5?asset=7e62bb6177f4af1621b9139cc17d2210df59b2a838a73374b43f048f163b238c&view=thumb&v=3bd736811f1a790e)
+![ABB SMISSLINE ZLS726: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0c7e6d12bb80f497e9e67e2327d92299e7bffc330c3d9bb4f5b6edea2b524344.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-zls726-e35c3bb2c0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-smissline-zls726-e35c3bb2c0)
 
 - SMISSLINE ZLS726.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

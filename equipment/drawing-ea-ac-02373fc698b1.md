@@ -26,42 +26,35 @@ The verified native member is Operator Interface/Cmore Accessories/EA-AC.dwg. It
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An operator screen lets a person see equipment status, measurements and alarms, and use the controls provided by the system.
 
-For operator-panel accessory coordination, place the EA-AC outline alongside the actual enclosure and adjacent hardware. Match the accessory drawing to the exact host panel before fixing its position, retaining hardware or cable route. Review that physical arrangement against the project connection drawing before construction issue.
+cmore\_acc.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Accessories/EA-AC.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Operator Interface/Cmore Accessories/EA-AC.dwg. Its identity was checked against the acquired manufacturer archive. Match the accessory drawing to the exact host panel before fixing its position, retaining hardware or cable route. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+cmore\_acc.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Accessories/EA-AC.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for EA-AC or an explicitly documented associated drawing identity.
-- Match the accessory drawing to the exact host panel before fixing its position, retaining hardware or cable route.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Review the front-panel opening together with the rear housing, retainers and connector cable bend space.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect EA-AC C-more operator-panel accessory CAD drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the EA-AC reference verify?
+### Which original files are supplied for EA-AC C-more operator-panel accessory CAD drawing?
 
-It verifies the acquired native drawing identity and its place in the official C-more operator-panel accessory source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect EA-AC C-more operator-panel accessory CAD drawing: cmore\_acc.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Operator Interface/Cmore Accessories/EA-AC.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Operator Interface/Cmore Accessories/EA-AC.dwg. Its identity was checked against the acquired manufacturer archive. Match the accessory drawing to the exact host panel before fixing its position, retaining hardware or cable route. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+cmore\_acc.zip is the original AutomationDirect archive. Open Operator Interface/Cmore Accessories/EA-AC.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -77,22 +70,12 @@ The verified native member is Operator Interface/Cmore Accessories/EA-AC.dwg. It
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Operator Interface/Cmore Accessories/EA-AC.dwg
-
-- Format: DWG
-- Original bytes: 288036
-- Original SHA-256: 0fd7e4d893ac53023855fab215485c442d16b2eadb30fa8403935e32d7f439fd
-- Containing archive SHA-256: 8599a3704728e864ea2959f2cdf340b62ea07b4c4cd8018826adf8ae6b2e2c54
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/cmore_acc.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-ea-ac-02373fc698b1)
 
 - cmore\_acc.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

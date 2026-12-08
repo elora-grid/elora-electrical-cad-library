@@ -33,7 +33,7 @@ The supplied configuration is “37LYN346\_17.45”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -55,37 +55,37 @@ The supplied configuration is “37LYN346\_17.45”. Keep those frame, mounting 
 - Manufacturer reference: 37LYN346\_16.32; 37LYN346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_16.32&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
 
-## Using the 37LYN346\_17.45 reference
+## What the equipment does
 
-ABB 37LYN346\_17.45: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 37LYN346\_17.45; 37LYN346.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 37LYN346\_17.45.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 37LYN346\_17.45.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-Use 37LYN346\_17.45.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYN346.pdf revision D to read the original manufacturer sheet and its annotations. Use 37LYN346\_17.45.step revision D for the supplied solid assembly in your 3D layout. Use 37LYN346\_16.32.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 37LYN346\_17.45.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 37LYN346\_17.45.sldprt is the manufacturer’s SOLIDWORKS part file for “37LYN346\_17.45”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 37LYN346\_16.32.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 37LYN346\_16.32.sat is the manufacturer’s ACIS SAT solid file for “37LYN346\_16.32”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 37LYN346\_16.32.sldprt is the manufacturer’s SOLIDWORKS part file for “37LYN346\_16.32”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 37LYN346\_17.45.dxf (revision D) to insert the supplied editable drawing into your layout. Use 37LYN346.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 37LYN346\_17.45.step (revision D) to place the original solid geometry in your 3D assembly. Use 37LYN346\_16.32.dwg (revision D) to insert the supplied editable drawing into your layout. Use 37LYN346\_17.45.igs (revision D) to place the original solid geometry in your 3D assembly. Use 37LYN346\_17.45.sldprt (revision D) to open the manufacturer package and select its exact named drawing. Use 37LYN346\_16.32.igs (revision D) to place the original solid geometry in your 3D assembly. Use 37LYN346\_16.32.sat (revision D) to open the manufacturer package and select its exact named drawing. Use 37LYN346\_16.32.sldprt (revision D) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “37LYN346\_17.45”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “37LYN346\_16.32”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “37LYN346: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 8 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 37LYN346\_17.45 reference for?
+- Match ABB 37LYN346\_17.45 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 37LYN346\_17.45.dxf — D; 37LYN346.pdf — D; 37LYN346\_17.45.step — D; 37LYN346\_16.32.dwg — D; 37LYN346\_17.45.igs — D; 37LYN346\_17.45.sldprt — D; 37LYN346\_16.32.igs — D; 37LYN346\_16.32.sat — D; 37LYN346\_16.32.sldprt — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “37LYN346\_17.45”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 37LYN346\_17.45?
 
-### Which manufacturer reference identifies this drawing?
+9 inspected originals for ABB 37LYN346\_17.45: 37LYN346\_17.45.dxf (DXF); 37LYN346.pdf (PDF); 37LYN346\_17.45.step (STEP); 37LYN346\_16.32.dwg (DWG); 37LYN346\_17.45.igs (IGS); 37LYN346\_17.45.sldprt (SLDPRT); 37LYN346\_16.32.igs (IGS); 37LYN346\_16.32.sat (SAT); 37LYN346\_16.32.sldprt (SLDPRT).
 
-ABB reference 37LYN346\_17.45; 37LYN346. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=37LYN346\_17.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYN346_17.45&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 37LYN346\_17.45.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYN346.pdf revision D to read the original manufacturer sheet and its annotations. Use 37LYN346\_17.45.step revision D for the supplied solid assembly in your 3D layout. Use 37LYN346\_16.32.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 37LYN346\_17.45.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 37LYN346\_17.45.sldprt is the manufacturer’s SOLIDWORKS part file for “37LYN346\_17.45”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 37LYN346\_16.32.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 37LYN346\_16.32.sat is the manufacturer’s ACIS SAT solid file for “37LYN346\_16.32”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 37LYN346\_16.32.sldprt is the manufacturer’s SOLIDWORKS part file for “37LYN346\_16.32”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 37LYN346\_17.45.dxf (revision D) to insert the supplied editable drawing into your layout. Use 37LYN346.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 37LYN346\_17.45.step (revision D) to place the original solid geometry in your 3D assembly. Use 37LYN346\_16.32.dwg (revision D) to insert the supplied editable drawing into your layout. Use 37LYN346\_17.45.igs (revision D) to place the original solid geometry in your 3D assembly. Use 37LYN346\_17.45.sldprt (revision D) to open the manufacturer package and select its exact named drawing. Use 37LYN346\_16.32.igs (revision D) to place the original solid geometry in your 3D assembly. Use 37LYN346\_16.32.sat (revision D) to open the manufacturer package and select its exact named drawing. Use 37LYN346\_16.32.sldprt (revision D) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 37LYN346\_17.45: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c/4c3da267ea050fa278fe?asset=4c3da267ea050fa278fefe1f51f2b72048e8691c4e5e76b05668e818cd138c84&view=thumb&v=c6feb7befc69df3f)
+![ABB 37LYN346\_17.45: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/79827212d18eafd32ecc92a6f8b92b4cb3f9f391ba43cb8542f02e0ab2485d64.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-37lyn346-17-45-dxf-2d-autocad-dxf-2000-f925299f3c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -110,7 +110,7 @@ Related GA references provide equipment context; a related category does not est
 - 37LYN346\_16.32.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 37LYN346\_16.32.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 37LYN346\_16.32.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

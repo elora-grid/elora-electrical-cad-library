@@ -29,40 +29,39 @@ Original PDF drawing for E6.3 4p FS Fixed HR-VR; ABB document 1SDH002310A1226 / 
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating E6.3 4p FS Fixed HR-VR in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SDH002310A1226\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SDH002310A1226\_PDF.pdf for E6.3 4p FS Fixed HR-VR. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH002310A1226 revision C when checking a replacement.
+Use 1SDH002310A1226\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E6.3 4p FS Fixed HR-VR”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002310A1226, revision C, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1SDH002310A1226\_PDF.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB E6.3 4p FS Fixed HR-VR and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002310A1226\_PDF.pdf — C. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E6.3 4p FS Fixed HR-VR?
+### Which original files are supplied for E6.3 4p FS Fixed HR-VR?
 
-The acquired file is 1SDH002310A1226\_PDF.pdf, document 1SDH002310A1226, revision C. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB E6.3 4p FS Fixed HR-VR: 1SDH002310A1226\_PDF.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for E6.3 4p FS Fixed HR-VR and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1226&LanguageCode=en&DocumentPartId=PDF&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1226&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SDH002310A1226\_PDF.pdf for E6.3 4p FS Fixed HR-VR. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH002310A1226 revision C when checking a replacement.
+Use 1SDH002310A1226\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E6.3 4p FS Fixed HR-VR: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e6-3-4p-fs-fixed-hr-vr-0c399e28/original?asset=79e9a65a8fac17b9fdbad2f0d0d474a56857779bf9cbb4bc823210433b5676a6)
+![ABB E6.3 4p FS Fixed HR-VR: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4c/4c7c06b941b52815f7cfd723a8d3db7c43583191fa9dfdc127d4a70c2567cf7d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-3-4p-fs-fixed-hr-vr-0c399e28). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e6-3-4p-fs-fixed-hr-vr-0c399e28)
 
 - 1SDH002310A1226\_PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

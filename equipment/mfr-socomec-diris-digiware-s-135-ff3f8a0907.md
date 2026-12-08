@@ -29,7 +29,7 @@ Use the manufacturer configuration named Diris Digiware S 135.
 - Available previews: 7 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Socomec-Diris-Digiware-S-135-2D-CAD-Block.zip is the original NHP Electrical Eng
 
 ## Preview
 
-![Socomec Diris Digiware S 135: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-socomec-diris-digiware-s-135-ff3f8a0907/nhp-173069?asset=aa3e73e3cecb25578717695b3a87c6ab3588b6176c8315169688ad6435217b96)
+![Socomec Diris Digiware S 135: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/eb/ebab620bb1fc7d2d21db2be49758b11a4bf2a476bb364e6259dedccd7edb9fcc.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-socomec-diris-digiware-s-135-ff3f8a0907). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Socomec-Diris-Digiware-S-135-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Socomec-Diris-Digiware-S-135-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

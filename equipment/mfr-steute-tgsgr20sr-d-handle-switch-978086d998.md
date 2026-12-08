@@ -31,7 +31,7 @@ Use the manufacturer configuration named TGSGR20SR D Handle Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-TGSGR20SR-D-Handle-Switch-STEP-3D-CAD-Block.zip is the original NHP Elect
 
 ## Preview
 
-![Steute TGSGR20SR D Handle Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-tgsgr20sr-d-handle-switch-978086d998/nhp-186086?asset=cafd9dd2d84a282a0a5349b05f15eab0828a18ee915209036e8c89b186e13b50&view=thumb&v=0edea07aa804d5d4)
+![Steute TGSGR20SR D Handle Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3d/3d3c50b4bc0f97a1f3022a33963fd381da5c334627c7a7b468c233c66f593081.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-tgsgr20sr-d-handle-switch-978086d998). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-tgsgr20sr-d-handle-switch-978086d998)
 
 - Steute-TGSGR20SR-D-Handle-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

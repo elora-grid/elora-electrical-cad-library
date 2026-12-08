@@ -33,7 +33,7 @@ Tesys-D-Contactor-D115-CAD 3P-LUG without AUX EN
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use HORUS\_3P\_LUG\_WO\_AUX.stp (revision 01) to place the original solid geomet
 
 ## Preview
 
-![Schneider Electric Tesys-D-Contactor-D115 3P-LUG without AUX: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-contactor-d115-3p-lug-without-aux-aa010d5cfe/se-04bb1cac320bf238a9b2?asset=39e2a6f366db7955b4fd4813cf23ccb01a9a6195304719adf0b860845e695e8e&view=thumb&v=35358ac6591ad123)
+![Schneider Electric Tesys-D-Contactor-D115 3P-LUG without AUX: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3cbac221c943fcf4d31977b0e780a649a6affcb3994c3684f81c6a9df17c09c8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-contactor-d115-3p-lug-without-aux-aa010d5cfe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-tesys-d-contactor-d115-3p-lug-without-aux-aa010d5cfe)
 
 - HORUS\_3P\_LUG\_WO\_AUX.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

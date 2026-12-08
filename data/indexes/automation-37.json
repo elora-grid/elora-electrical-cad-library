@@ -4,319 +4,1066 @@
   "page": 37,
   "entries": [
     {
-      "id": "se-article-9001ks52b",
-      "name": "9001KS52B — Selector switch head, Harmony 9001K, metal, standard handle, black, 30mm, 3 positions,return both sides to center",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvr-309-w-o-cpt-55-539962-39f33dd200",
+      "name": "Wiring , FVR, 309, W/O CPT (55-539962)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001ks52b",
-      "recordPath": "equipment/se-article-9001ks52b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001ks52b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvr-309-w-o-cpt-55-539962-39f33dd200",
+      "recordPath": "equipment/mfr-abb-wiring-fvr-309-w-o-cpt-55-539962-39f33dd200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvr-309-w-o-cpt-55-539962-39f33dd200.json"
     },
     {
-      "id": "se-article-9001kr9p38lrr",
-      "name": "9001KR9P38LRR — 30mm push button, Type K, illuminated maintained push pull mushroom, 120VAC/VDC red LED, red mushroom, NEMA 4, 13",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvr-309-w-o-cpt-55-539964-c07e856a2b",
+      "name": "Wiring , FVR, 309, W/O CPT (55-539964)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001kr9p38lrr",
-      "recordPath": "equipment/se-article-9001kr9p38lrr.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001kr9p38lrr.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvr-309-w-o-cpt-55-539964-c07e856a2b",
+      "recordPath": "equipment/mfr-abb-wiring-fvr-309-w-o-cpt-55-539964-c07e856a2b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvr-309-w-o-cpt-55-539964-c07e856a2b.json"
     },
     {
-      "id": "se-article-ats490d62y",
-      "name": "ATS490D62Y — Altivar Soft Starter ATS490 - 62A - 208V à 690V - Bypass et Safety STO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvr-309-w-o-cpt-55-539966-65adf4caf4",
+      "name": "Wiring , FVR, 309, W/O CPT (55-539966)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats490d62y",
-      "recordPath": "equipment/se-article-ats490d62y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats490d62y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvr-309-w-o-cpt-55-539966-65adf4caf4",
+      "recordPath": "equipment/mfr-abb-wiring-fvr-309-w-o-cpt-55-539966-65adf4caf4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvr-309-w-o-cpt-55-539966-65adf4caf4.json"
     },
     {
-      "id": "se-article-ats130n2d38lt",
-      "name": "ATS130N2D38LT — Altivar Soft Starter ATS130, 38A, 200 to 480V AC, control supply 24V DC",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvr-309-w-o-cpt-55-539967-512e2bf258",
+      "name": "Wiring , FVR, 309, W/O CPT (55-539967)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats130n2d38lt",
-      "recordPath": "equipment/se-article-ats130n2d38lt.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats130n2d38lt.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvr-309-w-o-cpt-55-539967-512e2bf258",
+      "recordPath": "equipment/mfr-abb-wiring-fvr-309-w-o-cpt-55-539967-512e2bf258.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvr-309-w-o-cpt-55-539967-512e2bf258.json"
     },
     {
-      "id": "se-article-9001k2l35lyah13",
-      "name": "9001K2L35LYAH13 — Illuminated push button, Harmony 9001K, metal, projecting, amber, 30mm, spring return, LED yellow, 24...28V, 1 CO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944",
+      "name": "Wiring , Lighting Contactor 160MC (55-686607)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001k2l35lyah13",
-      "recordPath": "equipment/se-article-9001k2l35lyah13.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001k2l35lyah13.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-160mc-55-686607-d8c83da944.json"
     },
     {
-      "id": "se-article-ats430c41s6",
-      "name": "ATS430C41S6 — Soft starter, Altivar Soft Starter ATS430, 410A, 208 to 600V AC, control supply 110 to 230V AC",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-191619-edf481f7a6",
+      "name": "Wiring , Lighting Contactor 360L (55-191619)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats430c41s6",
-      "recordPath": "equipment/se-article-ats430c41s6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats430c41s6.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-191619-edf481f7a6",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-191619-edf481f7a6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-191619-edf481f7a6.json"
     },
     {
-      "id": "se-article-ats490c48y",
-      "name": "ATS490C48Y — Altivar Soft Starter ATS490 - 480A - 208V à 690V - Bypass et Safety STO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-193050-6e233aabba",
+      "name": "Wiring , Lighting Contactor 360L (55-193050)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats490c48y",
-      "recordPath": "equipment/se-article-ats490c48y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats490c48y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-193050-6e233aabba",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-193050-6e233aabba.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-193050-6e233aabba.json"
     },
     {
-      "id": "se-article-9001ks63b",
-      "name": "9001KS63B — Selector switch head, Harmony 9001K, metal, standard handle, black, 30mm, 3 positions, spring return left to center",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-193051-5201fe295a",
+      "name": "Wiring , Lighting Contactor 360L (55-193051)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001ks63b",
-      "recordPath": "equipment/se-article-9001ks63b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001ks63b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-193051-5201fe295a",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-193051-5201fe295a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-193051-5201fe295a.json"
     },
     {
-      "id": "se-article-ats490d88y",
-      "name": "ATS490D88Y — Altivar Soft Starter ATS490 - 88A - 208V à 690V - Bypass et Safety STO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-193052-21b1a30196",
+      "name": "Wiring , Lighting Contactor 360L (55-193052)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats490d88y",
-      "recordPath": "equipment/se-article-ats490d88y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats490d88y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-193052-21b1a30196",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-193052-21b1a30196.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-193052-21b1a30196.json"
     },
     {
-      "id": "se-article-ats430c14s6",
-      "name": "ATS430C14S6 — Soft starter, Altivar Soft Starter ATS430, 140A, 208 to 600V AC, control supply 110 to 230V AC",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70",
+      "name": "Wiring , Lighting Contactor 360L (55-193053)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats430c14s6",
-      "recordPath": "equipment/se-article-ats430c14s6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats430c14s6.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-193053-f2a405da70.json"
     },
     {
-      "id": "se-article-ats490c17y",
-      "name": "ATS490C17Y — Altivar Soft Starter ATS490 - 170A - 208V à 690V - Bypass et Safety STO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-193054-863f0d3721",
+      "name": "Wiring , Lighting Contactor 360L (55-193054)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats490c17y",
-      "recordPath": "equipment/se-article-ats490c17y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats490c17y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-193054-863f0d3721",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-193054-863f0d3721.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-193054-863f0d3721.json"
     },
     {
-      "id": "se-article-ats430c17s6",
-      "name": "ATS430C17S6 — Soft starter, Altivar Soft Starter ATS430, 170A, 208 to 600V AC, control supply 110 to 230V AC",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-193055-ea35872ed4",
+      "name": "Wiring , Lighting Contactor 360L (55-193055)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats430c17s6",
-      "recordPath": "equipment/se-article-ats430c17s6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats430c17s6.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-193055-ea35872ed4",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-193055-ea35872ed4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-193055-ea35872ed4.json"
     },
     {
-      "id": "se-article-ats490c79y",
-      "name": "ATS490C79Y — Altivar Soft Starter ATS490 - 790A - 208V à 690V - Bypass et Safety STO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-193099-459c3b2754",
+      "name": "Wiring , Lighting Contactor 360L (55-193099)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats490c79y",
-      "recordPath": "equipment/se-article-ats490c79y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats490c79y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-193099-459c3b2754",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-193099-459c3b2754.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-193099-459c3b2754.json"
     },
     {
-      "id": "se-article-ats130n2d65lt",
-      "name": "ATS130N2D65LT — Altivar Soft Starter ATS130, 65A, 200 to 480V AC, control supply 24V DC",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-513415-558203e2dd",
+      "name": "Wiring , Lighting Contactor 360L (55-513415)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "DWG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats130n2d65lt",
-      "recordPath": "equipment/se-article-ats130n2d65lt.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats130n2d65lt.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-513415-558203e2dd",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-513415-558203e2dd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-513415-558203e2dd.json"
     },
     {
-      "id": "se-article-9001k2l1gh13",
-      "name": "9001K2L1GH13 — Illuminated push button, Harmony 9001K, metal, projecting, green, 30mm, spring return, 110...120V, 1 CO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-lighting-contactor-360l-55-522093-3c61b5765b",
+      "name": "Wiring , Lighting Contactor 360L (55-522093)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001k2l1gh13",
-      "recordPath": "equipment/se-article-9001k2l1gh13.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001k2l1gh13.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-lighting-contactor-360l-55-522093-3c61b5765b",
+      "recordPath": "equipment/mfr-abb-wiring-lighting-contactor-360l-55-522093-3c61b5765b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-lighting-contactor-360l-55-522093-3c61b5765b.json"
     },
     {
-      "id": "se-article-9001kt35lgg31",
-      "name": "9001KT35LGG31 — Push-to-test pilot light, Harmony 9001K, metal, polycarbonate, fresnel, green, 30mm, LED green, 24-28V",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-reverser-fvr-55-513792-57be269d75",
+      "name": "Wiring , Reverser FVR (55-513792)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001kt35lgg31",
-      "recordPath": "equipment/se-article-9001kt35lgg31.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001kt35lgg31.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-reverser-fvr-55-513792-57be269d75",
+      "recordPath": "equipment/mfr-abb-wiring-reverser-fvr-55-513792-57be269d75.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-reverser-fvr-55-513792-57be269d75.json"
     },
     {
-      "id": "se-article-ats490c59y",
-      "name": "ATS490C59Y — Altivar Soft Starter ATS490 - 590A - 208V à 690V - Bypass et Safety STO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-cr306-307-308-387-fvnr-nema-size-5-6-55-216046-3bc3daeadb",
+      "name": "Wiring - CR306,307,308&387 FVNR NEMA SIZE 5&6 (55-216046)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats490c59y",
-      "recordPath": "equipment/se-article-ats490c59y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats490c59y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-cr306-307-308-387-fvnr-nema-size-5-6-55-216046-3bc3daeadb",
+      "recordPath": "equipment/mfr-abb-wiring-cr306-307-308-387-fvnr-nema-size-5-6-55-216046-3bc3daeadb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-cr306-307-308-387-fvnr-nema-size-5-6-55-216046-3bc3daeadb.json"
     },
     {
-      "id": "se-article-ats480d88y",
-      "name": "ATS480D88Y — Soft starter, Altistart 480, 88A, 208 to 690V AC, control supply 110 to 230V AC",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvmc-nema-size-00-0-1-55-181675-a1d8b0b87e",
+      "name": "Wiring - FVMC NEMA SIZE 00, 0 & 1 (55-181675)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats480d88y",
-      "recordPath": "equipment/se-article-ats480d88y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats480d88y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvmc-nema-size-00-0-1-55-181675-a1d8b0b87e",
+      "recordPath": "equipment/mfr-abb-wiring-fvmc-nema-size-00-0-1-55-181675-a1d8b0b87e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvmc-nema-size-00-0-1-55-181675-a1d8b0b87e.json"
     },
     {
-      "id": "se-article-ats490d17y",
-      "name": "ATS490D17Y — Altivar Soft Starter ATS490 - 17A - 208V à 690V - Bypass et Safety STO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-00-0-1-55-190161-fbf018e5a4",
+      "name": "Wiring - FVNR NEMA SIZE 00, 0 & 1 (55-190161)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats490d17y",
-      "recordPath": "equipment/se-article-ats490d17y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats490d17y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-190161-fbf018e5a4",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-190161-fbf018e5a4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-190161-fbf018e5a4.json"
     },
     {
-      "id": "se-article-hmig5u22",
-      "name": "HMIG5U22 — base unit, Harmony GTU, Open BOX Windows 10, Universal Panel, with HMI software installed",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e",
+      "name": "Wiring - FVNR NEMA SIZE 00, 0 & 1 (55-206717)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DWG",
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-hmig5u22",
-      "recordPath": "equipment/se-article-hmig5u22.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-hmig5u22.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-206717-247c4bd58e.json"
     },
     {
-      "id": "se-article-9001kr24b",
-      "name": "9001KR24B — Push-button head, Harmony 9001K, metal, mushroom 35mm, black, 30mm, spring return",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212325-99d4fbe997",
+      "name": "Wiring - FVNR NEMA SIZE 00, 0 & 1 (55-212325)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001kr24b",
-      "recordPath": "equipment/se-article-9001kr24b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001kr24b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212325-99d4fbe997",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212325-99d4fbe997.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212325-99d4fbe997.json"
     },
     {
-      "id": "se-article-ats480c17y",
-      "name": "ATS480C17Y — Soft starter, Altistart 480, 170A, 208 to 690V AC, control supply 110 to 230V AC",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212326-7ced1628ac",
+      "name": "Wiring - FVNR NEMA SIZE 00, 0 & 1 (55-212326)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats480c17y",
-      "recordPath": "equipment/se-article-ats480c17y.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats480c17y.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212326-7ced1628ac",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212326-7ced1628ac.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212326-7ced1628ac.json"
     },
     {
-      "id": "se-article-9001k2l38lrrh13",
-      "name": "9001K2L38LRRH13 — Illuminated push-button, Harmony 9001K, metal, projecting, red, 30mm, spring return, LED red, 120V, 1 C/O",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212327-2b554d260f",
+      "name": "Wiring - FVNR NEMA SIZE 00, 0 & 1 (55-212327)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001k2l38lrrh13",
-      "recordPath": "equipment/se-article-9001k2l38lrrh13.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001k2l38lrrh13.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212327-2b554d260f",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212327-2b554d260f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212327-2b554d260f.json"
     },
     {
-      "id": "se-article-ats130n2d73lt",
-      "name": "ATS130N2D73LT — Altivar Soft Starter ATS130, 73A, 200 to 480V AC, control supply 24V DC",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212328-d8f87a9ed5",
+      "name": "Wiring - FVNR NEMA SIZE 00, 0 & 1 (55-212328)",
+      "manufacturer": "ABB",
       "formats": [
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-ats130n2d73lt",
-      "recordPath": "equipment/se-article-ats130n2d73lt.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-ats130n2d73lt.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212328-d8f87a9ed5",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212328-d8f87a9ed5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212328-d8f87a9ed5.json"
     },
     {
-      "id": "se-article-9001k60",
-      "name": "9001K60 — Cover, Harmony 9001K, Harmony 9001SK, 30 mm, for push button",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212329-39b265910a",
+      "name": "Wiring - FVNR NEMA SIZE 00, 0 & 1 (55-212329)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001k60",
-      "recordPath": "equipment/se-article-9001k60.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001k60.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212329-39b265910a",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212329-39b265910a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212329-39b265910a.json"
     },
     {
-      "id": "se-article-lad9v21a",
-      "name": "LAD9V21A — Wendekombination, TeSys Deca, für 3P LC1D18-32 Snap-in-Schütze",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212330-c392a15821",
+      "name": "Wiring - FVNR NEMA SIZE 00, 0 & 1 (55-212330)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lad9v21a",
-      "recordPath": "equipment/se-article-lad9v21a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lad9v21a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212330-c392a15821",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212330-c392a15821.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-00-0-1-55-212330-c392a15821.json"
     },
     {
-      "id": "se-article-9001kr24rh13",
-      "name": "9001KR24RH13 — Push button, Harmony 9001K, metal, mushroom 35mm, red, 30mm, spring return, 1 CO",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-wiring-fvnr-nema-size-2-3-4-55-188094-c76dea40e4",
+      "name": "Wiring - FVNR NEMA SIZE 2, 3 & 4 (55-188094)",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-188094-c76dea40e4",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-188094-c76dea40e4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-188094-c76dea40e4.json"
+    },
+    {
+      "id": "mfr-abb-wiring-fvnr-nema-size-2-3-4-55-201865-523b3748f1",
+      "name": "Wiring - FVNR NEMA SIZE 2, 3 & 4 (55-201865)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-201865-523b3748f1",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-201865-523b3748f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-201865-523b3748f1.json"
+    },
+    {
+      "id": "mfr-abb-wiring-fvnr-nema-size-2-3-4-55-212390-29a90537ae",
+      "name": "Wiring - FVNR NEMA SIZE 2, 3 & 4 (55-212390)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-212390-29a90537ae",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-212390-29a90537ae.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-2-3-4-55-212390-29a90537ae.json"
+    },
+    {
+      "id": "mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212363-ce94b6dab3",
+      "name": "Wiring - FVNR NEMA SIZE 2, 3, 4, 5 & 6 (55-212363)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212363-ce94b6dab3",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212363-ce94b6dab3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212363-ce94b6dab3.json"
+    },
+    {
+      "id": "mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212364-8ccd27b7e2",
+      "name": "Wiring - FVNR NEMA SIZE 2, 3, 4, 5 & 6 (55-212364)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212364-8ccd27b7e2",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212364-8ccd27b7e2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212364-8ccd27b7e2.json"
+    },
+    {
+      "id": "mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212365-f5f3a67984",
+      "name": "Wiring - FVNR NEMA SIZE 2, 3, 4, 5 & 6 (55-212365)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212365-f5f3a67984",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212365-f5f3a67984.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212365-f5f3a67984.json"
+    },
+    {
+      "id": "mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212389-613e688338",
+      "name": "Wiring - FVNR NEMA SIZE 2, 3, 4, 5 & 6 (55-212389)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212389-613e688338",
+      "recordPath": "equipment/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212389-613e688338.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-fvnr-nema-size-2-3-4-5-6-55-212389-613e688338.json"
+    },
+    {
+      "id": "mfr-abb-wiring-nema-size-00-0-1-55-188266-1329ff5e07",
+      "name": "Wiring - NEMA SIZE 00, 0 & 1 (55-188266)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-nema-size-00-0-1-55-188266-1329ff5e07",
+      "recordPath": "equipment/mfr-abb-wiring-nema-size-00-0-1-55-188266-1329ff5e07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-nema-size-00-0-1-55-188266-1329ff5e07.json"
+    },
+    {
+      "id": "mfr-abb-wiring-direct-on-line-starter-protected-by-manual-motor-starter-b77d70f7d3",
+      "name": "Wiring : Direct-On-Line Starter protected by Manual Motor Starter",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-direct-on-line-starter-protected-by-manual-motor-starter-b77d70f7d3",
+      "recordPath": "equipment/mfr-abb-wiring-direct-on-line-starter-protected-by-manual-motor-starter-b77d70f7d3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-direct-on-line-starter-protected-by-manual-motor-starter-b77d70f7d3.json"
+    },
+    {
+      "id": "mfr-abb-wiring-reversing-starter-with-ve5-interlock-unit-protected-by-manual-motor-starter-5f04128878",
+      "name": "Wiring : Reversing Starter with VE5-.. interlock unit, protected by Manual Motor Starter",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-reversing-starter-with-ve5-interlock-unit-protected-by-manual-motor-starter-5f04128878",
+      "recordPath": "equipment/mfr-abb-wiring-reversing-starter-with-ve5-interlock-unit-protected-by-manual-motor-starter-5f04128878.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-reversing-starter-with-ve5-interlock-unit-protected-by-manual-motor-starter-5f04128878.json"
+    },
+    {
+      "id": "mfr-abb-wiring-reversing-starter-with-vm5-1-interlock-unit-protected-by-manual-motor-starter-05c16185c0",
+      "name": "Wiring : Reversing Starter with VM5-1 interlock unit, protected by Manual Motor Starter",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-reversing-starter-with-vm5-1-interlock-unit-protected-by-manual-motor-starter-05c16185c0",
+      "recordPath": "equipment/mfr-abb-wiring-reversing-starter-with-vm5-1-interlock-unit-protected-by-manual-motor-starter-05c16185c0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-reversing-starter-with-vm5-1-interlock-unit-protected-by-manual-motor-starter-05c16185c0.json"
+    },
+    {
+      "id": "mfr-abb-wiring-reversing-starter-without-mechanical-interlock-unit-protected-by-manual-motor-starter-ff74a3a1d3",
+      "name": "Wiring : Reversing Starter without mechanical interlock unit, protected by Manual Motor Starter",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-reversing-starter-without-mechanical-interlock-unit-protected-by-manual-motor-starter-ff74a3a1d3",
+      "recordPath": "equipment/mfr-abb-wiring-reversing-starter-without-mechanical-interlock-unit-protected-by-manual-motor-starter-ff74a3a1d3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-reversing-starter-without-mechanical-interlock-unit-protected-by-manual-motor-starter-ff74a3a1d3.json"
+    },
+    {
+      "id": "mfr-abb-wiring-star-delta-starter-with-ve5-interlock-unit-line-delta-star-mounting-type-003ceb846d",
+      "name": "Wiring : Star-Delta Starter with VE5-.. interlock unit / Line-Delta-Star mounting type",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-star-delta-starter-with-ve5-interlock-unit-line-delta-star-mounting-type-003ceb846d",
+      "recordPath": "equipment/mfr-abb-wiring-star-delta-starter-with-ve5-interlock-unit-line-delta-star-mounting-type-003ceb846d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-star-delta-starter-with-ve5-interlock-unit-line-delta-star-mounting-type-003ceb846d.json"
+    },
+    {
+      "id": "mfr-abb-wiring-star-delta-starter-with-ve5-interlock-unit-star-delta-line-mounting-type-89d574f977",
+      "name": "Wiring : Star-Delta Starter with VE5-.. interlock unit / Star-Delta-Line mounting type",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-star-delta-starter-with-ve5-interlock-unit-star-delta-line-mounting-type-89d574f977",
+      "recordPath": "equipment/mfr-abb-wiring-star-delta-starter-with-ve5-interlock-unit-star-delta-line-mounting-type-89d574f977.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-star-delta-starter-with-ve5-interlock-unit-star-delta-line-mounting-type-89d574f977.json"
+    },
+    {
+      "id": "mfr-abb-wiring-star-delta-starter-without-interlock-unit-line-delta-star-mounting-type-7add7a5deb",
+      "name": "Wiring : Star-Delta Starter without interlock unit / Line-Delta-Star mounting type",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-star-delta-starter-without-interlock-unit-line-delta-star-mounting-type-7add7a5deb",
+      "recordPath": "equipment/mfr-abb-wiring-star-delta-starter-without-interlock-unit-line-delta-star-mounting-type-7add7a5deb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-star-delta-starter-without-interlock-unit-line-delta-star-mounting-type-7add7a5deb.json"
+    },
+    {
+      "id": "mfr-abb-wiring-star-delta-starter-without-interlock-unit-star-delta-line-mounting-type-a0461ed3f6",
+      "name": "Wiring : Star-Delta Starter without interlock unit / Star-Delta-Line mounting type",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-star-delta-starter-without-interlock-unit-star-delta-line-mounting-type-a0461ed3f6",
+      "recordPath": "equipment/mfr-abb-wiring-star-delta-starter-without-interlock-unit-star-delta-line-mounting-type-a0461ed3f6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-star-delta-starter-without-interlock-unit-star-delta-line-mounting-type-a0461ed3f6.json"
+    },
+    {
+      "id": "mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c",
+      "name": "Wiring NEMA plus non-combo contactor(55-218353)",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c",
+      "recordPath": "equipment/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-wiring-nema-plus-non-combo-contactor-55-218353-5a27c34a5c.json"
+    },
+    {
+      "id": "mfr-abb-for-contactor-a26-ta25du-40dde37fee",
+      "name": "for Contactor A26 + TA25DU",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactor-a26-ta25du-40dde37fee",
+      "recordPath": "equipment/mfr-abb-for-contactor-a26-ta25du-40dde37fee.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactor-a26-ta25du-40dde37fee.json"
+    },
+    {
+      "id": "mfr-abb-for-contactor-a26-tp-92949e0b7d",
+      "name": "for Contactor A26 + TP",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactor-a26-tp-92949e0b7d",
+      "recordPath": "equipment/mfr-abb-for-contactor-a26-tp-92949e0b7d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactor-a26-tp-92949e0b7d.json"
+    },
+    {
+      "id": "mfr-abb-for-contactor-a26-vm5-1-457891ac43",
+      "name": "for Contactor A26 + VM5-1",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactor-a26-vm5-1-457891ac43",
+      "recordPath": "equipment/mfr-abb-for-contactor-a26-vm5-1-457891ac43.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactor-a26-vm5-1-457891ac43.json"
+    },
+    {
+      "id": "mfr-abb-for-contactor-a-ae-tae30-a-ae-tae40-0a8bfc0afc",
+      "name": "for Contactor, A/ AE/ TAE30, A/ AE/ TAE40",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactor-a-ae-tae30-a-ae-tae40-0a8bfc0afc",
+      "recordPath": "equipment/mfr-abb-for-contactor-a-ae-tae30-a-ae-tae40-0a8bfc0afc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactor-a-ae-tae30-a-ae-tae40-0a8bfc0afc.json"
+    },
+    {
+      "id": "mfr-abb-for-contactor-a50-a63-a75-ve5-2-f79ff136fa",
+      "name": "for Contactor, A50, A63, A75 + VE5-2",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactor-a50-a63-a75-ve5-2-f79ff136fa",
+      "recordPath": "equipment/mfr-abb-for-contactor-a50-a63-a75-ve5-2-f79ff136fa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactor-a50-a63-a75-ve5-2-f79ff136fa.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a-e-45-a-e-50-a-e-75-cal5-8ce98b17c3",
+      "name": "for Contactors A(E)45, A(E)50, A(E)75 + CAL5",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a-e-45-a-e-50-a-e-75-cal5-8ce98b17c3",
+      "recordPath": "equipment/mfr-abb-for-contactors-a-e-45-a-e-50-a-e-75-cal5-8ce98b17c3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a-e-45-a-e-50-a-e-75-cal5-8ce98b17c3.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a26-ca5-1pole-e421c5a0c1",
+      "name": "for Contactors A26 + CA5 1pole",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a26-ca5-1pole-e421c5a0c1",
+      "recordPath": "equipment/mfr-abb-for-contactors-a26-ca5-1pole-e421c5a0c1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a26-ca5-1pole-e421c5a0c1.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a26-ca5-4pole-c58e441874",
+      "name": "for Contactors A26 + CA5 4pole",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a26-ca5-4pole-c58e441874",
+      "recordPath": "equipment/mfr-abb-for-contactors-a26-ca5-4pole-c58e441874.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a26-ca5-4pole-c58e441874.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a26-cal5-a99d046167",
+      "name": "for Contactors A26 + CAL5",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a26-cal5-a99d046167",
+      "recordPath": "equipment/mfr-abb-for-contactors-a26-cal5-a99d046167.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a26-cal5-a99d046167.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a26-ve5-1-5f73339a52",
+      "name": "for Contactors A26 + VE5-1",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a26-ve5-1-5f73339a52",
+      "recordPath": "equipment/mfr-abb-for-contactors-a26-ve5-1-5f73339a52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a26-ve5-1-5f73339a52.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a26-wb75-a-b96e1d05cc",
+      "name": "for Contactors A26 + WB75-A",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a26-wb75-a-b96e1d05cc",
+      "recordPath": "equipment/mfr-abb-for-contactors-a26-wb75-a-b96e1d05cc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a26-wb75-a-b96e1d05cc.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a30-ta25du-ca5fa1ca45",
+      "name": "for Contactors A30 + TA25DU",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a30-ta25du-ca5fa1ca45",
+      "recordPath": "equipment/mfr-abb-for-contactors-a30-ta25du-ca5fa1ca45.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a30-ta25du-ca5fa1ca45.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a30-a40-ca5-4pole-94754d9b01",
+      "name": "for Contactors A30, A40 + CA5 4pole",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a30-a40-ca5-4pole-94754d9b01",
+      "recordPath": "equipment/mfr-abb-for-contactors-a30-a40-ca5-4pole-94754d9b01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a30-a40-ca5-4pole-94754d9b01.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a30-a40-cal5-bc37c90ec6",
+      "name": "for Contactors A30, A40 + CAL5",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a30-a40-cal5-bc37c90ec6",
+      "recordPath": "equipment/mfr-abb-for-contactors-a30-a40-cal5-bc37c90ec6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a30-a40-cal5-bc37c90ec6.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a30-a40-tp-138c1f559e",
+      "name": "for Contactors A30, A40 + TP",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a30-a40-tp-138c1f559e",
+      "recordPath": "equipment/mfr-abb-for-contactors-a30-a40-tp-138c1f559e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a30-a40-tp-138c1f559e.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a30-a40-ve5-1-5dcc13918d",
+      "name": "for Contactors A30, A40 + VE5-1",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a30-a40-ve5-1-5dcc13918d",
+      "recordPath": "equipment/mfr-abb-for-contactors-a30-a40-ve5-1-5dcc13918d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a30-a40-ve5-1-5dcc13918d.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a30-a40-vm5-1-ba7bce7e3f",
+      "name": "for Contactors A30, A40 + VM5-1",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a30-a40-vm5-1-ba7bce7e3f",
+      "recordPath": "equipment/mfr-abb-for-contactors-a30-a40-vm5-1-ba7bce7e3f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a30-a40-vm5-1-ba7bce7e3f.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a40-ta42du-e9d7aa5251",
+      "name": "for Contactors A40 + TA42DU",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a40-ta42du-e9d7aa5251",
+      "recordPath": "equipment/mfr-abb-for-contactors-a40-ta42du-e9d7aa5251.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a40-ta42du-e9d7aa5251.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a45-a50-a75-ca5-1pole-219db3baf2",
+      "name": "for Contactors A45, A50, A75 + CA5 1pole",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a45-a50-a75-ca5-1pole-219db3baf2",
+      "recordPath": "equipment/mfr-abb-for-contactors-a45-a50-a75-ca5-1pole-219db3baf2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a45-a50-a75-ca5-1pole-219db3baf2.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a45-a50-a75-ra5-2699284b76",
+      "name": "for Contactors A45, A50, A75 + RA5",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a45-a50-a75-ra5-2699284b76",
+      "recordPath": "equipment/mfr-abb-for-contactors-a45-a50-a75-ra5-2699284b76.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a45-a50-a75-ra5-2699284b76.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a45-a50-a75-ve5-2-c8fd110d5d",
+      "name": "for Contactors A45, A50, A75 + VE5-2",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a45-a50-a75-ve5-2-c8fd110d5d",
+      "recordPath": "equipment/mfr-abb-for-contactors-a45-a50-a75-ve5-2-c8fd110d5d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a45-a50-a75-ve5-2-c8fd110d5d.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a45-a50-a75-wb75-a-9f3d916e8f",
+      "name": "for Contactors A45, A50, A75 + WB75-A",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a45-a50-a75-wb75-a-9f3d916e8f",
+      "recordPath": "equipment/mfr-abb-for-contactors-a45-a50-a75-wb75-a-9f3d916e8f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a45-a50-a75-wb75-a-9f3d916e8f.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a50-a63-a75-ca5-1pole-3c361d06f7",
+      "name": "for Contactors A50, A63, A75 + CA5 1pole",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a50-a63-a75-ca5-1pole-3c361d06f7",
+      "recordPath": "equipment/mfr-abb-for-contactors-a50-a63-a75-ca5-1pole-3c361d06f7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a50-a63-a75-ca5-1pole-3c361d06f7.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a50-a63-a75-ca5-4pole-b71a12fb4f",
+      "name": "for Contactors A50, A63, A75 + CA5 4pole",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a50-a63-a75-ca5-4pole-b71a12fb4f",
+      "recordPath": "equipment/mfr-abb-for-contactors-a50-a63-a75-ca5-4pole-b71a12fb4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a50-a63-a75-ca5-4pole-b71a12fb4f.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a50-a63-a75-cal5-1bce42b983",
+      "name": "for Contactors A50, A63, A75 + CAL5",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a50-a63-a75-cal5-1bce42b983",
+      "recordPath": "equipment/mfr-abb-for-contactors-a50-a63-a75-cal5-1bce42b983.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a50-a63-a75-cal5-1bce42b983.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a50-a63-a75-ld75-cef6e0ea1a",
+      "name": "for Contactors A50, A63, A75 + LD75",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a50-a63-a75-ld75-cef6e0ea1a",
+      "recordPath": "equipment/mfr-abb-for-contactors-a50-a63-a75-ld75-cef6e0ea1a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a50-a63-a75-ld75-cef6e0ea1a.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a50-a63-a75-ra30-6aebf8a498",
+      "name": "for Contactors A50, A63, A75 + RA30",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a50-a63-a75-ra30-6aebf8a498",
+      "recordPath": "equipment/mfr-abb-for-contactors-a50-a63-a75-ra30-6aebf8a498.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a50-a63-a75-ra30-6aebf8a498.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a50-a63-a75-ta75du-7e16ef7cbc",
+      "name": "for Contactors A50, A63, A75 + TA75DU",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a50-a63-a75-ta75du-7e16ef7cbc",
+      "recordPath": "equipment/mfr-abb-for-contactors-a50-a63-a75-ta75du-7e16ef7cbc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a50-a63-a75-ta75du-7e16ef7cbc.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a50-a63-a75-tp-f7a94e8ff7",
+      "name": "for Contactors A50, A63, A75 + TP",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a50-a63-a75-tp-f7a94e8ff7",
+      "recordPath": "equipment/mfr-abb-for-contactors-a50-a63-a75-tp-f7a94e8ff7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a50-a63-a75-tp-f7a94e8ff7.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a50-a63-a75-wb75-a-7b5e8b996d",
+      "name": "for Contactors A50, A63, A75 + WB75-A",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a50-a63-a75-wb75-a-7b5e8b996d",
+      "recordPath": "equipment/mfr-abb-for-contactors-a50-a63-a75-wb75-a-7b5e8b996d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a50-a63-a75-wb75-a-7b5e8b996d.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-ae45-ae50-ae75-ve5-2-a9a4fb263b",
+      "name": "for Contactors AE45, AE50, AE75 + VE5-2",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-ae45-ae50-ae75-ve5-2-a9a4fb263b",
+      "recordPath": "equipment/mfr-abb-for-contactors-ae45-ae50-ae75-ve5-2-a9a4fb263b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-ae45-ae50-ae75-ve5-2-a9a4fb263b.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-ae50-ae63-ae75-ve5-2-d089d6387c",
+      "name": "for Contactors AE50, AE63, AE75 + VE5-2",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-ae50-ae63-ae75-ve5-2-d089d6387c",
+      "recordPath": "equipment/mfr-abb-for-contactors-ae50-ae63-ae75-ve5-2-d089d6387c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-ae50-ae63-ae75-ve5-2-d089d6387c.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-gae75-71c36c6f8e",
+      "name": "for Contactors GAE75",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-gae75-71c36c6f8e",
+      "recordPath": "equipment/mfr-abb-for-contactors-gae75-71c36c6f8e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-gae75-71c36c6f8e.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a30-a40-wb75-a-47d04caf0a",
+      "name": "for Contactors, A30, A40 + WB75-A",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a30-a40-wb75-a-47d04caf0a",
+      "recordPath": "equipment/mfr-abb-for-contactors-a30-a40-wb75-a-47d04caf0a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a30-a40-wb75-a-47d04caf0a.json"
+    },
+    {
+      "id": "mfr-abb-for-contactors-a45-a50-a75-ca5-4pole-96d75b0f5b",
+      "name": "for Contactors, A45, A50, A75 + CA5 4pole",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-contactors-a45-a50-a75-ca5-4pole-96d75b0f5b",
+      "recordPath": "equipment/mfr-abb-for-contactors-a45-a50-a75-ca5-4pole-96d75b0f5b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-for-contactors-a45-a50-a75-ca5-4pole-96d75b0f5b.json"
+    },
+    {
+      "id": "mfr-abb-of-thyristor-controller-4cd11ddc56",
+      "name": "of Thyristor controller",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-of-thyristor-controller-4cd11ddc56",
+      "recordPath": "equipment/mfr-abb-of-thyristor-controller-4cd11ddc56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-of-thyristor-controller-4cd11ddc56.json"
+    },
+    {
+      "id": "mfr-abb-control-unit-cms-700-a91709a0ed",
+      "name": "Control Unit CMS-700",
+      "manufacturer": "ABB",
+      "formats": [
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-9001kr24rh13",
-      "recordPath": "equipment/se-article-9001kr24rh13.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-9001kr24rh13.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-control-unit-cms-700-a91709a0ed",
+      "recordPath": "equipment/mfr-abb-control-unit-cms-700-a91709a0ed.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-control-unit-cms-700-a91709a0ed.json"
+    },
+    {
+      "id": "mfr-abb-control-unit-energy-monitor-cms-770-d156289795",
+      "name": "Control Unit, Energy Monitor, CMS-770",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-control-unit-energy-monitor-cms-770-d156289795",
+      "recordPath": "equipment/mfr-abb-control-unit-energy-monitor-cms-770-d156289795.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-control-unit-energy-monitor-cms-770-d156289795.json"
+    },
+    {
+      "id": "mfr-abb-e215-pushbutton-db2e67a665",
+      "name": "E215 pushbutton",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-e215-pushbutton-db2e67a665",
+      "recordPath": "equipment/mfr-abb-e215-pushbutton-db2e67a665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-e215-pushbutton-db2e67a665.json"
+    },
+    {
+      "id": "mfr-abb-e217-pushbutton-with-led-69fa4b748a",
+      "name": "E217 pushbutton with LED",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-e217-pushbutton-with-led-69fa4b748a",
+      "recordPath": "equipment/mfr-abb-e217-pushbutton-with-led-69fa4b748a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-e217-pushbutton-with-led-69fa4b748a.json"
+    },
+    {
+      "id": "mfr-abb-eot5-20to40a-3c-3r-s2-selector-34420c644a",
+      "name": "EOT5-20to40A-3C-3R-S2-Selector",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-eot5-20to40a-3c-3r-s2-selector-34420c644a",
+      "recordPath": "equipment/mfr-abb-eot5-20to40a-3c-3r-s2-selector-34420c644a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-eot5-20to40a-3c-3r-s2-selector-34420c644a.json"
+    },
+    {
+      "id": "mfr-abb-iec-vacuum-contactor-vsc-fixed-7kv-vsc-fixed-12kv-76ff6d84e3",
+      "name": "IEC Vacuum Contactor VSC fixed 7kV | VSC fixed 12kV",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-iec-vacuum-contactor-vsc-fixed-7kv-vsc-fixed-12kv-76ff6d84e3",
+      "recordPath": "equipment/mfr-abb-iec-vacuum-contactor-vsc-fixed-7kv-vsc-fixed-12kv-76ff6d84e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-iec-vacuum-contactor-vsc-fixed-7kv-vsc-fixed-12kv-76ff6d84e3.json"
+    },
+    {
+      "id": "mfr-abb-iec-vacuum-contactor-vsc-withdrawable-12kv-88e4be56ae",
+      "name": "IEC Vacuum Contactor VSC withdrawable 12kV",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-iec-vacuum-contactor-vsc-withdrawable-12kv-88e4be56ae",
+      "recordPath": "equipment/mfr-abb-iec-vacuum-contactor-vsc-withdrawable-12kv-88e4be56ae.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-iec-vacuum-contactor-vsc-withdrawable-12kv-88e4be56ae.json"
+    },
+    {
+      "id": "mfr-abb-iec-vacuum-contactor-vsc-withdrawable-7kv-6b71972d15",
+      "name": "IEC Vacuum Contactor VSC withdrawable 7kV",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-iec-vacuum-contactor-vsc-withdrawable-7kv-6b71972d15",
+      "recordPath": "equipment/mfr-abb-iec-vacuum-contactor-vsc-withdrawable-7kv-6b71972d15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-iec-vacuum-contactor-vsc-withdrawable-7kv-6b71972d15.json"
+    },
+    {
+      "id": "mfr-abb-iec-vacuum-contactor-vsc-f-7kv-52ae361bf9",
+      "name": "IEC Vacuum Contactor VSC/F 7kV",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-iec-vacuum-contactor-vsc-f-7kv-52ae361bf9",
+      "recordPath": "equipment/mfr-abb-iec-vacuum-contactor-vsc-f-7kv-52ae361bf9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-iec-vacuum-contactor-vsc-f-7kv-52ae361bf9.json"
+    },
+    {
+      "id": "mfr-abb-pluto-safety-plc-0ecf33602e",
+      "name": "Pluto Safety-PLC",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-pluto-safety-plc-0ecf33602e",
+      "recordPath": "equipment/mfr-abb-pluto-safety-plc-0ecf33602e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-pluto-safety-plc-0ecf33602e.json"
+    },
+    {
+      "id": "mfr-abb-scu200-control-unit-06a5fcbd6b",
+      "name": "SCU200 Control Unit",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-scu200-control-unit-06a5fcbd6b",
+      "recordPath": "equipment/mfr-abb-scu200-control-unit-06a5fcbd6b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-scu200-control-unit-06a5fcbd6b.json"
+    },
+    {
+      "id": "mfr-abb-scu200-w-control-unit-b933abd23c",
+      "name": "SCU200-W Control Unit",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-scu200-w-control-unit-b933abd23c",
+      "recordPath": "equipment/mfr-abb-scu200-w-control-unit-b933abd23c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-scu200-w-control-unit-b933abd23c.json"
+    },
+    {
+      "id": "mfr-abb-sz-2-type4x-100a-switch-fvr-2dbff8c986",
+      "name": "Sz 2 Type4X 100A Switch FVR",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sz-2-type4x-100a-switch-fvr-2dbff8c986",
+      "recordPath": "equipment/mfr-abb-sz-2-type4x-100a-switch-fvr-2dbff8c986.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-sz-2-type4x-100a-switch-fvr-2dbff8c986.json"
+    },
+    {
+      "id": "mfr-abb-sz2-type1-3r-12-100a-switch-fvr-32beb8e4bf",
+      "name": "Sz2 Type1-3R-12 100A Switch FVR",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sz2-type1-3r-12-100a-switch-fvr-32beb8e4bf",
+      "recordPath": "equipment/mfr-abb-sz2-type1-3r-12-100a-switch-fvr-32beb8e4bf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-sz2-type1-3r-12-100a-switch-fvr-32beb8e4bf.json"
+    },
+    {
+      "id": "mfr-abb-uvitec-controller-ff6d5868ac",
+      "name": "UviTec | Controller",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-uvitec-controller-ff6d5868ac",
+      "recordPath": "equipment/mfr-abb-uvitec-controller-ff6d5868ac.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-uvitec-controller-ff6d5868ac.json"
+    },
+    {
+      "id": "mfr-abb-uvitec-controller-pro-b998ae2a15",
+      "name": "UviTec | Controller Pro",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-uvitec-controller-pro-b998ae2a15",
+      "recordPath": "equipment/mfr-abb-uvitec-controller-pro-b998ae2a15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-uvitec-controller-pro-b998ae2a15.json"
     },
     {
       "id": "eaton-article-134847",
@@ -2119,822 +2866,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199066",
       "recordPath": "equipment/eaton-article-199066.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199066.json"
-    },
-    {
-      "id": "eaton-article-199071",
-      "name": "RAMO5-D202A31-412RS1 — DOL starter, 6.6 A, Sensor input 2, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199071",
-      "recordPath": "equipment/eaton-article-199071.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199071.json"
-    },
-    {
-      "id": "eaton-article-199087",
-      "name": "RAMO5-W214A31-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199087",
-      "recordPath": "equipment/eaton-article-199087.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199087.json"
-    },
-    {
-      "id": "eaton-article-198538",
-      "name": "RAMO5-W204A32-512RS1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q5, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198538",
-      "recordPath": "equipment/eaton-article-198538.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198538.json"
-    },
-    {
-      "id": "eaton-article-198539",
-      "name": "RAMO5-W212A31-5120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198539",
-      "recordPath": "equipment/eaton-article-198539.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198539.json"
-    },
-    {
-      "id": "eaton-article-198545",
-      "name": "RASP5-2400A31-5120100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198545",
-      "recordPath": "equipment/eaton-article-198545.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198545.json"
-    },
-    {
-      "id": "eaton-article-199115",
-      "name": "RAMO5-W212A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199115",
-      "recordPath": "equipment/eaton-article-199115.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199115.json"
-    },
-    {
-      "id": "eaton-article-199096",
-      "name": "RAMO5-W212A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199096",
-      "recordPath": "equipment/eaton-article-199096.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199096.json"
-    },
-    {
-      "id": "eaton-article-199112",
-      "name": "RAMO5-W204A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199112",
-      "recordPath": "equipment/eaton-article-199112.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199112.json"
-    },
-    {
-      "id": "eaton-article-199085",
-      "name": "RAMO5-W211A31-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199085",
-      "recordPath": "equipment/eaton-article-199085.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199085.json"
-    },
-    {
-      "id": "eaton-article-199097",
-      "name": "RAMO5-W214A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199097",
-      "recordPath": "equipment/eaton-article-199097.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199097.json"
-    },
-    {
-      "id": "eaton-article-198542",
-      "name": "RASP5-2400A31-5120000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198542",
-      "recordPath": "equipment/eaton-article-198542.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198542.json"
-    },
-    {
-      "id": "eaton-article-199086",
-      "name": "RAMO5-W212A31-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199086",
-      "recordPath": "equipment/eaton-article-199086.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199086.json"
-    },
-    {
-      "id": "eaton-article-199140",
-      "name": "RAMO5-W424PNT-412RS1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199140",
-      "recordPath": "equipment/eaton-article-199140.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199140.json"
-    },
-    {
-      "id": "eaton-article-198544",
-      "name": "RASP5-2404A31-5120000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198544",
-      "recordPath": "equipment/eaton-article-198544.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198544.json"
-    },
-    {
-      "id": "eaton-article-199114",
-      "name": "RAMO5-W211A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 180/207 V DC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199114",
-      "recordPath": "equipment/eaton-article-199114.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199114.json"
-    },
-    {
-      "id": "eaton-article-199136",
-      "name": "RAMO5-W424PNT-4120S1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199136",
-      "recordPath": "equipment/eaton-article-199136.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199136.json"
-    },
-    {
-      "id": "eaton-article-199116",
-      "name": "RAMO5-W214A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199116",
-      "recordPath": "equipment/eaton-article-199116.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199116.json"
-    },
-    {
-      "id": "eaton-article-199133",
-      "name": "RAMO5-W420PNT-4120S1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199133",
-      "recordPath": "equipment/eaton-article-199133.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199133.json"
-    },
-    {
-      "id": "eaton-article-198742",
-      "name": "RASP5-2402A31-4120110S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198742",
-      "recordPath": "equipment/eaton-article-198742.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198742.json"
-    },
-    {
-      "id": "eaton-article-198738",
-      "name": "RASP5-2402A31-4120010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198738",
-      "recordPath": "equipment/eaton-article-198738.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198738.json"
-    },
-    {
-      "id": "eaton-article-198752",
-      "name": "RASP5-2400A31-412R010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198752",
-      "recordPath": "equipment/eaton-article-198752.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198752.json"
-    },
-    {
-      "id": "eaton-article-198759",
-      "name": "RASP5-2404A31-412R110S1 — Speed controller, 2.4 A, 0.75 kW, 4 inputs, 400/480 V AC, AS-Interface, HAN Q4/2, manual override switch, braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198759",
-      "recordPath": "equipment/eaton-article-198759.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198759.json"
-    },
-    {
-      "id": "eaton-article-198753",
-      "name": "RASP5-2401A31-412R010S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198753",
-      "recordPath": "equipment/eaton-article-198753.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198753.json"
-    },
-    {
-      "id": "eaton-article-198757",
-      "name": "RASP5-2401A31-412R110S1 — Speed controller, 2.4 A, 0.75 kW, 4 inputs, 180/207 V DC, AS-Interface, HAN Q4/2, manual override switch, braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198757",
-      "recordPath": "equipment/eaton-article-198757.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198757.json"
-    },
-    {
-      "id": "eaton-article-198739",
-      "name": "RASP5-2404A31-4120010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198739",
-      "recordPath": "equipment/eaton-article-198739.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198739.json"
-    },
-    {
-      "id": "eaton-article-198736",
-      "name": "RASP5-2400A31-4120010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198736",
-      "recordPath": "equipment/eaton-article-198736.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198736.json"
-    },
-    {
-      "id": "eaton-article-198743",
-      "name": "RASP5-2404A31-4120110S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198743",
-      "recordPath": "equipment/eaton-article-198743.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198743.json"
-    },
-    {
-      "id": "eaton-article-198730",
-      "name": "RASP5-2402A31-4120000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198730",
-      "recordPath": "equipment/eaton-article-198730.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198730.json"
-    },
-    {
-      "id": "eaton-article-198737",
-      "name": "RASP5-2401A31-4120010S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, STO (Safe Torque Off)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198737",
-      "recordPath": "equipment/eaton-article-198737.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198737.json"
-    },
-    {
-      "id": "eaton-article-198735",
-      "name": "RASP5-2404A31-4120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198735",
-      "recordPath": "equipment/eaton-article-198735.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198735.json"
-    },
-    {
-      "id": "eaton-article-198726",
-      "name": "RASP5-2401A31-512R000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198726",
-      "recordPath": "equipment/eaton-article-198726.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198726.json"
-    },
-    {
-      "id": "eaton-article-198724",
-      "name": "RASP5-2401A31-5120000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198724",
-      "recordPath": "equipment/eaton-article-198724.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198724.json"
-    },
-    {
-      "id": "eaton-article-198751",
-      "name": "RASP5-2404A31-412R100S1 — Speed controller, 2.4 A, 0.75 kW, 4 inputs, 400/480 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, manual override switch, braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198751",
-      "recordPath": "equipment/eaton-article-198751.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198751.json"
-    },
-    {
-      "id": "eaton-article-198756",
-      "name": "RASP5-2400A31-412R110S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, manual override switch, braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198756",
-      "recordPath": "equipment/eaton-article-198756.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198756.json"
-    },
-    {
-      "id": "eaton-article-198734",
-      "name": "RASP5-2402A31-4120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198734",
-      "recordPath": "equipment/eaton-article-198734.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198734.json"
-    },
-    {
-      "id": "eaton-article-198537",
-      "name": "RAMO5-W204A32-5120S1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198537",
-      "recordPath": "equipment/eaton-article-198537.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198537.json"
-    },
-    {
-      "id": "eaton-article-198540",
-      "name": "RAMO5-W212A32-5120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198540",
-      "recordPath": "equipment/eaton-article-198540.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198540.json"
-    },
-    {
-      "id": "eaton-article-199095",
-      "name": "RAMO5-W211A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 180/207 V DC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199095",
-      "recordPath": "equipment/eaton-article-199095.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199095.json"
-    },
-    {
-      "id": "eaton-article-199105",
-      "name": "RAMO5-W212A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199105",
-      "recordPath": "equipment/eaton-article-199105.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199105.json"
-    },
-    {
-      "id": "eaton-article-198552",
-      "name": "RASP5-2402A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198552",
-      "recordPath": "equipment/eaton-article-198552.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198552.json"
-    },
-    {
-      "id": "eaton-article-198546",
-      "name": "RASP5-2402A31-5120100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198546",
-      "recordPath": "equipment/eaton-article-198546.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198546.json"
-    },
-    {
-      "id": "eaton-article-199104",
-      "name": "RAMO5-W211A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199104",
-      "recordPath": "equipment/eaton-article-199104.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199104.json"
-    },
-    {
-      "id": "eaton-article-199138",
-      "name": "RAMO5-W421PNT-412RS1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199138",
-      "recordPath": "equipment/eaton-article-199138.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199138.json"
-    },
-    {
-      "id": "eaton-article-199137",
-      "name": "RAMO5-W420PNT-412RS1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199137",
-      "recordPath": "equipment/eaton-article-199137.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199137.json"
-    },
-    {
-      "id": "eaton-article-198746",
-      "name": "RASP5-2402A31-412R000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198746",
-      "recordPath": "equipment/eaton-article-198746.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198746.json"
-    },
-    {
-      "id": "eaton-article-198727",
-      "name": "RASP5-2401A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface, S-7.4 for 31 modules, HAN Q5, manual override switch, braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198727",
-      "recordPath": "equipment/eaton-article-198727.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198727.json"
-    },
-    {
-      "id": "eaton-article-198541",
-      "name": "RAMO5-W214A31-5120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198541",
-      "recordPath": "equipment/eaton-article-198541.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198541.json"
-    },
-    {
-      "id": "eaton-article-199102",
-      "name": "RAMO5-W204A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199102",
-      "recordPath": "equipment/eaton-article-199102.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199102.json"
-    },
-    {
-      "id": "eaton-article-198549",
-      "name": "RASP5-2402A31-512R000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198549",
-      "recordPath": "equipment/eaton-article-198549.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198549.json"
-    },
-    {
-      "id": "eaton-article-198754",
-      "name": "RASP5-2402A31-412R010S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198754",
-      "recordPath": "equipment/eaton-article-198754.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198754.json"
-    },
-    {
-      "id": "eaton-article-198748",
-      "name": "RASP5-2400A31-412R100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198748",
-      "recordPath": "equipment/eaton-article-198748.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198748.json"
-    },
-    {
-      "id": "eaton-article-198741",
-      "name": "RASP5-2401A31-4120110S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface, S-7.4 for 31 modules, HAN Q4/2, with braking resistance, STO",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198741",
-      "recordPath": "equipment/eaton-article-198741.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198741.json"
-    },
-    {
-      "id": "eaton-article-198732",
-      "name": "RASP5-2400A31-4120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198732",
-      "recordPath": "equipment/eaton-article-198732.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198732.json"
-    },
-    {
-      "id": "eaton-article-198725",
-      "name": "RASP5-2401A31-5120100S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 180/207 V DC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198725",
-      "recordPath": "equipment/eaton-article-198725.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198725.json"
-    },
-    {
-      "id": "eaton-article-198731",
-      "name": "RASP5-2404A31-4120000S1 — Speed controllers, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198731",
-      "recordPath": "equipment/eaton-article-198731.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198731.json"
-    },
-    {
-      "id": "eaton-article-198536",
-      "name": "RAMO5-W204A31-512RS1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198536",
-      "recordPath": "equipment/eaton-article-198536.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198536.json"
-    },
-    {
-      "id": "eaton-article-198535",
-      "name": "RAMO5-W204A31-5120S1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198535",
-      "recordPath": "equipment/eaton-article-198535.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198535.json"
-    },
-    {
-      "id": "eaton-article-198547",
-      "name": "RASP5-2404A31-5120100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198547",
-      "recordPath": "equipment/eaton-article-198547.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198547.json"
-    },
-    {
-      "id": "eaton-article-198551",
-      "name": "RASP5-2400A31-512R100S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, AS-Interface®, S-7.4 for 31 modules, HAN Q5, with manual override switch, with braking resistance",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198551",
-      "recordPath": "equipment/eaton-article-198551.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198551.json"
-    },
-    {
-      "id": "eaton-article-199094",
-      "name": "RAMO5-W210A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199094",
-      "recordPath": "equipment/eaton-article-199094.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199094.json"
-    },
-    {
-      "id": "eaton-article-199134",
-      "name": "RAMO5-W421PNT-4120S1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199134",
-      "recordPath": "equipment/eaton-article-199134.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199134.json"
-    },
-    {
-      "id": "eaton-article-199093",
-      "name": "RAMO5-W204A32-4120S1 — Reversing starter, 6.6 A, Sensor input 2, 400/480 V AC, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199093",
-      "recordPath": "equipment/eaton-article-199093.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199093.json"
-    },
-    {
-      "id": "eaton-article-199106",
-      "name": "RAMO5-W214A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, 400/480 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199106",
-      "recordPath": "equipment/eaton-article-199106.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199106.json"
-    },
-    {
-      "id": "eaton-article-199113",
-      "name": "RAMO5-W210A32-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, AS-Interface®, S-7.A.E. for 62 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199113",
-      "recordPath": "equipment/eaton-article-199113.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199113.json"
-    },
-    {
-      "id": "eaton-article-198543",
-      "name": "RASP5-2402A31-5120000S1 — Speed controller, 2.4 A, 0.75 kW, Sensor input 4, 230/277 V AC, AS-Interface®, S-7.4 for 31 modules, HAN Q5",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198543",
-      "recordPath": "equipment/eaton-article-198543.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198543.json"
-    },
-    {
-      "id": "eaton-article-199103",
-      "name": "RAMO5-W210A31-412RS1 — Reversing starter, 6.6 A, Sensor input 2, Actuator output 1, AS-Interface®, S-7.4 for 31 modules, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199103",
-      "recordPath": "equipment/eaton-article-199103.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199103.json"
-    },
-    {
-      "id": "eaton-article-199139",
-      "name": "RAMO5-W422PNT-412RS1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with manual override switch",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199139",
-      "recordPath": "equipment/eaton-article-199139.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199139.json"
-    },
-    {
-      "id": "eaton-article-199135",
-      "name": "RAMO5-W422PNT-4120S1 — Reversing starter, 6.6 A, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199135",
-      "recordPath": "equipment/eaton-article-199135.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199135.json"
     }
   ]
 }

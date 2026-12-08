@@ -30,41 +30,44 @@ The supplied configuration is “OX\_800U-1600E\_3B\_HMI”. Keep those frame, m
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SCC308268F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308268F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308268F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OX\_800U-1600E\_3B\_HMI reference
+## What the equipment does
 
-ABB OX\_800U-1600E\_3B\_HMI: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SCC308268F0001.
+An operator screen lets a person see equipment status, measurements and alarms, and use the controls provided by the system.
 
-Use OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “OX\_800U-1600E\_3B\_HMI”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OX\_800U-1600E\_3B\_HMI reference for?
+- Match ABB OX\_800U-1600E\_3B\_HMI and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OX\_800U-1600E\_3B\_HMI”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OX\_800U-1600E\_3B\_HMI?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OX\_800U-1600E\_3B\_HMI: OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf (DXF).
 
-ABB reference 1SCC308268F0001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308268F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC308268F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308268F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OX\_800U-1600E\_3B\_HMI: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-ox-800u-1600e-3b-hmi-8f59e052ee/d0e49bfc76acb4ec19bc?asset=d0e49bfc76acb4ec19bc7115b5876f2e47067ecb1576356e82cfb96a4fe49000)
+![ABB OX\_800U-1600E\_3B\_HMI: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ed/edf004ef13cf1fa855464773b7b6453c5c7cbb05171fd83fb10f39620f3d555a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ox-800u-1600e-3b-hmi-8f59e052ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ox-800u-1600e-3b-hmi-8f59e052ee)
 
 - OX\_800U\_1600E\_3B\_HMI\_1SCC308268F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

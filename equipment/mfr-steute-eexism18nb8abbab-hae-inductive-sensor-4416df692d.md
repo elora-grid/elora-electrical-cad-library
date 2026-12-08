@@ -32,7 +32,7 @@ Use the manufacturer configuration named EEXISM18NB8ABBAB HAE Inductive Sensor.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-EEXISM18NB8ABBAB-HAE-Inductive-Sensor-STEP-3D-CAD-Block.zip is the origin
 
 ## Preview
 
-![Steute EEXISM18NB8ABBAB HAE Inductive Sensor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-eexism18nb8abbab-hae-inductive-sensor-4416df692d/nhp-185812?asset=0a288b3a01f6f3680d99953883ae296f29f46c276536cc354cb8da0cea820c1b&view=thumb&v=985daecac2d07720)
+![Steute EEXISM18NB8ABBAB HAE Inductive Sensor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fc/fcae9e9290ea20e78df74d1433ed895faf126635e50290b48540df71192d4500.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-eexism18nb8abbab-hae-inductive-sensor-4416df692d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-eexism18nb8abbab-hae-inductive-sensor-4416df692d)
 
 - Steute-EEXISM18NB8ABBAB-HAE-Inductive-Sensor-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

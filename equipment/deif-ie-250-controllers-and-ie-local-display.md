@@ -27,25 +27,35 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
-A synchronising controller helps generators connect to an AC system and share the load. It checks and adjusts their electrical output before a permitted connection.
+A generator controller monitors and manages a generating set, including starting, stopping and reporting alarms.
 
-In a microgrid with two generators, the controllers help bring the second generator onto the common supply and divide the demand between them.
+ie-250-base-mounted-without-mio-3d-step-file.zip is the original DEIF archive. Open iE250\_Basemount\_without\_MIO\_3D CAD.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+ie-250-base-mounted-without-mio-3d-step-file.zip is the original DEIF archive. Open iE250\_Basemount\_without\_MIO\_3D CAD.stp inside it to place the original solid geometry in your 3D assembly. Use ie-7-local-display-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. ie-250-base-mounted-with-mio-3d-step-file.zip is the original DEIF archive. Open iE250\_Basemount\_with\_MIO\_3D CAD.stp inside it to place the original solid geometry in your 3D assembly. ie-250-front-mounted-with-mio-3d-step-file.zip is the original DEIF archive. Open IE250 w. MIO.stp inside it to place the original solid geometry in your 3D assembly. Use ie-250-base-mounted-without-mio-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. ie-250-eplan-drawings-7-10.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to iE 250 controllers and iE local display before placing it. Use ie-250-front-mounted-with-mio-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. ie-7-local-display-3d-step-file.zip is the original DEIF archive. Open iE7\_3D CAD.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match DEIF iE 250 controllers and iE local display and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for iE 250 controllers and iE local display?
+
+8 inspected originals for DEIF iE 250 controllers and iE local display: ie-250-base-mounted-without-mio-3d-step-file.zip (ZIP); ie-7-local-display-2d-cad-drawing.dwg (DWG); ie-250-base-mounted-with-mio-3d-step-file.zip (ZIP); ie-250-front-mounted-with-mio-3d-step-file.zip (ZIP); ie-250-base-mounted-without-mio-2d-cad-drawing.dwg (DWG); ie-250-eplan-drawings-7-10.zip (ZIP); ie-250-front-mounted-with-mio-2d-cad-drawing.dwg (DWG); ie-7-local-display-3d-step-file.zip (ZIP).
+
+### Where did these DEIF files come from?
+
+DEIF supplied the original files through https://www.deif.com/documentation/ie-250. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [DEIF official source](https://www.deif.com/documentation/ie-250)
 
 ## Choosing a file
 
-This is DEIF's iE 250 controllers and iE local display collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP, DWG. The individual filenames above distinguish the supplied variants.
+ie-250-base-mounted-without-mio-3d-step-file.zip is the original DEIF archive. Open iE250\_Basemount\_without\_MIO\_3D CAD.stp inside it to place the original solid geometry in your 3D assembly. Use ie-7-local-display-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. ie-250-base-mounted-with-mio-3d-step-file.zip is the original DEIF archive. Open iE250\_Basemount\_with\_MIO\_3D CAD.stp inside it to place the original solid geometry in your 3D assembly. ie-250-front-mounted-with-mio-3d-step-file.zip is the original DEIF archive. Open IE250 w. MIO.stp inside it to place the original solid geometry in your 3D assembly. Use ie-250-base-mounted-without-mio-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. ie-250-eplan-drawings-7-10.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to iE 250 controllers and iE local display before placing it. Use ie-250-front-mounted-with-mio-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. ie-7-local-display-3d-step-file.zip is the original DEIF archive. Open iE7\_3D CAD.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Equipment references and drawing guides
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 - ie-250-eplan-drawings-7-10.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - ie-250-front-mounted-with-mio-2d-cad-drawing.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - ie-7-local-display-3d-step-file.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

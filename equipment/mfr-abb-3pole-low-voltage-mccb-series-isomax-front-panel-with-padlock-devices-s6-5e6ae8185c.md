@@ -29,7 +29,7 @@ Use the manufacturer configuration named 3Pole low voltage MCCB series Isomax - 
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use ITSCE-601840221.dxf (revision E) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB 3Pole low voltage MCCB series Isomax - front panel with padlock devices S6: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-3pole-low-voltage-mccb-series-isomax-front-panel-with-padlock-devices-s6-5e6ae8185c/abb-769079641bd82d1c2e88?asset=e02ed72013f78b35bae2ccf5b27bf6dd9336a11323c3b9edc9a2d0480ae1af55)
+![ABB 3Pole low voltage MCCB series Isomax - front panel with padlock devices S6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1c/1cc86c9a4a7531bdb5fa194394fc104f59594dafbf3bf8cde8f26a167c629236.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-3pole-low-voltage-mccb-series-isomax-front-panel-with-padlock-devices-s6-5e6ae8185c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-3pole-low-voltage-mccb-series-isomax-front-panel-with-padlock-devices-s6-5e6ae8185c)
 
 - ITSCE-601840221.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

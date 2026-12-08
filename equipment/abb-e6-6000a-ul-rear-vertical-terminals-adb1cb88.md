@@ -29,40 +29,39 @@ Original DXF drawing for E6 6000A UL Rear Vertical Terminals; ABB document 1SDH0
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating E6 6000A UL Rear Vertical Terminals in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SDH000526R0896.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000526R0896.dxf for E6 6000A UL Rear Vertical Terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH000526R0896 revision A when checking a replacement.
+Use 1SDH000526R0896.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E6 6000A UL Rear Vertical Terminals”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH000526R0896, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1SDH000526R0896.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB E6 6000A UL Rear Vertical Terminals and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH000526R0896.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E6 6000A UL Rear Vertical Terminals?
+### Which original files are supplied for E6 6000A UL Rear Vertical Terminals?
 
-The acquired file is 1SDH000526R0896.dxf, document 1SDH000526R0896, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB E6 6000A UL Rear Vertical Terminals: 1SDH000526R0896.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for E6 6000A UL Rear Vertical Terminals and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000526R0896&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fr&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000526R0896&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fr&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH000526R0896.dxf for E6 6000A UL Rear Vertical Terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH000526R0896 revision A when checking a replacement.
+Use 1SDH000526R0896.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E6 6000A UL Rear Vertical Terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e6-6000a-ul-rear-vertical-terminals-adb1cb88/original?asset=c5c5a2b60cc2ddc194bc1cde4b18f9d102abbde7ec01b7138b45ccee69fe0954)
+![ABB E6 6000A UL Rear Vertical Terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3a/3a903c2e5f3fd11beb2964a917b0d940866b80ccb6bad40cec49b43b9fd377c2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-6000a-ul-rear-vertical-terminals-adb1cb88). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e6-6000a-ul-rear-vertical-terminals-adb1cb88)
 
 - 1SDH000526R0896.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -4,1201 +4,2678 @@
   "page": 8,
   "entries": [
     {
-      "id": "mean-well-lpf-40d-15",
-      "name": "MEAN WELL LPF-40D-15",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-40d-15",
-      "recordPath": "equipment/mean-well-lpf-40d-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-40d-15.json"
-    },
-    {
-      "id": "mean-well-lpf-40d-20",
-      "name": "MEAN WELL LPF-40D-20",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-40d-20",
-      "recordPath": "equipment/mean-well-lpf-40d-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-40d-20.json"
-    },
-    {
-      "id": "mean-well-lpf-40d-24",
-      "name": "MEAN WELL LPF-40D-24",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-40d-24",
-      "recordPath": "equipment/mean-well-lpf-40d-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-40d-24.json"
-    },
-    {
-      "id": "mean-well-lpf-40d-30",
-      "name": "MEAN WELL LPF-40D-30",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-40d-30",
-      "recordPath": "equipment/mean-well-lpf-40d-30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-40d-30.json"
-    },
-    {
-      "id": "mean-well-lpf-40d-36",
-      "name": "MEAN WELL LPF-40D-36",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-40d-36",
-      "recordPath": "equipment/mean-well-lpf-40d-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-40d-36.json"
-    },
-    {
-      "id": "mean-well-lpf-40d-42",
-      "name": "MEAN WELL LPF-40D-42",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-40d-42",
-      "recordPath": "equipment/mean-well-lpf-40d-42.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-40d-42.json"
-    },
-    {
-      "id": "mean-well-lpf-40d-48",
-      "name": "MEAN WELL LPF-40D-48",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-40d-48",
-      "recordPath": "equipment/mean-well-lpf-40d-48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-40d-48.json"
-    },
-    {
-      "id": "mean-well-lpf-40d-54",
-      "name": "MEAN WELL LPF-40D-54",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-40d-54",
-      "recordPath": "equipment/mean-well-lpf-40d-54.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-40d-54.json"
-    },
-    {
-      "id": "mean-well-lpf-60-12",
-      "name": "MEAN WELL LPF-60-12",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-12",
-      "recordPath": "equipment/mean-well-lpf-60-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-12.json"
-    },
-    {
-      "id": "mean-well-lpf-60-15",
-      "name": "MEAN WELL LPF-60-15",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-15",
-      "recordPath": "equipment/mean-well-lpf-60-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-15.json"
-    },
-    {
-      "id": "mean-well-lpf-60-20",
-      "name": "MEAN WELL LPF-60-20",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-20",
-      "recordPath": "equipment/mean-well-lpf-60-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-20.json"
-    },
-    {
-      "id": "mean-well-lpf-60-24",
-      "name": "MEAN WELL LPF-60-24",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-24",
-      "recordPath": "equipment/mean-well-lpf-60-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-24.json"
-    },
-    {
-      "id": "mean-well-lpf-60-30",
-      "name": "MEAN WELL LPF-60-30",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-30",
-      "recordPath": "equipment/mean-well-lpf-60-30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-30.json"
-    },
-    {
-      "id": "mean-well-lpf-60-36",
-      "name": "MEAN WELL LPF-60-36",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-36",
-      "recordPath": "equipment/mean-well-lpf-60-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-36.json"
-    },
-    {
-      "id": "mean-well-lpf-60-42",
-      "name": "MEAN WELL LPF-60-42",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-42",
-      "recordPath": "equipment/mean-well-lpf-60-42.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-42.json"
-    },
-    {
-      "id": "mean-well-lpf-60-48",
-      "name": "MEAN WELL LPF-60-48",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-48",
-      "recordPath": "equipment/mean-well-lpf-60-48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-48.json"
-    },
-    {
-      "id": "mean-well-lpf-60-54",
-      "name": "MEAN WELL LPF-60-54",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60-54",
-      "recordPath": "equipment/mean-well-lpf-60-54.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60-54.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-12",
-      "name": "MEAN WELL LPF-60D-12",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-12",
-      "recordPath": "equipment/mean-well-lpf-60d-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-12.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-15",
-      "name": "MEAN WELL LPF-60D-15",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-15",
-      "recordPath": "equipment/mean-well-lpf-60d-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-15.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-20",
-      "name": "MEAN WELL LPF-60D-20",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-20",
-      "recordPath": "equipment/mean-well-lpf-60d-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-20.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-24",
-      "name": "MEAN WELL LPF-60D-24",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-24",
-      "recordPath": "equipment/mean-well-lpf-60d-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-24.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-30",
-      "name": "MEAN WELL LPF-60D-30",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-30",
-      "recordPath": "equipment/mean-well-lpf-60d-30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-30.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-36",
-      "name": "MEAN WELL LPF-60D-36",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-36",
-      "recordPath": "equipment/mean-well-lpf-60d-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-36.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-42",
-      "name": "MEAN WELL LPF-60D-42",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-42",
-      "recordPath": "equipment/mean-well-lpf-60d-42.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-42.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-48",
-      "name": "MEAN WELL LPF-60D-48",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-48",
-      "recordPath": "equipment/mean-well-lpf-60d-48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-48.json"
-    },
-    {
-      "id": "mean-well-lpf-60d-54",
-      "name": "MEAN WELL LPF-60D-54",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-60d-54",
-      "recordPath": "equipment/mean-well-lpf-60d-54.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-60d-54.json"
-    },
-    {
-      "id": "mean-well-lpf-90-15",
-      "name": "MEAN WELL LPF-90-15",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90-15",
-      "recordPath": "equipment/mean-well-lpf-90-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90-15.json"
-    },
-    {
-      "id": "mean-well-lpf-90-20",
-      "name": "MEAN WELL LPF-90-20",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90-20",
-      "recordPath": "equipment/mean-well-lpf-90-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90-20.json"
-    },
-    {
-      "id": "mean-well-lpf-90-24",
-      "name": "MEAN WELL LPF-90-24",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90-24",
-      "recordPath": "equipment/mean-well-lpf-90-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90-24.json"
-    },
-    {
-      "id": "mean-well-lpf-90-30",
-      "name": "MEAN WELL LPF-90-30",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90-30",
-      "recordPath": "equipment/mean-well-lpf-90-30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90-30.json"
-    },
-    {
-      "id": "mean-well-lpf-90-36",
-      "name": "MEAN WELL LPF-90-36",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90-36",
-      "recordPath": "equipment/mean-well-lpf-90-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90-36.json"
-    },
-    {
-      "id": "mean-well-lpf-90-42",
-      "name": "MEAN WELL LPF-90-42",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90-42",
-      "recordPath": "equipment/mean-well-lpf-90-42.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90-42.json"
-    },
-    {
-      "id": "mean-well-lpf-90-48",
-      "name": "MEAN WELL LPF-90-48",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90-48",
-      "recordPath": "equipment/mean-well-lpf-90-48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90-48.json"
-    },
-    {
-      "id": "mean-well-lpf-90-54",
-      "name": "MEAN WELL LPF-90-54",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90-54",
-      "recordPath": "equipment/mean-well-lpf-90-54.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90-54.json"
-    },
-    {
-      "id": "mean-well-lpf-90d-15",
-      "name": "MEAN WELL LPF-90D-15",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90d-15",
-      "recordPath": "equipment/mean-well-lpf-90d-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90d-15.json"
-    },
-    {
-      "id": "mean-well-lpf-90d-20",
-      "name": "MEAN WELL LPF-90D-20",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90d-20",
-      "recordPath": "equipment/mean-well-lpf-90d-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90d-20.json"
-    },
-    {
-      "id": "mean-well-lpf-90d-24",
-      "name": "MEAN WELL LPF-90D-24",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90d-24",
-      "recordPath": "equipment/mean-well-lpf-90d-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90d-24.json"
-    },
-    {
-      "id": "mean-well-lpf-90d-30",
-      "name": "MEAN WELL LPF-90D-30",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90d-30",
-      "recordPath": "equipment/mean-well-lpf-90d-30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90d-30.json"
-    },
-    {
-      "id": "mean-well-lpf-90d-36",
-      "name": "MEAN WELL LPF-90D-36",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90d-36",
-      "recordPath": "equipment/mean-well-lpf-90d-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90d-36.json"
-    },
-    {
-      "id": "mean-well-lpf-90d-42",
-      "name": "MEAN WELL LPF-90D-42",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90d-42",
-      "recordPath": "equipment/mean-well-lpf-90d-42.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90d-42.json"
-    },
-    {
-      "id": "mean-well-lpf-90d-48",
-      "name": "MEAN WELL LPF-90D-48",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90d-48",
-      "recordPath": "equipment/mean-well-lpf-90d-48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90d-48.json"
-    },
-    {
-      "id": "mean-well-lpf-90d-54",
-      "name": "MEAN WELL LPF-90D-54",
-      "manufacturer": "MEAN WELL",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpf-90d-54",
-      "recordPath": "equipment/mean-well-lpf-90d-54.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpf-90d-54.json"
-    },
-    {
-      "id": "mean-well-lph-18-12",
-      "name": "MEAN WELL LPH-18-12",
-      "manufacturer": "MEAN WELL",
+      "id": "schneider-electric-article-evb1a22p4ri",
+      "name": "EVB1A22P4RI — EVlink Smart Wallbox - 7.4/22 kW - T2S - RFID",
+      "manufacturer": "Schneider Electric",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lph-18-12",
-      "recordPath": "equipment/mean-well-lph-18-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lph-18-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb1a22p4ri",
+      "recordPath": "equipment/schneider-electric-article-evb1a22p4ri.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb1a22p4ri.json"
     },
     {
-      "id": "mean-well-lph-18-24",
-      "name": "MEAN WELL LPH-18-24",
-      "manufacturer": "MEAN WELL",
+      "id": "schneider-electric-article-evb1a22pcri",
+      "name": "EVB1A22PCRI — EVlink Smart Wallbox - 22 kW - Attached cable T2 - RFID",
+      "manufacturer": "Schneider Electric",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lph-18-24",
-      "recordPath": "equipment/mean-well-lph-18-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lph-18-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb1a22pcri",
+      "recordPath": "equipment/schneider-electric-article-evb1a22pcri.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb1a22pcri.json"
     },
     {
-      "id": "mean-well-lph-18-36",
-      "name": "MEAN WELL LPH-18-36",
-      "manufacturer": "MEAN WELL",
+      "id": "schneider-electric-article-evb3s07n4a",
+      "name": "EVB3S07N4A — Laddstation, EVlink Pro AC, 7,4 kW, T2S, 6 mA RDC-DD",
+      "manufacturer": "Schneider Electric",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lph-18-36",
-      "recordPath": "equipment/mean-well-lph-18-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lph-18-36.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s07n4a",
+      "recordPath": "equipment/schneider-electric-article-evb3s07n4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s07n4a.json"
     },
     {
-      "id": "mean-well-lpv-100-5",
-      "name": "MEAN WELL LPV-100-5",
+      "id": "schneider-electric-article-evb3s22n4",
+      "name": "EVB3S22N4 — EVlink Pro AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s22n4",
+      "recordPath": "equipment/schneider-electric-article-evb3s22n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s22n4.json"
+    },
+    {
+      "id": "schneider-electric-article-evb3s22n4a",
+      "name": "EVB3S22N4A — EVlink Pro AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s22n4a",
+      "recordPath": "equipment/schneider-electric-article-evb3s22n4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s22n4a.json"
+    },
+    {
+      "id": "schneider-electric-article-evb3s22n4b",
+      "name": "EVB3S22N4B — EVlink Pro AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s22n4b",
+      "recordPath": "equipment/schneider-electric-article-evb3s22n4b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s22n4b.json"
+    },
+    {
+      "id": "schneider-electric-article-evb3s22nca",
+      "name": "EVB3S22NCA — EVlink Pro AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s22nca",
+      "recordPath": "equipment/schneider-electric-article-evb3s22nca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s22nca.json"
+    },
+    {
+      "id": "schneider-electric-article-evb3s22ncb",
+      "name": "EVB3S22NCB — EVlink Pro AC/AC Metal",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s22ncb",
+      "recordPath": "equipment/schneider-electric-article-evb3s22ncb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s22ncb.json"
+    },
+    {
+      "id": "schneider-electric-article-evb4s22n40",
+      "name": "EVB4S22N40 — Charging station, Schneider Charge Pro, 1P-3P, 1xT2S, 7.4-11-22kW, 16-32A, with communication with TIC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22n40",
+      "recordPath": "equipment/schneider-electric-article-evb4s22n40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22n40.json"
+    },
+    {
+      "id": "schneider-electric-article-evb4s22n40g",
+      "name": "EVB4S22N40G — Charging station, Schneider Charge Pro, 1P-3P, 1xT2S, 7.4-11-22kW, 16-32A, with 4G modem and communication with TIC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22n40g",
+      "recordPath": "equipment/schneider-electric-article-evb4s22n40g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22n40g.json"
+    },
+    {
+      "id": "schneider-electric-article-evb4s22n40mg",
+      "name": "EVB4S22N40MG — Charging station, Schneider Charge Pro, 1P-3P, 1xT2S, 7.4-11-22kW, 16-32A, with MID, 4G modem and communication with TIC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22n40mg",
+      "recordPath": "equipment/schneider-electric-article-evb4s22n40mg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22n40mg.json"
+    },
+    {
+      "id": "schneider-electric-article-evb4s22nc0",
+      "name": "EVB4S22NC0 — Charging station, Schneider Charge Pro, 1P-3P, 1xAtt. cable, 7.4-11-22kW, 16-32A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22nc0",
+      "recordPath": "equipment/schneider-electric-article-evb4s22nc0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22nc0.json"
+    },
+    {
+      "id": "schneider-electric-article-evb4s22nc0g",
+      "name": "EVB4S22NC0G — Charging station, Schneider Charge Pro, 1P-3P, 1xAtt. cable, 7.4-11-22kW, 16-32A, with 4G modem",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22nc0g",
+      "recordPath": "equipment/schneider-electric-article-evb4s22nc0g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22nc0g.json"
+    },
+    {
+      "id": "schneider-electric-article-evb4s22nc0m",
+      "name": "EVB4S22NC0M — Charging station, Schneider Charge Pro, 1P-3P, 1xAtt. cable, 7.4-11-22kW, 16-32A, with MID",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22nc0m",
+      "recordPath": "equipment/schneider-electric-article-evb4s22nc0m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22nc0m.json"
+    },
+    {
+      "id": "schneider-electric-article-evb4s22nc0mg",
+      "name": "EVB4S22NC0MG — Charging station, Schneider Charge Pro, 1P-3P, 1xAtt. cable, 7.4-11-22kW, 16-32A, with MID and 4G modem",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22nc0mg",
+      "recordPath": "equipment/schneider-electric-article-evb4s22nc0mg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22nc0mg.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s120thb",
+      "name": "EVD1S120THB — Fast charging station, EVlink Pro DC, 120kW, CCS2 + CHAdeMO connectors, 3.6m cable with cable management system",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s120thb",
+      "recordPath": "equipment/schneider-electric-article-evd1s120thb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s120thb.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s150tbb",
+      "name": "EVD1S150TBB — EVlink Pro DC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s150tbb",
+      "recordPath": "equipment/schneider-electric-article-evd1s150tbb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s150tbb.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s60tbbc5",
+      "name": "EVD1S60TBBC5 — EVlink Pro DC 60 kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s60tbbc5",
+      "recordPath": "equipment/schneider-electric-article-evd1s60tbbc5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s60tbbc5.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s60thb",
+      "name": "EVD1S60THB — Fast charging station, EVlink Pro DC, 60kW wallbox, CCS2 + CHAdeMO connectors, 5m cable with cable management system",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s60thb",
+      "recordPath": "equipment/schneider-electric-article-evd1s60thb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s60thb.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s60thb-an",
+      "name": "EVD1S60THB-AN — Fast charging station, EVlink Pro DC, 60kW wallbox, CCS2 + CHAdeMO connectors, 5m cable with cable management system",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s60thb-an",
+      "recordPath": "equipment/schneider-electric-article-evd1s60thb-an.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s60thb-an.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1d720tbb",
+      "name": "EVD1D720TBB — Floor dispenser, Schneider StarCharge Fast 720, 2xCCS2, 4.1m cable range, cable management",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1d720tbb",
+      "recordPath": "equipment/schneider-electric-article-evd1d720tbb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1d720tbb.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s120tbb",
+      "name": "EVD1S120TBB — Fast charging station, EVlink Pro DC, 120kW, CCS2 + CCS2 connectors, 3.6m cable with cable management system",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s120tbb",
+      "recordPath": "equipment/schneider-electric-article-evd1s120tbb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s120tbb.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s120tbbc7",
+      "name": "EVD1S120TBBC7 — Fast charging station, EVlink Pro DC, 120kW, CCS2 + CCS2 connectors, 7m cable without cable management system",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s120tbbc7",
+      "recordPath": "equipment/schneider-electric-article-evd1s120tbbc7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s120tbbc7.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s150tbbc7",
+      "name": "EVD1S150TBBC7 — Fast charging station, EVlink Pro DC, 150kW, CCS2 + CCS2 connectors, 7m cable without cable management system",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s150tbbc7",
+      "recordPath": "equipment/schneider-electric-article-evd1s150tbbc7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s150tbbc7.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s180tbbc7",
+      "name": "EVD1S180TBBC7 — Fast charging station, EVlink Pro DC, 180kW, CCS2 + CCS2 connectors, 7m cable without cable management system",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s180tbbc7",
+      "recordPath": "equipment/schneider-electric-article-evd1s180tbbc7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s180tbbc7.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s360",
+      "name": "EVD1S360 — Power cabinet, Schneider StarCharge Fast 720, 360kW, upgradable up to 480kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s360",
+      "recordPath": "equipment/schneider-electric-article-evd1s360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s360.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s60thbc5",
+      "name": "EVD1S60THBC5 — Fast charging station, EVlink Pro DC, 60kW, CCS2 + CHAdeMO connectors, 5m cable range without cable management system",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s60thbc5",
+      "recordPath": "equipment/schneider-electric-article-evd1s60thbc5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s60thbc5.json"
+    },
+    {
+      "id": "schneider-electric-article-evb4s22n40m",
+      "name": "EVB4S22N40M — Schneider Charge Pro",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22n40m",
+      "recordPath": "equipment/schneider-electric-article-evb4s22n40m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22n40m.json"
+    },
+    {
+      "id": "lovato-order-fe9bd752daaee259e252e97d",
+      "name": "PSL1M02412 — Switching power supplier, single phase, output 12DC, 2A, 24W",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fe9bd752daaee259e252e97d",
+      "recordPath": "equipment/lovato-order-fe9bd752daaee259e252e97d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fe9bd752daaee259e252e97d.json"
+    },
+    {
+      "id": "lovato-order-4400f33874c5e609de03ef4f",
+      "name": "PSL1M01024 — Switching power supplier, single phase, output 24VDC, 0.42A, 10W",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4400f33874c5e609de03ef4f",
+      "recordPath": "equipment/lovato-order-4400f33874c5e609de03ef4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4400f33874c5e609de03ef4f.json"
+    },
+    {
+      "id": "lovato-order-8ac99db40b0afc342889d3c4",
+      "name": "PSL110024 — Switching power supplier, single phase, output 24VDC, 4.2A, 100W",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8ac99db40b0afc342889d3c4",
+      "recordPath": "equipment/lovato-order-8ac99db40b0afc342889d3c4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8ac99db40b0afc342889d3c4.json"
+    },
+    {
+      "id": "lovato-order-c05e83acb6515dbd9729862a",
+      "name": "PSL112024 — Switching power supplier, single phase, output 24VDC, 5A, 120W",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c05e83acb6515dbd9729862a",
+      "recordPath": "equipment/lovato-order-c05e83acb6515dbd9729862a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c05e83acb6515dbd9729862a.json"
+    },
+    {
+      "id": "lovato-order-2c248c95faa3c44536e0770e",
+      "name": "PSL124024 — Switching power supplier, single phase, output 24VDC, 10A, 240W",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2c248c95faa3c44536e0770e",
+      "recordPath": "equipment/lovato-order-2c248c95faa3c44536e0770e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2c248c95faa3c44536e0770e.json"
+    },
+    {
+      "id": "lovato-order-f948b3ce8e050d3e1c132510",
+      "name": "PSL130024 — Switching power supplier, single phase, output 24VDC, 12.5A, 300W",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f948b3ce8e050d3e1c132510",
+      "recordPath": "equipment/lovato-order-f948b3ce8e050d3e1c132510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f948b3ce8e050d3e1c132510.json"
+    },
+    {
+      "id": "schneider-electric-article-eva1d100s30",
+      "name": "EVA1D100S30 — Power Module 30kW, EVlink Pro DC, for 120kW, 150kW and 180kW charging station",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1d100s30",
+      "recordPath": "equipment/schneider-electric-article-eva1d100s30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1d100s30.json"
+    },
+    {
+      "id": "schneider-electric-article-evb3s07nca",
+      "name": "EVB3S07NCA — Charging station, EVlink Pro AC/AC Metal, 7.4kW, 32A, 1P+N, T2 attached cable, RDC-DD 6mA, RCD Asi 30mA, MNx aux.",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s07nca",
+      "recordPath": "equipment/schneider-electric-article-evb3s07nca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s07nca.json"
+    },
+    {
+      "id": "schneider-electric-article-evb3s11n4a",
+      "name": "EVB3S11N4A — Statie incarcare, Evlink Pro AC 11kW/RDC-DD 6 mA/RCD Asi 30 mA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s11n4a",
+      "recordPath": "equipment/schneider-electric-article-evb3s11n4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s11n4a.json"
+    },
+    {
+      "id": "schneider-electric-article-evb3s11nca",
+      "name": "EVB3S11NCA — EVlink Pro AC/AC Metal",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s11nca",
+      "recordPath": "equipment/schneider-electric-article-evb3s11nca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s11nca.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s480",
+      "name": "EVD1S480 — Power cabinet, Schneider StarCharge Fast 720, 480kW, upgradable up to 720kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s480",
+      "recordPath": "equipment/schneider-electric-article-evd1s480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s480.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s483",
+      "name": "EVD1S483 — Power cabinet, Schneider StarCharge Fast 720, 480kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s483",
+      "recordPath": "equipment/schneider-electric-article-evd1s483.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s483.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s720",
+      "name": "EVD1S720 — Power cabinet, Schneider StarCharge Fast 720, 720kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s720",
+      "recordPath": "equipment/schneider-electric-article-evd1s720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s720.json"
+    },
+    {
+      "id": "schneider-electric-article-evb3s22nc0m",
+      "name": "EVB3S22NC0M — EVlink Pro AC/AC Metal",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb3s22nc0m",
+      "recordPath": "equipment/schneider-electric-article-evb3s22nc0m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb3s22nc0m.json"
+    },
+    {
+      "id": "schneider-electric-article-evd1s180thb",
+      "name": "EVD1S180THB — EVlink Pro DC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evd1s180thb",
+      "recordPath": "equipment/schneider-electric-article-evd1s180thb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evd1s180thb.json"
+    },
+    {
+      "id": "weidmueller-article-1251310000",
+      "name": "MTA 45 MF — Fixation (power supply) / Electronics housings, Mounting flange",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1251310000",
+      "recordPath": "equipment/weidmueller-article-1251310000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251310000.json"
+    },
+    {
+      "id": "weidmueller-article-1461870000",
+      "name": "CP A WALLADAPTER 30 MM — Fixation (power supply)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1461870000",
+      "recordPath": "equipment/weidmueller-article-1461870000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1461870000.json"
+    },
+    {
+      "id": "weidmueller-article-2869060000",
+      "name": "PRO DCDC 240W 48V/48V 5A — Continuous current supply / DC/DC converter, DC/DC converter, 48 V DC, 48 V DC, 240 W, > 92 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2869060000",
+      "recordPath": "equipment/weidmueller-article-2869060000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2869060000.json"
+    },
+    {
+      "id": "weidmueller-article-2467310000",
+      "name": "PRO TOPDC 24V/24V 20A EX — Continuous current supply / DC/DC converter",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2467310000",
+      "recordPath": "equipment/weidmueller-article-2467310000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2467310000.json"
+    },
+    {
+      "id": "weidmueller-article-2467300000",
+      "name": "PRO TOPDC 24V/24V 10A EX — Continuous current supply / DC/DC converter",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2467300000",
+      "recordPath": "equipment/weidmueller-article-2467300000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2467300000.json"
+    },
+    {
+      "id": "weidmueller-article-2627630000",
+      "name": "PRO TOPDC 24V/24V 20A — Continuous current supply / DC/DC converter",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2627630000",
+      "recordPath": "equipment/weidmueller-article-2627630000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2627630000.json"
+    },
+    {
+      "id": "weidmueller-article-2627640000",
+      "name": "PRO TOPDC 24V/24V 10A — Continuous current supply / DC/DC converter",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2627640000",
+      "recordPath": "equipment/weidmueller-article-2627640000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2627640000.json"
+    },
+    {
+      "id": "weidmueller-article-2627650000",
+      "name": "PRO TOPDC 24V/24V 5A — Continuous current supply / DC/DC converter",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2627650000",
+      "recordPath": "equipment/weidmueller-article-2627650000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2627650000.json"
+    },
+    {
+      "id": "weidmueller-article-2001810000",
+      "name": "PRO DCDC 240W 24V 10A — Continuous current supply / DC/DC converter, DC/DC converter, 24 V DC, 24 V DC ± 1 %, 240 W, Typ.: 92 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2001810000",
+      "recordPath": "equipment/weidmueller-article-2001810000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2001810000.json"
+    },
+    {
+      "id": "weidmueller-article-2001800000",
+      "name": "PRO DCDC 120W 24V 5A — Continuous current supply / DC/DC converter, DC/DC converter, 24 V DC, 24 V DC ± 1 %, 120 W, Typ.: 92 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2001800000",
+      "recordPath": "equipment/weidmueller-article-2001800000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2001800000.json"
+    },
+    {
+      "id": "weidmueller-article-2869010000",
+      "name": "PRO DCDC 96W 24V/12V 8A — Continuous current supply / DC/DC converter, DC/DC converter, 24 V DC, 12 V DC, 96 W, > 89 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2869010000",
+      "recordPath": "equipment/weidmueller-article-2869010000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2869010000.json"
+    },
+    {
+      "id": "weidmueller-article-2869000000",
+      "name": "PRO DCDC 96W 12V/12V 8A — Continuous current supply / DC/DC converter, DC/DC converter, 12 V DC, 12 V DC, 96 W, > 86.5 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2869000000",
+      "recordPath": "equipment/weidmueller-article-2869000000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2869000000.json"
+    },
+    {
+      "id": "weidmueller-article-2869050000",
+      "name": "PRO DCDC 240W 24V/48V 5A — Continuous current supply / DC/DC converter, DC/DC converter, 24 V DC, 48 V DC, 240 W, > 90 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2869050000",
+      "recordPath": "equipment/weidmueller-article-2869050000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2869050000.json"
+    },
+    {
+      "id": "weidmueller-article-2869040000",
+      "name": "PRO DCDC 120W 48V/24V 5A — Continuous current supply / DC/DC converter, DC/DC converter, 48 V DC, 24 V DC, 120 W, > 90 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2869040000",
+      "recordPath": "equipment/weidmueller-article-2869040000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2869040000.json"
+    },
+    {
+      "id": "weidmueller-article-2001820000",
+      "name": "PRO DCDC 480W 24V 20A — Continuous current supply / DC/DC converter, DC/DC converter, 24 V DC, 24 V DC ± 1 %, 480 W, typ. > 93%",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2001820000",
+      "recordPath": "equipment/weidmueller-article-2001820000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2001820000.json"
+    },
+    {
+      "id": "weidmueller-article-2869020000",
+      "name": "PRO DCDC 96W 48V/12V 8A — Continuous current supply / DC/DC converter, DC/DC converter, 48 V DC, 12 V DC, 96 W, > 89 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2869020000",
+      "recordPath": "equipment/weidmueller-article-2869020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2869020000.json"
+    },
+    {
+      "id": "weidmueller-article-2869030000",
+      "name": "PRO DCDC 120W 12V/24V 5A — Continuous current supply / DC/DC converter, DC/DC converter, 12 V DC, 24 V DC, 120 W, > 86 %",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2869030000",
+      "recordPath": "equipment/weidmueller-article-2869030000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2869030000.json"
+    },
+    {
+      "id": "weidmueller-article-2627660000",
+      "name": "PRO TOPDC 24V/48V 10A — Continuous current supply / DC/DC converter",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2627660000",
+      "recordPath": "equipment/weidmueller-article-2627660000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2627660000.json"
+    },
+    {
+      "id": "weidmueller-article-2467290000",
+      "name": "PRO TOPDC 24V/24V 5A EX — Continuous current supply / DC/DC converter",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2467290000",
+      "recordPath": "equipment/weidmueller-article-2467290000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2467290000.json"
+    },
+    {
+      "id": "mfr-abb-cp-d-12-0-83-e627c37156",
+      "name": "CP-D 12/0.83",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-d-12-0-83-e627c37156",
+      "recordPath": "equipment/mfr-abb-cp-d-12-0-83-e627c37156.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-d-12-0-83-e627c37156.json"
+    },
+    {
+      "id": "mfr-abb-cp-d-12-2-1-3ad1ae26ed",
+      "name": "CP-D 12/2.1",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-d-12-2-1-3ad1ae26ed",
+      "recordPath": "equipment/mfr-abb-cp-d-12-2-1-3ad1ae26ed.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-d-12-2-1-3ad1ae26ed.json"
+    },
+    {
+      "id": "mfr-abb-cp-d-24-0-42-2ae87ddd22",
+      "name": "CP-D 24/0.42",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-d-24-0-42-2ae87ddd22",
+      "recordPath": "equipment/mfr-abb-cp-d-24-0-42-2ae87ddd22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-d-24-0-42-2ae87ddd22.json"
+    },
+    {
+      "id": "mfr-abb-cp-d-24-1-3-4dfb2a6997",
+      "name": "CP-D 24/1.3",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-d-24-1-3-4dfb2a6997",
+      "recordPath": "equipment/mfr-abb-cp-d-24-1-3-4dfb2a6997.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-d-24-1-3-4dfb2a6997.json"
+    },
+    {
+      "id": "mfr-abb-cp-d-24-4-2-35a891cb76",
+      "name": "CP-D 24/4.2",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-d-24-4-2-35a891cb76",
+      "recordPath": "equipment/mfr-abb-cp-d-24-4-2-35a891cb76.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-d-24-4-2-35a891cb76.json"
+    },
+    {
+      "id": "mfr-abb-cp-s-3-24-10-0-692e035289",
+      "name": "CP-S.3 24/10.0",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-s-3-24-10-0-692e035289",
+      "recordPath": "equipment/mfr-abb-cp-s-3-24-10-0-692e035289.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-s-3-24-10-0-692e035289.json"
+    },
+    {
+      "id": "mfr-abb-cp-s-3-24-20-0-92f724ddb7",
+      "name": "CP-S.3 24/20.0",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-s-3-24-20-0-92f724ddb7",
+      "recordPath": "equipment/mfr-abb-cp-s-3-24-20-0-92f724ddb7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-s-3-24-20-0-92f724ddb7.json"
+    },
+    {
+      "id": "mfr-abb-cp-s-3-24-40-0-1f5d08ca4a",
+      "name": "CP-S.3 24/40.0",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-s-3-24-40-0-1f5d08ca4a",
+      "recordPath": "equipment/mfr-abb-cp-s-3-24-40-0-1f5d08ca4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-s-3-24-40-0-1f5d08ca4a.json"
+    },
+    {
+      "id": "mfr-abb-cp-s-3-24-5-0-30756032af",
+      "name": "CP-S.3 24/5.0",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-s-3-24-5-0-30756032af",
+      "recordPath": "equipment/mfr-abb-cp-s-3-24-5-0-30756032af.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-s-3-24-5-0-30756032af.json"
+    },
+    {
+      "id": "mfr-abb-cp-s-dc-e5a38fb3cc",
+      "name": "CP-S.DC",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cp-s-dc-e5a38fb3cc",
+      "recordPath": "equipment/mfr-abb-cp-s-dc-e5a38fb3cc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-cp-s-dc-e5a38fb3cc.json"
+    },
+    {
+      "id": "mfr-abb-connection-cp-s-3-24-10-0-20-0-and-40-0-0dec9b7266",
+      "name": "Connection CP-S.3 24/10.0, 20.0 and 40.0",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-connection-cp-s-3-24-10-0-20-0-and-40-0-0dec9b7266",
+      "recordPath": "equipment/mfr-abb-connection-cp-s-3-24-10-0-20-0-and-40-0-0dec9b7266.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-connection-cp-s-3-24-10-0-20-0-and-40-0-0dec9b7266.json"
+    },
+    {
+      "id": "mfr-abb-connection-cp-s-3-24-5-0-861c6993e7",
+      "name": "Connection CP-S.3 24/5.0",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-connection-cp-s-3-24-5-0-861c6993e7",
+      "recordPath": "equipment/mfr-abb-connection-cp-s-3-24-5-0-861c6993e7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-connection-cp-s-3-24-5-0-861c6993e7.json"
+    },
+    {
+      "id": "mfr-abb-connection-cp-s-dc-20fc3258c9",
+      "name": "Connection CP-S.DC",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-connection-cp-s-dc-20fc3258c9",
+      "recordPath": "equipment/mfr-abb-connection-cp-s-dc-20fc3258c9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-connection-cp-s-dc-20fc3258c9.json"
+    },
+    {
+      "id": "mfr-abb-dpa-60-ul-oneline-30aabc01de",
+      "name": "DPA 60 UL Oneline",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-dpa-60-ul-oneline-30aabc01de",
+      "recordPath": "equipment/mfr-abb-dpa-60-ul-oneline-30aabc01de.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-dpa-60-ul-oneline-30aabc01de.json"
+    },
+    {
+      "id": "mfr-abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-400kw-iec-int-en-20414072f4",
+      "name": "E Distribution Panel MEPcontent ABB UPS Powerwave 33 Plus 400kW IEC INT-EN",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-400kw-iec-int-en-20414072f4",
+      "recordPath": "equipment/mfr-abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-400kw-iec-int-en-20414072f4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-400kw-iec-int-en-20414072f4.json"
+    },
+    {
+      "id": "mfr-abb-user-2103147-cc794a0107",
+      "name": "User - 2103147",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-2103147-cc794a0107",
+      "recordPath": "equipment/mfr-abb-user-2103147-cc794a0107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-user-2103147-cc794a0107.json"
+    },
+    {
+      "id": "eaton-article-198267",
+      "name": "MSFSVG-400VAC/24VDC/5A — Power supply, 3 x 400 - 500 V AC, 24 V DC (± 1 %), 5A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198267",
+      "recordPath": "equipment/eaton-article-198267.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198267.json"
+    },
+    {
+      "id": "eaton-article-229424",
+      "name": "EASY200-POW — Switched-mode power supply unit, 100-240VAC/24VDC/12VDC, 0.35A/0.02A, 1-phase, controlled",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229424",
+      "recordPath": "equipment/eaton-article-229424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-229424.json"
+    },
+    {
+      "id": "eaton-article-212319",
+      "name": "EASY400-POW — Switched-mode power supply unit, 100-240VAC/24VDC, 1.25A, 1-phase, controlled",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-212319",
+      "recordPath": "equipment/eaton-article-212319.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-212319.json"
+    },
+    {
+      "id": "eaton-article-116380",
+      "name": "EU5C-SWD-PF2-1 — SWD power supply for SWD modules and contactors",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116380",
+      "recordPath": "equipment/eaton-article-116380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-116380.json"
+    },
+    {
+      "id": "eaton-article-174724",
+      "name": "EU1S-SWD-PF1-2 — SWD power supply IP67 for 24VDC feeding 4 A in the SWD network",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174724",
+      "recordPath": "equipment/eaton-article-174724.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174724.json"
+    },
+    {
+      "id": "eaton-article-174719",
+      "name": "EU1E-SWD-1XA-1 — SmartWire-DT IP67 T-Connector analog module, one 0 - 10 V analog output with power supply, one M12 I/O socket",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174719",
+      "recordPath": "equipment/eaton-article-174719.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174719.json"
+    },
+    {
+      "id": "eaton-article-174711",
+      "name": "EU1E-SWD-2DX — SmartWire-DT T-Connector for IP69K I/O modules, 24 V DC, two inputs with power supply, M12 I/O socket",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174711",
+      "recordPath": "equipment/eaton-article-174711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174711.json"
+    },
+    {
+      "id": "eaton-article-174725",
+      "name": "EU2E-SWD-2DX — SmartWire-DT T-Connector for IP69K I/O modules, two inputs with 24 V DC power supply, two M12 I/O sockets",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174725",
+      "recordPath": "equipment/eaton-article-174725.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174725.json"
+    },
+    {
+      "id": "eaton-article-116309",
+      "name": "EU5C-SWD-PF1-1 — SWD power supply for powering contactors",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116309",
+      "recordPath": "equipment/eaton-article-116309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-116309.json"
+    },
+    {
+      "id": "eaton-article-174710",
+      "name": "EU1E-SWD-1DX — SWD T-Connector input module IP69K, 24 V DC, one input with power supply, M12 I/O socket",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174710",
+      "recordPath": "equipment/eaton-article-174710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174710.json"
+    },
+    {
+      "id": "eaton-article-174717",
+      "name": "EU1E-SWD-1AX-1 — SmartWire-DT IP67 T-Connector analog module, one 0 - 10 V analog input with power supply, one M12 I/O socket",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174717",
+      "recordPath": "equipment/eaton-article-174717.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174717.json"
+    },
+    {
+      "id": "eaton-article-174732",
+      "name": "EU2E-SWD-4DD — SmartWire-DT T-Connector for IP69K I/O modules, 24 V DC, four parameterizable inputs/outputs with power supply, two M12 I/O sockets",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174732",
+      "recordPath": "equipment/eaton-article-174732.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174732.json"
+    },
+    {
+      "id": "eaton-article-174715",
+      "name": "EU1E-SWD-2DD — SmartWire-DT T-Connector for IP69K I/O modules, 24 V DC, two parameterizable inputs/outputs with power supply, M12 I/O socket",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174715",
+      "recordPath": "equipment/eaton-article-174715.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174715.json"
+    },
+    {
+      "id": "eaton-article-174718",
+      "name": "EU1E-SWD-1AX-2 — SmartWire-DT IP67 T-Connector analog module, one 0 - 20 mA analog input with power supply, one M12 I/O socket",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174718",
+      "recordPath": "equipment/eaton-article-174718.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174718.json"
+    },
+    {
+      "id": "eaton-article-174720",
+      "name": "EU1E-SWD-1XA-2 — SmartWire-DT IP67 T-Connector analog module, one 0 - 20 mA analog output with power supply, one M12 I/O socket",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174720",
+      "recordPath": "equipment/eaton-article-174720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174720.json"
+    },
+    {
+      "id": "eaton-article-174721",
+      "name": "EU1E-SWD-1CX — SWD T-Connector counter module IP69K, one counter input with power supply, M12 I/O socket",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174721",
+      "recordPath": "equipment/eaton-article-174721.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174721.json"
+    },
+    {
+      "id": "eaton-article-144060",
+      "name": "EU5E-SWD-4DX — SWD input card, 24 V DC, 4 digital inputs with 24 V power supply, 0.5A, 3 conductor connection",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-144060",
+      "recordPath": "equipment/eaton-article-144060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-144060.json"
+    },
+    {
+      "id": "eaton-article-183272",
+      "name": "EU8E-SWD-4D4D-1 — SWD Block module I/O module IP69K, 24 V DC, 4 inputs with power supply, 4 outputs with separate power supply, 8 M12 I/O sockets",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183272",
+      "recordPath": "equipment/eaton-article-183272.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-183272.json"
+    },
+    {
+      "id": "eaton-article-183273",
+      "name": "EU8E-SWD-8D8D-1 — SWD Block module I/O module IP69K, 24 V DC, 8 inputs with power supply, 8 outputs with separate power supply, 8 M12 I/O sockets",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183273",
+      "recordPath": "equipment/eaton-article-183273.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-183273.json"
+    },
+    {
+      "id": "eaton-article-183274",
+      "name": "EU8E-SWD-8XD-1 — SWD Block module I/O module IP69K, 24 V DC, 8 outputs with separate power supply, 8 M12 I/O sockets",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183274",
+      "recordPath": "equipment/eaton-article-183274.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-183274.json"
+    },
+    {
+      "id": "eaton-article-133801",
+      "name": "MFD-CP10-ME — Central processing unit/power supply unit, 24 V DC, expandable, without easyNet, double memory like MFD-CP 8",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-133801",
+      "recordPath": "equipment/eaton-article-133801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-133801.json"
+    },
+    {
+      "id": "eaton-article-140072",
+      "name": "XN-PF-120/230VAC-D — Power supply module XI/ON, 120/230VAC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140072",
+      "recordPath": "equipment/eaton-article-140072.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140072.json"
+    },
+    {
+      "id": "eaton-article-178796",
+      "name": "XN-322-4PS-20 — Power supply module, 4 x 24 V DC / 2 A, short-circuit proof",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178796",
+      "recordPath": "equipment/eaton-article-178796.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-178796.json"
+    },
+    {
+      "id": "eaton-article-140070",
+      "name": "XN-PF-24VDC-D — Power supply module XI/ON, 24 V DC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140070",
+      "recordPath": "equipment/eaton-article-140070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140070.json"
+    },
+    {
+      "id": "mean-well-article-hdr-100-24",
+      "name": "HDR-100-24 — MEAN WELL DIN rail AC/DC power supply",
       "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-hdr-100-24",
+      "recordPath": "equipment/mean-well-article-hdr-100-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-hdr-100-24.json"
+    },
+    {
+      "id": "mean-well-article-hdr-100-48",
+      "name": "HDR-100-48 — MEAN WELL DIN rail AC/DC power supply",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-hdr-100-48",
+      "recordPath": "equipment/mean-well-article-hdr-100-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-hdr-100-48.json"
+    },
+    {
+      "id": "mean-well-article-hdr-100-15",
+      "name": "HDR-100-15 — MEAN WELL DIN rail AC/DC power supply",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-hdr-100-15",
+      "recordPath": "equipment/mean-well-article-hdr-100-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-hdr-100-15.json"
+    },
+    {
+      "id": "mean-well-article-hdr-100-12",
+      "name": "HDR-100-12 — MEAN WELL DIN rail AC/DC power supply",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-hdr-100-12",
+      "recordPath": "equipment/mean-well-article-hdr-100-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-hdr-100-12.json"
+    },
+    {
+      "id": "mean-well-article-hdr-150-48",
+      "name": "HDR-150-48 — MEAN WELL DIN-rail AC/DC power supply",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-hdr-150-48",
+      "recordPath": "equipment/mean-well-article-hdr-150-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-hdr-150-48.json"
+    },
+    {
+      "id": "mean-well-article-hdr-150-24",
+      "name": "HDR-150-24 — MEAN WELL DIN-rail AC/DC power supply",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-hdr-150-24",
+      "recordPath": "equipment/mean-well-article-hdr-150-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-hdr-150-24.json"
+    },
+    {
+      "id": "mean-well-article-hdr-150-12",
+      "name": "HDR-150-12 — MEAN WELL DIN-rail AC/DC power supply",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-hdr-150-12",
+      "recordPath": "equipment/mean-well-article-hdr-150-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-hdr-150-12.json"
+    },
+    {
+      "id": "mean-well-article-hdr-150-15",
+      "name": "HDR-150-15 — MEAN WELL DIN-rail AC/DC power supply",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-hdr-150-15",
+      "recordPath": "equipment/mean-well-article-hdr-150-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-hdr-150-15.json"
+    },
+    {
+      "id": "puls-article-xt40-361",
+      "name": "XT40.361 — PULS three-phase DIN rail power supply",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-xt40-361",
+      "recordPath": "equipment/puls-article-xt40-361.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-xt40-361.json"
+    },
+    {
+      "id": "puls-article-xt40-241",
+      "name": "XT40.241 — PULS three-phase DIN rail power supply",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-xt40-241",
+      "recordPath": "equipment/puls-article-xt40-241.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-xt40-241.json"
+    },
+    {
+      "id": "puls-article-xt40-242",
+      "name": "XT40.242 — PULS three-phase DIN rail power supply",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-xt40-242",
+      "recordPath": "equipment/puls-article-xt40-242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-xt40-242.json"
+    },
+    {
+      "id": "puls-article-xt40-362",
+      "name": "XT40.362 — PULS three-phase DIN rail power supply",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-xt40-362",
+      "recordPath": "equipment/puls-article-xt40-362.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-xt40-362.json"
+    },
+    {
+      "id": "puls-article-xt40-482",
+      "name": "XT40.482 — PULS three-phase DIN rail power supply",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-xt40-482",
+      "recordPath": "equipment/puls-article-xt40-482.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-xt40-482.json"
+    },
+    {
+      "id": "puls-article-xt40-481",
+      "name": "XT40.481 — PULS three-phase DIN rail power supply",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-xt40-481",
+      "recordPath": "equipment/puls-article-xt40-481.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-xt40-481.json"
+    },
+    {
+      "id": "puls-article-xt40-722",
+      "name": "XT40.722 — PULS three-phase DIN rail power supply",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-xt40-722",
+      "recordPath": "equipment/puls-article-xt40-722.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-xt40-722.json"
+    },
+    {
+      "id": "puls-article-xt40-721",
+      "name": "XT40.721 — PULS three-phase DIN rail power supply",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "EDZ",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-xt40-721",
+      "recordPath": "equipment/puls-article-xt40-721.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-xt40-721.json"
+    },
+    {
+      "id": "puls-article-yr20-246",
+      "name": "YR20.246 — PULS MOSFET redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr20-246",
+      "recordPath": "equipment/puls-article-yr20-246.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr20-246.json"
+    },
+    {
+      "id": "puls-article-yr40-241",
+      "name": "YR40.241 — PULS MOSFET redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr40-241",
+      "recordPath": "equipment/puls-article-yr40-241.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr40-241.json"
+    },
+    {
+      "id": "puls-article-yr20-242",
+      "name": "YR20.242 — PULS MOSFET redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr20-242",
+      "recordPath": "equipment/puls-article-yr20-242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr20-242.json"
+    },
+    {
+      "id": "puls-article-yr2-diode",
+      "name": "YR2.DIODE — PULS diode redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "EDZ",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr2-diode",
+      "recordPath": "equipment/puls-article-yr2-diode.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr2-diode.json"
+    },
+    {
+      "id": "puls-article-yr40-242",
+      "name": "YR40.242 — PULS MOSFET redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr40-242",
+      "recordPath": "equipment/puls-article-yr40-242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr40-242.json"
+    },
+    {
+      "id": "puls-article-yr40-245",
+      "name": "YR40.245 — PULS MOSFET redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr40-245",
+      "recordPath": "equipment/puls-article-yr40-245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr40-245.json"
+    },
+    {
+      "id": "puls-article-yr40-482",
+      "name": "YR40.482 — PULS MOSFET redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr40-482",
+      "recordPath": "equipment/puls-article-yr40-482.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr40-482.json"
+    },
+    {
+      "id": "puls-article-yr80-241",
+      "name": "YR80.241 — PULS MOSFET redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr80-241",
+      "recordPath": "equipment/puls-article-yr80-241.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr80-241.json"
+    },
+    {
+      "id": "puls-article-zm1-ubc10",
+      "name": "ZM1.UBC10 — PULS wall / panel mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm1-ubc10",
+      "recordPath": "equipment/puls-article-zm1-ubc10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm1-ubc10.json"
+    },
+    {
+      "id": "puls-article-yrm2-diode",
+      "name": "YRM2.DIODE — PULS diode redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yrm2-diode",
+      "recordPath": "equipment/puls-article-yrm2-diode.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yrm2-diode.json"
+    },
+    {
+      "id": "puls-article-yr80-242",
+      "name": "YR80.242 — PULS MOSFET redundancy module",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-yr80-242",
+      "recordPath": "equipment/puls-article-yr80-242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-yr80-242.json"
+    },
+    {
+      "id": "puls-article-zm10-wall",
+      "name": "ZM10.WALL — PULS wall / panel mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm10-wall",
+      "recordPath": "equipment/puls-article-zm10-wall.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm10-wall.json"
+    },
+    {
+      "id": "puls-article-zm1-wall",
+      "name": "ZM1.WALL — PULS wall / panel mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm1-wall",
+      "recordPath": "equipment/puls-article-zm1-wall.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm1-wall.json"
+    },
+    {
+      "id": "puls-article-zm11-side",
+      "name": "ZM11.SIDE — PULS side mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm11-side",
+      "recordPath": "equipment/puls-article-zm11-side.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm11-side.json"
+    },
+    {
+      "id": "puls-article-zm12-side",
+      "name": "ZM12.SIDE — PULS side mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm12-side",
+      "recordPath": "equipment/puls-article-zm12-side.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm12-side.json"
+    },
+    {
+      "id": "puls-article-zm14-side",
+      "name": "ZM14.SIDE — PULS side mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm14-side",
+      "recordPath": "equipment/puls-article-zm14-side.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm14-side.json"
+    },
+    {
+      "id": "puls-article-zm13-side",
+      "name": "ZM13.SIDE — PULS side mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm13-side",
+      "recordPath": "equipment/puls-article-zm13-side.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm13-side.json"
+    },
+    {
+      "id": "puls-article-zm2-wall",
+      "name": "ZM2.WALL — PULS wall or panel mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm2-wall",
+      "recordPath": "equipment/puls-article-zm2-wall.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm2-wall.json"
+    },
+    {
+      "id": "puls-article-zm15-side",
+      "name": "ZM15.SIDE — PULS side mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm15-side",
+      "recordPath": "equipment/puls-article-zm15-side.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm15-side.json"
+    },
+    {
+      "id": "puls-article-zm4-wall",
+      "name": "ZM4.WALL — PULS wall or panel mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm4-wall",
+      "recordPath": "equipment/puls-article-zm4-wall.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm4-wall.json"
+    },
+    {
+      "id": "puls-article-zm3-wall",
+      "name": "ZM3.WALL — PULS wall or panel mounting bracket",
+      "manufacturer": "PULS",
+      "formats": [
+        "DWG",
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-zm3-wall",
+      "recordPath": "equipment/puls-article-zm3-wall.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-zm3-wall.json"
+    },
+    {
+      "id": "schneider-electric-article-abl8bbu24400",
+      "name": "ABL8BBU24400 — battery control module - 24..28.8 V DC - 24 V - 40 A - for regulated SMPS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-abl8bbu24400",
+      "recordPath": "equipment/schneider-electric-article-abl8bbu24400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-abl8bbu24400.json"
+    },
+    {
+      "id": "schneider-electric-article-abl8mem12020",
+      "name": "ABL8MEM12020 — Regulated Switch Power Supply, Phaseo ABL7 ABL8, 1 or 2 phase, 100..240V AC, 12V, 2A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-abl8mem12020",
+      "recordPath": "equipment/schneider-electric-article-abl8mem12020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-abl8mem12020.json"
+    },
+    {
+      "id": "schneider-electric-article-abl8rem24030",
+      "name": "ABL8REM24030 — Regulated Switch Power Supply, Phaseo ABL7 ABL8, 1 or 2 phase, 100..240V AC, 24V, 3A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-abl8rem24030",
+      "recordPath": "equipment/schneider-electric-article-abl8rem24030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-abl8rem24030.json"
+    },
+    {
+      "id": "schneider-electric-article-abl8rem24050",
+      "name": "ABL8REM24050 — Regulated Switch Power Supply, Phaseo ABL7 ABL8, 1 or 2 phase, 100..240V AC, 24V, 5A",
+      "manufacturer": "Schneider Electric",
       "formats": [
         "PDF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-100-5",
-      "recordPath": "equipment/mean-well-lpv-100-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-100-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-abl8rem24050",
+      "recordPath": "equipment/schneider-electric-article-abl8rem24050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-abl8rem24050.json"
     },
     {
-      "id": "mean-well-lpv-100-12",
-      "name": "MEAN WELL LPV-100-12",
-      "manufacturer": "MEAN WELL",
+      "id": "schneider-electric-article-abl8rps24030",
+      "name": "ABL8RPS24030 — Universal power supply, Phaseo, 1 or 2 phase, 100 to 500 V, 24 V, 3 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-abl8rps24030",
+      "recordPath": "equipment/schneider-electric-article-abl8rps24030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-abl8rps24030.json"
+    },
+    {
+      "id": "wago-article-2787-2147",
+      "name": "2787-2147 — Power supply",
+      "manufacturer": "WAGO",
+      "formats": [
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/wago-article-2787-2147",
+      "recordPath": "equipment/wago-article-2787-2147.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/wago-article-2787-2147.json"
+    },
+    {
+      "id": "wago-article-2787-2157",
+      "name": "2787-2157 — Power supply",
+      "manufacturer": "WAGO",
+      "formats": [
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/wago-article-2787-2157",
+      "recordPath": "equipment/wago-article-2787-2157.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/wago-article-2787-2157.json"
+    },
+    {
+      "id": "wago-article-2787-2347",
+      "name": "2787-2347 — Power supply",
+      "manufacturer": "WAGO",
       "formats": [
         "PDF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-100-12",
-      "recordPath": "equipment/mean-well-lpv-100-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-100-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/wago-article-2787-2347",
+      "recordPath": "equipment/wago-article-2787-2347.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/wago-article-2787-2347.json"
     },
     {
-      "id": "mean-well-lpv-100-15",
-      "name": "MEAN WELL LPV-100-15",
-      "manufacturer": "MEAN WELL",
+      "id": "wago-article-2787-2346",
+      "name": "2787-2346 — Power supply",
+      "manufacturer": "WAGO",
+      "formats": [
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/wago-article-2787-2346",
+      "recordPath": "equipment/wago-article-2787-2346.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/wago-article-2787-2346.json"
+    },
+    {
+      "id": "wago-article-2787-2344",
+      "name": "2787-2344 — Power supply",
+      "manufacturer": "WAGO",
+      "formats": [
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/wago-article-2787-2344",
+      "recordPath": "equipment/wago-article-2787-2344.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/wago-article-2787-2344.json"
+    },
+    {
+      "id": "schneider-electric-article-abl8red24400",
+      "name": "ABL8RED24400 — redundancy module, phaseo ABL7 ABL8, 40A, for regulated SMPS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-abl8red24400",
+      "recordPath": "equipment/schneider-electric-article-abl8red24400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-abl8red24400.json"
+    },
+    {
+      "id": "wago-article-2787-2348",
+      "name": "2787-2348 — Power supply",
+      "manufacturer": "WAGO",
       "formats": [
         "PDF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-100-15",
-      "recordPath": "equipment/mean-well-lpv-100-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-100-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/wago-article-2787-2348",
+      "recordPath": "equipment/wago-article-2787-2348.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/wago-article-2787-2348.json"
     },
     {
-      "id": "mean-well-lpv-100-24",
-      "name": "MEAN WELL LPV-100-24",
+      "id": "schneider-electric-article-abl7rm24025",
+      "name": "ABL7RM24025 — Schneider Electric regulated switch-mode power supply",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-abl7rm24025",
+      "recordPath": "equipment/schneider-electric-article-abl7rm24025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-abl7rm24025.json"
+    },
+    {
+      "id": "tdk-lambda-article-dpp120-24-3",
+      "name": "DPP120-24-3 — TDK-Lambda DIN-rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-dpp120-24-3",
+      "recordPath": "equipment/tdk-lambda-article-dpp120-24-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-dpp120-24-3.json"
+    },
+    {
+      "id": "tdk-lambda-article-dpp120-12-3",
+      "name": "DPP120-12-3 — TDK-Lambda DIN-rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-dpp120-12-3",
+      "recordPath": "equipment/tdk-lambda-article-dpp120-12-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-dpp120-12-3.json"
+    },
+    {
+      "id": "tdk-lambda-article-dpp240-24-3",
+      "name": "DPP240-24-3 — TDK-Lambda DIN-rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-dpp240-24-3",
+      "recordPath": "equipment/tdk-lambda-article-dpp240-24-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-dpp240-24-3.json"
+    },
+    {
+      "id": "tdk-lambda-article-dpp240-48-3",
+      "name": "DPP240-48-3 — TDK-Lambda DIN-rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-dpp240-48-3",
+      "recordPath": "equipment/tdk-lambda-article-dpp240-48-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-dpp240-48-3.json"
+    },
+    {
+      "id": "tdk-lambda-article-dpp480-48-3",
+      "name": "DPP480-48-3 — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-dpp480-48-3",
+      "recordPath": "equipment/tdk-lambda-article-dpp480-48-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-dpp480-48-3.json"
+    },
+    {
+      "id": "tdk-lambda-article-dpp480-24-3",
+      "name": "DPP480-24-3 — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-dpp480-24-3",
+      "recordPath": "equipment/tdk-lambda-article-dpp480-24-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-dpp480-24-3.json"
+    },
+    {
+      "id": "tdk-lambda-article-drb120-24-1",
+      "name": "DRB120-24-1 — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-drb120-24-1",
+      "recordPath": "equipment/tdk-lambda-article-drb120-24-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-drb120-24-1.json"
+    },
+    {
+      "id": "tdk-lambda-article-drb240-24-1",
+      "name": "DRB240-24-1 — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-drb240-24-1",
+      "recordPath": "equipment/tdk-lambda-article-drb240-24-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-drb240-24-1.json"
+    },
+    {
+      "id": "tdk-lambda-article-drf240-24-1",
+      "name": "DRF240-24-1 — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-drf240-24-1",
+      "recordPath": "equipment/tdk-lambda-article-drf240-24-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-drf240-24-1.json"
+    },
+    {
+      "id": "tdk-lambda-article-drf480-24-1-hl",
+      "name": "DRF480-24-1/HL — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-drf480-24-1-hl",
+      "recordPath": "equipment/tdk-lambda-article-drf480-24-1-hl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-drf480-24-1-hl.json"
+    },
+    {
+      "id": "tdk-lambda-article-drf480-24-1",
+      "name": "DRF480-24-1 — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-drf480-24-1",
+      "recordPath": "equipment/tdk-lambda-article-drf480-24-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-drf480-24-1.json"
+    },
+    {
+      "id": "tdk-lambda-article-drf120-24-1",
+      "name": "DRF120-24-1 — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-drf120-24-1",
+      "recordPath": "equipment/tdk-lambda-article-drf120-24-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-drf120-24-1.json"
+    },
+    {
+      "id": "mean-well-article-ddr-120a-24",
+      "name": "DDR-120A-24 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-100-24",
-      "recordPath": "equipment/mean-well-lpv-100-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-100-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120a-24",
+      "recordPath": "equipment/mean-well-article-ddr-120a-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120a-24.json"
     },
     {
-      "id": "mean-well-lpv-100-36",
-      "name": "MEAN WELL LPV-100-36",
+      "id": "mean-well-article-ddr-120a-12",
+      "name": "DDR-120A-12 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-100-36",
-      "recordPath": "equipment/mean-well-lpv-100-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-100-36.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120a-12",
+      "recordPath": "equipment/mean-well-article-ddr-120a-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120a-12.json"
     },
     {
-      "id": "mean-well-lpv-100-48",
-      "name": "MEAN WELL LPV-100-48",
+      "id": "mean-well-article-ddr-120a-48",
+      "name": "DDR-120A-48 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-100-48",
-      "recordPath": "equipment/mean-well-lpv-100-48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-100-48.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120a-48",
+      "recordPath": "equipment/mean-well-article-ddr-120a-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120a-48.json"
     },
     {
-      "id": "mean-well-lpv-20-5",
-      "name": "MEAN WELL LPV-20-5",
+      "id": "mean-well-article-ddr-120b-24",
+      "name": "DDR-120B-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-20-5",
-      "recordPath": "equipment/mean-well-lpv-20-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-20-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120b-24",
+      "recordPath": "equipment/mean-well-article-ddr-120b-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120b-24.json"
     },
     {
-      "id": "mean-well-lpv-20-12",
-      "name": "MEAN WELL LPV-20-12",
+      "id": "mean-well-article-ddr-120b-12",
+      "name": "DDR-120B-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-20-12",
-      "recordPath": "equipment/mean-well-lpv-20-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-20-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120b-12",
+      "recordPath": "equipment/mean-well-article-ddr-120b-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120b-12.json"
     },
     {
-      "id": "mean-well-lpv-20-15",
-      "name": "MEAN WELL LPV-20-15",
+      "id": "tdk-lambda-article-drf960-24-1",
+      "name": "DRF960-24-1 — TDK-Lambda DIN rail AC-DC power supply",
+      "manufacturer": "TDK-Lambda",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/tdk-lambda-article-drf960-24-1",
+      "recordPath": "equipment/tdk-lambda-article-drf960-24-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tdk-lambda-article-drf960-24-1.json"
+    },
+    {
+      "id": "mean-well-article-ddr-120b-48",
+      "name": "DDR-120B-48 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-20-15",
-      "recordPath": "equipment/mean-well-lpv-20-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-20-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120b-48",
+      "recordPath": "equipment/mean-well-article-ddr-120b-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120b-48.json"
     },
     {
-      "id": "mean-well-lpv-20-24",
-      "name": "MEAN WELL LPV-20-24",
+      "id": "mean-well-article-ddr-120c-12",
+      "name": "DDR-120C-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-20-24",
-      "recordPath": "equipment/mean-well-lpv-20-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-20-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120c-12",
+      "recordPath": "equipment/mean-well-article-ddr-120c-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120c-12.json"
     },
     {
-      "id": "mean-well-lpv-35-5",
-      "name": "MEAN WELL LPV-35-5",
+      "id": "mean-well-article-ddr-120c-24",
+      "name": "DDR-120C-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-35-5",
-      "recordPath": "equipment/mean-well-lpv-35-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-35-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120c-24",
+      "recordPath": "equipment/mean-well-article-ddr-120c-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120c-24.json"
     },
     {
-      "id": "mean-well-lpv-35-12",
-      "name": "MEAN WELL LPV-35-12",
+      "id": "mean-well-article-ddr-120c-48",
+      "name": "DDR-120C-48 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-35-12",
-      "recordPath": "equipment/mean-well-lpv-35-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-35-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120c-48",
+      "recordPath": "equipment/mean-well-article-ddr-120c-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120c-48.json"
     },
     {
-      "id": "mean-well-lpv-35-15",
-      "name": "MEAN WELL LPV-35-15",
+      "id": "mean-well-article-ddr-120d-12",
+      "name": "DDR-120D-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-35-15",
-      "recordPath": "equipment/mean-well-lpv-35-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-35-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120d-12",
+      "recordPath": "equipment/mean-well-article-ddr-120d-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120d-12.json"
     },
     {
-      "id": "mean-well-lpv-35-24",
-      "name": "MEAN WELL LPV-35-24",
+      "id": "mean-well-article-ddr-120d-24",
+      "name": "DDR-120D-24 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-35-24",
-      "recordPath": "equipment/mean-well-lpv-35-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-35-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120d-24",
+      "recordPath": "equipment/mean-well-article-ddr-120d-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120d-24.json"
     },
     {
-      "id": "mean-well-lpv-35-36",
-      "name": "MEAN WELL LPV-35-36",
+      "id": "mean-well-article-ddr-120d-48",
+      "name": "DDR-120D-48 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-35-36",
-      "recordPath": "equipment/mean-well-lpv-35-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-35-36.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-120d-48",
+      "recordPath": "equipment/mean-well-article-ddr-120d-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-120d-48.json"
     },
     {
-      "id": "mean-well-lpv-60-5",
-      "name": "MEAN WELL LPV-60-5",
+      "id": "mean-well-article-ddr-15g-15",
+      "name": "DDR-15G-15 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-60-5",
-      "recordPath": "equipment/mean-well-lpv-60-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-60-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-15g-15",
+      "recordPath": "equipment/mean-well-article-ddr-15g-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-15g-15.json"
     },
     {
-      "id": "mean-well-lpv-60-12",
-      "name": "MEAN WELL LPV-60-12",
+      "id": "mean-well-article-ddr-15g-24",
+      "name": "DDR-15G-24 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-60-12",
-      "recordPath": "equipment/mean-well-lpv-60-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-60-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-15g-24",
+      "recordPath": "equipment/mean-well-article-ddr-15g-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-15g-24.json"
     },
     {
-      "id": "mean-well-lpv-60-15",
-      "name": "MEAN WELL LPV-60-15",
+      "id": "mean-well-article-ddr-15g-12",
+      "name": "DDR-15G-12 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-60-15",
-      "recordPath": "equipment/mean-well-lpv-60-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-60-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-15g-12",
+      "recordPath": "equipment/mean-well-article-ddr-15g-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-15g-12.json"
     },
     {
-      "id": "mean-well-lpv-60-24",
-      "name": "MEAN WELL LPV-60-24",
+      "id": "mean-well-article-ddr-15g-5",
+      "name": "DDR-15G-5 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-60-24",
-      "recordPath": "equipment/mean-well-lpv-60-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-60-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-15g-5",
+      "recordPath": "equipment/mean-well-article-ddr-15g-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-15g-5.json"
     },
     {
-      "id": "mean-well-lpv-60-36",
-      "name": "MEAN WELL LPV-60-36",
+      "id": "mean-well-article-ddr-15l-5",
+      "name": "DDR-15L-5 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-60-36",
-      "recordPath": "equipment/mean-well-lpv-60-36.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-60-36.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-15l-5",
+      "recordPath": "equipment/mean-well-article-ddr-15l-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-15l-5.json"
     },
     {
-      "id": "mean-well-lpv-60-48",
-      "name": "MEAN WELL LPV-60-48",
+      "id": "mean-well-article-ddr-15l-12",
+      "name": "DDR-15L-12 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lpv-60-48",
-      "recordPath": "equipment/mean-well-lpv-60-48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lpv-60-48.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-15l-12",
+      "recordPath": "equipment/mean-well-article-ddr-15l-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-15l-12.json"
     },
     {
-      "id": "mean-well-mfm-05-3-3",
-      "name": "MEAN WELL MFM-05-3.3",
+      "id": "mean-well-article-ddr-15g-3-3",
+      "name": "DDR-15G-3.3 — MEAN WELL DIN-rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-05-3-3",
-      "recordPath": "equipment/mean-well-mfm-05-3-3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-05-3-3.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-15g-3-3",
+      "recordPath": "equipment/mean-well-article-ddr-15g-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-15g-3-3.json"
     },
     {
-      "id": "mean-well-mfm-05-5",
-      "name": "MEAN WELL MFM-05-5",
+      "id": "mean-well-article-ddr-240c-48",
+      "name": "DDR-240C-48 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-05-5",
-      "recordPath": "equipment/mean-well-mfm-05-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-05-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-240c-48",
+      "recordPath": "equipment/mean-well-article-ddr-240c-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-240c-48.json"
     },
     {
-      "id": "mean-well-mfm-05-12",
-      "name": "MEAN WELL MFM-05-12",
+      "id": "mean-well-article-ddr-240b-48",
+      "name": "DDR-240B-48 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-05-12",
-      "recordPath": "equipment/mean-well-mfm-05-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-05-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-240b-48",
+      "recordPath": "equipment/mean-well-article-ddr-240b-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-240b-48.json"
     },
     {
-      "id": "mean-well-mfm-05-15",
-      "name": "MEAN WELL MFM-05-15",
+      "id": "mean-well-article-ddr-240b-24",
+      "name": "DDR-240B-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-05-15",
-      "recordPath": "equipment/mean-well-mfm-05-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-05-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-240b-24",
+      "recordPath": "equipment/mean-well-article-ddr-240b-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-240b-24.json"
     },
     {
-      "id": "mean-well-mfm-05-24",
-      "name": "MEAN WELL MFM-05-24",
+      "id": "mean-well-article-ddr-240c-24",
+      "name": "DDR-240C-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-05-24",
-      "recordPath": "equipment/mean-well-mfm-05-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-05-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-240c-24",
+      "recordPath": "equipment/mean-well-article-ddr-240c-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-240c-24.json"
     },
     {
-      "id": "mean-well-mfm-10-3-3",
-      "name": "MEAN WELL MFM-10-3.3",
+      "id": "mean-well-article-ddr-240d-48",
+      "name": "DDR-240D-48 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-10-3-3",
-      "recordPath": "equipment/mean-well-mfm-10-3-3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-10-3-3.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-240d-48",
+      "recordPath": "equipment/mean-well-article-ddr-240d-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-240d-48.json"
     },
     {
-      "id": "mean-well-mfm-10-5",
-      "name": "MEAN WELL MFM-10-5",
+      "id": "mean-well-article-ddr-30g-12",
+      "name": "DDR-30G-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-10-5",
-      "recordPath": "equipment/mean-well-mfm-10-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-10-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-30g-12",
+      "recordPath": "equipment/mean-well-article-ddr-30g-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-30g-12.json"
     },
     {
-      "id": "mean-well-mfm-10-12",
-      "name": "MEAN WELL MFM-10-12",
+      "id": "mean-well-article-ddr-30g-15",
+      "name": "DDR-30G-15 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-10-12",
-      "recordPath": "equipment/mean-well-mfm-10-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-10-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-30g-15",
+      "recordPath": "equipment/mean-well-article-ddr-30g-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-30g-15.json"
     },
     {
-      "id": "mean-well-mfm-10-15",
-      "name": "MEAN WELL MFM-10-15",
+      "id": "mean-well-article-ddr-30g-24",
+      "name": "DDR-30G-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-10-15",
-      "recordPath": "equipment/mean-well-mfm-10-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-10-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-30g-24",
+      "recordPath": "equipment/mean-well-article-ddr-30g-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-30g-24.json"
     },
     {
-      "id": "mean-well-mfm-10-24",
-      "name": "MEAN WELL MFM-10-24",
+      "id": "mean-well-article-ddr-240d-24",
+      "name": "DDR-240D-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-10-24",
-      "recordPath": "equipment/mean-well-mfm-10-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-10-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-240d-24",
+      "recordPath": "equipment/mean-well-article-ddr-240d-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-240d-24.json"
     },
     {
-      "id": "mean-well-mfm-15-3-3",
-      "name": "MEAN WELL MFM-15-3.3",
+      "id": "mean-well-article-ddr-30g-5",
+      "name": "DDR-30G-5 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-15-3-3",
-      "recordPath": "equipment/mean-well-mfm-15-3-3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-15-3-3.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-30g-5",
+      "recordPath": "equipment/mean-well-article-ddr-30g-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-30g-5.json"
     },
     {
-      "id": "mean-well-mfm-15-5",
-      "name": "MEAN WELL MFM-15-5",
+      "id": "mean-well-article-ddr-30l-12",
+      "name": "DDR-30L-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-15-5",
-      "recordPath": "equipment/mean-well-mfm-15-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-15-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-30l-12",
+      "recordPath": "equipment/mean-well-article-ddr-30l-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-30l-12.json"
     },
     {
-      "id": "mean-well-mfm-15-12",
-      "name": "MEAN WELL MFM-15-12",
+      "id": "mean-well-article-ddr-30l-15",
+      "name": "DDR-30L-15 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-15-12",
-      "recordPath": "equipment/mean-well-mfm-15-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-15-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-30l-15",
+      "recordPath": "equipment/mean-well-article-ddr-30l-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-30l-15.json"
     },
     {
-      "id": "mean-well-mfm-15-15",
-      "name": "MEAN WELL MFM-15-15",
+      "id": "mean-well-article-ddr-30l-24",
+      "name": "DDR-30L-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-15-15",
-      "recordPath": "equipment/mean-well-mfm-15-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-15-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-30l-24",
+      "recordPath": "equipment/mean-well-article-ddr-30l-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-30l-24.json"
     },
     {
-      "id": "mean-well-mfm-15-24",
-      "name": "MEAN WELL MFM-15-24",
+      "id": "mean-well-article-ddr-480b-12",
+      "name": "DDR-480B-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-15-24",
-      "recordPath": "equipment/mean-well-mfm-15-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-15-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480b-12",
+      "recordPath": "equipment/mean-well-article-ddr-480b-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480b-12.json"
     },
     {
-      "id": "mean-well-mfm-20-3-3",
-      "name": "MEAN WELL MFM-20-3.3",
+      "id": "mean-well-article-ddr-480b-48",
+      "name": "DDR-480B-48 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-20-3-3",
-      "recordPath": "equipment/mean-well-mfm-20-3-3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-20-3-3.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480b-48",
+      "recordPath": "equipment/mean-well-article-ddr-480b-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480b-48.json"
     },
     {
-      "id": "mean-well-mfm-20-5",
-      "name": "MEAN WELL MFM-20-5",
+      "id": "mean-well-article-ddr-480b-24",
+      "name": "DDR-480B-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-20-5",
-      "recordPath": "equipment/mean-well-mfm-20-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-20-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480b-24",
+      "recordPath": "equipment/mean-well-article-ddr-480b-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480b-24.json"
     },
     {
-      "id": "mean-well-mfm-20-12",
-      "name": "MEAN WELL MFM-20-12",
+      "id": "mean-well-article-ddr-480c-24",
+      "name": "DDR-480C-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-20-12",
-      "recordPath": "equipment/mean-well-mfm-20-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-20-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480c-24",
+      "recordPath": "equipment/mean-well-article-ddr-480c-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480c-24.json"
     },
     {
-      "id": "mean-well-mfm-20-15",
-      "name": "MEAN WELL MFM-20-15",
+      "id": "mean-well-article-ddr-480d-12",
+      "name": "DDR-480D-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-20-15",
-      "recordPath": "equipment/mean-well-mfm-20-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-20-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480d-12",
+      "recordPath": "equipment/mean-well-article-ddr-480d-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480d-12.json"
     },
     {
-      "id": "mean-well-mfm-20-24",
-      "name": "MEAN WELL MFM-20-24",
+      "id": "mean-well-article-ddr-480c-12",
+      "name": "DDR-480C-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-20-24",
-      "recordPath": "equipment/mean-well-mfm-20-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-20-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480c-12",
+      "recordPath": "equipment/mean-well-article-ddr-480c-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480c-12.json"
     },
     {
-      "id": "mean-well-mfm-30-3-3",
-      "name": "MEAN WELL MFM-30-3.3",
+      "id": "mean-well-article-ddr-480d-24",
+      "name": "DDR-480D-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-30-3-3",
-      "recordPath": "equipment/mean-well-mfm-30-3-3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-30-3-3.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480d-24",
+      "recordPath": "equipment/mean-well-article-ddr-480d-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480d-24.json"
     },
     {
-      "id": "mean-well-mfm-30-5",
-      "name": "MEAN WELL MFM-30-5",
+      "id": "mean-well-article-ddr-480d-48",
+      "name": "DDR-480D-48 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-30-5",
-      "recordPath": "equipment/mean-well-mfm-30-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-30-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480d-48",
+      "recordPath": "equipment/mean-well-article-ddr-480d-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480d-48.json"
     },
     {
-      "id": "mean-well-mfm-30-12",
-      "name": "MEAN WELL MFM-30-12",
+      "id": "mean-well-article-ddr-480c-48",
+      "name": "DDR-480C-48 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-30-12",
-      "recordPath": "equipment/mean-well-mfm-30-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-30-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-480c-48",
+      "recordPath": "equipment/mean-well-article-ddr-480c-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-480c-48.json"
     },
     {
-      "id": "mean-well-mfm-30-15",
-      "name": "MEAN WELL MFM-30-15",
+      "id": "mean-well-article-ddr-60g-24",
+      "name": "DDR-60G-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-30-15",
-      "recordPath": "equipment/mean-well-mfm-30-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-30-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-60g-24",
+      "recordPath": "equipment/mean-well-article-ddr-60g-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-60g-24.json"
     },
     {
-      "id": "mean-well-mfm-30-24",
-      "name": "MEAN WELL MFM-30-24",
+      "id": "mean-well-article-ddr-60g-15",
+      "name": "DDR-60G-15 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-30-24",
-      "recordPath": "equipment/mean-well-mfm-30-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-30-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-60g-15",
+      "recordPath": "equipment/mean-well-article-ddr-60g-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-60g-15.json"
     },
     {
-      "id": "mean-well-mfm-30-48",
-      "name": "MEAN WELL MFM-30-48",
+      "id": "mean-well-article-ddr-60g-5",
+      "name": "DDR-60G-5 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mfm-30-48",
-      "recordPath": "equipment/mean-well-mfm-30-48.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mfm-30-48.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-60g-5",
+      "recordPath": "equipment/mean-well-article-ddr-60g-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-60g-5.json"
     },
     {
-      "id": "mean-well-mpm-05-3-3",
-      "name": "MEAN WELL MPM-05-3.3",
+      "id": "mean-well-article-ddr-60l-15",
+      "name": "DDR-60L-15 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mpm-05-3-3",
-      "recordPath": "equipment/mean-well-mpm-05-3-3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mpm-05-3-3.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-60l-15",
+      "recordPath": "equipment/mean-well-article-ddr-60l-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-60l-15.json"
     },
     {
-      "id": "mean-well-mpm-05-5",
-      "name": "MEAN WELL MPM-05-5",
+      "id": "mean-well-article-ddr-60l-12",
+      "name": "DDR-60L-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mpm-05-5",
-      "recordPath": "equipment/mean-well-mpm-05-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mpm-05-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-60l-12",
+      "recordPath": "equipment/mean-well-article-ddr-60l-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-60l-12.json"
     },
     {
-      "id": "mean-well-mpm-05-12",
-      "name": "MEAN WELL MPM-05-12",
+      "id": "mean-well-article-ddr-60l-24",
+      "name": "DDR-60L-24 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mpm-05-12",
-      "recordPath": "equipment/mean-well-mpm-05-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mpm-05-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-60l-24",
+      "recordPath": "equipment/mean-well-article-ddr-60l-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-60l-24.json"
     },
     {
-      "id": "mean-well-mpm-05-15",
-      "name": "MEAN WELL MPM-05-15",
+      "id": "mean-well-article-ddr-60g-12",
+      "name": "DDR-60G-12 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mpm-05-15",
-      "recordPath": "equipment/mean-well-mpm-05-15.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mpm-05-15.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-60g-12",
+      "recordPath": "equipment/mean-well-article-ddr-60g-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-60g-12.json"
     },
     {
-      "id": "mean-well-mpm-05-24",
-      "name": "MEAN WELL MPM-05-24",
+      "id": "mean-well-article-ddr-60l-5",
+      "name": "DDR-60L-5 — MEAN WELL DIN rail DC-DC converter",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mpm-05-24",
-      "recordPath": "equipment/mean-well-mpm-05-24.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mpm-05-24.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-ddr-60l-5",
+      "recordPath": "equipment/mean-well-article-ddr-60l-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-ddr-60l-5.json"
     },
     {
-      "id": "mean-well-mpm-10-3-3",
-      "name": "MEAN WELL MPM-10-3.3",
+      "id": "mean-well-article-drdn20-24",
+      "name": "DRDN20-24 — MEAN WELL DIN rail power supply redundancy module",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mpm-10-3-3",
-      "recordPath": "equipment/mean-well-mpm-10-3-3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mpm-10-3-3.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-drdn20-24",
+      "recordPath": "equipment/mean-well-article-drdn20-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-drdn20-24.json"
     },
     {
-      "id": "mean-well-mpm-10-5",
-      "name": "MEAN WELL MPM-10-5",
+      "id": "mean-well-article-drdn20-48",
+      "name": "DRDN20-48 — MEAN WELL DIN rail power supply redundancy module",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mpm-10-5",
-      "recordPath": "equipment/mean-well-mpm-10-5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mpm-10-5.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-drdn20-48",
+      "recordPath": "equipment/mean-well-article-drdn20-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-drdn20-48.json"
     },
     {
-      "id": "mean-well-mpm-10-12",
-      "name": "MEAN WELL MPM-10-12",
+      "id": "mean-well-article-drdn20-12",
+      "name": "DRDN20-12 — MEAN WELL DIN rail power supply redundancy module",
       "manufacturer": "MEAN WELL",
       "formats": [
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-mpm-10-12",
-      "recordPath": "equipment/mean-well-mpm-10-12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-mpm-10-12.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-drdn20-12",
+      "recordPath": "equipment/mean-well-article-drdn20-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-drdn20-12.json"
+    },
+    {
+      "id": "mean-well-article-drdn40-24",
+      "name": "DRDN40-24 — MEAN WELL DIN rail power supply redundancy module",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-drdn40-24",
+      "recordPath": "equipment/mean-well-article-drdn40-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-drdn40-24.json"
+    },
+    {
+      "id": "mean-well-article-drdn40-48",
+      "name": "DRDN40-48 — MEAN WELL DIN rail power supply redundancy module",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-drdn40-48",
+      "recordPath": "equipment/mean-well-article-drdn40-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-drdn40-48.json"
+    },
+    {
+      "id": "mean-well-article-dups20",
+      "name": "DUPS20 — MEAN WELL DIN rail DC UPS module",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-dups20",
+      "recordPath": "equipment/mean-well-article-dups20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-dups20.json"
+    },
+    {
+      "id": "mean-well-article-drdn40-12",
+      "name": "DRDN40-12 — MEAN WELL DIN rail power supply redundancy module",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-drdn40-12",
+      "recordPath": "equipment/mean-well-article-drdn40-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-drdn40-12.json"
+    },
+    {
+      "id": "mean-well-article-dups40",
+      "name": "DUPS40 — MEAN WELL DIN rail DC UPS module",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-article-dups40",
+      "recordPath": "equipment/mean-well-article-dups40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-article-dups40.json"
     }
   ]
 }

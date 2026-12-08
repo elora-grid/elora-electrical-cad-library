@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_STGE\_001B.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![LOVATO Electric 31RGAM24 — Auto mains failure (AMF) gen-set controller, 24VDC, 3 digit LED display, with RS232 port: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-82fe8834d6f14d7ed1f52f7c/native-0d67bbb2b6ac50817ea67fa9-dxf?asset=0d67bbb2b6ac50817ea67fa9944527969a1d803a76c4582ca1e233c7cf06caa3)
+![LOVATO Electric 31RGAM24 — Auto mains failure (AMF) gen-set controller, 24VDC, 3 digit LED display, with RS232 port: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/89c469edb83be093c8039ece611b48f3bec176fa703c8cdc59c9c1be15bcb3a6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-82fe8834d6f14d7ed1f52f7c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-82fe8834d6f14d7ed1f52f7c)
 
 - 2D\_STGE\_001B.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

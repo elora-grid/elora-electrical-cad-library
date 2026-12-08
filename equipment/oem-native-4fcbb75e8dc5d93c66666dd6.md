@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use BW100EAGU-3P.dxf to insert the supplied editable drawing into your layout. T
 
 ## Preview
 
-![Fuji Electric BW100EAGU-3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/oem-native-4fcbb75e8dc5d93c66666dd6/native-89faf96e8f1d6e5aa9afcd83-dxf?asset=89faf96e8f1d6e5aa9afcd831314905567d41dc4e0fa900db02af9d2b0b1d4fb)
+![Fuji Electric BW100EAGU-3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ca/ca201927f55948013081f51b5604b1f158b2aedbbf056afccedb3ee955452189.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/oem-native-4fcbb75e8dc5d93c66666dd6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - BW100EAGU-3P.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - BW100EAGU-3P%20%28STEP%29.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

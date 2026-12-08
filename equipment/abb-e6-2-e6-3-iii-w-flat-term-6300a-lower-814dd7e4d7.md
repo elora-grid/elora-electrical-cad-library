@@ -31,7 +31,7 @@ The supplied configuration is “E6.2/E6.3 III W FLAT TERM 6300A LOWER”. Keep 
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “E6.2/E6.3 III W FLAT TERM 6300A LOWER”. Keep 
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0452&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: 1SDH001252R0452.stp: 710 × 98.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0452&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the E6.2/E6.3 III W FLAT TERM 6300A LOWER reference
+## What the equipment does
 
-ABB E6.2/E6.3 III W FLAT TERM 6300A LOWER: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0452.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0452.stp revision - for the supplied solid assembly in your 3D layout. Match the E6.2/E6.3 III W FLAT TERM 6300A LOWER configuration named by ABB.
+Use 1SDH001252R0452.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0452.stp revision - for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0452.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0452.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “E6.2/E6.3 III W FLAT TERM 6300A LOWER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0452.stp has approximate model bounds of 710 × 98.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E6.2/E6.3 III W FLAT TERM 6300A LOWER reference for?
+- Match ABB E6.2/E6.3 III W FLAT TERM 6300A LOWER and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0452.stp — -; 1SDH001252R0452.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “E6.2/E6.3 III W FLAT TERM 6300A LOWER”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for E6.2/E6.3 III W FLAT TERM 6300A LOWER?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E6.2/E6.3 III W FLAT TERM 6300A LOWER: 1SDH001252R0452.stp (STEP); 1SDH001252R0452.dxf (DXF).
 
-ABB reference 1SDH001252R0452. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0452&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0452&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0452&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SDH001252R0452.stp revision - for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0452.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0452.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E6.2/E6.3 III W FLAT TERM 6300A LOWER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e6-2-e6-3-iii-w-flat-term-6300a-lower-814dd7e4d7/634a6ae5ad2733069b68?asset=634a6ae5ad2733069b68c8421377c7c44cbbd1f06a92ccc937204e891330609c&view=thumb&v=571b0a963fcc477c)
+![ABB E6.2/E6.3 III W FLAT TERM 6300A LOWER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e5/e562efbd09ecbcabe344ee4ca35c03730f1cf674f5c8738e8c5eff3e31e97292.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-2-e6-3-iii-w-flat-term-6300a-lower-814dd7e4d7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0452.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0452.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

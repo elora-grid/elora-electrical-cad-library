@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT CRN - NSYMR76 - Telequick Moun
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYMR76\_2D-front.dxf (revision V1) to insert the supplied editable drawing 
 
 ## Preview
 
-![Schneider Electric PanelSeT CRN - NSYMR76 - Telequick Mounting plate 700x600: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-crn-nsymr76-telequick-mounting-plate-700x600-c06fd7ef5e/se-38d355d752087bc816bb?asset=f3db17e919b25798295db74993d51d32b2a14a191375b77c8d103be744fd4a6a&view=thumb&v=bec1ba8b742e9fcd)
+![Schneider Electric PanelSeT CRN - NSYMR76 - Telequick Mounting plate 700x600: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c9/c9a92e73d06a470047dc4f82cf704a524c7494b863dc1bdc4691dcbd5276a1e5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-crn-nsymr76-telequick-mounting-plate-700x600-c06fd7ef5e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYMR76\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYMR76\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

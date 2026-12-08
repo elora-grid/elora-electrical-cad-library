@@ -30,40 +30,44 @@ Manufacturer reference UD/2104918 identifies this protection or metering referen
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104918 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104918&LanguageCode=en&DocumentPartId=2104918&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104918&LanguageCode=en&DocumentPartId=2104918&Action=Launch&DocumentRevisionId=A))
 
-## Using the User drawing - 2104918 - XFC-G4 Com1 to ABB FCB Coriolis Meter using Hart Modbus Converter(rev. AA) reference
+## What the equipment does
 
-ABB User drawing - 2104918 - XFC-G4 Com1 to ABB FCB Coriolis Meter using Hart Modbus Converter(rev. AA): protection or metering reference for protection-panel and metering arrangement. Manufacturer reference UD/2104918.
+A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-Use UD/2104918.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104918.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104918.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104918.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2104918 - XFC-G4 Com1 to ABB FCB Coriolis Meter using Hart Modbus Converter(rev. AA) reference for?
+- Match ABB User drawing - 2104918 - XFC-G4 Com1 to ABB FCB Coriolis Meter using Hart Modbus Converter(rev. AA) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104918.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for User drawing - 2104918 - XFC-G4 Com1 to ABB FCB Coriolis Meter using Hart Modbus Converter(rev. AA)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2104918 - XFC-G4 Com1 to ABB FCB Coriolis Meter using Hart Modbus Converter(rev. AA): UD/2104918.pdf (PDF).
 
-ABB reference UD/2104918. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104918&LanguageCode=en&DocumentPartId=2104918&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104918&LanguageCode=en&DocumentPartId=2104918&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104918&LanguageCode=en&DocumentPartId=2104918&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2104918.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104918.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2104918 - XFC-G4 Com1 to ABB FCB Coriolis Meter using Hart Modbus Converter(rev. AA): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2104918-xfc-g4-com1-to-abb-fcb-coriolis-meter-using-hart-modbus-converter-rev-a0929cad69/fe45939d4c8fa14cace5?asset=66b4b2c7e95dc885f8de05bcfb470e19f897615d5b840b0db1308bfb3093cbe8)
+![ABB User drawing - 2104918 - XFC-G4 Com1 to ABB FCB Coriolis Meter using Hart Modbus Converter(rev. AA): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b4/b48a056fa0a0c425fe20ba30feea0cd3bdaf1b6a6b24d8b0e5a5976676084e43.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104918-xfc-g4-com1-to-abb-fcb-coriolis-meter-using-hart-modbus-converter-rev-a0929cad69). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2104918-xfc-g4-com1-to-abb-fcb-coriolis-meter-using-hart-modbus-converter-rev-a0929cad69)
 
 - UD/2104918.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

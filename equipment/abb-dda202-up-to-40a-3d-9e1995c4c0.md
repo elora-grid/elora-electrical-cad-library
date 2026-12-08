@@ -30,41 +30,44 @@ The supplied configuration is “DDA202 up to 40A\_3D”. Keep those frame, moun
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106930A4046 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the DDA202 up to 40A\_3D reference
+## What the equipment does
 
-ABB DDA202 up to 40A\_3D: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK106930A4046.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs (revision -) to place the original solid geometry in your 3D assembly.
 
-04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs (revision -) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “DDA202 up to 40A\_3D”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the DDA202 up to 40A\_3D reference for?
+- Match ABB DDA202 up to 40A\_3D and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “DDA202 up to 40A\_3D”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for DDA202 up to 40A\_3D?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB DDA202 up to 40A\_3D: 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs (IGS).
 
-ABB reference 9AKK106930A4046. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A4046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB DDA202 up to 40A\_3D: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-dda202-up-to-40a-3d-9e1995c4c0/b916b074f781e597e24f?asset=b916b074f781e597e24ff6ab654866f75d33d188f7f7140d3526c147fa80553e&view=thumb&v=1b0b906041b69a6d)
+![ABB DDA202 up to 40A\_3D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/db3b0f82492ea7edf5da4b107a1652dc142da8eee402aa1764da38c7a8e9fde5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dda202-up-to-40a-3d-9e1995c4c0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dda202-up-to-40a-3d-9e1995c4c0)
 
 - 04160596\_\_\_\_\_\_000\_A0\_DDA202\_40A\_\_3D\_PRODUCT\_SKIN\_\_ED.A2\_2PD.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

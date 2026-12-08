@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+2459170000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2459170000\_back.DXF, 2459170000\_bottom.DXF, 2459170000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2459170000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2459170000\_back.DXF, 2459170000\_bottom.DXF, 2459170000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box before placing it. 2459170000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2459170000\_back.DWG, 2459170000\_bottom.DWG, 2459170000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box before placing it. Use 2459170000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2459170000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2459170000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box?
+
+3 inspected originals for Weidmüller BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box: 2459170000\_DXF.zip (ZIP); 2459170000\_DWG.zip (ZIP); 2459170000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/blf-3-5014180-sn-or-bx/p/2459170000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/blf-3-5014180-sn-or-bx/p/2459170000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2459170000. The files above belong to Weidmüller's BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2459170000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2459170000\_back.DXF, 2459170000\_bottom.DXF, 2459170000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box before placing it. 2459170000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2459170000\_back.DWG, 2459170000\_bottom.DWG, 2459170000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box before placing it. Use 2459170000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2459170000.stp.
 
 ## Preview
 
-![Weidmüller BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2459170000/native-f349140fae8ba76ee8cb796f-zip?asset=3e400a15c6e0ea33d8024e6d2cd6456ab3fef8d8379ce96749318991fd454aea)
+![Weidmüller BLF 3.50/14/180 SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 160 V, 17.5 A, Pitch in mm: 3.50, 1.5 mm², Number of poles: 14, PUSH IN with actuator, Box: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5c/5c043af90601f4eb48d5ae54c4e392a057be196c2a4a936fdaf5d0dd4bde3b59.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2459170000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2459170000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2459170000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2459170000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

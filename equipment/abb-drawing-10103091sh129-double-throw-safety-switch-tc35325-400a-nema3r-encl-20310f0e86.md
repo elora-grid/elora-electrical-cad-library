@@ -31,7 +31,7 @@ The supplied configuration is “Drawing 10103091SH129 - Double Throw Safety Swi
 - Available previews: 1 drawing previews
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “Drawing 10103091SH129 - Double Throw Safety Swi
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Drawing units (1SQC920028D0201.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl reference
+## What the equipment does
 
-ABB Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SQC920028D0201.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 1SQC920028D0201.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920028D0201.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC920028D0201.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920028D0201.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The unit note on 1SQC920028D0201.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl reference for?
+- Match ABB Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC920028D0201.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl: 1SQC920028D0201.pdf (PDF).
 
-ABB reference 1SQC920028D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC920028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920028D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 1SQC920028D0201.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920028D0201.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-10103091sh129-double-throw-safety-switch-tc35325-400a-nema3r-encl-20310f0e86/e6eb02cde5b4ab1473e9?asset=d507810df538c0248da6e631ab8bd114e0e5e53fd605be43aa5f50aa94b3f139)
+![ABB Drawing 10103091SH129 - Double Throw Safety Switch-TC35325 400A NEMA3R Encl: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d8/d866dcb3984db5c6e5287322ccab7bc500a125be41e18afd0d96ce2cd33fbcda.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-10103091sh129-double-throw-safety-switch-tc35325-400a-nema3r-encl-20310f0e86). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-10103091sh129-double-throw-safety-switch-tc35325-400a-nema3r-encl-20310f0e86)
 
 - 1SQC920028D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

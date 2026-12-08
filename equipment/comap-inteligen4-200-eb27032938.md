@@ -30,35 +30,39 @@ Manufacturer reference gtc 1.0.2 en.pdf identifies this control-equipment refere
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: gtc 1.0.2 en.pdf ([source](https://www.comap-control.com/products/controllers/paralleling-gen-set-controllers/inteligen/inteligen4-200/))
 
-## Using the InteliGen4 200 reference
+## What the equipment does
 
-ComAp InteliGen4 200: control-equipment reference for control-panel arrangement. Manufacturer reference gtc 1.0.2 en.pdf.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use gtc 1.0.2 en.pdf to read the original manufacturer sheet and its annotations.
+Use gtc 1.0.2 en.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use gtc 1.0.2 en.pdf to read the original manufacturer sheet and its annotations.
+Use gtc 1.0.2 en.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the InteliGen4 200 reference for?
+- Match ComAp InteliGen4 200 and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for InteliGen4 200?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ComAp InteliGen4 200: gtc 1.0.2 en.pdf (PDF).
 
-ComAp reference gtc 1.0.2 en.pdf. The file list retains the original source and recorded revision.
+### Where did these ComAp files come from?
 
-- [ComAp source](https://www.comap-control.com/products/controllers/paralleling-gen-set-controllers/inteligen/inteligen4-200/)
+ComAp supplied the original files through https://www.comap-control.com/products/controllers/paralleling-gen-set-controllers/inteligen/inteligen4-200/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ComAp official source](https://www.comap-control.com/products/controllers/paralleling-gen-set-controllers/inteligen/inteligen4-200/)
 
 ## Choosing a file
 
-Use gtc 1.0.2 en.pdf to read the original manufacturer sheet and its annotations.
+Use gtc 1.0.2 en.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -73,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/comap-inteligen4-200-eb27032938)
 
 - gtc 1.0.2 en.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

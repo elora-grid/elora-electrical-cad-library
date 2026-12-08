@@ -30,41 +30,44 @@ The supplied configuration is “35LYL203: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: K
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 35LYL203 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYL203&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K))
 - Document revision: K ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYL203&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K))
 
-## Using the 35LYL203 motor dimension drawing reference
+## What the equipment does
 
-ABB 35LYL203 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYL203.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYL203.pdf revision K to read the original manufacturer sheet and its annotations.
+Use 35LYL203.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 35LYL203.pdf revision K to read the original manufacturer sheet and its annotations.
+Use 35LYL203.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “35LYL203: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYL203 motor dimension drawing reference for?
+- Match ABB 35LYL203 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYL203.pdf — K. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYL203: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYL203 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 35LYL203 motor dimension drawing: 35LYL203.pdf (PDF).
 
-ABB reference 35LYL203. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYL203&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYL203&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYL203&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K)
 
 ## Choosing a file
 
-Use 35LYL203.pdf revision K to read the original manufacturer sheet and its annotations.
+Use 35LYL203.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 35LYL203 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-35lyl203-dimension-sheet-82ac63a1f9/0e79f3d66059009abc4a?asset=2efccba8fffe145709a70c148b48b46523e6f97b90da7594bf641397c73ff340)
+![ABB 35LYL203 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/25/25e7a2ceeea2535757e75181559a700a3fbc7f930e97b4da91340f880931b0e4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lyl203-dimension-sheet-82ac63a1f9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-35lyl203-dimension-sheet-82ac63a1f9)
 
 - 35LYL203.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

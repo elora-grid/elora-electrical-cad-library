@@ -32,7 +32,7 @@ Use the manufacturer configuration named (RCBO), Acti9 iCVm40N, iCVm40, 1P+N, 10
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use SB115427\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric (RCBO), Acti9 iCVm40N, iCVm40, 1P+N, 10-32A, B-C curve, 4500-6000A, A,A-SI,F-SI type, 30-300mA: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b/se-a9fcf04b80254e0f6211?asset=f3e3fb3d91df2c9b1340851f4c544fc6893a9049b263221d775b462ad180dc16&view=thumb&v=0497228fdbdf525f)
+![Schneider Electric (RCBO), Acti9 iCVm40N, iCVm40, 1P+N, 10-32A, B-C curve, 4500-6000A, A,A-SI,F-SI type, 30-300mA: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/30/30a05f53838ece7c40547fce45401a448c0d402427a60f3444242d00861708f7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-rcbo-acti9-icvm40n-icvm40-1p-n-10-32a-b-c-curve-4500-6000a-a-a-si-f-si-type-30-300ma-fe15ea939b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115427\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115427\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

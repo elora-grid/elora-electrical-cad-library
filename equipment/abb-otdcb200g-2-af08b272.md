@@ -30,7 +30,7 @@ Original STEP 3D geometry for OTDCB200G/2; ABB document OTDCB200G\_2.STP
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,33 @@ Original STEP 3D geometry for OTDCB200G/2; ABB document OTDCB200G\_2.STP
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OTDCB200G/2 in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 15.0 × 120.1 × 123.0 mm along its own X, Y and Z axes.
+Use OTDCB200G\_2.STP.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SCC301839F0201.dxf (DXF) to read the supplied 2D drawing, and OTDCB200G\_2.STP.stp (STEP) for the 3D layout. Both manufacturer source titles identify OTDCB200G/2. Match the document and revision shown on each file before coordinating the selected equipment.
+Use OTDCB200G\_2.STP.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SCC301839F0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OTDCB200G/2”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OTDCB200G\_2.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 15.0 × 120.1 × 123.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
-- The 2D source is ABB document 1SCC301839F0201, revision A. Check its fixing and connection details against the STEP geometry.
+- Match ABB OTDCB200G/2 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OTDCB200G\_2.STP.stp — A; 1SCC301839F0201.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OTDCB200G/2?
+### Which original files are supplied for OTDCB200G/2?
 
-The acquired file is OTDCB200G\_2.STP.stp, document OTDCB200G\_2.STP, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB OTDCB200G/2: OTDCB200G\_2.STP.stp (STEP); 1SCC301839F0201.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 15.0 × 120.1 × 123.0 mm along its own X, Y and Z axes. Use the installation requirements for OTDCB200G/2 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTDCB200G\_2.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDCB200G_2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SCC301839F0201.dxf (DXF) to read the supplied 2D drawing, and OTDCB200G\_2.STP.stp (STEP) for the 3D layout. Both manufacturer source titles identify OTDCB200G/2. Match the document and revision shown on each file before coordinating the selected equipment.
+Use OTDCB200G\_2.STP.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SCC301839F0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OTDCB200G/2: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otdcb200g-2-af08b272/original?asset=45ccab0d8f75232a7029517475df5bb49a2f3892b7c5d778a206808150a92c1c&view=thumb&v=8bb8a4baaec6ce37)
+![ABB OTDCB200G/2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c9/c9caeb83db523b6b53aec490b19f7052f1dcdc4bc9ba04fc88b3e4b8a91490dc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdcb200g-2-af08b272). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - OTDCB200G\_2.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SCC301839F0201.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

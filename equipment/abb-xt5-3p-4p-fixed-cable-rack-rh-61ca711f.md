@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT5 3p 4p Fixed Cable rack RH; ABB document 1SDH00
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT5 3p 4p Fixed Cable rack RH; ABB document 1SDH00
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-When coordinating XT5 3p 4p Fixed Cable rack RH in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 89.5 × 43.8 × 11.8 mm along its own X, Y and Z axes.
+Use 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp for XT5 3p 4p Fixed Cable rack RH. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1135 revision A when checking a replacement.
+Use 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT5 3p 4p Fixed Cable rack RH”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002065A1135, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 89.5 × 43.8 × 11.8 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT5 3p 4p Fixed Cable rack RH and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp — A; 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT5 3p 4p Fixed Cable rack RH?
+### Which original files are supplied for XT5 3p 4p Fixed Cable rack RH?
 
-The acquired file is 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp, document 1SDH002065A1135, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT5 3p 4p Fixed Cable rack RH: 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp (STEP); 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 89.5 × 43.8 × 11.8 mm along its own X, Y and Z axes. Use the installation requirements for XT5 3p 4p Fixed Cable rack RH and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1135&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1135&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp for XT5 3p 4p Fixed Cable rack RH. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1135 revision A when checking a replacement.
+Use 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT5 3p 4p Fixed Cable rack RH: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt5-3p-4p-fixed-cable-rack-rh-61ca711f/original?asset=557dcc548cf51504ab847db37d2dd316b7d7e69c843f0825c8ff2081d6d120d7&view=thumb&v=afeb7c9e24099303)
+![ABB XT5 3p 4p Fixed Cable rack RH: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d4/d47581487629dd5c20f3db294315ab806aa0223314816f1aedbc506d41563188.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-3p-4p-fixed-cable-rack-rh-61ca711f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1135\_XT5\_3p\_4p\_Fixed\_Cable\_rack\_RH.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

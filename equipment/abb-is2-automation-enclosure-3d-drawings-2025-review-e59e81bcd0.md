@@ -30,36 +30,40 @@ Manufacturer reference 9AKK106713A1191 identifies this enclosure or mounting-har
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106713A1191 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the IS2 Automation enclosure 3D drawings (2025 REVIEW) reference
+## What the equipment does
 
-ABB IS2 Automation enclosure 3D drawings (2025 REVIEW): enclosure or mounting-hardware reference for panel construction and mounting. Manufacturer reference 9AKK106713A1191.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-The manufacturer supplies 9AKK106713A1191.zip as ZIP (899.4 MB reported by the manufacturer) for “IS2 Automation enclosure 3D drawings (2025 REVIEW)”. Open the source file in compatible CAD software, or request a smaller model or dimensioned PDF for layout work.
+9AKK106713A1191.zip (revision D) is the original ABB archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to IS2 Automation enclosure 3D drawings (2025 REVIEW) before placing it.
 
-The manufacturer supplies 9AKK106713A1191.zip as ZIP (899.4 MB reported by the manufacturer) for “IS2 Automation enclosure 3D drawings (2025 REVIEW)”. Open the source file in compatible CAD software, or request a smaller model or dimensioned PDF for layout work.
+9AKK106713A1191.zip (revision D) is the original ABB archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to IS2 Automation enclosure 3D drawings (2025 REVIEW) before placing it.
 
-- Check whether dimensions describe the outer enclosure, mounting plate or cutout. These are separate interfaces and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the IS2 Automation enclosure 3D drawings (2025 REVIEW) reference for?
+- Match ABB IS2 Automation enclosure 3D drawings (2025 REVIEW) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK106713A1191.zip — D. Use Documentation & sources to check for a newer issue.
 
-Use this enclosure or mounting-hardware reference for panel construction and mounting. Check whether dimensions describe the outer enclosure, mounting plate or cutout. These are separate interfaces and should not be substituted for one another.
+### Which original files are supplied for IS2 Automation enclosure 3D drawings (2025 REVIEW)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB IS2 Automation enclosure 3D drawings (2025 REVIEW): 9AKK106713A1191.zip (ZIP).
 
-ABB reference 9AKK106713A1191. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106713A1191&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-The manufacturer supplies 9AKK106713A1191.zip as ZIP (899.4 MB reported by the manufacturer) for “IS2 Automation enclosure 3D drawings (2025 REVIEW)”. Open the source file in compatible CAD software, or request a smaller model or dimensioned PDF for layout work.
+9AKK106713A1191.zip (revision D) is the original ABB archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to IS2 Automation enclosure 3D drawings (2025 REVIEW) before placing it.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-is2-automation-enclosure-3d-drawings-2025-review-e59e81bcd0)
 
 - 9AKK106713A1191.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

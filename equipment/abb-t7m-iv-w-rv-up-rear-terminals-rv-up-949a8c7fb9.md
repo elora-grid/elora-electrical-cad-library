@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “T7M IV W RV Up - R
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH001291R0247 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0247&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0247&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the T7M IV W RV Up - Rear terminals RV up reference
+## What the equipment does
 
-ABB T7M IV W RV Up - Rear terminals RV up: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001291R0247.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-1SDH001291R0247.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0247.zip (revision -) is the original ABB archive. Open T7M IV W RV Up - Rear terminals RV up.igs inside it to place the original solid geometry in your 3D assembly.
 
-1SDH001291R0247.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0247.zip (revision -) is the original ABB archive. Open T7M IV W RV Up - Rear terminals RV up.igs inside it to place the original solid geometry in your 3D assembly.
 
-- This reference covers the connection or accessory named in “T7M IV W RV Up - Rear terminals RV up”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “T7M IV W RV Up - Rear terminals RV up”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the T7M IV W RV Up - Rear terminals RV up reference for?
+- Match ABB T7M IV W RV Up - Rear terminals RV up and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH001291R0247.zip — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “T7M IV W RV Up - Rear terminals RV up”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for T7M IV W RV Up - Rear terminals RV up?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB T7M IV W RV Up - Rear terminals RV up: 1SDH001291R0247.zip (ZIP).
 
-ABB reference 1SDH001291R0247. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0247&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0247&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0247&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-1SDH001291R0247.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0247.zip (revision -) is the original ABB archive. Open T7M IV W RV Up - Rear terminals RV up.igs inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB T7M IV W RV Up - Rear terminals RV up: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-t7m-iv-w-rv-up-rear-terminals-rv-up-949a8c7fb9/40d75c8fa7b852410a95?asset=90476f388cdf60bbea1fcc906c511a0611a5528004294548e7da938cbfb46b41&view=thumb&v=3e6090f763076529)
+![ABB T7M IV W RV Up - Rear terminals RV up: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/327977e1229b8895d5fc6c57b03b5bb65fdd82c743e479a902c61496c28631ed.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t7m-iv-w-rv-up-rear-terminals-rv-up-949a8c7fb9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t7m-iv-w-rv-up-rear-terminals-rv-up-949a8c7fb9)
 
 - 1SDH001291R0247.zip: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

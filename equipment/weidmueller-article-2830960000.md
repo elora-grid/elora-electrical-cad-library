@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-At a substation cable interface, it can help limit a transient voltage reaching connected equipment.
+2830960000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2830960000\_back.DXF, 2830960000\_bottom.DXF, 2830960000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2830960000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2830960000\_back.DXF, 2830960000\_bottom.DXF, 2830960000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V before placing it. 2830960000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2830960000\_back.DWG, 2830960000\_bottom.DWG, 2830960000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V before placing it. Use 2830960000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2830960000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2830960000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V?
+
+3 inspected originals for Weidmüller VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V: 2830960000\_DXF.zip (ZIP); 2830960000\_DWG.zip (ZIP); 2830960000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vpu-zpa-s-i-31-30075/p/2830960000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vpu-zpa-s-i-31-30075/p/2830960000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2830960000. The files above belong to Weidmüller's VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2830960000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2830960000\_back.DXF, 2830960000\_bottom.DXF, 2830960000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V before placing it. 2830960000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2830960000\_back.DWG, 2830960000\_bottom.DWG, 2830960000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V before placing it. Use 2830960000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2830960000.stp.
 
 ## Preview
 
-![Weidmüller VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2830960000/native-6ef676a29778d2cca9d39dcc-zip?asset=b1e310bb5a2ce4a7fb413f68cebd2536100d374aeb3283c3efcf8506fe36f4d0)
+![Weidmüller VPU ZPA S I 3+1 300/7,5 — Combination arrester power engineering AC (type 1+2) / Surge voltage arrester (power supply systems) Leakage-current-free, Type I + II, Type I, Type II, Type III, Low voltage network: TN-C-S, TN-S, TT, IT with N, III, IV, AC, 240 V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e1a8a1d72aa8915556d24072a723c6b17bb9be98bcaf72a8413a9fa0e6d75d4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2830960000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2830960000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2830960000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2830960000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 
